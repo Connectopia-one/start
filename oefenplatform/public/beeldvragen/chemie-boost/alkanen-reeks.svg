@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="140.0" y1="120.0" x2="140.0" y2="50.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="140.0" y1="120.0" x2="140.0" y2="190.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="140.0" y1="120.0" x2="70.0" y2="120.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="140.0" y1="120.0" x2="210.0" y2="120.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="140" cy="120" r="24" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<text x="140" y="129.12" font-size="25" text-anchor="middle" fill="#ffffff" font-weight="bold">C</text>
+<circle cx="140" cy="50" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="140" y="56.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="140" cy="190" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="140" y="196.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="70" cy="120" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="70" y="126.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="210" cy="120" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="210" y="126.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<text x="140" y="240" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">methaan</text>
+<line x1="450.0" y1="120.0" x2="545.0" y2="120.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="450.0" y1="120.0" x2="450.0" y2="50.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="450.0" y1="120.0" x2="450.0" y2="190.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="450.0" y1="120.0" x2="380.0" y2="120.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="545.0" y1="120.0" x2="545.0" y2="50.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="545.0" y1="120.0" x2="545.0" y2="190.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="545.0" y1="120.0" x2="615.0" y2="120.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="450" cy="120" r="24" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<text x="450" y="129.12" font-size="25" text-anchor="middle" fill="#ffffff" font-weight="bold">C</text>
+<circle cx="545" cy="120" r="24" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<text x="545" y="129.12" font-size="25" text-anchor="middle" fill="#ffffff" font-weight="bold">C</text>
+<circle cx="450" cy="50" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="450" y="56.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="450" cy="190" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="450" y="196.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="380" cy="120" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="380" y="126.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="545" cy="50" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="545" y="56.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="545" cy="190" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="545" y="196.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="615" cy="120" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="615" y="126.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<text x="497" y="240" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">ethaan</text>
+<line x1="300.0" y1="360.0" x2="395.0" y2="360.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="395.0" y1="360.0" x2="490.0" y2="360.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="300.0" y1="360.0" x2="300.0" y2="290.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="300.0" y1="360.0" x2="300.0" y2="430.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="300.0" y1="360.0" x2="230.0" y2="360.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="395.0" y1="360.0" x2="395.0" y2="290.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="395.0" y1="360.0" x2="395.0" y2="430.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="490.0" y1="360.0" x2="490.0" y2="290.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="490.0" y1="360.0" x2="490.0" y2="430.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="490.0" y1="360.0" x2="560.0" y2="360.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<circle cx="300" cy="360" r="24" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<text x="300" y="369.12" font-size="25" text-anchor="middle" fill="#ffffff" font-weight="bold">C</text>
+<circle cx="395" cy="360" r="24" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<text x="395" y="369.12" font-size="25" text-anchor="middle" fill="#ffffff" font-weight="bold">C</text>
+<circle cx="490" cy="360" r="24" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<text x="490" y="369.12" font-size="25" text-anchor="middle" fill="#ffffff" font-weight="bold">C</text>
+<circle cx="300" cy="290" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="300" y="296.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="300" cy="430" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="300" y="436.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="230" cy="360" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="230" y="366.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="395" cy="290" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="395" y="296.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="395" cy="430" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="395" y="436.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="490" cy="290" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="490" y="296.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="490" cy="430" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="490" y="436.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<circle cx="560" cy="360" r="17" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="560" y="366.46" font-size="17" text-anchor="middle" fill="#24331b" font-weight="bold">H</text>
+<text x="640" y="370" font-size="26" text-anchor="start" fill="#24331b" font-weight="bold">propaan</text>
+</svg>

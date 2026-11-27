@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="60" y="30" width="440" height="440" rx="6" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<line x1="60" y1="250" x2="500" y2="250" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="226.08398609058347" x2="500" y2="226.08398609058347" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="273.9160139094165" x2="500" y2="273.9160139094165" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="200.3960810653054" x2="500" y2="200.3960810653054" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="299.6039189346946" x2="500" y2="299.6039189346946" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="170.4094394125131" x2="500" y2="170.4094394125131" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="329.5905605874869" x2="500" y2="329.5905605874869" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="131.07492801002243" x2="500" y2="131.07492801002243" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="368.9250719899776" x2="500" y2="368.9250719899776" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="66.90286491560957" x2="500" y2="66.90286491560957" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="433.0971350843904" x2="500" y2="433.0971350843904" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="115" y1="30" x2="115" y2="470" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="170" y1="30" x2="170" y2="470" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="225" y1="30" x2="225" y2="470" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="280" y1="30" x2="280" y2="470" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="335" y1="30" x2="335" y2="470" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="390" y1="30" x2="390" y2="470" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="445" y1="30" x2="445" y2="470" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+<line x1="60" y1="250" x2="500" y2="250" stroke="#b03a2e" stroke-width="3" stroke-linecap="round"/>
+<text x="70" y="242" font-size="22" text-anchor="start" fill="#b03a2e">evenaar</text>
+<rect x="300" y="225" width="40" height="40" rx="0" fill="#b5651d" stroke="#24331b" stroke-width="3" />
+<rect x="300" y="47" width="40" height="105" rx="0" fill="#b5651d" stroke="#24331b" stroke-width="3" />
+<line x1="350" y1="245" x2="505.6" y2="245.0" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="520,245 503.8,252.8 503.8,237.2" fill="#24331b"/>
+<text x="530" y="238" font-size="22" text-anchor="start" fill="#24331b">1000 × 1000 km</text>
+<text x="530" y="268" font-size="22" text-anchor="start" fill="#24331b">bij de evenaar</text>
+<line x1="350" y1="100" x2="505.6" y2="100.0" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="520,100 503.8,107.8 503.8,92.2" fill="#24331b"/>
+<text x="530" y="93" font-size="22" text-anchor="start" fill="#24331b">1000 × 1000 km</text>
+<text x="530" y="123" font-size="22" text-anchor="start" fill="#24331b">ver in het noorden</text>
+<text x="530" y="330" font-size="22" text-anchor="start" fill="#24331b">In werkelijkheid</text>
+<text x="530" y="360" font-size="22" text-anchor="start" fill="#24331b">zijn de twee oranje</text>
+<text x="530" y="390" font-size="22" text-anchor="start" fill="#24331b">vlakken even groot.</text>
+</svg>

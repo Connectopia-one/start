@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 0 120 L 330 120 L 330 470 L 0 470 Z" fill="#bcd6ee" stroke="none" stroke-width="0" stroke-linejoin="round" />
+<path d="M 330 60 L 420 60 L 480 470 L 300 470 Z" fill="#c8c2b4" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M 480 400 L 800 400 L 800 470 L 480 470 Z" fill="#bcd6ee" stroke="none" stroke-width="0" stroke-linejoin="round" />
+<path d="M 0 470 L 800 470" fill="none" stroke="#7a5230" stroke-width="6" stroke-linejoin="round" />
+<path d="M 330 300 L 450 380 L 520 380" fill="none" stroke="#3b6fa0" stroke-width="16" stroke-linejoin="round" />
+<circle cx="470" cy="380" r="26" fill="#e8c547" stroke="#24331b" stroke-width="3" />
+<line x1="470" y1="380" x2="492.0" y2="380.0" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="470" y1="380" x2="481.0" y2="399.05255888325763" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="470" y1="380" x2="459.0" y2="399.05255888325763" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="470" y1="380" x2="448.0" y2="380.0" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="470" y1="380" x2="459.0" y2="360.94744111674237" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="470" y1="380" x2="481.0" y2="360.94744111674237" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<path d="M 470 352 L 470 290 L 560 290 L 560 200 L 640 200" fill="none" stroke="#b5651d" stroke-width="4" stroke-linejoin="round" />
+<path d="M640 200 l 20 -20 l -10 20 l 20 0 l -20 20 l 10 -20 z" fill="#e8c547" stroke="#24331b" stroke-width="2"/>
+<text x="150" y="230" font-size="30" text-anchor="middle" fill="#3b6fa0" font-weight="bold">stuwmeer</text>
+<text x="650" y="440" font-size="26" text-anchor="middle" fill="#3b6fa0" font-weight="bold">rivier</text>
+<text x="470" y="340" font-size="20" text-anchor="middle" fill="#24331b"></text>
+<text x="660" y="160" font-size="24" text-anchor="middle" fill="#b5651d" font-weight="bold">stroom</text>
+<text x="560" y="370" font-size="22" text-anchor="start" fill="#24331b">turbine</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="40" y="60" width="340" height="360" rx="14" fill="#f7f4ea" stroke="#8a8470" stroke-width="2" />
+<text x="210" y="100" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">snelweg, koele auto</text>
+<text x="210" y="400" font-size="30" text-anchor="middle" fill="#b03a2e" font-weight="bold">55 km</text>
+<rect x="420" y="60" width="340" height="360" rx="14" fill="#f7f4ea" stroke="#8a8470" stroke-width="2" />
+<text x="590" y="100" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">kleine wegen, warme auto</text>
+<text x="590" y="400" font-size="30" text-anchor="middle" fill="#b03a2e" font-weight="bold">55 km</text>
+<path d="M 70 340 L 350 160" fill="none" stroke="#8a8470" stroke-width="26" stroke-linejoin="round" />
+<path d="M 70 340 L 350 160" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" stroke-dasharray="14 12"/>
+<text x="110" y="200" font-size="44" text-anchor="middle" fill="#3b6fa0">❄</text>
+<path d="M 450 350 C 480 250, 560 380, 590 280 S 680 160, 650 230 S 720 300, 750 160" fill="none" stroke="#8a8470" stroke-width="16" stroke-linejoin="round" />
+<text x="700" y="360" font-size="48" text-anchor="middle" fill="#b5651d">☀</text>
+</svg>

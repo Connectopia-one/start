@@ -1,0 +1,256 @@
+# Beelden bij gewone vragen
+
+Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (enkel publiek domein of CC0) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.
+
+## boost-doorstroom/aardrijkskunde.json
+
+- Waar ligt het, en hoe weet je dat? — deel 1, vraag 6: `poolcirkels.svg` — Wereldbol met de evenaar, de twee keerkringen en de twee poolcirkels (zonder graden)
+  - vraag: Op welke breedte liggen de poolcirkels?
+- Waar ligt het, en hoe weet je dat? — deel 1, vraag 20: `kwadranten.svg` — Gradennet met de evenaar en de nulmeridiaan: welke helft is NB, ZB, OL en WL
+  - vraag: Een plaats met coördinaten 15° ZB en 47° WL ligt op het zuidelijk halfrond, ten westen van de nulmeridiaan.
+- Waar ligt het, en hoe weet je dat? — deel 2, vraag 1: `mercator-raster.svg` — Wereldkaart met een raster dat naar de polen toe uitrekt: de vakjes worden hoger, de landen lijken groter
+  - vraag: Op een gewone schoolwereldkaart lijkt Groenland ongeveer even groot als Afrika. Hoe komt dat?
+- Waar ligt het, en hoe weet je dat? — deel 2, vraag 10: `twee-ritten.svg` — Twee ritten van 55 km: over de snelweg met airco, en over kleine wegen in de hitte
+  - vraag: Dezelfde 55 kilometer voelt korter in een koele auto over de snelweg dan in een warme auto over kleine wegen. Over welke afstand gaat dat?
+- Waar wonen de mensen? — deel 1, vraag 7: `nijlvallei.svg` — Schets van Egypte: woestijn met een smalle groene strook langs de Nijl en een delta bij de zee
+  - vraag: Waarom wonen er in de Nijlvallei zoveel mensen op een smalle strook?
+- Waar wonen de mensen? — deel 1, vraag 11: `twee-spreidingen.svg` — Twee gebieden met even veel inwoners op dezelfde oppervlakte: geclusterd in drie steden, of overal verspreid
+  - vraag: Twee gebieden hebben dezelfde bevolkingsdichtheid, maar in het ene wonen alle mensen in drie steden en in het andere overal verspreid. Wat besluit je?
+- Waar wonen de mensen? — deel 2, vraag 5: `hdi-schaal.svg` — Een HDI-schaal van 0 tot 1 met land A op 0,92 en land B op 0,48
+  - vraag: Land A heeft een HDI van 0,92, land B een HDI van 0,48. Wat mag je daaruit besluiten?
+- Waar wonen de mensen? — deel 2, vraag 14: `tabel-of-kaart.svg` — Dezelfde gegevens als tabel en als kaart in kleuren: op de kaart springen de patronen meteen in het oog
+  - vraag: Waarom zet men de HDI op een kaart in plaats van alleen in een tabel?
+- Hoe een bevolking verandert — deel 1, vraag 9: `histogram-brede-basis.svg` — Leeftijdshistogram met een heel brede basis die snel smal toeloopt
+  - vraag: Een leeftijdshistogram heeft een heel brede basis en loopt snel smal toe. Wat zegt dat?
+- Hoe een bevolking verandert — deel 1, vraag 11: `histogram-inkeping.svg` — Leeftijdshistogram met een duidelijke inkeping in het midden
+  - vraag: Een inkeping halverwege een leeftijdshistogram schuift na een paar jaar vanzelf weer dicht.
+- Hoe een bevolking verandert — deel 2, vraag 2: `demografische-transitie.svg` — Grafiek van de demografische transitie: geboortecijfer en sterftecijfer door de tijd, met de fasen 1 tot 4
+  - vraag: In welke fase van de demografische transitie zijn zowel het geboortecijfer als het sterftecijfer hoog en groeit de bevolking nauwelijks?
+- Hoe een bevolking verandert — deel 2, vraag 5: `demografische-transitie.svg` — Grafiek van de demografische transitie: geboortecijfer en sterftecijfer door de tijd, met de fasen 1 tot 4
+  - vraag: Een land heeft een geboortecijfer van 34 ‰ en een sterftecijfer van 9 ‰. In welke fase zit het waarschijnlijk?
+- Stad en platteland — deel 1, vraag 4: `stad-naar-dorp.svg` — Een gezin trekt van een appartement in de stad naar een huis met tuin in een dorp, twintig kilometer verder
+  - vraag: Een gezin verhuist van de stad naar een dorp twintig kilometer verderop, voor een tuin en een rustiger straat. Hoe noem je dat?
+- Stad en platteland — deel 1, vraag 20: `bedrijf-snelweg.svg` — Kaartje: een stad met een ring, een autosnelweg met een afrit en net daarbuiten een groot bedrijventerrein
+  - vraag: Een bedrijf kiest voor een terrein vlak bij een snelwegafrit buiten de stad. Waarom?
+- Stad en platteland — deel 2, vraag 16: `temperatuur-stad.svg` — Doorsnede van platteland, stad en platteland met de temperatuur erboven: het midden is warmer
+  - vraag: Hoe heet het verschijnsel waarbij het in een stad meetbaar warmer is dan op het platteland eromheen?
+- Stad en platteland — deel 2, vraag 19: `gemeente-1970-nu.svg` — Twee schetsen van dezelfde gemeente: in 1970 en nu
+  - vraag: Je vergelijkt twee luchtfoto's van dezelfde gemeente uit 1970 en nu. Waaraan zie je verstedelijking het snelst?
+- Grondstoffen, energie en industrie — deel 1, vraag 1: `groeve-en-mijn.svg` — Doorsnede: links een grote open put aan de oppervlakte, rechts een schacht met gangen diep onder de grond
+  - vraag: Wat is het verschil tussen een groeve en een mijn?
+- Grondstoffen, energie en industrie — deel 1, vraag 16: `stuwdam.svg` — Doorsnede van een stuwdam: een stuwmeer, water dat door een buis naar een turbine valt, en een rivier verder
+  - vraag: Hoe noem je energiecentrales die stroom maken uit stromend water in een stuwdam?
+- Grondstoffen, energie en industrie — deel 2, vraag 4: `haven-chemie.svg` — Schets van een zeehaven: zeeschepen aan de kaai, opslagtanks, pijpleidingen naar fabrieken en een spoorlijn
+  - vraag: Waarom liggen de grote chemische bedrijven van ons land in en rond de haven van Antwerpen?
+- Grondstoffen, energie en industrie — deel 2, vraag 12: `kledingketen.svg` — Wereldkaartje met pijlen: katoen uit één land, naaien in een land met lage lonen, verkopen in Europa
+  - vraag: Een fabrikant van kleding laat naaien in een land met lage lonen en verkoopt in Europa. Wat zegt dat over productie en afzetmarkt?
+- Landbouw, handel en toerisme — deel 1, vraag 3: `intensief-extensief.svg` — Twee stukken grond van één hectare: één met weinig koeien op een groot veld, één met veel opbrengst per vierkante meter
+  - vraag: Intensieve landbouw haalt per hectare meer op dan extensieve landbouw.
+- Landbouw, handel en toerisme — deel 1, vraag 13: `erosie-helling.svg` — Twee hellingen in een regenbui: één kaal na de oogst, één met een groenbedekker
+  - vraag: Bodemerosie treedt sneller op wanneer een helling na de oogst kaal blijft liggen.
+- Landbouw, handel en toerisme — deel 2, vraag 5: `wintersport-hoogte.svg` — Doorsnede van een gebergte met de hoogte en de temperatuur: hoe hoger, hoe kouder en hoe langer sneeuw
+  - vraag: Waarom ligt wintersporttoerisme vooral in hooggebergte?
+- Landbouw, handel en toerisme — deel 2, vraag 17: `distributie-snelweg.svg` — Kaartje: een groot distributiecentrum bij een knooppunt van twee autosnelwegen, de steden eromheen
+  - vraag: Waarom liggen veel grote distributiecentra langs autosnelwegen in plaats van in de stad?
+- Mondialisering — deel 1, vraag 4: `gsm-keten.svg` — Wereldkaartje met de weg van een gsm: metalen uit Centraal-Afrika, ontwerp in de Verenigde Staten, montage in Oost-Azië, verkoop overal
+  - vraag: Een gsm bevat metalen uit Congo, wordt ontworpen in de Verenigde Staten en gemonteerd in Azië. Van welke vorm van mondialisering is dat een voorbeeld?
+- Mondialisering — deel 1, vraag 8: `container.svg` — Eén container die zonder overladen van een schip op een trein en daarna op een vrachtwagen gaat
+  - vraag: Hoe noem je de metalen bak waarin vracht over zee, spoor en weg vervoerd wordt zonder overladen?
+- Mondialisering — deel 2, vraag 9: `verpleegkundigen.svg` — Pijl van een Afrikaans land naar Europa met figuurtjes van verpleegkundigen, met een ziekenhuis dat leeg achterblijft
+  - vraag: Een Afrikaans land leidt verpleegkundigen op, en velen vertrekken naar Europa. Wat gebeurt er?
+- Mondialisering — deel 2, vraag 14: `lege-streek.svg` — Een dorp in Zuid-Europa: dichte winkels, een school die sluit, oudere inwoners, en pijlen van jongeren naar de stad
+  - vraag: Een streek in Zuid-Europa loopt leeg omdat jongeren naar de steden en naar het buitenland trekken. Welke gevolgen verwacht je? (meerdere antwoorden mogelijk)
+- Duurzaam omgaan met de ruimte — deel 1, vraag 14: `akker-wordt-terrein.svg` — Dezelfde plek voor en na: een akker en een bedrijventerrein met loodsen en parkings
+  - vraag: Een gemeente legt een nieuw bedrijventerrein aan op akkerland. Vanuit welke P is dat het moeilijkst te verdedigen?
+- Duurzaam omgaan met de ruimte — deel 1, vraag 17: `compact-of-verspreid.svg` — Twee manieren om 12 woningen te bouwen: verspreid over open ruimte, of samen in een compact blok met groen errond
+  - vraag: Duurzaam ruimtegebruik betekent dat je met dezelfde oppervlakte meer doet, in plaats van telkens nieuwe ruimte aan te snijden.
+- Duurzaam omgaan met de ruimte — deel 2, vraag 1: `versnippering.svg` — Een natuurgebied dat door wegen en bebouwing in kleine stukjes verdeeld is, met een dier dat er niet meer door kan
+  - vraag: Waarom is versnippering van de open ruimte een probleem voor de natuur?
+- Duurzaam omgaan met de ruimte — deel 2, vraag 15: `verharding-regen.svg` — Doorsnede in een regenbui: links verharding waar het water over wegloopt naar de riool, rechts groen waar het water in de grond zakt
+  - vraag: Waarom is verharding een probleem bij hevige regen?
+- Het versterkte broeikaseffect — deel 1, vraag 12: `ijs-en-water.svg` — Zonnestralen op wit zee-ijs en op donker open water: van het ijs kaatst veel terug, het water neemt veel op
+  - vraag: Als zee-ijs smelt, komt er donkerder water bloot dat meer warmte opneemt.
+- Het versterkte broeikaseffect — deel 1, vraag 13: `broeikas-schema.svg` — Schema: de zon schijnt op de aarde, de aarde straalt warmte terug, een deel van die warmte wordt in de dampkring tegengehouden
+  - vraag: Wat doen broeikasgassen met de warmte die de aarde uitstraalt?
+- Het versterkte broeikaseffect — deel 2, vraag 5: `landijs-zeeijs.svg` — Twee bakken water: in de ene drijft een ijsblok, in de andere ligt het ijs op een steen boven het water
+  - vraag: Als drijvend zee-ijs smelt, stijgt daardoor de zeespiegel.
+- Het versterkte broeikaseffect — deel 2, vraag 18: `co2-grafiek.svg` — Lijngrafiek van de hoeveelheid CO₂ in de lucht van 1960 tot vandaag: een stijgende lijn met kleine golfjes per jaar
+  - vraag: Je krijgt een grafiek van de CO₂-hoeveelheid in de lucht sinds 1960. Waarop let je bij het lezen?
+- Een geografisch onderzoek voeren — deel 1, vraag 11: `systeemdenkschema.svg` — Voorbeeld van een systeemdenkschema over files: vakjes met oorzaken en gevolgen, verbonden met pijlen
+  - vraag: Wat toont een systeemdenkschema in een onderzoek?
+- Een geografisch onderzoek voeren — deel 2, vraag 7: `kaartlagen.svg` — Drie doorzichtige kaartlagen boven elkaar: een luchtfoto, een laag met wegen en een laag met overstromingsgebied
+  - vraag: Waarom zou je een kaartlaag transparant maken?
+- Een geografisch onderzoek voeren — deel 2, vraag 9: `overstroming-wijk.svg` — Luchtfoto-schets van een wijk met huizen en een beek, en daarover een blauwe laag van het overstromingsgevoelige gebied
+  - vraag: Je legt de laag met overstromingsgevoelige gebieden over een luchtfoto van je wijk. Wat onderzoek je?
+- Waar wonen de mensen? — deel 1, vraag 18: `foto-nijl-nacht.webp` (foto) — Egypte 's nachts vanuit het ISS: de lichtjes volgen de Nijl en de delta
+  - bron: ISS Expedition 25 crew, Public domain, https://commons.wikimedia.org/wiki/File:Nile_River_Delta_at_Night_cropped.JPG
+  - vraag: Op een kaart valt op dat de bevolking van Egypte in een smalle lijn ligt. Hoe noem je zo'n verspreiding?
+- Waar wonen de mensen? — deel 1, vraag 6: `foto-sahara.webp` (foto) — Zandduinen in de Sahara
+  - bron: Mustang Joe, CC0, https://commons.wikimedia.org/wiki/File:Berber_guide_walking_the_dunes_of_the_Sahara_-_Morocco.jpg
+  - vraag: De Sahara is dunbevolkt vooral omdat er te weinig neerslag valt.
+- Waar wonen de mensen? — deel 1, vraag 14: `foto-toendra.webp` (foto) — Toendra in het hoge noorden van Alaska
+  - bron: U.S. Fish and Wildlife Service, Public domain, https://commons.wikimedia.org/wiki/File:Arctic_national_wildlife_refuge_tundra.jpg
+  - vraag: Waarom is het noorden van Canada zo dunbevolkt?
+- Grondstoffen, energie en industrie — deel 1, vraag 2: `foto-dagbouw.webp` (foto) — Een open mijn (dagbouw) in Alaska
+  - bron: USGS/Karen Duttweiler Kelley, Public domain, https://commons.wikimedia.org/wiki/File:Red_Dog_mine_pit.jpg
+  - vraag: Waarom kiest een bedrijf voor dagbouw als dat kan?
+- Grondstoffen, energie en industrie — deel 1, vraag 7: `foto-windmolens-zee.webp` (foto) — Windmolens op zee
+  - bron: U.S. Department of Energy, Public domain, https://commons.wikimedia.org/wiki/File:Block_Island_Wind_Farm.jpg
+  - vraag: Waarom staan windmolenparken in België vooral op de Noordzee en in open landschap?
+- Landbouw, handel en toerisme — deel 1, vraag 4: `foto-rijstterrassen.webp` (foto) — Rijstterrassen op de Filipijnen
+  - bron: Magalhães, Public domain, https://commons.wikimedia.org/wiki/File:Rice_Terraces_Banaue.jpg
+  - vraag: Waarom wordt rijst vooral in Zuid- en Oost-Azië geteeld?
+- Landbouw, handel en toerisme — deel 1, vraag 15: `foto-ontbossing.webp` (foto) — Satellietbeeld van ontbossing in het Amazonewoud (Rondônia)
+  - bron: NASA, Public domain, https://commons.wikimedia.org/wiki/File:Amazon_Deforestation_in_Rondonia,_Brazil,_2000.png
+  - vraag: Hoe noem je het kappen van bos om er landbouwgrond of weiland van te maken?
+- Landbouw, handel en toerisme — deel 1, vraag 8: `foto-serres-almeria.webp` (foto) — Zee van serres bij Almería, gezien vanuit de ruimte
+  - bron: NASA, Public domain, https://commons.wikimedia.org/wiki/File:Plastic_sea,_Almer%C3%ADa_Spain.jpg
+  - vraag: Hoe noem je de landbouwtak die zich met groenten, fruit en sierteelt bezighoudt, vaak in serres?
+- Het versterkte broeikaseffect — deel 2, vraag 9: `foto-orkaan.webp` (foto) — Een orkaan gezien vanuit het ISS
+  - bron: Mike Trenchard, NASA, Public domain, https://commons.wikimedia.org/wiki/File:Hurricane_Isabel_from_ISS.jpg
+  - vraag: Welke extreme weerfenomenen worden met de opwarming in verband gebracht? (meerdere antwoorden mogelijk)
+- Grondstoffen, energie en industrie — deel 1, vraag 9: `foto-zonnepark.webp` (foto) — Luchtbeeld van een zonnepark in een droog, zonnig gebied
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Waarom liggen zonneparken vooral in gebieden met veel zonuren?
+- Waar wonen de mensen? — deel 1, vraag 16: `foto-nijldelta.webp` (foto) — De groene Nijldelta in de woestijn, van bovenaf
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe noem je de vruchtbare vlakte die een rivier afzet waar ze in zee uitmondt?
+- Het versterkte broeikaseffect — deel 2, vraag 4: `foto-gletsjer-smelt.webp` (foto) — Een gletsjer op het land die afsmelt
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Waarom stijgt de zeespiegel door de opwarming?
+- Grondstoffen, energie en industrie — deel 2, vraag 20: `foto-haven.webp` (foto) — Een zeehaven met tankers, containerkranen, opslagtanks en chemische fabrieken
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Waarom is een haven zo belangrijk voor de industrie van een land?
+
+## boost-doorstroom/chemie.json
+
+- Mengsels, zuivere stoffen en scheidingstechnieken — deel 1, vraag 1: `deeltjes-stof-mengsel.svg` — Deeltjesmodel: links een doos met één soort deeltjes, rechts een doos met twee soorten deeltjes door elkaar
+  - vraag: Wat is het verschil tussen een zuivere stof en een mengsel?
+- Mengsels, zuivere stoffen en scheidingstechnieken — deel 1, vraag 6: `suspensie-sap.svg` — Glas vruchtensap waarin de stukjes pulp langzaam naar de bodem zakken
+  - vraag: Een glas vruchtensap met pulp die langzaam naar de bodem zakt, is welk soort mengsel?
+- Mengsels, zuivere stoffen en scheidingstechnieken — deel 2, vraag 8: `filtreren.svg` — Opstelling voor filtreren: een trechter met filtreerpapier, de vaste stof blijft liggen, de vloeistof loopt in de erlenmeyer
+  - vraag: Hoe noem je bij het filtreren de vloeistof die door het filter gaat?
+- Mengsels, zuivere stoffen en scheidingstechnieken — deel 2, vraag 12: `destillatie.svg` — Opstelling voor destilleren: een kolf op een brander, een liebigkoeler met koelwater, en een opvangbeker
+  - vraag: Bij destilleren koelt de damp in een liebigkoeler weer af tot vloeistof.
+- Enkelvoudige en samengestelde stoffen — deel 1, vraag 9: `ozon.svg` — Een molecule ozon: drie zuurstofatomen aan elkaar
+  - vraag: Waarom is O₃ een enkelvoudige stof, ook al staan er drie atomen in?
+- Enkelvoudige en samengestelde stoffen — deel 1, vraag 15: `twee-watermoleculen.svg` — Twee watermoleculen naast elkaar, met de formule 2 H₂O
+  - vraag: Een coëfficiënt \(2\) voor H₂O betekent dat er twee zuurstofatomen in één molecule zitten.
+- Enkelvoudige en samengestelde stoffen — deel 2, vraag 6: `grafiet-diamant.svg` — De bouw van grafiet (vlakke lagen zeshoeken boven elkaar) en van diamant (elk atoom vast aan vier buren in alle richtingen)
+  - vraag: Grafiet en diamant bestaan allebei uit koolstof. Waarom zijn hun eigenschappen zo verschillend?
+- Enkelvoudige en samengestelde stoffen — deel 2, vraag 7: `grafiet-diamant.svg` — De bouw van grafiet (vlakke lagen zeshoeken boven elkaar) en van diamant (elk atoom vast aan vier buren in alle richtingen)
+  - vraag: Waarom geleidt grafiet elektriciteit en diamant niet?
+- Chemische reacties en energie — deel 1, vraag 1: `balans-gesloten-fles.svg` — Een gesloten fles op een weegschaal vóór en na een reactie erin
+  - vraag: Wat zegt de wet van behoud van massa?
+- Chemische reacties en energie — deel 1, vraag 8: `kaars-weegschaal.svg` — Een brandende kaars op een weegschaal, met gassen die vrijkomen en wegstromen in de lucht
+  - vraag: Een kaars brandt op en de kandelaar weegt achteraf lichter. Waarom is dat geen uitzondering op de wet van behoud van massa?
+- Chemische reacties en energie — deel 2, vraag 4: `energiediagram-as.svg` — Energiediagram van een reactie waarbij de naam van de verticale as ontbreekt
+  - vraag: Wat staat op de verticale as van een energiediagram?
+- Chemische reacties en energie — deel 2, vraag 5: `energiediagram-verschil.svg` — Energiediagram van een reactie met een pijl tussen het niveau van de reagentia en dat van de reactieproducten
+  - vraag: Hoe noemt men het verschil in energie tussen de reagentia en de reactieproducten?
+- Chemische reacties en energie — deel 2, vraag 6: `thermometers-20-34.svg` — Twee thermometers: bij de start van de reactie 20 °C, op het einde 34 °C
+  - vraag: Een leerling meet dat de temperatuur van een oplossing stijgt van \(20\) naar \(34\) graden tijdens een reactie. Wat besluit ze?
+- De bouw van atomen en ionen — deel 1, vraag 1: `atoommodel.svg` — Een atoommodel: een kern met twee soorten deeltjes (rood en grijs) en kleinere deeltjes in een wolk eromheen
+  - vraag: Welke deeltjes zitten in de atoomkern?
+- De bouw van atomen en ionen — deel 1, vraag 14: `kern-stadion.svg` — Schaalbeeld: als een atoom zo groot was als een voetbalstadion, was de kern een knikker in het midden
+  - vraag: Een atoom is volledig gevuld met massa, zonder lege ruimte.
+- De bouw van atomen en ionen — deel 2, vraag 5: `bohr-aluminium.svg` — Schillenmodel van een aluminiumatoom: een kern met 13 protonen en 13 elektronen verdeeld over drie schillen
+  - vraag: Welke uitspraken over het schillenmodel van Bohr zijn juist? Kruis alles aan wat juist is.
+- De bouw van atomen en ionen — deel 2, vraag 13: `bohr-aluminium.svg` — Schillenmodel van een aluminiumatoom: een kern met 13 protonen en 13 elektronen verdeeld over drie schillen
+  - vraag: De tweede schil van een atoom kan maximaal acht elektronen bevatten.
+- Het periodiek systeem der elementen — deel 1, vraag 1: `pse-kolom.svg` — Schets van het periodiek systeem waarin één verticale kolom geel gekleurd is
+  - vraag: Hoe noemt men een verticale kolom in het periodiek systeem?
+- Het periodiek systeem der elementen — deel 1, vraag 17: `pse-rij.svg` — Schets van het periodiek systeem waarin één horizontale rij groen gekleurd is
+  - vraag: Hoe noem je een horizontale rij in het periodiek systeem?
+- Het periodiek systeem der elementen — deel 2, vraag 1: `bohr-natrium.svg` — Schillenmodel van een natriumatoom: twee, acht en één elektron
+  - vraag: Hoeveel elektronen geeft een atoom uit groep IA af om een ion te vormen?
+- Het periodiek systeem der elementen — deel 2, vraag 4: `bohr-zuurstof.svg` — Schillenmodel van een zuurstofatoom met zes elektronen in de buitenste schil en twee lege plaatsjes
+  - vraag: Waarom neemt een zuurstofatoom twee elektronen op?
+- Chemische bindingen en roosters — deel 1, vraag 5: `lewis-ammoniak.svg` — Lewisstructuur van ammoniak: een stikstofatoom met drie streepjes naar waterstof en één los streepje bovenaan
+  - vraag: Wat noemt men in een Lewisstructuur een bindend elektronenpaar?
+- Chemische bindingen en roosters — deel 1, vraag 6: `lewis-ammoniak.svg` — Lewisstructuur van ammoniak: een stikstofatoom met drie streepjes naar waterstof en één los streepje bovenaan
+  - vraag: Wat noemt men een vrij elektronenpaar?
+- Chemische bindingen en roosters — deel 2, vraag 5: `metaalrooster.svg` — Een metaalrooster: positieve ionen op een rij, met losse elektronen die er vrij tussen bewegen
+  - vraag: Waarom geleidt een metaal elektriciteit?
+- Chemische bindingen en roosters — deel 2, vraag 7: `ionrooster-schuift.svg` — Een ionrooster waarvan de bovenste laag één plaats verschoven is, zodat plus tegenover plus en min tegenover min komt
+  - vraag: Waarom is een zoutkristal breekbaar?
+- Anorganische stofklassen en naamgeving — deel 1, vraag 13: `ionen-hydroxide.svg` — Natriumhydroxide in het deeltjesmodel: een natriumion en een hydroxide-ion (een zuurstof- en een waterstofatoom samen)
+  - vraag: De functionele groep van een hydroxide is OH.
+- Anorganische stofklassen en naamgeving — deel 1, vraag 15: `ionen-zout.svg` — Stukje keukenzout in het deeltjesmodel: natriumionen en chloride-ionen om en om
+  - vraag: Een zout bestaat uit een positief en een negatief ion.
+- Anorganische stofklassen en naamgeving — deel 2, vraag 19: `bakpoeder-azijn.svg` — Een bekerglas met bakpoeder waarop azijn gegoten wordt: er schuimt een gas op
+  - vraag: Welk gas met de triviale naam koolzuurgas komt vrij als je bakpoeder met azijn mengt?
+- Organische stoffen en de alkanen — deel 1, vraag 4: `alkanen-reeks.svg` — Structuurformules van methaan, ethaan en propaan onder elkaar, met hun namen
+  - vraag: Hoe luidt de algemene formule van de n-alkanen?
+- Organische stoffen en de alkanen — deel 1, vraag 19: `alkanen-reeks.svg` — Structuurformules van methaan, ethaan en propaan onder elkaar, met hun namen
+  - vraag: Hoeveel waterstofatomen heeft het alkaan met negen koolstofatomen?
+- Organische stoffen en de alkanen — deel 2, vraag 11: `methanol-ethanol.svg` — Structuurformules van methanol en ethanol naast elkaar: ze lijken erg op elkaar
+  - vraag: Waarom is methanol gevaarlijk, al lijkt het op drankalcohol?
+- Organische stoffen en de alkanen — deel 2, vraag 15: `ethaan-etheen.svg` — Structuurformules van ethaan (enkele binding) en etheen (dubbele binding) naast elkaar
+  - vraag: Etheen heeft dezelfde formule als ethaan.
+- Stoffen in water: polariteit, oplossen en pH — deel 1, vraag 2: `watermolecule-hoek.svg` — Een watermolecule: het zuurstofatoom in het midden en de twee waterstofatomen schuin naar onder, in een hoek
+  - vraag: Waarom is een watermolecule polair?
+- Stoffen in water: polariteit, oplossen en pH — deel 1, vraag 5: `olie-op-water.svg` — Een bekerglas met een laag olie bovenop het water, met de deeltjes van elk apart getekend
+  - vraag: Waarom lost olie niet op in water?
+- Stoffen in water: polariteit, oplossen en pH — deel 2, vraag 2: `zout-dissocieert.svg` — Een zoutkristal in water: losse ionen worden door watermoleculen omringd
+  - vraag: Wat gebeurt er als een zout in water dissocieert?
+- Stoffen in water: polariteit, oplossen en pH — deel 2, vraag 8: `ph-schaal.svg` — pH-schaal van 0 tot 14 in kleuren, met een pijltje bij pH 3
+  - vraag: Wat geldt voor een oplossing met een pH van \(3\)?
+- Neerslag-, gas-, neutralisatie- en redoxreacties — deel 1, vraag 2: `neerslag-zilverchloride.svg` — Een buisje met een heldere oplossing van zilvernitraat wordt in een bekerglas keukenzout gegoten: er vormt zich een witte troebeling die zakt
+  - vraag: Je giet zilvernitraat bij een oplossing van keukenzout. Welke uitspraken zijn juist? Kruis alles aan wat juist is.
+- Neerslag-, gas-, neutralisatie- en redoxreacties — deel 1, vraag 5: `toeschouwerionen.svg` — Deeltjesmodel van een neerslagreactie: zilver- en chloride-ionen klitten samen tot een vaste stof, natrium- en nitraationen blijven los in het water
+  - vraag: Hoe noemt men de ionen die in een oplossing niets doen tijdens de reactie?
+- Neerslag-, gas-, neutralisatie- en redoxreacties — deel 2, vraag 9: `brander-luchttoevoer.svg` — Twee bunsenbranders: één met het luchtgat dicht en een gele, roetende vlam, één met het luchtgat open en een blauwe vlam
+  - vraag: Waarom ontstaat er bij een slechte verbranding koolstofmonoxide?
+- Neerslag-, gas-, neutralisatie- en redoxreacties — deel 2, vraag 19: `roestende-spijker.svg` — Twee ijzeren spijkers: een blanke in droge lucht en een roestbruine na een week in vochtige lucht
+  - vraag: Welk metaaloxide ontstaat er als ijzer in vochtige lucht roest?
+- Rekenen met mol, massa en concentratie — deel 1, vraag 12: `een-mol-drie-stoffen.svg` — Eén mol van drie stoffen op een weegschaal: water, keukenzout en suiker, met elk een andere massa
+  - vraag: Eén mol van een stof bevat altijd evenveel deeltjes, welke stof het ook is.
+- Rekenen met mol, massa en concentratie — deel 1, vraag 13: `een-mol-drie-stoffen.svg` — Eén mol van drie stoffen op een weegschaal: water, keukenzout en suiker, met elk een andere massa
+  - vraag: Eén mol water en één mol koolstofdioxide hebben dezelfde massa.
+- Rekenen met mol, massa en concentratie — deel 2, vraag 7: `verdunnen.svg` — Een maatkolf met 50 mL oplossing en daarnaast dezelfde opgeloste deeltjes in 250 mL: even veel deeltjes, meer water
+  - vraag: Je verdunt \(50{,}0\) mL van een oplossing van \(1{,}00\) mol/L tot \(250\) mL. Wat is de nieuwe concentratie?
+- Rekenen met mol, massa en concentratie — deel 2, vraag 9: `deeltjes-h2-o2.svg` — Deeltjesmodel van de reactie 2 H₂ + O₂ → 2 H₂O: twee waterstofmoleculen en één zuurstofmolecule worden twee watermoleculen
+  - vraag: In de reactie 2 H₂ + O₂ → 2 H₂O reageert \(4{,}00\) mol H₂ volledig. Hoeveel mol O₂ is daarvoor nodig?
+- Rekenen met mol, massa en concentratie — deel 2, vraag 12: `verdunnen.svg` — Een maatkolf met 50 mL oplossing en daarnaast dezelfde opgeloste deeltjes in 250 mL: even veel deeltjes, meer water
+  - vraag: Bij het verdunnen van een oplossing blijft het aantal mol opgeloste stof gelijk.
+- Veilig werken, meten en onderzoek — deel 1, vraag 1: `pictogram-druppels.svg` — Een gevarenpictogram: rode ruit met twee buisjes waaruit druppels lopen op een hand en op een plaat
+  - vraag: Wat betekent het pictogram met de twee druppels die een hand en een plaat aantasten?
+- Veilig werken, meten en onderzoek — deel 1, vraag 10: `meniscus.svg` — Een maatcilinder met water waarvan het oppervlak een holle boog vormt, en drie ogen op verschillende hoogtes
+  - vraag: Hoe lees je het volume in een maatcilinder correct af?
+- Veilig werken, meten en onderzoek — deel 2, vraag 14: `grafiek-proef.svg` — Grafiek van een proef: de temperatuur van water die elke minuut gemeten wordt terwijl het opgewarmd wordt
+  - vraag: Op de horizontale as van een grafiek zet je de grootheid die je zelf instelt.
+- Chemische bindingen en roosters — deel 2, vraag 3: `foto-steenzout.webp` (foto) — Kristallen steenzout (haliet)
+  - bron: Andrew Silver, Public domain, https://commons.wikimedia.org/wiki/File:Halite-Egypt.jpg
+  - vraag: Waarom heeft een stof met een ionrooster een hoog smeltpunt?
+- Neerslag-, gas-, neutralisatie- en redoxreacties — deel 1, vraag 18: `foto-kalk-zoutzuur.webp` (foto) — Zoutzuur op kalksteen: het bruist
+  - bron: Rhetos, CC0, https://commons.wikimedia.org/wiki/File:Kalknachweis_(Salzs%C3%A4ure).jpg
+  - vraag: Welk gas ontstaat er als je zoutzuur bij kalksteen giet?
+- Organische stoffen en de alkanen — deel 1, vraag 11: `foto-gasfles.webp` (foto) — Een grote propaantank
+  - bron: Wikideas1, CC0, https://commons.wikimedia.org/wiki/File:Propane_tank.webp
+  - vraag: Welke alkanen gebruikt men als brandstof in een gasfles? Kruis alles aan wat juist is.
+- Veilig werken, meten en onderzoek — deel 1, vraag 15: `foto-bunsenbrander.webp` (foto) — Een bunsenbrander die een bekerglas verwarmt
+  - bron: Zax71, CC0, https://commons.wikimedia.org/wiki/File:Bunsen_Burner_Set_Up.jpg
+  - vraag: Een bunsenbrander laat je gerust even onbewaakt branden.
+- Mengsels, zuivere stoffen en scheidingstechnieken — deel 1, vraag 3: `foto-rook.webp` (foto) — Rook uit fabrieken boven een straat
+  - bron: Frank John Aleksandrowicz, Public domain, https://commons.wikimedia.org/wiki/File:INDUSTRIAL_CLARK_AVENUE_IS_OBSCURED_BY_SMOKE_-_NARA_-_550176.jpg
+  - vraag: Rook bestaat uit vaste deeltjes die in een gas zweven. Welk soort mengsel is dat?
+- Chemische reacties en energie — deel 2, vraag 8: `foto-kaarsen.webp` (foto) — Brandende kaarsen
+  - bron: Wilfredor, CC0, https://commons.wikimedia.org/wiki/File:Religi%C3%B3n_en_Isla_Margarita,_Valle_del_Esp%C3%ADritu_Santo.jpg
+  - vraag: Welke energievormen komen vrij bij het branden van een kaars? Kruis alles aan wat juist is.
+- Chemische reacties en energie — deel 2, vraag 9: `foto-elektrolyse.webp` (foto) — Toestel om water met stroom te ontleden
+  - bron: Rhetos, CC0, https://commons.wikimedia.org/wiki/File:Wasserzersetzer_(Firma_LCEM).jpg
+  - vraag: Water ontleden met een batterij in waterstofgas en zuurstofgas: welke omzetting is dat?
+- Anorganische stofklassen en naamgeving — deel 2, vraag 3: `foto-kalksteen.webp` (foto) — Een stuk kalksteen
+  - bron: Twyla Baker, CC0, https://commons.wikimedia.org/wiki/File:Lithographic_limestone_(GeoDIL_number_-_685).jpg
+  - vraag: Welke stoffen hebben een triviale naam die naar kalk verwijst? Kruis alles aan wat juist is.
+- Enkelvoudige en samengestelde stoffen — deel 2, vraag 4: `foto-weerballon.webp` (foto) — Twee mensen laten een weerballon op
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Waarom gebruikt men helium in een weerballon?
+- Organische stoffen en de alkanen — deel 2, vraag 10: `foto-brandnetel.webp` (foto) — Een brandnetel van dichtbij, met de brandharen
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Welke stof geeft een brandnetelprik en een mierenbeet hun scherpe karakter en heet methaanzuur?
+- Neerslag-, gas-, neutralisatie- en redoxreacties — deel 2, vraag 5: `foto-magnesium.webp` (foto) — Een lint magnesium dat fel wit brandt in een tang
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: In de reactie 2 Mg + O₂ → 2 MgO: wat gebeurt er met magnesium?
+

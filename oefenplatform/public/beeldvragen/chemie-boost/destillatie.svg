@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<circle cx="170" cy="300" r="75" fill="#ffffff" stroke="#24331b" stroke-width="4" />
+<path d="M 100 320 A 75 75 0 0 0 240 320 Z" fill="#bcd6ee" stroke="none" stroke-width="0" stroke-linejoin="round" />
+<rect x="155" y="160" width="30" height="70" rx="3" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<rect x="160" y="120" width="20" height="40" rx="0" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<text x="170" y="110" font-size="20" text-anchor="middle" fill="#8a8470">thermometer</text>
+<rect x="150" y="410" width="40" height="60" rx="0" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<path d="M170 405 C 150 390, 160 375, 170 360 C 180 375, 190 390, 170 405 Z" fill="#3b6fa0"/>
+<path d="M 185 190 L 600 330" fill="none" stroke="#24331b" stroke-width="18" stroke-linejoin="round" />
+<path d="M 185 190 L 600 330" fill="none" stroke="#ffffff" stroke-width="10" stroke-linejoin="round" />
+<path d="M 290 195 L 590 295 L 570 355 L 270 255 Z" fill="#bcd6ee" fill-opacity="0.7" stroke="#24331b" stroke-width="3"/>
+<line x1="560" y1="395" x2="560.0" y2="354.4" stroke="#3b6fa0" stroke-width="4" stroke-linecap="round"/>
+<polygon points="560,340 567.8,356.2 552.2,356.2" fill="#3b6fa0"/>
+<line x1="310" y1="210" x2="310.0" y2="174.4" stroke="#3b6fa0" stroke-width="4" stroke-linecap="round"/>
+<polygon points="310,160 317.8,176.2 302.2,176.2" fill="#3b6fa0"/>
+<text x="480" y="425" font-size="20" text-anchor="middle" fill="#3b6fa0">koud water in</text>
+<text x="310" y="145" font-size="20" text-anchor="middle" fill="#3b6fa0">water uit</text>
+<text x="450" y="230" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">liebigkoeler</text>
+<rect x="613" y="430" width="114" height="37" rx="0" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<path d="M 602 350 L 610 358 L 610 470 L 730 470 L 730 358" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<line x1="700" y1="440.0" x2="722" y2="440.0" stroke="#24331b" stroke-width="2" stroke-linecap="round"/>
+<line x1="700" y1="410.0" x2="722" y2="410.0" stroke="#24331b" stroke-width="2" stroke-linecap="round"/>
+<line x1="700" y1="380.0" x2="722" y2="380.0" stroke="#24331b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="610" cy="345" r="5" fill="#3b6fa0"/><circle cx="612" cy="365" r="4" fill="#3b6fa0"/>
+</svg>

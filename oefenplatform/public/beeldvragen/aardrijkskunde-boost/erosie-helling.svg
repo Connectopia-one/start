@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 20 440 L 380 440 L 380 260 Z" fill="#a07850" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="80" y1="80" x2="70" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="140" x2="90" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="130" y1="80" x2="120" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="150" y1="140" x2="140" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="180" y1="80" x2="170" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="200" y1="140" x2="190" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="230" y1="80" x2="220" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="250" y1="140" x2="240" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="280" y1="80" x2="270" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="300" y1="140" x2="290" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="330" y1="80" x2="320" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="350" y1="140" x2="340" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="320" y1="300" x2="98.44781295067318" y2="415.39176408819105" stroke="#7a5230" stroke-width="7" stroke-linecap="round"/>
+<polygon points="80,425 95.5,404.2 106.0,424.2" fill="#7a5230"/>
+<text x="200" y="480" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">kaal na de oogst</text>
+<path d="M 420 440 L 780 440 L 780 260 Z" fill="#8db86a" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="480" y1="80" x2="470" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="500" y1="140" x2="490" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="530" y1="80" x2="520" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="550" y1="140" x2="540" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="580" y1="80" x2="570" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="600" y1="140" x2="590" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="630" y1="80" x2="620" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="650" y1="140" x2="640" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="680" y1="80" x2="670" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="700" y1="140" x2="690" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="730" y1="80" x2="720" y2="120" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="750" y1="140" x2="740" y2="180" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<line x1="460" y1="420.0" x2="460" y2="402.0" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="487" y1="406.5" x2="487" y2="388.5" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="514" y1="393.0" x2="514" y2="375.0" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="541" y1="379.5" x2="541" y2="361.5" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="568" y1="366.0" x2="568" y2="348.0" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="595" y1="352.5" x2="595" y2="334.5" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="622" y1="339.0" x2="622" y2="321.0" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="649" y1="325.5" x2="649" y2="307.5" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="676" y1="312.0" x2="676" y2="294.0" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="703" y1="298.5" x2="703" y2="280.5" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="730" y1="285.0" x2="730" y2="267.0" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="757" y1="271.5" x2="757" y2="253.5" stroke="#2f4a22" stroke-width="4" stroke-linecap="round"/>
+<line x1="670" y1="340" x2="670.0" y2="405.6" stroke="#3b6fa0" stroke-width="5" stroke-linecap="round"/>
+<polygon points="670,420 662.2,403.8 677.8,403.8" fill="#3b6fa0"/>
+<text x="600" y="480" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">met groenbedekker</text>
+</svg>

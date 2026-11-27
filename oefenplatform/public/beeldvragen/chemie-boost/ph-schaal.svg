@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="55" y="220" width="46" height="70" rx="0" fill="#c0392b" stroke="#24331b" stroke-width="2" />
+<text x="78" y="330" font-size="22" text-anchor="middle" fill="#24331b">0</text>
+<rect x="101" y="220" width="46" height="70" rx="0" fill="#d9534f" stroke="#24331b" stroke-width="2" />
+<text x="124" y="330" font-size="22" text-anchor="middle" fill="#24331b">1</text>
+<rect x="147" y="220" width="46" height="70" rx="0" fill="#e67e22" stroke="#24331b" stroke-width="2" />
+<text x="170" y="330" font-size="22" text-anchor="middle" fill="#24331b">2</text>
+<rect x="193" y="220" width="46" height="70" rx="0" fill="#f0a030" stroke="#24331b" stroke-width="2" />
+<text x="216" y="330" font-size="22" text-anchor="middle" fill="#24331b">3</text>
+<rect x="239" y="220" width="46" height="70" rx="0" fill="#f4c542" stroke="#24331b" stroke-width="2" />
+<text x="262" y="330" font-size="22" text-anchor="middle" fill="#24331b">4</text>
+<rect x="285" y="220" width="46" height="70" rx="0" fill="#e5d84a" stroke="#24331b" stroke-width="2" />
+<text x="308" y="330" font-size="22" text-anchor="middle" fill="#24331b">5</text>
+<rect x="331" y="220" width="46" height="70" rx="0" fill="#b8d356" stroke="#24331b" stroke-width="2" />
+<text x="354" y="330" font-size="22" text-anchor="middle" fill="#24331b">6</text>
+<rect x="377" y="220" width="46" height="70" rx="0" fill="#7cbf5a" stroke="#24331b" stroke-width="2" />
+<text x="400" y="330" font-size="22" text-anchor="middle" fill="#24331b">7</text>
+<rect x="423" y="220" width="46" height="70" rx="0" fill="#4aa86b" stroke="#24331b" stroke-width="2" />
+<text x="446" y="330" font-size="22" text-anchor="middle" fill="#24331b">8</text>
+<rect x="469" y="220" width="46" height="70" rx="0" fill="#3b9c8f" stroke="#24331b" stroke-width="2" />
+<text x="492" y="330" font-size="22" text-anchor="middle" fill="#24331b">9</text>
+<rect x="515" y="220" width="46" height="70" rx="0" fill="#3b7fa0" stroke="#24331b" stroke-width="2" />
+<text x="538" y="330" font-size="22" text-anchor="middle" fill="#24331b">10</text>
+<rect x="561" y="220" width="46" height="70" rx="0" fill="#3b6fa0" stroke="#24331b" stroke-width="2" />
+<text x="584" y="330" font-size="22" text-anchor="middle" fill="#24331b">11</text>
+<rect x="607" y="220" width="46" height="70" rx="0" fill="#4b5ea0" stroke="#24331b" stroke-width="2" />
+<text x="630" y="330" font-size="22" text-anchor="middle" fill="#24331b">12</text>
+<rect x="653" y="220" width="46" height="70" rx="0" fill="#5e4b9c" stroke="#24331b" stroke-width="2" />
+<text x="676" y="330" font-size="22" text-anchor="middle" fill="#24331b">13</text>
+<rect x="699" y="220" width="46" height="70" rx="0" fill="#6d3f8c" stroke="#24331b" stroke-width="2" />
+<text x="722" y="330" font-size="22" text-anchor="middle" fill="#24331b">14</text>
+<line x1="216" y1="140" x2="216.0" y2="197.6" stroke="#24331b" stroke-width="6" stroke-linecap="round"/>
+<polygon points="216,212 208.2,195.8 223.8,195.8" fill="#24331b"/>
+<text x="216" y="125" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">pH 3</text>
+<text x="400" y="420" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">pH</text>
+</svg>

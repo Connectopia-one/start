@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<polygon points="400,30 620,250 400,470 180,250" fill="#ffffff" stroke="#b03a2e" stroke-width="16" stroke-linejoin="round"/>
+<path d="M 290 140 L 340 120 L 350 145 L 300 165 Z" fill="#ffffff" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M 450 120 L 500 140 L 490 165 L 440 145 Z" fill="#ffffff" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M310 176 C 301 190, 304 198, 310 198 C 316 198, 319 190, 310 176 Z" fill="#24331b"/>
+<path d="M300 211 C 291 225, 294 233, 300 233 C 306 233, 309 225, 300 211 Z" fill="#24331b"/>
+<path d="M480 176 C 471 190, 474 198, 480 198 C 486 198, 489 190, 480 176 Z" fill="#24331b"/>
+<path d="M490 211 C 481 225, 484 233, 490 233 C 496 233, 499 225, 490 211 Z" fill="#24331b"/>
+<rect x="250" y="290" width="90" height="50" rx="8" fill="#24331b" stroke="#24331b" stroke-width="2" />
+<rect x="254" y="262.0" width="16" height="50" rx="8" fill="#24331b" stroke="#24331b" stroke-width="2" />
+<rect x="276" y="254.0" width="16" height="50" rx="8" fill="#24331b" stroke="#24331b" stroke-width="2" />
+<rect x="298" y="254.0" width="16" height="50" rx="8" fill="#24331b" stroke="#24331b" stroke-width="2" />
+<rect x="320" y="262.0" width="16" height="50" rx="8" fill="#24331b" stroke="#24331b" stroke-width="2" />
+<path d="M 340 300 L 372 280 L 380 292 L 340 330 Z" fill="#24331b" stroke="#24331b" stroke-width="2" stroke-linejoin="round" />
+<path d="M 268 300 l 8 10 l 8 -10 M 300 300 l 8 10 l 8 -10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+<rect x="440" y="300" width="130" height="30" rx="0" fill="#24331b" stroke="#24331b" stroke-width="2" />
+<path d="M 460 300 l 10 -12 l 10 12 M 510 300 l 10 -14 l 10 14" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+<rect x="240" y="345" width="330" height="12" rx="0" fill="#24331b" stroke="#24331b" stroke-width="1" />
+</svg>

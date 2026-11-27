@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 80 330 L 480 330 L 580 420 L 180 420 Z" fill="#8db86a" stroke="#24331b" stroke-width="3" stroke-linejoin="round" fill-opacity="0.75"/>
+<text x="610" y="390" font-size="24" text-anchor="start" fill="#24331b" font-weight="bold">luchtfoto</text>
+<path d="M 80 200 L 480 200 L 580 290 L 180 290 Z" fill="#ffffff" stroke="#24331b" stroke-width="3" stroke-linejoin="round" fill-opacity="0.75"/>
+<text x="610" y="260" font-size="24" text-anchor="start" fill="#24331b" font-weight="bold">wegen</text>
+<line x1="160" y1="260" x2="490" y2="230" stroke="#8a8470" stroke-width="8" stroke-linecap="round"/>
+<path d="M 80 70 L 480 70 L 580 160 L 180 160 Z" fill="#bcd6ee" stroke="#24331b" stroke-width="3" stroke-linejoin="round" fill-opacity="0.75"/>
+<text x="610" y="130" font-size="24" text-anchor="start" fill="#24331b" font-weight="bold">overstroming</text>
+<ellipse cx="310" cy="115" rx="110" ry="28" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" fill-opacity="0.6"/>
+<text x="30" y="480" font-size="10" text-anchor="middle" fill="#24331b"></text>
+</svg>

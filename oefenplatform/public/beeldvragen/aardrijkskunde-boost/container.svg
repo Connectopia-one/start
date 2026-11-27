@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 20 300 L 260 300 L 240 360 L 40 360 Z" fill="#9b3d32" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<rect x="70" y="255" width="100" height="45" rx="0" fill="#b5651d" stroke="#24331b" stroke-width="3" />
+<rect x="170" y="255" width="60" height="45" rx="0" fill="#3b6fa0" stroke="#24331b" stroke-width="3" />
+<rect x="0" y="360" width="800" height="140" rx="0" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<rect x="300" y="300" width="200" height="15" rx="0" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="320" cy="325" r="12" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<circle cx="480" cy="325" r="12" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<rect x="320" y="255" width="160" height="45" rx="0" fill="#b5651d" stroke="#24331b" stroke-width="3" />
+<line x1="280" y1="340" x2="520" y2="340" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<rect x="560" y="300" width="150" height="15" rx="0" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<rect x="710" y="260" width="60" height="55" rx="6" fill="#b03a2e" stroke="#24331b" stroke-width="3" />
+<rect x="560" y="255" width="150" height="45" rx="0" fill="#b5651d" stroke="#24331b" stroke-width="3" />
+<circle cx="585" cy="325" r="14" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<circle cx="690" cy="325" r="14" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<circle cx="745" cy="325" r="14" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="230" y1="200" x2="315.6" y2="200.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="330,200 313.8,207.8 313.8,192.2" fill="#24331b"/>
+<line x1="480" y1="200" x2="565.6" y2="200.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="580,200 563.8,207.8 563.8,192.2" fill="#24331b"/>
+<text x="140" y="160" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">schip</text>
+<text x="400" y="160" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">trein</text>
+<text x="660" y="160" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">vrachtwagen</text>
+</svg>

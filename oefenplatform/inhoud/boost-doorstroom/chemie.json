@@ -15,7 +15,8 @@
             "een zuivere stof heeft geen massadichtheid"
           ],
           "antwoord": 0,
-          "uitleg": "Een zuivere stof bestaat uit één soort molecule of formule-eenheid. Een mengsel bevat meerdere bestanddelen die je er in principe weer uit kan halen."
+          "uitleg": "Een zuivere stof bestaat uit één soort molecule of formule-eenheid. Een mengsel bevat meerdere bestanddelen die je er in principe weer uit kan halen.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/deeltjes-stof-mengsel.svg"
         },
         {
           "type": "meerkeuze",
@@ -42,7 +43,8 @@
             "een legering"
           ],
           "antwoord": 0,
-          "uitleg": "Een aerosol is een mengsel van een vloeistof of een vaste stof in een gas. Rook is de vaste variant, nevel de vloeibare."
+          "uitleg": "Een aerosol is een mengsel van een vloeistof of een vaste stof in een gas. Rook is de vaste variant, nevel de vloeibare.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-rook.webp"
         },
         {
           "type": "meerkeuze",
@@ -83,7 +85,8 @@
             "een nevel"
           ],
           "antwoord": 0,
-          "uitleg": "Bij een suspensie zweven vaste deeltjes in een vloeistof zonder op te lossen. Ze zakken na een tijd naar de bodem."
+          "uitleg": "Bij een suspensie zweven vaste deeltjes in een vloeistof zonder op te lossen. Ze zakken na een tijd naar de bodem.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/suspensie-sap.svg"
         },
         {
           "type": "meerkeuze",
@@ -329,7 +332,8 @@
             "het extract"
           ],
           "antwoord": 0,
-          "uitleg": "Het filtraat is wat erdoor gaat, het residu is wat op het filter achterblijft."
+          "uitleg": "Het filtraat is wat erdoor gaat, het residu is wat op het filter achterblijft.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/filtreren.svg"
         },
         {
           "type": "meerkeuze",
@@ -376,7 +380,8 @@
           "type": "waarofniet",
           "vraag": "Bij destilleren koelt de damp in een liebigkoeler weer af tot vloeistof.",
           "antwoord": true,
-          "uitleg": "De damp gaat door een koeler met koud water errond en condenseert daar. Het druppelt dan in het opvangvat als destillaat."
+          "uitleg": "De damp gaat door een koeler met koud water errond en condenseert daar. Het druppelt dan in het opvangvat als destillaat.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/destillatie.svg"
         },
         {
           "type": "waarofniet",
@@ -561,7 +566,8 @@
             "drie is een oneven getal"
           ],
           "antwoord": 0,
-          "uitleg": "Enkelvoudig of samengesteld hangt af van het aantal verschillende elementen, niet van het aantal atomen. O₃ bevat enkel zuurstof."
+          "uitleg": "Enkelvoudig of samengesteld hangt af van het aantal verschillende elementen, niet van het aantal atomen. O₃ bevat enkel zuurstof.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/ozon.svg"
         },
         {
           "type": "meerkeuze",
@@ -609,7 +615,8 @@
           "type": "waarofniet",
           "vraag": "Een coëfficiënt \\(2\\) voor H₂O betekent dat er twee zuurstofatomen in één molecule zitten.",
           "antwoord": false,
-          "uitleg": "De coëfficiënt geldt voor het hele deeltje: \\(2\\) H₂O zijn twee watermoleculen, dus vier waterstof- en twee zuurstofatomen in totaal."
+          "uitleg": "De coëfficiënt geldt voor het hele deeltje: \\(2\\) H₂O zijn twee watermoleculen, dus vier waterstof- en twee zuurstofatomen in totaal.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/twee-watermoleculen.svg"
         },
         {
           "type": "waarofniet",
@@ -711,7 +718,8 @@
             "het lost goed op in water"
           ],
           "antwoord": 0,
-          "uitleg": "Helium is een edelgas: het is inert en dus niet brandbaar, en het is veel lichter dan lucht."
+          "uitleg": "Helium is een edelgas: het is inert en dus niet brandbaar, en het is veel lichter dan lucht.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-weerballon.webp"
         },
         {
           "type": "meerkeuze",
@@ -740,7 +748,8 @@
             "diamant heeft een ander atoomnummer"
           ],
           "antwoord": 0,
-          "uitleg": "In diamant zit elk koolstofatoom aan vier andere vast in een stevig ruimtelijk rooster. In grafiet liggen de atomen in lagen die over elkaar schuiven."
+          "uitleg": "In diamant zit elk koolstofatoom aan vier andere vast in een stevig ruimtelijk rooster. In grafiet liggen de atomen in lagen die over elkaar schuiven.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/grafiet-diamant.svg"
         },
         {
           "type": "meerkeuze",
@@ -752,7 +761,8 @@
             "diamant is doorzichtig"
           ],
           "antwoord": 0,
-          "uitleg": "In grafiet hoort elk koolstofatoom maar aan drie andere vast; de overblijvende elektronen bewegen vrij door de lagen. In diamant zit elk elektron vast in een binding."
+          "uitleg": "In grafiet hoort elk koolstofatoom maar aan drie andere vast; de overblijvende elektronen bewegen vrij door de lagen. In diamant zit elk elektron vast in een binding.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/grafiet-diamant.svg"
         },
         {
           "type": "meerkeuze",
@@ -892,7 +902,8 @@
             "de massa hangt af van de temperatuur"
           ],
           "antwoord": 0,
-          "uitleg": "Bij een reactie verdwijnt geen enkel atoom: ze worden alleen anders geschikt. De som van de massa's van de reagentia is dus gelijk aan die van de reactieproducten."
+          "uitleg": "Bij een reactie verdwijnt geen enkel atoom: ze worden alleen anders geschikt. De som van de massa's van de reagentia is dus gelijk aan die van de reactieproducten.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/balans-gesloten-fles.svg"
         },
         {
           "type": "meerkeuze",
@@ -981,7 +992,8 @@
             "de weegschaal is te onnauwkeurig"
           ],
           "antwoord": 0,
-          "uitleg": "Bij de verbranding ontstaan koolstofdioxide en waterdamp, die wegwaaien. Weeg je in een gesloten vat, dan blijft de massa gelijk."
+          "uitleg": "Bij de verbranding ontstaan koolstofdioxide en waterdamp, die wegwaaien. Weeg je in een gesloten vat, dan blijft de massa gelijk.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/kaars-weegschaal.svg"
         },
         {
           "type": "meerkeuze",
@@ -1156,7 +1168,8 @@
             "de temperatuur van het lokaal"
           ],
           "antwoord": 0,
-          "uitleg": "Verticaal staat de inwendige energie van de stoffen, horizontaal het verloop van de reactie."
+          "uitleg": "Verticaal staat de inwendige energie van de stoffen, horizontaal het verloop van de reactie.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/energiediagram-as.svg"
         },
         {
           "type": "meerkeuze",
@@ -1168,7 +1181,8 @@
             "de stofhoeveelheid"
           ],
           "antwoord": 0,
-          "uitleg": "De reactie-energie is de hoeveelheid die opgenomen of afgestaan wordt. Je leest ze af als het hoogteverschil in het diagram."
+          "uitleg": "De reactie-energie is de hoeveelheid die opgenomen of afgestaan wordt. Je leest ze af als het hoogteverschil in het diagram.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/energiediagram-verschil.svg"
         },
         {
           "type": "meerkeuze",
@@ -1180,7 +1194,8 @@
             "de massa is toegenomen"
           ],
           "antwoord": 0,
-          "uitleg": "De oplossing wordt warmer, dus komt er energie vrij uit de reactie. Dat is per definitie exo-energetisch."
+          "uitleg": "De oplossing wordt warmer, dus komt er energie vrij uit de reactie. Dat is per definitie exo-energetisch.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/thermometers-20-34.svg"
         },
         {
           "type": "meerkeuze",
@@ -1207,7 +1222,8 @@
             0,
             1
           ],
-          "uitleg": "Een kaars geeft warmte en licht. Elektriciteit komt er niet aan te pas."
+          "uitleg": "Een kaars geeft warmte en licht. Elektriciteit komt er niet aan te pas.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-kaarsen.webp"
         },
         {
           "type": "meerkeuze",
@@ -1219,7 +1235,8 @@
             "thermische energie wordt lichtenergie"
           ],
           "antwoord": 0,
-          "uitleg": "De batterij levert de energie die nodig is om de bindingen in water te verbreken. Die energie zit daarna in de nieuwe stoffen."
+          "uitleg": "De batterij levert de energie die nodig is om de bindingen in water te verbreken. Die energie zit daarna in de nieuwe stoffen.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-elektrolyse.webp"
         },
         {
           "type": "meerkeuze",
@@ -1332,7 +1349,8 @@
             "enkel elektronen"
           ],
           "antwoord": 0,
-          "uitleg": "De kern bevat de protonen en de neutronen, samen de nucleonen. De elektronen bewegen eromheen."
+          "uitleg": "De kern bevat de protonen en de neutronen, samen de nucleonen. De elektronen bewegen eromheen.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/atoommodel.svg"
         },
         {
           "type": "meerkeuze",
@@ -1480,7 +1498,8 @@
           "type": "waarofniet",
           "vraag": "Een atoom is volledig gevuld met massa, zonder lege ruimte.",
           "antwoord": false,
-          "uitleg": "De kern is heel klein tegenover het hele atoom, en de elektronen bewegen op grote afstand. Het grootste deel is dus lege ruimte."
+          "uitleg": "De kern is heel klein tegenover het hele atoom, en de elektronen bewegen op grote afstand. Het grootste deel is dus lege ruimte.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/kern-stadion.svg"
         },
         {
           "type": "waarofniet",
@@ -1602,7 +1621,8 @@
             1,
             4
           ],
-          "uitleg": "De eerste schil is met twee elektronen vol, dus is helium al een edelgas. De tweede en de derde gaan tot acht, maar niet elke schil blijft daarbij."
+          "uitleg": "De eerste schil is met twee elektronen vol, dus is helium al een edelgas. De tweede en de derde gaan tot acht, maar niet elke schil blijft daarbij.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/bohr-aluminium.svg"
         },
         {
           "type": "meerkeuze",
@@ -1691,7 +1711,8 @@
           "type": "waarofniet",
           "vraag": "De tweede schil van een atoom kan maximaal acht elektronen bevatten.",
           "antwoord": true,
-          "uitleg": "Bij de eerste achttien elementen vult de tweede schil tot acht, en pas daarna begint de derde."
+          "uitleg": "Bij de eerste achttien elementen vult de tweede schil tot acht, en pas daarna begint de derde.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/bohr-aluminium.svg"
         },
         {
           "type": "waarofniet",
@@ -1765,7 +1786,8 @@
             "een reeks"
           ],
           "antwoord": 0,
-          "uitleg": "Een groep is een kolom, een periode een rij. Elementen uit dezelfde groep lijken sterk op elkaar."
+          "uitleg": "Een groep is een kolom, een periode een rij. Elementen uit dezelfde groep lijken sterk op elkaar.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/pse-kolom.svg"
         },
         {
           "type": "meerkeuze",
@@ -1935,7 +1957,8 @@
             "een periode",
             "rij"
           ],
-          "uitleg": "Het periodenummer is gelijk aan het aantal bezette schillen van de atomen in die rij."
+          "uitleg": "Het periodenummer is gelijk aan het aantal bezette schillen van de atomen in die rij.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/pse-rij.svg"
         },
         {
           "type": "invultekst",
@@ -1983,7 +2006,8 @@
             "geen"
           ],
           "antwoord": 0,
-          "uitleg": "Het heeft één valentie-elektron. Door dat af te geven houdt het de configuratie van het edelgas ervoor."
+          "uitleg": "Het heeft één valentie-elektron. Door dat af te geven houdt het de configuratie van het edelgas ervoor.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/bohr-natrium.svg"
         },
         {
           "type": "meerkeuze",
@@ -2019,7 +2043,8 @@
             "dan verliest het zijn lading"
           ],
           "antwoord": 0,
-          "uitleg": "Zuurstof staat in groep VIA en heeft zes valentie-elektronen. Met twee erbij komt het aan acht, de edelgasconfiguratie."
+          "uitleg": "Zuurstof staat in groep VIA en heeft zes valentie-elektronen. Met twee erbij komt het aan acht, de edelgasconfiguratie.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/bohr-zuurstof.svg"
         },
         {
           "type": "meerkeuze",
@@ -2262,7 +2287,8 @@
             "een paar protonen in de kern"
           ],
           "antwoord": 0,
-          "uitleg": "Een bindend paar vormt de binding zelf en wordt vaak als een streepje tussen de symbolen getekend."
+          "uitleg": "Een bindend paar vormt de binding zelf en wordt vaak als een streepje tussen de symbolen getekend.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/lewis-ammoniak.svg"
         },
         {
           "type": "meerkeuze",
@@ -2274,7 +2300,8 @@
             "een paar dat in de kern van het atoom zit"
           ],
           "antwoord": 0,
-          "uitleg": "Een vrij paar hoort bij één atoom en doet niet mee aan de binding. In water heeft het zuurstofatoom er twee."
+          "uitleg": "Een vrij paar hoort bij één atoom en doet niet mee aan de binding. In water heeft het zuurstofatoom er twee.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/lewis-ammoniak.svg"
         },
         {
           "type": "meerkeuze",
@@ -2460,7 +2487,8 @@
             "de ionen hebben geen lading"
           ],
           "antwoord": 0,
-          "uitleg": "Om te smelten moet je de aantrekking tussen de tegengesteld geladen ionen overwinnen, en die is krachtig."
+          "uitleg": "Om te smelten moet je de aantrekking tussen de tegengesteld geladen ionen overwinnen, en die is krachtig.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-steenzout.webp"
         },
         {
           "type": "meerkeuze",
@@ -2484,7 +2512,8 @@
             "de atomen trillen snel"
           ],
           "antwoord": 0,
-          "uitleg": "In een metaalrooster is er een wolk van vrije elektronen. Zet je een spanning aan, dan bewegen die allemaal dezelfde kant op."
+          "uitleg": "In een metaalrooster is er een wolk van vrije elektronen. Zet je een spanning aan, dan bewegen die allemaal dezelfde kant op.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/metaalrooster.svg"
         },
         {
           "type": "meerkeuze",
@@ -2513,7 +2542,8 @@
             "er zitten luchtbellen in het kristal"
           ],
           "antwoord": 0,
-          "uitleg": "Schuift een laag ionen een plaatsje op, dan liggen plus bij plus en min bij min. Die afstoting splijt het kristal."
+          "uitleg": "Schuift een laag ionen een plaatsje op, dan liggen plus bij plus en min bij min. Die afstoting splijt het kristal.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/ionrooster-schuift.svg"
         },
         {
           "type": "meerkeuze",
@@ -2809,7 +2839,8 @@
           "type": "waarofniet",
           "vraag": "De functionele groep van een hydroxide is OH.",
           "antwoord": true,
-          "uitleg": "Die groep geeft in water het hydroxide-ion OH⁻ en maakt de oplossing basisch."
+          "uitleg": "Die groep geeft in water het hydroxide-ion OH⁻ en maakt de oplossing basisch.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/ionen-hydroxide.svg"
         },
         {
           "type": "waarofniet",
@@ -2821,7 +2852,8 @@
           "type": "waarofniet",
           "vraag": "Een zout bestaat uit een positief en een negatief ion.",
           "antwoord": true,
-          "uitleg": "Meestal is het positieve ion een metaalion of het ammoniumion, en het negatieve ion een zuurrest."
+          "uitleg": "Meestal is het positieve ion een metaalion of het ammoniumion, en het negatieve ion een zuurrest.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/ionen-zout.svg"
         },
         {
           "type": "waarofniet",
@@ -2915,7 +2947,8 @@
             1,
             4
           ],
-          "uitleg": "Ongebluste kalk is het oxide, gebluste kalk het hydroxide. Je maakt gebluste kalk door water bij ongebluste kalk te doen."
+          "uitleg": "Ongebluste kalk is het oxide, gebluste kalk het hydroxide. Je maakt gebluste kalk door water bij ongebluste kalk te doen.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-kalksteen.webp"
         },
         {
           "type": "meerkeuze",
@@ -3073,7 +3106,8 @@
             "koolstofdioxide",
             "CO₂"
           ],
-          "uitleg": "Het zuur maakt uit het waterstofcarbonaat koolzuur, en dat valt meteen uiteen in water en koolstofdioxide."
+          "uitleg": "Het zuur maakt uit het waterstofcarbonaat koolzuur, en dat valt meteen uiteen in water en koolstofdioxide.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/bakpoeder-azijn.svg"
         },
         {
           "type": "invultekst",
@@ -3137,7 +3171,8 @@
             "CₙHₙ"
           ],
           "antwoord": 0,
-          "uitleg": "Elke extra koolstof brengt twee waterstofatomen mee, en aan de twee uiteinden komt er telkens één bij."
+          "uitleg": "Elke extra koolstof brengt twee waterstofatomen mee, en aan de twee uiteinden komt er telkens één bij.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/alkanen-reeks.svg"
         },
         {
           "type": "meerkeuze",
@@ -3235,7 +3270,8 @@
             4,
             5
           ],
-          "uitleg": "Propaan, butaan en isobutaan zijn bij lichte druk al vloeibaar, apart of gemengd, dus krijg je er veel van in een kleine fles. Decaan en hexaan zijn bij kamertemperatuur vloeistoffen."
+          "uitleg": "Propaan, butaan en isobutaan zijn bij lichte druk al vloeibaar, apart of gemengd, dus krijg je er veel van in een kleine fles. Decaan en hexaan zijn bij kamertemperatuur vloeistoffen.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-gasfles.webp"
         },
         {
           "type": "waarofniet",
@@ -3292,7 +3328,8 @@
             "20",
             "twintig"
           ],
-          "uitleg": "\\(2\\) keer \\(9\\) plus \\(2\\) is twintig. Dat alkaan heet nonaan."
+          "uitleg": "\\(2\\) keer \\(9\\) plus \\(2\\) is twintig. Dat alkaan heet nonaan.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/alkanen-reeks.svg"
         },
         {
           "type": "invultekst",
@@ -3442,7 +3479,8 @@
             "CH₄"
           ],
           "antwoord": 0,
-          "uitleg": "Methaanzuur is het eenvoudigste carbonzuur: één koolstofatoom met een COOH-groep. De oude naam is mierenzuur."
+          "uitleg": "Methaanzuur is het eenvoudigste carbonzuur: één koolstofatoom met een COOH-groep. De oude naam is mierenzuur.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-brandnetel.webp"
         },
         {
           "type": "meerkeuze",
@@ -3454,7 +3492,8 @@
             "het lost niet op in water"
           ],
           "antwoord": 0,
-          "uitleg": "In het lichaam wordt methanol omgezet in stoffen die het oog en het zenuwstelsel aantasten. Enkele milliliter kan al blind maken."
+          "uitleg": "In het lichaam wordt methanol omgezet in stoffen die het oog en het zenuwstelsel aantasten. Enkele milliliter kan al blind maken.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/methanol-ethanol.svg"
         },
         {
           "type": "waarofniet",
@@ -3478,7 +3517,8 @@
           "type": "waarofniet",
           "vraag": "Etheen heeft dezelfde formule als ethaan.",
           "antwoord": false,
-          "uitleg": "Etheen is C₂H₄ en ethaan is C₂H₆. De dubbele binding scheelt twee waterstofatomen."
+          "uitleg": "Etheen is C₂H₄ en ethaan is C₂H₆. De dubbele binding scheelt twee waterstofatomen.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/ethaan-etheen.svg"
         },
         {
           "type": "waarofniet",
@@ -3553,7 +3593,8 @@
             "de molecule heeft geen vrije elektronenparen"
           ],
           "antwoord": 0,
-          "uitleg": "Zuurstof trekt de elektronen naar zich toe, en door de hoek vallen de twee effecten niet weg. Er blijft dus een minkant en een pluskant over."
+          "uitleg": "Zuurstof trekt de elektronen naar zich toe, en door de hoek vallen de twee effecten niet weg. Er blijft dus een minkant en een pluskant over.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/watermolecule-hoek.svg"
         },
         {
           "type": "meerkeuze",
@@ -3596,7 +3637,8 @@
             "olie bevat geen koolstof"
           ],
           "antwoord": 0,
-          "uitleg": "De watermoleculen houden elkaar sterk vast met waterstofbruggen en laten de apolaire oliemoleculen er niet tussen."
+          "uitleg": "De watermoleculen houden elkaar sterk vast met waterstofbruggen en laten de apolaire oliemoleculen er niet tussen.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/olie-op-water.svg"
         },
         {
           "type": "meerkeuze",
@@ -3774,7 +3816,8 @@
             "er ontstaan nieuwe moleculen"
           ],
           "antwoord": 0,
-          "uitleg": "De ionen bestonden al in het rooster; het water trekt ze alleen los van elkaar. Daarom spreekt men van dissociëren en niet van ioniseren."
+          "uitleg": "De ionen bestonden al in het rooster; het water trekt ze alleen los van elkaar. Daarom spreekt men van dissociëren en niet van ioniseren.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/zout-dissocieert.svg"
         },
         {
           "type": "meerkeuze",
@@ -3849,7 +3892,8 @@
             "ze geleidt nooit"
           ],
           "antwoord": 0,
-          "uitleg": "Onder zeven is de oplossing zuur, boven zeven basisch. Hoe lager het getal, hoe meer H⁺ er in zit."
+          "uitleg": "Onder zeven is de oplossing zuur, boven zeven basisch. Hoe lager het getal, hoe meer H⁺ er in zit.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/ph-schaal.svg"
         },
         {
           "type": "meerkeuze",
@@ -3988,7 +4032,8 @@
             0,
             1
           ],
-          "uitleg": "Alle chloriden lossen goed op behalve die van zilver, dus vormen net die twee ionen een neerslag. Natrium en nitraat blijven gewoon opgelost."
+          "uitleg": "Alle chloriden lossen goed op behalve die van zilver, dus vormen net die twee ionen een neerslag. Natrium en nitraat blijven gewoon opgelost.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/neerslag-zilverchloride.svg"
         },
         {
           "type": "meerkeuze",
@@ -4027,7 +4072,8 @@
             "oxidatoren"
           ],
           "antwoord": 0,
-          "uitleg": "Ze blijven opgelost en veranderen niet. Daarom staan ze niet in de essentiële reactievergelijking."
+          "uitleg": "Ze blijven opgelost en veranderen niet. Daarom staan ze niet in de essentiële reactievergelijking.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/toeschouwerionen.svg"
         },
         {
           "type": "meerkeuze",
@@ -4149,7 +4195,8 @@
             "koolstofdioxide",
             "CO₂"
           ],
-          "uitleg": "Het zuur maakt uit het carbonaat koolzuur, en dat valt meteen uiteen in water en koolstofdioxide."
+          "uitleg": "Het zuur maakt uit het carbonaat koolzuur, en dat valt meteen uiteen in water en koolstofdioxide.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-kalk-zoutzuur.webp"
         },
         {
           "type": "invultekst",
@@ -4241,7 +4288,8 @@
             "het neemt twee elektronen op"
           ],
           "antwoord": 0,
-          "uitleg": "Magnesium geeft per atoom twee elektronen af aan zuurstof. Het is hier dus de reductor."
+          "uitleg": "Magnesium geeft per atoom twee elektronen af aan zuurstof. Het is hier dus de reductor.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-magnesium.webp"
         },
         {
           "type": "meerkeuze",
@@ -4289,7 +4337,8 @@
             "de vlam is te warm"
           ],
           "antwoord": 0,
-          "uitleg": "Bij te weinig zuurstof krijgt elk koolstofatoom maar één zuurstofatoom mee. Koolstofmonoxide is kleurloos, geurloos en dodelijk."
+          "uitleg": "Bij te weinig zuurstof krijgt elk koolstofatoom maar één zuurstofatoom mee. Koolstofmonoxide is kleurloos, geurloos en dodelijk.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/brander-luchttoevoer.svg"
         },
         {
           "type": "meerkeuze",
@@ -4374,7 +4423,8 @@
             "ijzer(III)oxide",
             "Fe₂O₃"
           ],
-          "uitleg": "Ijzer gaat daarbij naar oxidatiegetal +III. Roest is bruin en bladdert af, dus beschermt het het metaal eronder niet."
+          "uitleg": "Ijzer gaat daarbij naar oxidatiegetal +III. Roest is bruin en bladdert af, dus beschermt het het metaal eronder niet.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/roestende-spijker.svg"
         },
         {
           "type": "invultekst",
@@ -4535,13 +4585,15 @@
           "type": "waarofniet",
           "vraag": "Eén mol van een stof bevat altijd evenveel deeltjes, welke stof het ook is.",
           "antwoord": true,
-          "uitleg": "Dat is net de afspraak achter de mol: telkens \\(6{,}02 \\cdot 10^{23}\\) deeltjes. De massa van die mol verschilt wel per stof."
+          "uitleg": "Dat is net de afspraak achter de mol: telkens \\(6{,}02 \\cdot 10^{23}\\) deeltjes. De massa van die mol verschilt wel per stof.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/een-mol-drie-stoffen.svg"
         },
         {
           "type": "waarofniet",
           "vraag": "Eén mol water en één mol koolstofdioxide hebben dezelfde massa.",
           "antwoord": false,
-          "uitleg": "Water is \\(18{,}0\\) g/mol en koolstofdioxide \\(44{,}0\\) g/mol. Het aantal deeltjes is gelijk, de massa niet."
+          "uitleg": "Water is \\(18{,}0\\) g/mol en koolstofdioxide \\(44{,}0\\) g/mol. Het aantal deeltjes is gelijk, de massa niet.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/een-mol-drie-stoffen.svg"
         },
         {
           "type": "waarofniet",
@@ -4693,7 +4745,8 @@
             "\\(0{,}050\\) mol/L"
           ],
           "antwoord": 0,
-          "uitleg": "Het volume wordt vijf keer groter, dus de concentratie vijf keer kleiner: \\(1{,}00 : 5\\) is \\(0{,}200\\) mol/L."
+          "uitleg": "Het volume wordt vijf keer groter, dus de concentratie vijf keer kleiner: \\(1{,}00 : 5\\) is \\(0{,}200\\) mol/L.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/verdunnen.svg"
         },
         {
           "type": "meerkeuze",
@@ -4717,7 +4770,8 @@
             "\\(1{,}00\\) mol"
           ],
           "antwoord": 0,
-          "uitleg": "De coëfficiënten geven de verhouding: op twee H₂ hoort één O₂. Dus bij \\(4{,}00\\) mol H₂ hoort \\(2{,}00\\) mol O₂."
+          "uitleg": "De coëfficiënten geven de verhouding: op twee H₂ hoort één O₂. Dus bij \\(4{,}00\\) mol H₂ hoort \\(2{,}00\\) mol O₂.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/deeltjes-h2-o2.svg"
         },
         {
           "type": "meerkeuze",
@@ -4750,7 +4804,8 @@
           "type": "waarofniet",
           "vraag": "Bij het verdunnen van een oplossing blijft het aantal mol opgeloste stof gelijk.",
           "antwoord": true,
-          "uitleg": "Je voegt enkel oplosmiddel toe. Het volume stijgt dus en de concentratie daalt in dezelfde verhouding."
+          "uitleg": "Je voegt enkel oplosmiddel toe. Het volume stijgt dus en de concentratie daalt in dezelfde verhouding.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/verdunnen.svg"
         },
         {
           "type": "waarofniet",
@@ -4833,7 +4888,8 @@
             "gassen onder druk"
           ],
           "antwoord": 0,
-          "uitleg": "Een bijtende stof veroorzaakt brandwonden op de huid en tast materialen aan. Zwavelzuur en bijtende soda horen daarbij."
+          "uitleg": "Een bijtende stof veroorzaakt brandwonden op de huid en tast materialen aan. Zwavelzuur en bijtende soda horen daarbij.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/pictogram-druppels.svg"
         },
         {
           "type": "meerkeuze",
@@ -4947,7 +5003,8 @@
             "aan de buitenkant van het glas"
           ],
           "antwoord": 0,
-          "uitleg": "Water vormt een holle spiegel, de meniscus. Je leest het laagste punt af, en op ooghoogte om geen kijkfout te maken."
+          "uitleg": "Water vormt een holle spiegel, de meniscus. Je leest het laagste punt af, en op ooghoogte om geen kijkfout te maken.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/meniscus.svg"
         },
         {
           "type": "meerkeuze",
@@ -4983,7 +5040,8 @@
           "type": "waarofniet",
           "vraag": "Een bunsenbrander laat je gerust even onbewaakt branden.",
           "antwoord": false,
-          "uitleg": "Een open vlam kan altijd iets doen ontvlammen. Je zet hem uit of blijft erbij."
+          "uitleg": "Een open vlam kan altijd iets doen ontvlammen. Je zet hem uit of blijft erbij.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/foto-bunsenbrander.webp"
         },
         {
           "type": "waarofniet",
@@ -5192,7 +5250,8 @@
           "type": "waarofniet",
           "vraag": "Op de horizontale as van een grafiek zet je de grootheid die je zelf instelt.",
           "antwoord": true,
-          "uitleg": "Dat is de onafhankelijke variabele. De grootheid die je meet, komt op de verticale as."
+          "uitleg": "Dat is de onafhankelijke variabele. De grootheid die je meet, komt op de verticale as.",
+          "afbeelding_url": "/beeldvragen/chemie-boost/grafiek-proef.svg"
         },
         {
           "type": "waarofniet",

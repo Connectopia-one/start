@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<circle cx="230" cy="250" r="200" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<line x1="30.0" y1="250.0" x2="430.0" y2="250.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<text x="442.0" y="259.0" font-size="26" text-anchor="start" fill="#24331b">evenaar</text>
+<line x1="46.50457189541626" y1="170.44229852041005" x2="413.49542810458377" y2="170.44229852041005" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="425.49542810458377" y="179.44229852041005" font-size="24" text-anchor="start" fill="#b5651d">Kreeftskeerkring</text>
+<line x1="46.50457189541626" y1="329.5577014795899" x2="413.49542810458377" y2="329.5577014795899" stroke="#b5651d" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="425.49542810458377" y="338.5577014795899" font-size="24" text-anchor="start" fill="#b5651d">Steenbokskeerkring</text>
+<line x1="150.44229852041008" y1="66.50457189541626" x2="309.5577014795899" y2="66.50457189541626" stroke="#b03a2e" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="325.5577014795899" y="75.50457189541626" font-size="24" text-anchor="start" fill="#b03a2e" font-weight="bold">noordpoolcirkel: ?° NB</text>
+<line x1="150.44229852041008" y1="433.49542810458377" x2="309.5577014795899" y2="433.49542810458377" stroke="#b03a2e" stroke-width="5" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="325.5577014795899" y="442.49542810458377" font-size="24" text-anchor="start" fill="#b03a2e" font-weight="bold">zuidpoolcirkel: ?° ZB</text>
+</svg>

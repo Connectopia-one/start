@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<ellipse cx="400" cy="260" rx="340" ry="190" fill="#a8c98a" stroke="#2f4a22" stroke-width="4" />
+<ellipse cx="400" cy="260" rx="280" ry="140" fill="#8db86a" stroke="#2f4a22" stroke-width="3" />
+<line x1="400" y1="120" x2="400" y2="400" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="260" r="50" fill="none" stroke="#ffffff" stroke-width="3" />
+<circle cx="400" cy="260" r="6" fill="#b03a2e" stroke="#24331b" stroke-width="1" />
+<line x1="560" y1="110" x2="420.52719586269734" y2="240.17461719481582" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="410,250 416.5,233.2 427.2,244.7" fill="#b03a2e"/>
+<text x="570" y="100" font-size="26" text-anchor="start" fill="#b03a2e" font-weight="bold">knikker = kern</text>
+<text x="400" y="490" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">het hele stadion = het atoom</text>
+</svg>
