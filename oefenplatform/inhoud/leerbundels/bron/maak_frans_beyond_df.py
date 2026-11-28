@@ -1471,3 +1471,146 @@ erbij_blok("zinsbouw-zinsdelen-en-congruentie", "Voegwoorden, bijzinnen en de ov
           "<strong>le</strong> vois</em>. En <em>mes grandes <strong>sœurs</strong> sont "
           "arrivées</em> klopt qua congruentie: naamwoord, bijvoeglijk naamwoord en deelwoord gaan "
           "alle drie mee."))
+
+
+# ───────────────────── 17. Grammatica toepassen (28 november 2026)
+# Na de enquête van een tester die zelf Frans geeft: meer grammatica. Geen
+# nieuwe leerstof, wel dezelfde grammaticalijst toegepast in zinnen en berichten.
+def _buiten(opdracht):
+    return dict(kop="Oefen dit ook buiten het scherm", blokken=[
+        ("p", "Op het platform oefen je lezen, woordenschat en grammatica. Een taal leer je pas "
+              "echt door ze te <strong>gebruiken</strong>: door te luisteren naar mensen die Frans "
+              "spreken en zelf iets te zeggen, ook als het niet perfect is."),
+        ("kader", "<strong>Deze week:</strong> " + opdracht),
+    ])
+
+
+zet("grammatica-toepassen-zinnen-aanvullen-en-verbeteren",
+    "Grammatica toepassen: zinnen aanvullen en verbeteren",
+    "De juiste tijd kiezen in een zin of een bericht, de kleine woorden goed zetten, en je eigen tekst nalezen.",
+    [
+        dict(kop="Hoe pak je een grammaticavraag aan?", blokken=[
+            ("p", "Op het examen zie je grammatica <strong>in een zin</strong> of <strong>een kort "
+                  "bericht</strong>. Je moet zelf zien welke vorm er hoort. En in je eigen "
+                  "schrijfopdracht zoek je de foutjes zelf."),
+            ("kader", "<strong>Drie vragen bij elk gat in een zin.</strong> 1. Wie is het "
+                      "<strong>onderwerp</strong>? 2. Welke <strong>tijdswoorden</strong> staan er "
+                      "(hier, demain, tous les jours, ce soir)? 3. Is het woord dat je zoekt "
+                      "<strong>mannelijk of vrouwelijk, enkelvoud of meervoud</strong>?"),
+        ]),
+        dict(kop="Welke tijd kies je?", blokken=[
+            ("fig", tabel(["Wat zegt de zin?", "Tijd", "Voorbeeld"], [
+                ["iets wat nu gebeurt of altijd zo is", "présent", "Le matin, nous nous levons à sept heures."],
+                ["een bevel of een raad", "impératif", "Prends ton parapluie ! · Ferme la porte."],
+                ["een afgeronde gebeurtenis in het verleden", "passé composé", "Hier, je suis allé au cinéma."],
+                ["een gewoonte of een beschrijving in het verleden", "imparfait",
+                 "Quand j'étais petit, je passais l'été chez mes grands-parents."],
+                ["iets wat net gebeurd is", "passé récent: venir de + infinitief", "Le bus vient de partir."],
+                ["iets wat je straks gaat doen", "futur proche: aller + infinitief", "Je vais téléphoner à Marc."],
+                ["iets wat later gebeurt", "futur simple", "L'année prochaine, j'aurai dix-huit ans."],
+                ["beleefd iets vragen", "conditionnel", "Je voudrais un café. · Tu pourrais m'aider ?"],
+            ]), "Kijk eerst wat de zin wil zeggen, en kies dan de tijd."),
+            ("p", "Na <strong>si</strong> met een présent volgt de futur: <em>s'il fait beau, nous "
+                  "irons à la mer</em>. Na si staat nooit een futur."),
+            ("p", "<em>Je voudrai</em> (futur) en <em>je voudrais</em> (conditionnel) hoor je bijna "
+                  "niet uit elkaar, maar je ziet het aan de <strong>s</strong>."),
+        ]),
+        dict(kop="De passé composé goed maken", blokken=[
+            ("fig", tabel(["Hulpwerkwoord", "Wanneer", "Voorbeeld"], [
+                ["être", "werkwoorden van beweging zoals aller, venir, partir, arriver, tomber, rester, "
+                 "en alle wederkerende werkwoorden",
+                 "elle est arrivée · nous sommes restés · elle s'est endormie"],
+                ["avoir", "alle andere werkwoorden", "nous avons fini · elle a pris le train"],
+            ]), "Met être gaat het deelwoord mee met het onderwerp."),
+        ]),
+        dict(kop="De kleine woorden", blokken=[
+            ("fig", tabel(["Regel", "Voorbeeld"], [
+                ["na een ontkenning wordt un, une, du, des gewoon de", "Je n'ai pas de voiture."],
+                ["na een hoeveelheid staat de", "un kilo de tomates · beaucoup de monde"],
+                ["à + le = au, à + les = aux", "Nous allons au cinéma."],
+                ["het bezittelijk woordje volgt het naamwoord", "Marie cherche ses clés."],
+                ["ce wordt cet vóór een klinker", "cet arbre · cet homme"],
+                ["een kleur staat achter het naamwoord en past zich aan", "une robe verte · des yeux bleus"],
+                ["nouveau, beau en vieux hebben een vrouwelijke vorm", "une nouvelle voiture"],
+                ["een bijwoord op -ment maak je van de vrouwelijke vorm", "lent → lente → lentement"],
+                ["bij een werkwoord hoort bien, niet bon", "Elle chante très bien."],
+            ]), "Lidwoorden, bepalers, bijvoeglijke naamwoorden en bijwoorden."),
+            ("fig", tabel(["Woordje", "Wat het vervangt", "Voorbeeld"], [
+                ["le, la, les", "het lijdend voorwerp", "Paul ? Je le connais."],
+                ["lui, leur", "het meewerkend voorwerp, met à", "Je leur téléphone."],
+                ["en", "iets met de, du of des, ook met een getal", "Des frères ? J'en ai deux."],
+                ["qui", "het onderwerp van de bijzin", "le garçon qui porte un pull rouge"],
+                ["que", "het lijdend voorwerp van de bijzin", "le film que j'ai vu"],
+                ["où", "een plaats", "la maison où nous habitons"],
+            ]), "Voornaamwoorden in een zin."),
+            ("p", "<strong>Voorzetsels bij plaatsen:</strong> <em>en Allemagne</em> (vrouwelijk land), "
+                  "<em>au Portugal</em> (mannelijk land), <em>aux Pays-Bas</em> (meervoud), en bij een "
+                  "stad altijd <em>à</em>: <em>j'habite à Liège</em>."),
+        ]),
+        dict(kop="Je eigen tekst nalezen", blokken=[
+            ("kader", "<strong>Lees je bericht twee keer na.</strong> 1. De "
+                      "<strong>werkwoorden</strong>: past de uitgang bij het onderwerp, en heb je "
+                      "avoir of être goed gekozen? 2. De <strong>kleine woorden</strong>: à of a, "
+                      "où of ou, est-ce qu' voor een klinker, en de e en s bij bijvoeglijke "
+                      "naamwoorden."),
+        ]),
+        _buiten("schrijf een kort bericht aan een vriend over wat je gisteren deed en wat je "
+                "morgen gaat doen, en lees het daarna luidop voor."),
+    ])
+
+
+# ───────────────────── 18. Begrijpend lezen: langere teksten (28 november 2026)
+zet("begrijpend-lezen-langere-franse-teksten",
+    "Begrijpend lezen: langere Franse teksten",
+    "Een langere Franse tekst uit het dagelijkse leven aanpakken: een advertentie, een mail, een kort verhaal.",
+    [
+        dict(kop="Wat vraagt het examen?", blokken=[
+            ("p", "Op het examen lees je niet alleen korte zinnetjes. Je krijgt ook "
+                  "<strong>langere teksten uit het dagelijkse leven</strong>: een advertentie, een "
+                  "mail, een kort verhaal. Je zoekt er gegevens in terug, je legt twee teksten naast "
+                  "elkaar, en je begrijpt wat iemand bedoelt."),
+            ("p", "In dit hoofdstuk staat de tekst <strong>bovenaan</strong> en blijft hij staan "
+                  "terwijl je de vragen maakt. Gekleurde woorden kan je aantikken voor de vertaling."),
+        ]),
+        dict(kop="Zo pak je een langere tekst aan", blokken=[
+            ("kader", "<strong>1.</strong> Kijk wat voor tekst het is: een advertentie, een mail, een "
+                      "verhaal. <strong>2.</strong> Lees de tekst één keer helemaal. "
+                      "<strong>3.</strong> Lees de vraag en zoek het stukje tekst waar ze over gaat. "
+                      "<strong>4.</strong> Lees dat stukje traag opnieuw en kies dan je antwoord."),
+            ("weetje", "Een uur schrijf je in het Frans vaak met een h: <em>14 h 05</em> is vijf over "
+                       "twee 's middags. Een datum staat met de dag eerst: <em>le 15 avril</em>."),
+        ]),
+        dict(kop="Gegevens terugzoeken", blokken=[
+            ("p", "Bij een <strong>advertentie</strong> zoek je gericht: wie zoeken ze, wanneer, "
+                  "hoeveel uur, wat moet je opsturen, en tot wanneer. Soms moet je iets "
+                  "<strong>uitrekenen</strong>: <em>6 heures par jour, 5 jours par semaine</em> is "
+                  "dertig uur per week."),
+            ("fig", tabel(["Frans", "Betekenis"], [
+                ["plus de 17 ans", "ouder dan 17"],
+                ["avant le 15 avril", "vóór 15 april"],
+                ["du 1er juillet au 31 août", "van 1 juli tot 31 augustus"],
+                ["par jour, par semaine", "per dag, per week"],
+                ["gratuit", "gratis"],
+                ["il y a une heure", "een uur geleden"],
+            ]), "Woorden die in bijna elke praktische tekst staan."),
+        ]),
+        dict(kop="Twee teksten naast elkaar", blokken=[
+            ("p", "Krijg je een advertentie en een mail die erop antwoordt, kijk dan of de mail past "
+                  "bij wat de advertentie vraagt. Soms staat het antwoord op een vraag uit de mail al "
+                  "in de advertentie."),
+            ("p", "Let ook op de <strong>toon</strong>: een advertentie voor jongeren zegt vaak "
+                  "<em>tu</em>, een sollicitatiemail gebruikt altijd <em>vous</em>, met beleefde "
+                  "zinnen zoals <em>je voudrais</em> en <em>je vous remercie d'avance</em>."),
+        ]),
+        dict(kop="Een kort verhaal lezen", blokken=[
+            ("p", "Een verhaal staat meestal in de <strong>passé composé</strong> (wat er gebeurt: "
+                  "<em>elle a pris le train</em>) en de <strong>imparfait</strong> (hoe het was: "
+                  "<em>elle était fatiguée</em>). Woorden zoals <em>d'abord</em>, <em>puis</em>, "
+                  "<em>après</em> en <em>quand</em> tonen de volgorde."),
+            ("p", "Wat iemand voelt of waarom iemand iets doet, staat er niet altijd letterlijk. Je "
+                  "leidt het af uit wat er gebeurt: wie na een fout een alarm zet, heeft iets "
+                  "geleerd."),
+        ]),
+        _buiten("lees een Franse advertentie of een Frans affiche, en vertel aan iemand in drie "
+                "zinnen wat er gevraagd of aangeboden wordt."),
+    ])

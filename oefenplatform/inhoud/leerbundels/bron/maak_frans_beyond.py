@@ -1393,3 +1393,183 @@ zet("zinsbouw-indirecte-rede-en-de-passieve-zin",
         spreken("vertel in het Frans wat iemand je deze week gezegd heeft, in de indirecte rede, en let "
                 "op hoe de tijden een stap terugschuiven."),
     ])
+
+
+# ───────────────────────── 14. Grammatica toepassen (28 november 2026)
+# Na de enquête van een tester die zelf Frans geeft: meer grammatica. Geen
+# nieuwe leerstof, wel dezelfde grammaticalijst toegepast in zinnen en mails.
+zet("grammatica-toepassen-zinnen-aanvullen-en-verbeteren",
+    titel="Grammatica toepassen: zinnen aanvullen en verbeteren",
+    onder="De juiste tijd en wijs kiezen in een zin, de kleine woorden goed zetten, de overeenkomst controleren en je eigen tekst nalezen.",
+    secties=[
+        dict(kop="Hoe pak je een grammaticavraag aan?", blokken=[
+            ("p", "Op het examen krijg je grammatica bijna nooit als losse regel. Je ziet ze "
+                  "<strong>in een zin</strong>, <strong>een mail</strong> of <strong>een tekst</strong>, "
+                  "en je moet zelf zien welke vorm er hoort. In je eigen schrijfopdracht zoek je de "
+                  "foutjes zelf."),
+            ("kader", "<strong>Vier vragen bij elk gat in een zin.</strong> 1. Wie is het "
+                      "<strong>onderwerp</strong>? 2. Welke <strong>tijdswoorden</strong> staan er "
+                      "(hier, demain, déjà, depuis)? 3. Wat staat er <strong>vlak voor</strong> het "
+                      "gat (si, bien que, pour que, il faut que, en)? 4. Staat er een "
+                      "<strong>lijdend voorwerp vóór</strong> het werkwoord?"),
+        ]),
+        dict(kop="Welke tijd en welke wijs?", blokken=[
+            ("p", tabel(["Wat zegt de zin?", "Vorm", "Voorbeeld"], [
+                ["een beschrijving of een gewoonte in het verleden", "imparfait",
+                 "Quand j'étais petit, je passais l'été à la mer."],
+                ["een afgeronde gebeurtenis", "passé composé", "Hier, elle a perdu ses clés."],
+                ["iets dat vóór een ander moment in het verleden al gebeurd was", "plus-que-parfait",
+                 "Quand nous sommes arrivés, le train était parti."],
+                ["iets dat begon en nu nog duurt", "depuis + présent",
+                 "Depuis qu'il habite à Liège, il prend le train."],
+                ["spijt over iets wat voorbij is", "conditionnel passé",
+                 "Tu aurais dû partir plus tôt."],
+                ["na il faut que, pour que, bien que, avant que, een wens of een gevoel", "subjonctif",
+                 "Bien qu'il soit fatigué, il continue."],
+                ["na je pense que, je sais que, il dit que: een feit of een mening", "indicatif",
+                 "Je pense qu'il viendra."],
+                ["twee dingen tegelijk, door één persoon", "gérondif: en + participe présent",
+                 "Elle écoute de la musique en faisant ses devoirs."],
+            ])),
+        ]),
+        dict(kop="De drie si-zinnen", blokken=[
+            ("p", tabel(["Wat bedoel je?", "Na si", "In de hoofdzin", "Voorbeeld"], [
+                ["iets dat echt kan gebeuren", "présent", "futur",
+                 "S'il pleut, on restera à la maison."],
+                ["iets onwerkelijks nu", "imparfait", "conditionnel présent",
+                 "Si tu étais là, tu comprendrais."],
+                ["iets dat in het verleden niet gebeurd is", "plus-que-parfait", "conditionnel passé",
+                 "Si j'avais su, je serais venu."],
+            ])),
+            ("p", "<strong>Na si staat nooit een futur en nooit een conditionnel.</strong> "
+                  "<em>Si j'aurais</em> en <em>s'il fera</em> zijn dus altijd fout."),
+        ]),
+        dict(kop="De accord van het voltooid deelwoord", blokken=[
+            ("p", tabel(["Geval", "Regel", "Voorbeeld"], [
+                ["met être", "het deelwoord gaat mee met het onderwerp",
+                 "elles sont parties · nous nous sommes levés"],
+                ["met avoir, lijdend voorwerp erachter", "geen accord",
+                 "elle a acheté des fleurs"],
+                ["met avoir, lijdend voorwerp ervóór (que, le, la, les)", "accord met dat voorwerp",
+                 "les photos que j'ai prises · ces chansons, je les ai entendues"],
+                ["wederkerend met een lijdend voorwerp erachter", "geen accord",
+                 "elle s'est lavé les mains"],
+                ["passieve zin", "het deelwoord gaat mee met het onderwerp",
+                 "ce pont a été dessiné · la lettre a été écrite"],
+            ])),
+            ("p", "Je <strong>hoort</strong> die e of s meestal niet. Je moet ze dus bij het nalezen "
+                  "<strong>zien</strong>: vraag je bij elk deelwoord met avoir af of er een "
+                  "lijdend voorwerp vóór staat."),
+        ]),
+        dict(kop="De indirecte rede en de passieve zin", blokken=[
+            ("p", tabel(["Rechtstreeks", "Indirect, na il a dit / elle a demandé"], [
+                ["« Je viendrai demain. »", "Il a dit qu'il viendrait le lendemain."],
+                ["« Tu as fini ? »", "Elle m'a demandé si j'avais fini."],
+                ["« Je suis malade. »", "Il a dit qu'il était malade."],
+            ])),
+            ("p", "Staat de inleiding in het verleden, dan schuiven de tijden een stap terug: présent "
+                  "wordt imparfait, passé composé wordt plus-que-parfait, futur wordt conditionnel. "
+                  "Een ja-neevraag krijgt <strong>si</strong>."),
+            ("p", "De <strong>passieve zin</strong> is être in de tijd van de actieve zin, plus het "
+                  "deelwoord, met <strong>par</strong> voor wie het deed: <em>un architecte a "
+                  "dessiné ce pont</em> wordt <em>ce pont a été dessiné par un architecte</em>."),
+        ]),
+        dict(kop="De kleine woorden", blokken=[
+            ("p", tabel(["Woordje", "Wanneer", "Voorbeeld"], [
+                ["le, la, l', les", "lijdend voorwerp", "Le film ? Je l'ai vu."],
+                ["lui, leur", "meewerkend voorwerp, met à", "J'ai parlé à Paul → je lui ai parlé."],
+                ["à lui, à eux", "na penser à, bij personen", "Je pense souvent à eux."],
+                ["y", "een plaats of iets met à", "Je n'y vais pas."],
+                ["en", "iets met de, du, des, of een hoeveelheid", "Je lui en ai parlé."],
+                ["dont", "bij een werkwoord met de", "la femme dont je t'ai parlé"],
+                ["où", "een plaats of een tijd", "le jour où je suis né"],
+                ["celui, celle, le mien, la mienne", "het geslacht van het vervangen woord",
+                 "Ta voiture est rouge, la mienne est bleue."],
+            ])),
+            ("p", "<strong>Volgorde:</strong> le, la, les komen vóór lui en leur, en y en en komen "
+                  "achteraan: <em>je le lui ai donné</em>, <em>je lui en ai parlé</em>. In een "
+                  "bevestigend bevel staan ze achter het werkwoord: <em>donne-le-moi</em>."),
+            ("p", "<strong>Andere valkuilen:</strong> <em>de nouvelles chaussures</em> (de vóór een "
+                  "bijvoeglijk naamwoord in het meervoud), <em>un vieil homme</em>, <em>la plus "
+                  "intelligente</em>, <em>il chante mieux</em> (bijwoord bij een werkwoord), "
+                  "<em>évidemment</em>, <em>au Portugal</em>, <em>aux États-Unis</em>, <em>chacun "
+                  "a</em> (enkelvoud) en <em>personne n'est venu</em> (zonder pas)."),
+        ]),
+        dict(kop="Je eigen tekst nalezen", blokken=[
+            ("kader", "<strong>Lees je tekst drie keer na, telkens op één ding.</strong> 1. De "
+                      "<strong>werkwoorden</strong>: juiste tijd, juiste uitgang, en na een "
+                      "voorzetsel een infinitief. 2. De <strong>overeenkomst</strong>: elk "
+                      "bijvoeglijk naamwoord en elk deelwoord. 3. De <strong>kleine "
+                      "woorden</strong>: où of ou, à of a, lidwoord, voorzetsel, voornaamwoord."),
+        ]),
+        spreken("vertel aan iemand wat je zou gedaan hebben als je vorig weekend meer tijd had "
+                "gehad, met een si-zin, en luister of je de tijden juist zegt."),
+    ])
+
+
+# ───────────────────────── 15. Begrijpend lezen: langere teksten (28 november 2026)
+zet("begrijpend-lezen-langere-franse-teksten",
+    titel="Begrijpend lezen: langere Franse teksten",
+    onder="Een lange Franse tekst aanpakken: de hoofdgedachte vinden, twee teksten vergelijken, verbanden zien en afleiden wat er niet letterlijk staat.",
+    secties=[
+        dict(kop="Wat vraagt het examen?", blokken=[
+            ("p", "Op het examen <strong>Frans 1</strong> lees je ook <strong>langere teksten</strong>: "
+                  "een krantenartikel, een opiniestuk, een verhaal. Op niveau <strong>B1</strong> "
+                  "leg je verbanden tussen alinea's, vergelijk je twee teksten, en leid je af wat de "
+                  "schrijver bedoelt zonder het letterlijk te zeggen."),
+            ("p", "In dit hoofdstuk staat de tekst <strong>bovenaan</strong> en blijft hij staan "
+                  "terwijl je de vragen maakt. Gekleurde woorden kan je aantikken voor de vertaling."),
+        ]),
+        dict(kop="Een lange tekst aanpakken in vijf stappen", blokken=[
+            ("kader", "<strong>1.</strong> Kijk naar de <strong>titel</strong> en de "
+                      "<strong>tekstsoort</strong>. <strong>2.</strong> Lees de tekst één keer "
+                      "helemaal, zonder te stoppen bij elk onbekend woord. <strong>3.</strong> Lees "
+                      "de <strong>vraag</strong> en zoek het stukje tekst waar ze over gaat. "
+                      "<strong>4.</strong> Lees dat stukje opnieuw, met de zin ervoor en erna. "
+                      "<strong>5.</strong> Controleer of je antwoord echt in de tekst staat, en niet "
+                      "alleen logisch klinkt."),
+        ]),
+        dict(kop="Onderwerp, hoofdgedachte en bedoeling", blokken=[
+            ("p", tabel(["Wat?", "Hoe zeg je het?"], [
+                ["het onderwerp", "in enkele woorden: waarover gaat de tekst?"],
+                ["de hoofdgedachte", "in één zin: wat is de boodschap van de hele tekst?"],
+                ["de bedoeling", "informeren, overtuigen, ontspannen of iemand iets laten doen"],
+            ])),
+            ("p", "Een artikel dat <strong>eerst de goede resultaten en dan de bezwaren</strong> "
+                  "geeft, heeft vaak een hoofdgedachte met <em>al</em> of <em>maar</em> erin: het "
+                  "werkt, maar niet iedereen is tevreden."),
+        ]),
+        dict(kop="Signaalwoorden en tijden die je helpen", blokken=[
+            ("p", tabel(["Woord", "Betekenis", "Verband"], [
+                ["pourtant, cependant, par contre", "toch, nochtans, daarentegen", "tegenstelling"],
+                ["c'est pourquoi, donc, alors", "daarom, dus", "gevolg"],
+                ["quant à", "wat ... betreft", "nieuw onderwerp of nieuwe groep"],
+                ["même si", "zelfs als, ook al", "toegeving"],
+                ["plutôt que de", "in plaats van", "alternatief"],
+                ["au début, aujourd'hui", "in het begin, nu", "verandering in de tijd"],
+            ])),
+            ("p", "Ook een <strong>tijd</strong> zegt iets. Een <strong>conditionnel</strong> in een "
+                  "krantenartikel (<em>le nombre aurait diminué</em>) toont dat de journalist een "
+                  "bewering overneemt zonder ze zelf na te gaan. Een <strong>plus-que-parfait</strong> "
+                  "plaatst iets vóór de rest van het verhaal."),
+        ]),
+        dict(kop="Twee teksten vergelijken", blokken=[
+            ("p", "Krijg je een <strong>artikel</strong> en een <strong>opiniestuk</strong> over "
+                  "hetzelfde onderwerp, vraag je dan af: wat staat er <strong>in allebei</strong>, "
+                  "waar zijn ze het <strong>niet eens</strong>, en wie heeft de tekst geschreven? "
+                  "Een opiniestuk is ondertekend en geeft argumenten: <em>je pense que</em>, "
+                  "<em>l'école devrait</em>."),
+        ]),
+        dict(kop="Een verhaal lezen", blokken=[
+            ("p", "Let op <strong>wie er vertelt</strong> (een ik-verteller of iemand die over een "
+                  "ander vertelt), op de <strong>volgorde</strong> (een terugblik staat vaak in de "
+                  "plus-que-parfait) en op wat de personages <strong>voelen</strong>. Dat laatste "
+                  "staat er zelden letterlijk: je leidt het af uit wat ze doen en zeggen."),
+            ("p", "Soms zegt iemand het omgekeerde van wat hij bedoelt: dat is <strong>ironie</strong>. "
+                  "Wie in de regen naar een stoffige zolder gestuurd wordt en <em>merci</em> zegt, is "
+                  "niet echt dankbaar. De <strong>boodschap</strong> van een verhaal haal je uit hoe "
+                  "het afloopt."),
+        ]),
+        spreken("lees een opiniestuk in een Franstalige krant, en vertel daarna aan iemand in drie "
+                "Franse zinnen wat de schrijver vindt en of jij het ermee eens bent."),
+    ])

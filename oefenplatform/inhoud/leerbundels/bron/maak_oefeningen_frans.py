@@ -551,6 +551,73 @@ OEFENBUNDELS["oefenbundel-een-tekstje-lezen"] = dict(
     ])
 
 # ============================================================
+# 28 november 2026: een tweede leestekst, met een ander verhaaltje dan op het scherm.
+OEFENBUNDELS["oefenbundel-nog-een-tekstje-lezen"] = dict(
+    vak="Frans", titel="Nog een tekstje lezen",
+    onder="{aantal} oefeningen op papier, met een antwoordblad achteraan.",
+    hoe=HOE,
+    reeksen=[
+        dict(kop="La lecture",
+             opdracht="Lees deze tekst. De vragen erna gaan alleen hierover.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Le vélo de Nora</h3>"
+                  "<p>Nora a dix ans. Elle habite à Mons avec sa maman et son grand frère Adam. "
+                  "Le samedi matin, Nora va à la piscine à vélo. Son vélo est bleu et il a une "
+                  "petite sonnette.</p>"
+                  "<p>Ce samedi, il y a un problème : le pneu est plat. Nora est triste. Elle ne "
+                  "peut pas aller à la piscine.</p>"
+                  "<p>Adam regarde le vélo. « Ce n'est pas grave », dit-il. Il prend une pompe et "
+                  "il répare le pneu. Après dix minutes, le vélo est prêt.</p>"
+                  "<p>« Merci, Adam ! Tu es super ! » dit Nora. Elle met son casque et elle part. "
+                  "À la piscine, elle nage avec son amie Zoé. Le soir, elle donne un dessin à "
+                  "Adam : un vélo bleu avec une grande sonnette.</p>"),
+             ]),
+
+        dict(kop="Les questions",
+             opdracht="Zoek in de tekst de zin waar de vraag over gaat, en lees die traag.",
+             oefeningen=[
+                 ("kort", "Hoe oud is Nora? Geef het getal in cijfers.", "10", "70px"),
+                 ("kies", "In welke stad woont Nora?",
+                  ["in Bergen", "in Luik", "in Namen", "in Gent"], 0),
+                 ("kies", "Waar gaat Nora op zaterdagmorgen naartoe?",
+                  ["naar het zwembad", "naar school", "naar de bakker", "naar het park"], 0),
+                 ("kort", "Welke kleur heeft haar fiets? Schrijf het Franse woord.", "bleu", WW),
+                 ("waar", "De band van de fiets is plat.", True),
+                 ("kies", "Wie herstelt de fiets?",
+                  ["haar mama", "haar broer", "haar vriendin", "een buurman"], 1),
+                 ("waar", "Het herstellen duurt een uur.", False),
+                 ("kort", "Met wie zwemt Nora? Schrijf de naam.", "Zoé", WW),
+                 ("kies", "Wat geeft Nora 's avonds aan Adam?",
+                  ["een tekening", "een snoepje", "een fietsbel", "een boek"], 0),
+                 ("kies", "Welke titel past het best?",
+                  ["La piscine de Zoé", "Le vélo de Nora", "Le dessin de maman", "Adam à l'école"], 1),
+             ]),
+
+        dict(kop="Les mots",
+             opdracht="Deze woorden staan in de tekst.",
+             oefeningen=[
+                 ("rij", [("la sonnette", "de fietsbel"), ("triste", "verdrietig"),
+                          ("le casque", "de helm"), ("nager", "zwemmen")],
+                  "Wat betekent het?", WW),
+                 ("rij", [("de broer", "le frère"), ("klaar", "prêt"),
+                          ("de tekening", "le dessin")],
+                  "En nu andersom: schrijf het in het Frans.", WW),
+                 ("kies", "Nora dit : « Tu es super ! » Wat bedoelt ze?",
+                  ["ze vindt Adam geweldig", "ze is boos op Adam", "ze vraagt iets aan Adam",
+                   "ze zegt Adam gedag"], 0),
+             ]),
+
+        dict(kop="Zelf schrijven",
+             opdracht="Nu jij.",
+             oefeningen=[
+                 ("open", "Schrijf drie zinnen in het Frans over wat jij op zaterdag doet.",
+                  "Bijvoorbeeld: Le samedi, je vais au parc. Je joue au football avec mes amis. "
+                  "Le soir, je regarde la télé.", 4),
+             ]),
+    ])
+
+# ============================================================
 BESCHRIJF_HOE = [
     "Zeg altijd eerst wáár iets staat: à gauche, à droite, au milieu, en haut, en bas.",
     "Begin een zin met \"Sur l'image, il y a …\".",
@@ -1076,6 +1143,35 @@ UITLEGBLADEN["oefenbundel-wat-zie-je-aan-zee"] = dict(
              ]),
         dict(aanpak="Begin met waar het is, zeg dan wat je ziet, en eindig met wat de mensen doen. Vier "
                     "korte zinnen die kloppen, zijn beter dan één lange.",
+             waarom=[None]),
+    ],
+)
+
+
+UITLEGBLADEN["oefenbundel-nog-een-tekstje-lezen"] = dict(
+    reeksen=[
+        dict(aanpak="Lees de tekst eerst helemaal, zonder op elk woord te blijven hangen. Namen, "
+                    "getallen en kleuren herken je meteen.",
+             waarom=[]),
+        dict(aanpak="Zoek bij elke vraag de zin in de tekst waar het antwoord in staat, en lees die "
+                    "traag opnieuw.",
+             waarom=[
+                 "Dix is tien. Bij je leeftijd gebruik je in het Frans avoir: elle a dix ans.",
+                 "Mons is de Franse naam van Bergen.",
+                 None,
+                 "Ook hier staat de kleur achter het woord: un vélo bleu.",
+                 "Le pneu est plat: de band is plat.",
+                 None,
+                 "Après dix minutes, le vélo est prêt: na tien minuten is het klaar, dus geen uur.",
+                 None,
+                 None,
+                 "De fiets van Nora komt in het hele verhaal terug. Het zwembad en de tekening zijn "
+                 "maar een stukje ervan.",
+             ]),
+        dict(aanpak="Zoek de woorden terug in de tekst: in een zin onthoud je ze veel beter.",
+             waarom=[None, None, "Super betekent hier geweldig. Nora is blij, want Adam heeft haar fiets hersteld."]),
+        dict(aanpak="Schrijf korte zinnen met woorden die je zeker kent. Le samedi, je vais … is een "
+                    "goed begin.",
              waarom=[None]),
     ],
 )

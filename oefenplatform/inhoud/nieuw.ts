@@ -40,6 +40,14 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "28 november 2026",
+    titel: "Frans Start en Beyond: meer leesteksten en grammatica",
+    tekst:
+      "Na Boost kreeg ook Frans in Start en in Beyond extra oefenstof. In Start staat een tweede verhaaltje om te lezen, over Hugo en een verloren hondje, met twintig vragen. In Beyond doorstroom en Beyond dubbele finaliteit staan telkens twee nieuwe onderdelen van twee keer twintig vragen. In Grammatica toepassen kies je zelf de juiste tijd, vorm of het juiste woordje in een zin of een mail, en zoek je foutjes zoals bij het nalezen. In Begrijpend lezen krijg je een langere Franse tekst die bovenaan blijft staan terwijl je de vragen maakt. Tik op een gekleurd woord voor de vertaling. Bij alles horen een leerbundel en een oefenbundel om af te drukken.",
+    opVraag: true,
+    link: { tekst: "Naar Frans in Beyond", href: "/niveaus/beyond-doorstroom/frans" },
+  },
+  {
     datum: "27 november 2026",
     titel: "Meer tekeningen en foto's bij de gewone hoofdstukken",
     tekst:

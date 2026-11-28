@@ -1632,3 +1632,191 @@ UITLEGBLADEN["oefenbundel-zinsbouw-indirecte-rede-en-de-passieve-zin-beyond"] = 
         ),
     ],
 )
+
+
+# ============================================================
+# 28 november 2026: meer grammatica en meer leesopdrachten, na de enquête van
+# een tester die zelf Frans geeft. Andere zinnen en teksten dan op het scherm.
+zet("grammatica-toepassen-zinnen-aanvullen-en-verbeteren",
+    titel="Grammatica toepassen: zinnen aanvullen en verbeteren",
+    reeksen=[
+        dict(kop="De juiste tijd kiezen",
+             opdracht="Vul het werkwoord in de juiste tijd in. Kijk eerst naar de tijdswoorden.",
+             oefeningen=[
+                 ("rij", [("Quand je suis arrivé, la réunion (commencer) … déjà.", "avait commencé"),
+                          ("Depuis trois ans, elle (apprendre) … le chinois.", "apprend"),
+                          ("Autrefois, nous (prendre) … le tram tous les jours.", "prenions"),
+                          ("Hier soir, ils (voir) … un très bon film.", "ont vu"),
+                          ("Dès que tu (arriver) … , appelle-moi.", "arriveras"),
+                          ("Nous (venir) … de recevoir ta lettre.", "venons")],
+                  None, WW),
+             ]),
+        dict(kop="De accord van het deelwoord",
+             opdracht="Schrijf het deelwoord in de juiste vorm. Let op wat er vóór avoir staat.",
+             oefeningen=[
+                 ("rij", [("Les clés que j'ai (trouver) … sont à toi ?", "trouvées"),
+                          ("Ma sœur est (partir) … à six heures.", "partie"),
+                          ("Cette robe, elle l'a (mettre) … pour la fête.", "mise"),
+                          ("Ils ont (écrire) … une longue lettre.", "écrit"),
+                          ("Elles se sont (lever) … très tôt.", "levées")],
+                  None, WW),
+             ]),
+        dict(kop="Subjonctif, indicatif of gérondif?",
+             opdracht="Vul het werkwoord tussen haakjes in de juiste vorm in.",
+             oefeningen=[
+                 ("rij", [("Il faut que vous (faire) … attention.", "fassiez"),
+                          ("Bien qu'elle (avoir) … peur, elle a sauté.", "ait"),
+                          ("Je crois qu'il (aller) … pleuvoir.", "va"),
+                          ("Il s'est blessé (courir) … dans l'escalier.", "en courant"),
+                          ("Je te prête mon livre pour que tu (pouvoir) … étudier.", "puisses")],
+                  None, WW),
+             ]),
+        dict(kop="Si-zinnen afmaken",
+             opdracht="Maak de zin af. Kies de tijd die bij si past.",
+             oefeningen=[
+                 ("rij", [("Si tu m'appelles, je (venir) … .", "viendrai"),
+                          ("Si j'avais une voiture, je t'(emmener) … .", "emmènerais"),
+                          ("Si nous étions partis plus tôt, nous (ne pas rater) … le train.",
+                           "n'aurions pas raté"),
+                          ("S'il (faire) … beau demain, on ira à la mer.", "fait")],
+                  None, WL),
+             ]),
+        dict(kop="Indirecte rede en passieve zin",
+             opdracht="Herschrijf de zin zoals gevraagd.",
+             oefeningen=[
+                 ("open", "Indirect: Marc a dit : « Je suis fatigué. »",
+                  "Marc a dit qu'il était fatigué.", 1),
+                 ("open", "Indirect: Elle m'a demandé : « Tu viendras ? »",
+                  "Elle m'a demandé si je viendrais.", 1),
+                 ("open", "Passief: La police a arrêté le voleur.",
+                  "Le voleur a été arrêté par la police.", 1),
+                 ("open", "Passief: On construira une nouvelle école.",
+                  "Une nouvelle école sera construite.", 1),
+             ]),
+        dict(kop="Vervang door voornaamwoorden",
+             opdracht="Vervang de onderstreepte woorden. Let op de volgorde.",
+             oefeningen=[
+                 ("open", "J'ai donné <u>le cadeau</u> <u>à ma mère</u>.", "Je le lui ai donné.", 1),
+                 ("open", "Il a parlé <u>de son voyage</u> <u>à ses amis</u>.", "Il leur en a parlé.", 1),
+                 ("open", "Montre <u>les photos</u> <u>à moi</u> !", "Montre-les-moi !", 1),
+                 ("open", "Je pense souvent <u>à mes grands-parents</u>.", "Je pense souvent à eux.", 1),
+             ]),
+        dict(kop="Kleine woorden",
+             opdracht="Vul één woord in.",
+             oefeningen=[
+                 ("rij", [("C'est le film … tout le monde parle.", "dont"),
+                          ("Je me souviens du jour … tu es né.", "où"),
+                          ("Ce n'est pas ton sac, c'est … de Julie.", "celui"),
+                          ("Elle a acheté … jolies fleurs.", "de"),
+                          ("Ils habitent … Portugal.", "au"),
+                          ("… ne m'a téléphoné aujourd'hui.", "Personne")],
+                  None, W),
+             ]),
+        dict(kop="Zoek de vijf fouten",
+             opdracht="In deze mail staan vijf fouten. Onderstreep ze en schrijf de verbetering.",
+             oefeningen=[
+                 ("tekst",
+                  "<div style='border:1px solid #999;padding:.6em .8em'>"
+                  "<p style='margin:0 0 .3em'>Madame,</p>"
+                  "<p style='margin:0 0 .3em'>Je vous remercie pour les informations que vous m'avez "
+                  "envoyé hier. Si j'aurais su plus tôt que le stage commençait en juin, je me serais "
+                  "inscrite plus vite. Je voudrais savoir ou se trouve le bureau. Il faut que je "
+                  "prends le bus, ou y a-t-il un parking ? J'ai beaucoup des questions.</p>"
+                  "<p style='margin:0'>Bien à vous, Léa</p></div>"),
+                 ("open", "Schrijf de vijf verbeteringen.",
+                  "envoyées · si j'avais su · où se trouve · que je prenne · beaucoup de questions", 4),
+             ]),
+    ])
+
+
+zet("begrijpend-lezen-langere-franse-teksten",
+    titel="Begrijpend lezen: langere Franse teksten",
+    onder="Twee langere teksten en {aantal} oefeningen op papier, met een antwoordblad achteraan.",
+    hoe=HOE_LEZEN,
+    reeksen=[
+        dict(kop="Texte 1", opdracht="Lees het artikel helemaal. De vragen erna gaan alleen hierover.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Quatre jours au lieu de cinq</h3>"
+                  "<p>Depuis le mois de mars, les quarante employés d'une entreprise de logiciels "
+                  "à Louvain-la-Neuve ne travaillent plus que quatre jours par semaine. Leur salaire, "
+                  "lui, n'a pas changé. En échange, ils font des journées un peu plus longues : neuf "
+                  "heures au lieu de sept heures et demie.</p>"
+                  "<p>« Au début, j'avais peur de rentrer épuisée », explique Amélie, développeuse "
+                  "et mère de deux enfants. « En réalité, le vendredi libre me permet de faire les "
+                  "courses et les rendez-vous chez le médecin. Le week-end est enfin vraiment à "
+                  "nous. »</p>"
+                  "<p>La direction, elle aussi, se dit satisfaite. Le nombre de jours de maladie a "
+                  "baissé d'un tiers, et deux nouvelles collègues ont été engagées plus facilement, "
+                  "parce que l'horaire attirait les candidats. Il y a pourtant un revers : le "
+                  "vendredi, les clients ne peuvent joindre personne. L'entreprise a donc organisé "
+                  "une permanence, assurée à tour de rôle par deux employés.</p>"
+                  "<p>Tous les experts ne sont pas convaincus. Selon un professeur d'économie, ce "
+                  "modèle fonctionne dans un bureau, mais il serait beaucoup plus difficile à "
+                  "appliquer dans un hôpital ou dans une école, où quelqu'un doit être présent "
+                  "chaque jour.</p>"),
+                 ("kort", "Schrijf het onderwerp in enkele woorden.",
+                  "een bedrijf dat overschakelt op een vierdagenweek", WL),
+                 ("open", "Wat is de hoofdgedachte? Eén zin.",
+                  "De vierdagenweek werkt goed in dit bedrijf, maar er zijn nadelen en ze past niet "
+                  "overal.", 3),
+                 ("kort", "Hoeveel uur werken de bedienden nu per dag?", "negen uur", W),
+                 ("waar", "Door de vierdagenweek verdienen de bedienden minder.", False),
+                 ("open", "Waarom vindt Amélie de vrije vrijdag handig? Geef twee redenen.",
+                  "Ze kan dan boodschappen doen en naar de dokter gaan, en het weekend is echt vrij.", 2),
+                 ("open", "Welke twee voordelen ziet de directie?",
+                  "Er zijn minder ziektedagen, en het is makkelijker om nieuwe mensen aan te werven.", 2),
+                 ("kies", "Welk verband legt <em>pourtant</em> in de derde alinea?",
+                  ["een tegenstelling", "een gevolg", "een voorbeeld", "een volgorde"], 0),
+                 ("open", "Hoe heeft het bedrijf het probleem met de klanten opgelost?",
+                  "Twee bedienden houden om beurten permanentie op vrijdag.", 2),
+                 ("kies", "Waarom staat <em>serait</em> in de conditionnel in de laatste alinea?",
+                  ["de professor geeft een inschatting, geen vaststaand feit",
+                   "het gaat over iets in het verleden",
+                   "het is een bevel", "het is een beleefde vraag"], 0),
+                 ("kort", "Noem één plek waar het model volgens de professor moeilijk werkt.",
+                  "in een ziekenhuis of een school", WL),
+             ]),
+        dict(kop="Texte 2", opdracht="Een kort verhaal. Lees het eerst helemaal.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>La dernière répétition</h3>"
+                  "<p>Le soir de la dernière répétition, Karim avait les mains qui tremblaient. Dans "
+                  "trois jours, il devait jouer son premier solo de piano devant toute l'école. "
+                  "Depuis des semaines, il répétait chaque soir, mais ce soir-là, ses doigts "
+                  "refusaient d'obéir.</p>"
+                  "<p>« C'est catastrophique », a-t-il dit en refermant le piano. Madame Leroy, sa "
+                  "professeure, n'a pas répondu tout de suite. Elle est allée chercher une vieille "
+                  "photo dans son sac : une jeune fille assise devant un piano, en larmes.</p>"
+                  "<p>« C'était moi, à ton âge, juste avant mon premier concert. J'avais tellement "
+                  "pleuré que ma mère avait voulu tout annuler. »</p>"
+                  "<p>Karim a regardé la photo longtemps. Puis il a rouvert le piano et il a "
+                  "recommencé, lentement, sans regarder ses mains. Trois jours plus tard, quand le "
+                  "public a applaudi, il a cherché Madame Leroy des yeux. Elle souriait, et elle "
+                  "avait la photo à la main.</p>"),
+                 ("kort", "Wie is de hoofdpersoon?", "Karim", W),
+                 ("open", "Waarom is Karim zenuwachtig?",
+                  "Binnen drie dagen moet hij zijn eerste pianosolo spelen voor de hele school.", 2),
+                 ("kies", "„C'est catastrophique.” Hoe voelt Karim zich op dat moment?",
+                  ["ontmoedigd", "trots", "verveeld", "boos op de lerares"], 0),
+                 ("open", "Wat toont de foto die mevrouw Leroy bovenhaalt?",
+                  "Mevrouw Leroy zelf als jong meisje, huilend voor een piano, vlak voor haar eerste "
+                  "concert.", 2),
+                 ("kies", "Waarom staat <em>avait voulu</em> in de plus-que-parfait?",
+                  ["het gebeurde vóór haar eerste concert, lang geleden",
+                   "het gebeurt in de toekomst", "het is een gewoonte van Karim",
+                   "het is een beleefde vraag"], 0),
+                 ("open", "Waarom laat mevrouw Leroy de foto zien, denk je? Ze zegt het niet "
+                          "letterlijk.",
+                  "Om Karim te tonen dat ook zij bang was, en dat het toch goed kan komen.", 3),
+                 ("waar", "Na het gesprek stopt Karim met oefenen.", False),
+                 ("kort", "„Elle souriait, et elle avait la photo à la main.” Naar wie verwijst "
+                          "<em>elle</em>?", "naar mevrouw Leroy", WL),
+                 ("open", "Wat betekent het slot: mevrouw Leroy glimlacht met de foto in de hand?",
+                  "Ze is trots en blij dat het gelukt is, en de foto herinnert aan hoe bang hij eerst "
+                  "was.", 3),
+                 ("kies", "Wie vertelt dit verhaal?",
+                  ["een verteller die over Karim vertelt", "Karim zelf, in de ik-vorm",
+                   "mevrouw Leroy", "de moeder van Karim"], 0),
+             ]),
+    ])

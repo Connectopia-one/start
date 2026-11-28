@@ -5853,6 +5853,941 @@
           "uitleg": "On is men of iemand. De bijzin staat in de imparfait omdat de inleiding in het verleden staat: dat is de indirecte rede."
         }
       ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 1",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Quand nous sommes arrivés à la gare, le dernier train … . Nous avons dû prendre un taxi.' Welke vorm past op de stippels?",
+          "opties": [
+            "était parti",
+            "est parti",
+            "partait",
+            "partirait"
+          ],
+          "antwoord": 0,
+          "uitleg": "De trein vertrok vóór het moment dat jullie aankwamen. Iets wat vóór een ander moment in het verleden al gebeurd was, staat in de plus-que-parfait: était parti."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Les photos que j'ai … hier sont sur mon ordinateur.' Welke vorm van prendre past?",
+          "opties": [
+            "prises",
+            "pris",
+            "prise",
+            "prenais"
+          ],
+          "antwoord": 0,
+          "uitleg": "Que staat voor les photos, en dat lijdend voorwerp staat vóór avoir. Dan neemt het deelwoord geslacht en getal ervan over: vrouwelijk meervoud, prises."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Elle a acheté des fleurs' krijgt acheté geen e en geen s, omdat het lijdend voorwerp na het werkwoord staat.",
+          "antwoord": true,
+          "uitleg": "Met avoir verandert het deelwoord alleen als het lijdend voorwerp ervóór staat. Des fleurs staat erachter, dus acheté blijft zoals het is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen is het voltooid deelwoord juist geschreven?",
+          "opties": [
+            "La lettre que tu m'as envoyée est arrivée.",
+            "Ces chansons, je les ai déjà entendues.",
+            "Elles ont regardées un film hier soir.",
+            "Nous nous sommes levé tôt ce matin."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Que (la lettre) en les (ces chansons) staan vóór avoir, dus het deelwoord past zich aan. Bij ont regardé staat un film erachter: geen accord. En nous nous sommes levés krijgt een s, want het onderwerp is meervoud."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de conditionnel passé van devoir in: 'Tu … partir plus tôt, maintenant tu as raté ton bus.' Twee woorden.",
+          "antwoord": [
+            "aurais dû",
+            "aurais du"
+          ],
+          "uitleg": "Spijt over iets wat voorbij is, druk je uit met de conditionnel passé: het hulpwerkwoord in de conditionnel (tu aurais) en het deelwoord dû. Tu aurais dû betekent je had moeten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Si j'avais su que tu étais malade, je … te voir.' Welke vorm past?",
+          "opties": [
+            "serais venu",
+            "viendrais",
+            "suis venu",
+            "venais"
+          ],
+          "antwoord": 0,
+          "uitleg": "Si met een plus-que-parfait (si j'avais su) gaat over iets in het verleden dat niet gebeurd is. In de hoofdzin staat dan de conditionnel passé: je serais venu."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Bien qu'il … fatigué, il a terminé la course.' Welke vorm van être past?",
+          "opties": [
+            "soit",
+            "est",
+            "était",
+            "serait"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na bien que (hoewel) staat altijd de subjonctif. De subjonctif van être is onregelmatig: que je sois, qu'il soit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Na welke woorden volgt de subjonctif?",
+          "opties": [
+            "il faut que",
+            "pour que",
+            "parce que",
+            "je pense que"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Il faut que (een noodzaak) en pour que (een doel) vragen de subjonctif. Parce que geeft een reden en je pense que een mening die je als feit brengt: daarna volgt de indicatif."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Je pense qu'il viendra' moet viendra een subjonctif zijn, omdat er que voor staat.",
+          "antwoord": false,
+          "uitleg": "Niet elke que vraagt een subjonctif. Je pense que brengt wat jij als waar beschouwt, en dan volgt de indicatif: il viendra is een futur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Elle écoute de la musique … ses devoirs.' Ze doet beide tegelijk. Wat past op de stippels?",
+          "opties": [
+            "en faisant",
+            "en fait",
+            "faisant",
+            "pour faire"
+          ],
+          "antwoord": 0,
+          "uitleg": "Twee handelingen die tegelijk gebeuren, met hetzelfde onderwerp, druk je uit met de gérondif: en en het participe présent (faisant)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Maak een gérondif van lire: 'On apprend beaucoup … des journaux.' Twee woorden.",
+          "antwoord": [
+            "en lisant"
+          ],
+          "uitleg": "Het participe présent maak je van de nous-vorm: nous lisons wordt lisant. Met en ervoor is het de gérondif: en lisant, door te lezen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Il m'a dit : « Je viendrai demain. » Hoe zet je dat in de indirecte rede?",
+          "opties": [
+            "Il m'a dit qu'il viendrait le lendemain.",
+            "Il m'a dit qu'il viendra le lendemain matin.",
+            "Il m'a dit que tu viendrais le lendemain.",
+            "Il m'a dit qu'il était venu la veille."
+          ],
+          "antwoord": 0,
+          "uitleg": "De inleiding staat in het verleden (il m'a dit), dus de futur schuift naar de conditionnel: viendrait. Je wordt il, en demain wordt le lendemain."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Elle m'a demandé : « Tu as fini ? » Hoe luidt de indirecte vraag?",
+          "opties": [
+            "Elle m'a demandé si j'avais fini.",
+            "Elle m'a demandé que j'ai fini.",
+            "Elle m'a demandé est-ce que tu as fini.",
+            "Elle m'a demandé si tu avais fini."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een ja-neevraag wordt in de indirecte rede si. Tu wordt je, want ik vertel het zelf, en de passé composé schuift naar de plus-que-parfait: si j'avais fini."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zet in de passieve vorm: 'Un architecte belge a dessiné ce pont.'",
+          "opties": [
+            "Ce pont a été dessiné par un architecte belge.",
+            "Ce pont est dessiné un architecte belge.",
+            "Ce pont a dessiné par un architecte belge.",
+            "Ce pont était dessinant par un architecte belge."
+          ],
+          "antwoord": 0,
+          "uitleg": "De passieve zin is être plus het deelwoord, met par voor wie het deed. Être staat in dezelfde tijd als het actieve werkwoord: a dessiné wordt a été dessiné."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Les résultats seront publiés lundi' staat een passieve zin in de toekomst.",
+          "antwoord": true,
+          "uitleg": "Seront is de futur van être, en publiés is het deelwoord, dat meegaat met les résultats. De resultaten zullen maandag bekendgemaakt worden."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Je me suis lavé les mains' moet lavé een s krijgen, omdat mains meervoud is.",
+          "antwoord": false,
+          "uitleg": "Les mains is het lijdend voorwerp en staat ná het werkwoord. Me is hier het meewerkend voorwerp (ik waste de handen aan mezelf), dus lavé verandert niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zet in de gebiedende wijs, met de voornaamwoorden: 'Tu me donnes le livre.'",
+          "opties": [
+            "Donne-le-moi !",
+            "Donne-moi-le !",
+            "Me le donne !",
+            "Le donne-moi !"
+          ],
+          "antwoord": 0,
+          "uitleg": "In een bevestigend bevel staan de voornaamwoorden achter het werkwoord, eerst le en dan moi: donne-le-moi. In een ontkennend bevel staan ze ervoor: ne me le donne pas."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Depuis qu'il … à Liège, il prend le train tous les jours.' Hij woont er nog altijd. Welke vorm past?",
+          "opties": [
+            "habite",
+            "a habité",
+            "habitait",
+            "habitera"
+          ],
+          "antwoord": 0,
+          "uitleg": "Iets wat in het verleden begon en nu nog duurt, staat na depuis in de présent: depuis qu'il habite à Liège, sinds hij in Luik woont."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de futur van pouvoir in: 'Quand tu auras fini, tu … sortir.' Eén woord.",
+          "antwoord": [
+            "pourras"
+          ],
+          "uitleg": "Pouvoir heeft een onregelmatige stam in de futur: pourr-. Tu pourras, je zal kunnen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen is de tijd na si juist gekozen?",
+          "opties": [
+            "S'il pleut, on restera à la maison.",
+            "Si tu étais là, tu comprendrais.",
+            "Si j'aurais le temps, je viendrais.",
+            "S'il fera beau, nous sortirons."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Na si staat nooit een futur of een conditionnel. Iets wat echt kan gebeuren: si plus présent, dan futur. Iets onwerkelijks: si plus imparfait, dan conditionnel."
+        }
+      ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 2",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Il a acheté … nouvelles chaussures.' Wat hoort er in verzorgd Frans op de stippels?",
+          "opties": [
+            "de",
+            "des",
+            "les",
+            "du"
+          ],
+          "antwoord": 0,
+          "uitleg": "Staat er een bijvoeglijk naamwoord in het meervoud vóór het naamwoord, dan wordt des in verzorgd Frans gewoon de: de nouvelles chaussures, de belles photos."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Tu as parlé de la fête à Paul ? — Oui, je … en ai parlé.' Welk woord past?",
+          "opties": [
+            "lui",
+            "le",
+            "y",
+            "l'"
+          ],
+          "antwoord": 0,
+          "uitleg": "Parler à quelqu'un: Paul is het meewerkend voorwerp, dus lui. De la fête wordt en, en lui staat vóór en: je lui en ai parlé."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin zet de voornaamwoorden in de juiste volgorde?",
+          "opties": [
+            "Je le lui ai donné.",
+            "Je lui le ai donné.",
+            "Je l'ai lui donné.",
+            "Je lui l'ai donné."
+          ],
+          "antwoord": 0,
+          "uitleg": "Le, la en les staan vóór lui en leur, en ze staan allebei vóór het hulpwerkwoord: je le lui ai donné."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vervang 'à la réunion' door één woord: 'Tu vas à la réunion ? — Non, je n'… vais pas.'",
+          "antwoord": [
+            "y"
+          ],
+          "uitleg": "Y vervangt een plaats of een ding met à ervoor. In de ontkenning staat het tussen ne en het werkwoord: je n'y vais pas."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Je pense souvent à mes amis, je pense souvent à eux' staat eux, omdat je bij penser à voor personen geen lui gebruikt.",
+          "antwoord": true,
+          "uitleg": "Bij penser à blijft à staan, en voor een persoon volgt dan een beklemtoond voornaamwoord: à lui, à elle, à eux. Je leur pense bestaat niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'La femme … je t'ai parlé est ma voisine.' Welk woord past?",
+          "opties": [
+            "dont",
+            "que",
+            "qui",
+            "où"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je zegt parler de quelqu'un. Een betrekkelijke bijzin met de vervang je door dont: la femme dont je t'ai parlé."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Le jour … je suis né, il neigeait.' Welk woord past?",
+          "opties": [
+            "où",
+            "que",
+            "dont",
+            "qui"
+          ],
+          "antwoord": 0,
+          "uitleg": "Où gebruik je niet alleen voor een plaats, maar ook voor een tijd: le jour où, l'année où, le moment où."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen gebruiken celui, celle of le mien correct?",
+          "opties": [
+            "Ce n'est pas mon vélo, c'est celui de Paul.",
+            "Ta voiture est rouge, la mienne est bleue.",
+            "Ma maison est grande, mais celui de Léa est petite.",
+            "Ton stylo ne marche pas ? Prends le mienne."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Celui en le mien nemen het geslacht over van het woord dat ze vervangen. Vélo is mannelijk, dus celui; voiture is vrouwelijk, dus la mienne. Bij maison hoort celle, bij stylo le mien."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm past? 'Ces deux filles sont très … .' (actif)",
+          "opties": [
+            "actives",
+            "actifs",
+            "active",
+            "actif"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een bijvoeglijk naamwoord op -if wordt in het vrouwelijk -ive. Filles is vrouwelijk meervoud: actives."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Un … homme m'a aidé à porter ma valise.' Welke vorm van vieux past?",
+          "opties": [
+            "vieil",
+            "vieux",
+            "vieille",
+            "vieilles"
+          ],
+          "antwoord": 0,
+          "uitleg": "Vóór een mannelijk woord dat met een klinker of een stomme h begint, wordt vieux vieil: un vieil homme. Zo ook beau en bel, nouveau en nouvel."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Elle est plus intelligente de la classe' is een correcte overtreffende trap.",
+          "antwoord": false,
+          "uitleg": "In de overtreffende trap staat er een lidwoord voor plus: elle est la plus intelligente de la classe. Zonder la is het een vergelijking die niet af is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin is juist?",
+          "opties": [
+            "Il chante mieux que son frère.",
+            "Il chante meilleur que son frère.",
+            "Il chante plus bien que son frère.",
+            "Il chante plus mieux que son frère."
+          ],
+          "antwoord": 0,
+          "uitleg": "Chanter is een werkwoord, dus je vergelijkt met het bijwoord bien. Bien heeft een eigen vergrotende trap: mieux. Meilleur hoort bij bon, bij een naamwoord."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Maak een bijwoord op -ment van 'évident'. Eén woord.",
+          "antwoord": [
+            "évidemment",
+            "evidemment"
+          ],
+          "uitleg": "Een bijvoeglijk naamwoord op -ent wordt een bijwoord op -emment: évident, évidemment. Je spreekt die e uit als een a."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een zin uit een sollicitatiemail: 'J'ai déjà travaillé dans un restaurant pendant les vacances, ou j'ai servi les clients.' Welk woord is fout geschreven?",
+          "opties": [
+            "ou",
+            "travaillé",
+            "pendant",
+            "servi"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hier gaat het om een plaats: het restaurant waar ik de klanten bediende. Dat is où, met accent. Ou zonder accent betekent of."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een leerlinge schrijft: 'L'été passé, ma sœur et moi sommes allées en Portugal avec nos parents.' Welk stukje is fout?",
+          "opties": [
+            "en Portugal",
+            "sommes allées",
+            "nos parents",
+            "L'été passé"
+          ],
+          "antwoord": 0,
+          "uitleg": "Portugal is een mannelijk land, dus au Portugal. En staat bij vrouwelijke landen. Allées is juist: ma sœur et moi zijn twee meisjes."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen zijn juist?",
+          "opties": [
+            "Je n'ai jamais vu ce film.",
+            "Personne n'est venu à la fête.",
+            "Je n'ai vu personne pas.",
+            "Il ne mange rien jamais."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Jamais, rien en personne nemen de plaats van pas in, dus pas valt weg. Personne kan ook onderwerp zijn: personne n'est venu."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Chacun ont son propre avis' is juist, want chacun gaat over meerdere mensen.",
+          "antwoord": false,
+          "uitleg": "Chacun betekent ieder, elk afzonderlijk, en is dus enkelvoud: chacun a son propre avis."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het voorzetsel in: 'Mon cousin habite … États-Unis.' Eén woord.",
+          "antwoord": [
+            "aux"
+          ],
+          "uitleg": "Les États-Unis is een land in het meervoud, en dan wordt à les samen aux."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke stukjes uit een mail bevatten een fout?",
+          "opties": [
+            "mes document en pièce jointe",
+            "quel jour vous convient",
+            "je vous remercie pour",
+            "les informations que vous m'avez envoyé"
+          ],
+          "antwoord": [
+            0,
+            3
+          ],
+          "uitleg": "Mes is meervoud, dus documents. En que (les informations) staat vóór avoir: dan gaat het deelwoord mee, envoyées."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Quelle belle journée !' staat quelle in het vrouwelijk, omdat journée vrouwelijk is.",
+          "antwoord": true,
+          "uitleg": "Quel is een bepaler en past zich aan het naamwoord aan: quel jour, quelle journée, quels jours, quelles journées."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 1",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "leestekst": "Texte A — un article\n\nDepuis la rentrée de septembre, les quatre cents élèves de l'Athénée des Tilleuls, à Wavre, déposent leur téléphone dans un casier fermé à clé en arrivant à l'école. Ils le récupèrent à 15 h 40, après le dernier cours. Même pendant la récréation, l'écran reste éteint.\n\n« Au début, j'étais furieuse », reconnaît Inès, 17 ans, élève de sixième. « Je me demandais comment j'allais survivre sans mes messages. Aujourd'hui, je dois admettre que les récréations sont plus vivantes : on parle, on joue aux cartes, certains ont même ressorti un ballon. »\n\nLa direction avait pris cette décision après une enquête menée l'an dernier auprès des élèves. Plus d'un sur trois avouait consulter son téléphone pendant les cours, et un sur cinq disait avoir déjà été victime de moqueries sur les réseaux sociaux pendant les heures d'école.\n\nLes premiers résultats semblent encourageants. Selon le directeur, Philippe Mertens, les professeurs signalent moins de bavardages et une meilleure concentration. Le nombre de conflits dans la cour aurait diminué de moitié. « Nous ne prétendons pas que le téléphone est le seul responsable », précise-t-il. « Mais en l'enlevant, nous avons supprimé une source de distraction permanente. »\n\nTous ne partagent pas cet enthousiasme. Certains parents regrettent de ne plus pouvoir joindre leur enfant en cas d'urgence, même si l'école rappelle que le secrétariat reste disponible toute la journée. Quant aux professeurs de sciences, ils ont dû adapter quelques leçons : les élèves utilisaient leur téléphone pour mesurer, filmer ou chercher une information. L'école a donc acheté une trentaine de tablettes, que les élèves empruntent pour un cours précis.\n\nTexte B — une opinion\n\nInterdire, c'est facile. Éduquer, c'est plus difficile, mais c'est notre rôle. Je comprends la direction de l'Athénée des Tilleuls : un élève qui regarde son écran ne regarde pas le tableau. Pourtant, je pense que le problème n'est réglé qu'en apparence. À 15 h 40, les élèves récupèrent leur téléphone, et personne ne leur a appris à s'en servir avec mesure.\n\nLe smartphone ne disparaîtra pas de leur vie. Plutôt que de le cacher dans un casier, l'école devrait apprendre aux jeunes à reconnaître une fausse information, à protéger leur vie privée et à se déconnecter quand ils le décident eux-mêmes. Si l'on avait consacré à ces cours le temps passé à organiser l'interdiction, on aurait peut-être obtenu des résultats plus durables.\n\nSophie Lambert, psychologue scolaire",
+      "woordenlijst": [
+        {
+          "woord": "casier",
+          "uitleg": "een kluisje"
+        },
+        {
+          "woord": "bavardages",
+          "uitleg": "gebabbel, gepraat tijdens de les"
+        },
+        {
+          "woord": "joindre",
+          "uitleg": "hier: bereiken, contact krijgen met iemand"
+        },
+        {
+          "woord": "avec mesure",
+          "uitleg": "met mate"
+        },
+        {
+          "woord": "se déconnecter",
+          "uitleg": "offline gaan, het toestel wegleggen"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarover gaat tekst A?",
+          "opties": [
+            "over een school die de gsm's tijdens de schooldag wegsluit",
+            "over een school die elke leerling een eigen tablet geeft",
+            "over de gevaren van sociale media voor jongeren",
+            "over een wet die gsm's verbiedt in alle Belgische scholen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het onderwerp zeg je in enkele woorden. De eerste alinea zegt het al: de leerlingen leggen hun gsm 's morgens in een afgesloten kluisje en krijgen hem pas na de laatste les terug."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de hoofdgedachte van tekst A?",
+          "opties": [
+            "Het gsm-verbod lijkt te werken, al is niet iedereen tevreden.",
+            "Het gsm-verbod is mislukt en wordt volgend jaar afgeschaft.",
+            "Leerkrachten willen dat de gsm opnieuw toegelaten wordt.",
+            "De leerlingen gebruiken hun gsm nu ook thuis veel minder."
+          ],
+          "antwoord": 0,
+          "uitleg": "De hoofdgedachte is de boodschap van de hele tekst in één zin. Het artikel geeft eerst de goede resultaten (les premiers résultats semblent encourageants) en daarna de bezwaren (tous ne partagent pas cet enthousiasme)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe laat krijgen de leerlingen hun gsm terug? Schrijf het uur zoals in de tekst.",
+          "antwoord": [
+            "15 h 40",
+            "15h40",
+            "15.40",
+            "15:40"
+          ],
+          "uitleg": "Ils le récupèrent à 15 h 40, après le dernier cours. In het Frans schrijf je een uur vaak met een h ertussen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Tijdens de speeltijd mogen de leerlingen hun gsm even gebruiken.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Même pendant la récréation, l'écran reste éteint: zelfs tijdens de speeltijd blijft het scherm uit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe stond Inès eerst tegenover het verbod?",
+          "opties": [
+            "Ze was er woedend over.",
+            "Ze vond het meteen een goed idee.",
+            "Het kon haar niet schelen.",
+            "Ze had er zelf om gevraagd."
+          ],
+          "antwoord": 0,
+          "uitleg": "Au début, j'étais furieuse: in het begin was ze woedend. Au début kondigt al aan dat haar mening later verandert."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is er volgens Inès veranderd tijdens de speeltijd?",
+          "opties": [
+            "er wordt meer gepraat",
+            "sommigen spelen weer met een bal",
+            "er zijn meer ruzies",
+            "de speeltijd duurt langer"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "On parle, on joue aux cartes, certains ont même ressorti un ballon: ze praten, kaarten, en sommigen hebben zelfs weer een bal bovengehaald."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoeveel leerlingen telt de school? Schrijf het getal in cijfers.",
+          "antwoord": [
+            "400"
+          ],
+          "uitleg": "Les quatre cents élèves de l'Athénée: quatre cents is vierhonderd."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Eén op de vijf leerlingen zei al eens uitgelachen te zijn op sociale media tijdens de schooluren.",
+          "antwoord": true,
+          "uitleg": "Klopt. Un sur cinq disait avoir déjà été victime de moqueries sur les réseaux sociaux pendant les heures d'école."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'La direction avait pris cette décision après une enquête.' Waarom staat avait pris in de plus-que-parfait?",
+          "opties": [
+            "De beslissing viel vóór wat er nu gebeurt.",
+            "Het is een gewoonte die elk jaar terugkomt.",
+            "De beslissing moet nog genomen worden.",
+            "Het is een beleefde manier om iets te vragen."
+          ],
+          "antwoord": 0,
+          "uitleg": "De plus-que-parfait plaatst iets vóór een ander moment in het verleden. Het verbod geldt sinds september; de beslissing was al eerder genomen, na de bevraging van vorig jaar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zegt het artikel over de ruzies op de speelplaats?",
+          "opties": [
+            "Er zouden er half zoveel zijn.",
+            "Er zijn er evenveel als vroeger.",
+            "Ze zijn helemaal verdwenen.",
+            "Er zijn er dubbel zoveel."
+          ],
+          "antwoord": 0,
+          "uitleg": "Le nombre de conflits dans la cour aurait diminué de moitié: met de helft gedaald. De conditionnel aurait diminué toont dat het artikel dat cijfer van de directeur overneemt en het niet zelf nagaat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Nous ne prétendons pas que le téléphone est le seul responsable.' Wat bedoelt de directeur?",
+          "opties": [
+            "De gsm is niet de enige oorzaak van de problemen.",
+            "De gsm heeft niets met de problemen te maken.",
+            "De leerlingen zijn zelf verantwoordelijk voor hun gsm.",
+            "De school is verantwoordelijk voor elke gsm."
+          ],
+          "antwoord": 0,
+          "uitleg": "Hij beweert niet dat de gsm de enige schuldige is, maar wel een bron van afleiding (mais en l'enlevant, nous avons supprimé une source de distraction)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke bezwaren tegen het verbod noemt tekst A?",
+          "opties": [
+            "ouders kunnen hun kind niet bereiken bij nood",
+            "sommige lessen wetenschappen moesten aangepast worden",
+            "de kluisjes kosten de school veel te veel geld",
+            "de leerlingen komen 's morgens later op school aan"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "De vijfde alinea noemt twee bezwaren: ouders die hun kind bij een noodgeval niet meer kunnen bereiken, en lessen wetenschappen waarin de gsm gebruikt werd om te meten, te filmen of op te zoeken."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoeveel tablets kocht de school ongeveer? Schrijf het getal in cijfers.",
+          "antwoord": [
+            "30"
+          ],
+          "uitleg": "Une trentaine de tablettes: een dertigtal. De uitgang -aine geeft een ongeveer-getal: une dizaine, une vingtaine, une trentaine."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Quant aux professeurs de sciences, ...' Wat doet quant aux in deze zin?",
+          "opties": [
+            "het richt de aandacht op een volgende groep",
+            "het geeft de oorzaak van wat ervoor staat",
+            "het trekt een besluit uit de hele tekst",
+            "het spreekt de vorige zin tegen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Quant à betekent wat ... betreft. Na de ouders komt nu een tweede groep aan bod: de leerkrachten wetenschappen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Tekst B is geschreven door de directeur van de school.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Onder tekst B staat Sophie Lambert, psychologue scolaire: een schoolpsychologe, niet de directeur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de bedoeling van tekst B?",
+          "opties": [
+            "overtuigen dat leren omgaan met de gsm beter is",
+            "informeren over de cijfers van het verbod",
+            "uitleggen hoe het kluisjessysteem werkt",
+            "vertellen wat de leerlingen ervan vinden"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tekst B is een opiniestuk. De schrijfster geeft argumenten om de lezer te overtuigen: éduquer, c'est plus difficile, mais c'est notre rôle."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Pourtant, je pense que le problème n'est réglé qu'en apparence.' Wat bedoelt de schrijfster?",
+          "opties": [
+            "Het probleem lijkt opgelost, maar is het niet echt.",
+            "Het probleem is helemaal opgelost.",
+            "Het probleem was er eigenlijk nooit.",
+            "Het probleem wordt pas na de schooldag opgelost."
+          ],
+          "antwoord": 0,
+          "uitleg": "Ne ... que betekent alleen maar: het probleem is alleen in schijn opgelost. Ze legt meteen uit waarom: om 15.40 uur krijgen de leerlingen hun gsm terug, en niemand heeft hun geleerd er met mate mee om te gaan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zou de school volgens tekst B de jongeren moeten aanleren?",
+          "opties": [
+            "valse informatie herkennen",
+            "hun privacy beschermen",
+            "hun gsm sneller gebruiken",
+            "meer berichten sturen"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Reconnaître une fausse information, protéger leur vie privée et se déconnecter: valse informatie herkennen, hun privéleven beschermen en zelf beslissen wanneer ze offline gaan."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De schrijfster van tekst B begrijpt waarom de school het verbod invoerde.",
+          "antwoord": true,
+          "uitleg": "Klopt. Je comprends la direction: un élève qui regarde son écran ne regarde pas le tableau. Ze begrijpt het, maar vindt een andere aanpak beter."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Si l'on avait consacré à ces cours le temps passé à organiser l'interdiction, on aurait peut-être obtenu des résultats plus durables.' Wat drukt deze zin uit?",
+          "opties": [
+            "dat een andere aanpak achteraf beter had kunnen zijn",
+            "dat de school die lessen volgend jaar zal geven",
+            "dat de school die lessen al gegeven heeft",
+            "dat het verbod zeker zal mislukken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Si met een plus-que-parfait en een conditionnel passé gaat over wat er had kunnen gebeuren, maar niet gebeurd is. Met peut-être blijft ze voorzichtig."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 2",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "leestekst": "Le carnet bleu\n\nLe jour où nous avons vidé la maison de ma grand-mère, il pleuvait sans arrêt. Mes parents emballaient la vaisselle dans des cartons, et moi, on m'avait envoyé au grenier, « parce que tu es jeune et que tu n'as pas peur de la poussière ». Merci, papa.\n\nLà-haut, entre une machine à coudre et une pile de journaux jaunis, j'ai trouvé une petite valise. Elle n'était pas fermée. À l'intérieur, il y avait un carnet bleu, couvert d'une écriture fine que je n'ai pas reconnue tout de suite.\n\nC'était le journal de ma grand-mère. Elle l'avait écrit en 1961, l'année de ses dix-sept ans. Je me suis assis sur le plancher et j'ai commencé à lire. Elle y racontait qu'elle voulait devenir pilote, qu'elle avait déjà économisé de l'argent pour ses premières leçons, et que son père trouvait ce projet « ridicule pour une fille ».\n\nJe connaissais ma grand-mère comme une femme calme, qui faisait des confitures et des mots croisés. Jamais elle ne m'avait parlé d'avions. Page après page, je découvrais une autre personne : têtue, drôle, parfois en colère.\n\nLes dernières pages dataient de l'hiver. Elle y écrivait simplement : « Papa a dit non. J'ai donné l'argent à Maman pour la maison. Tant pis. » Après, plus rien. Le reste du carnet était blanc.\n\nQuand je suis descendu, ma mère m'a regardé : « Tu en as mis, du temps ! Tu t'es endormi là-haut ? » Je lui ai montré le carnet. Elle l'a feuilleté longtemps, sans rien dire. Puis elle a souri tristement : « Elle m'a toujours dit de faire ce que je voulais. Maintenant, je comprends pourquoi. »\n\nCe soir-là, j'ai glissé le carnet dans mon sac. L'été prochain, j'ai l'intention de m'inscrire à un cours de vol à voile. Je n'en ai encore parlé à personne.",
+      "woordenlijst": [
+        {
+          "woord": "grenier",
+          "uitleg": "de zolder"
+        },
+        {
+          "woord": "mots croisés",
+          "uitleg": "kruiswoordraadsels"
+        },
+        {
+          "woord": "têtue",
+          "uitleg": "koppig"
+        },
+        {
+          "woord": "glissé",
+          "uitleg": "van glisser: hier stilletjes ergens in steken"
+        },
+        {
+          "woord": "vol à voile",
+          "uitleg": "zweefvliegen"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie vertelt dit verhaal?",
+          "opties": [
+            "een kleinzoon, in de ik-vorm",
+            "de grootmoeder zelf",
+            "de moeder van de verteller",
+            "een verteller die over iedereen alles weet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het verhaal staat in de ik-vorm, en de ik heeft het over ma grand-mère. Het is een jongen: je me suis assis, je suis descendu, zonder e."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom moet de verteller naar de zolder?",
+          "opties": [
+            "Volgens zijn vader is hij jong en niet bang voor stof.",
+            "Hij wil zelf in alle rust de oude spullen bekijken.",
+            "Zijn grootmoeder had hem dat vroeger al eens gevraagd.",
+            "Hij zoekt een valies die hij daar vroeger verloor."
+          ],
+          "antwoord": 0,
+          "uitleg": "On m'avait envoyé au grenier, « parce que tu es jeune et que tu n'as pas peur de la poussière »: dat zei zijn vader, zoals het zinnetje erna toont."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Merci, papa.' Hoe bedoelt de verteller dat?",
+          "opties": [
+            "ironisch: hij is er niet echt blij mee",
+            "gemeend: hij is zijn vader dankbaar",
+            "als vraag aan zijn vader",
+            "als groet voor zijn vader vertrekt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Wie in de regen naar een stoffige zolder gestuurd wordt, bedankt niet echt. Hij zegt het omgekeerde van wat hij bedoelt: dat is ironie."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "In welk jaar schreef de grootmoeder haar dagboek? Schrijf het jaartal in cijfers.",
+          "antwoord": [
+            "1961"
+          ],
+          "uitleg": "Elle l'avait écrit en 1961, l'année de ses dix-sept ans."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe oud was de grootmoeder toen ze het dagboek schreef? Schrijf het getal in cijfers.",
+          "antwoord": [
+            "17"
+          ],
+          "uitleg": "L'année de ses dix-sept ans: het jaar waarin ze zeventien werd."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat wilde de grootmoeder als jong meisje worden?",
+          "opties": [
+            "piloot",
+            "lerares",
+            "naaister",
+            "journaliste"
+          ],
+          "antwoord": 0,
+          "uitleg": "Elle y racontait qu'elle voulait devenir pilote. De naaimachine op de zolder is een afleider: daarover staat niets in het dagboek."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De vader van de grootmoeder steunde haar plan.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Son père trouvait ce projet « ridicule pour une fille »: hij vond het belachelijk voor een meisje."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe zag de verteller zijn grootmoeder vóór hij het dagboek las?",
+          "opties": [
+            "als een rustige vrouw",
+            "als iemand die confituur maakte",
+            "als een avonturierster",
+            "als een strenge vrouw"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Je connaissais ma grand-mère comme une femme calme, qui faisait des confitures et des mots croisés. Van avontuur of strengheid is geen sprake."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Jamais elle ne m'avait parlé d'avions.' Wat leer je hieruit?",
+          "opties": [
+            "Ze heeft haar droom nooit aan hem verteld.",
+            "Ze heeft altijd een hekel gehad aan vliegtuigen.",
+            "Hij wilde nooit iets over vliegtuigen horen.",
+            "Ze heeft hem alles over haar jeugd verteld."
+          ],
+          "antwoord": 0,
+          "uitleg": "Jamais vooraan in de zin legt de nadruk: nooit had ze het over vliegtuigen gehad. Haar droom bleef een geheim, tot hij het dagboek vond."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke kanten van zijn grootmoeder ontdekt de verteller in het dagboek?",
+          "opties": [
+            "grappig",
+            "soms boos",
+            "verlegen",
+            "altijd kalm"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Je découvrais une autre personne : têtue, drôle, parfois en colère. Drôle is grappig, parfois en colère is soms boos. Altijd kalm is net hoe hij haar vroeger kende."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Na de laatste bladzijden over de winter schreef de grootmoeder niets meer in het dagboek.",
+          "antwoord": true,
+          "uitleg": "Klopt. Après, plus rien. Le reste du carnet était blanc: de rest van het schrift was leeg."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat deed de grootmoeder met het geld dat ze gespaard had?",
+          "opties": [
+            "Ze gaf het aan haar moeder voor het huishouden.",
+            "Ze betaalde er toch haar eerste vlieglessen mee.",
+            "Ze kocht er een naaimachine mee.",
+            "Ze bewaarde het in de valies."
+          ],
+          "antwoord": 0,
+          "uitleg": "J'ai donné l'argent à Maman pour la maison: ze gaf het geld aan haar moeder, voor het gezin."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Tant pis.' Wat zegt dat over hoe de grootmoeder zich toen voelde?",
+          "opties": [
+            "Ze legt zich er met spijt bij neer.",
+            "Ze is opgelucht dat het voorbij is.",
+            "Ze is van plan om toch te gaan vliegen.",
+            "Ze lacht met haar eigen droom."
+          ],
+          "antwoord": 0,
+          "uitleg": "Tant pis betekent jammer dan. Na die woorden schrijft ze niets meer: ze geeft haar droom op, ook al doet het pijn."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "'Je lui ai montré le carnet.' Naar wie verwijst lui?",
+          "antwoord": [
+            "zijn moeder",
+            "de moeder",
+            "moeder",
+            "mama",
+            "zijn mama"
+          ],
+          "uitleg": "De zin ervoor gaat over ma mère, die hem aankijkt en iets vraagt. Lui is het meewerkend voorwerp: hij toont het schrift aan haar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Tu en as mis, du temps ! Tu t'es endormi là-haut ?' Wat bedoelt de moeder?",
+          "opties": [
+            "Hij is lang weggebleven.",
+            "Hij ziet er moe uit.",
+            "Hij heeft te veel meegenomen.",
+            "Hij moet gaan slapen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Mettre du temps is lang doen over iets. Met de vraag of hij in slaap gevallen is, plaagt ze hem omdat hij zo lang boven bleef."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De moeder reageert eerst met veel woorden op het dagboek.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Elle l'a feuilleté longtemps, sans rien dire: ze bladert er lang in zonder iets te zeggen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Elle m'a toujours dit de faire ce que je voulais. Maintenant, je comprends pourquoi.' Wat begrijpt de moeder nu?",
+          "opties": [
+            "Zij mocht niet hetzelfde verliezen als haar moeder.",
+            "Haar moeder vond dromen eigenlijk niet zo belangrijk.",
+            "Haar moeder wilde absoluut dat zij piloot werd.",
+            "Haar moeder bleef altijd boos op haar eigen vader."
+          ],
+          "antwoord": 0,
+          "uitleg": "Dit staat er niet letterlijk; je leidt het af. De grootmoeder moest zelf haar droom opgeven, en daarom zei ze haar dochter altijd dat ze moest doen wat ze wilde."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de grote verandering bij de verteller op het einde?",
+          "opties": [
+            "Hij wil zelf leren vliegen.",
+            "Hij wil het huis van zijn grootmoeder kopen.",
+            "Hij wil een boek over zijn grootmoeder schrijven.",
+            "Hij wil nooit meer naar de zolder."
+          ],
+          "antwoord": 0,
+          "uitleg": "Hij wil zich inschrijven voor een cursus, en hij neemt het schrift mee. Hij pakt de droom van zijn grootmoeder op."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Het verhaal speelt zich af op een regenachtige dag.",
+          "antwoord": true,
+          "uitleg": "Klopt. De eerste zin zegt: il pleuvait sans arrêt, het regende zonder ophouden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke boodschap past bij dit verhaal?",
+          "opties": [
+            "Een droom kan doorgegeven worden aan een volgende generatie.",
+            "Mensen kunnen meer zijn dan wat je van hen ziet.",
+            "Je moet altijd luisteren naar wat je ouders zeggen.",
+            "Oude spullen van vroeger gooi je best meteen weg."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "De kleinzoon ontdekt een andere kant van zijn grootmoeder, en haar droom leeft verder in hem. Luisteren naar je ouders is net wat haar droom kostte."
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,112 @@
+{
+ "vak": "Frans",
+ "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren",
+ "onder": "De juiste tijd en wijs kiezen in een zin, de kleine woorden goed zetten, de overeenkomst controleren en je eigen tekst nalezen.",
+ "secties": [
+  {
+   "kop": "Hoe pak je een grammaticavraag aan?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Op het examen krijg je grammatica bijna nooit als losse regel. Je ziet ze <strong>in een zin</strong>, <strong>een mail</strong> of <strong>een tekst</strong>, en je moet zelf zien welke vorm er hoort. In je eigen schrijfopdracht zoek je de foutjes zelf."
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Vier vragen bij elk gat in een zin.</strong> 1. Wie is het <strong>onderwerp</strong>? 2. Welke <strong>tijdswoorden</strong> staan er (hier, demain, déjà, depuis)? 3. Wat staat er <strong>vlak voor</strong> het gat (si, bien que, pour que, il faut que, en)? 4. Staat er een <strong>lijdend voorwerp vóór</strong> het werkwoord?"
+    }
+   ]
+  },
+  {
+   "kop": "Welke tijd en welke wijs?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat zegt de zin?</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Vorm</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een beschrijving of een gewoonte in het verleden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">imparfait</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Quand j'étais petit, je passais l'été à la mer.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een afgeronde gebeurtenis</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">passé composé</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hier, elle a perdu ses clés.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets dat vóór een ander moment in het verleden al gebeurd was</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">plus-que-parfait</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Quand nous sommes arrivés, le train était parti.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets dat begon en nu nog duurt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">depuis + présent</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Depuis qu'il habite à Liège, il prend le train.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">spijt over iets wat voorbij is</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">conditionnel passé</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Tu aurais dû partir plus tôt.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">na il faut que, pour que, bien que, avant que, een wens of een gevoel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">subjonctif</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Bien qu'il soit fatigué, il continue.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">na je pense que, je sais que, il dit que: een feit of een mening</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">indicatif</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Je pense qu'il viendra.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">twee dingen tegelijk, door één persoon</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gérondif: en + participe présent</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Elle écoute de la musique en faisant ses devoirs.</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "De drie si-zinnen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat bedoel je?</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Na si</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">In de hoofdzin</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets dat echt kan gebeuren</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">présent</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">futur</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">S'il pleut, on restera à la maison.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets onwerkelijks nu</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">imparfait</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">conditionnel présent</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Si tu étais là, tu comprendrais.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets dat in het verleden niet gebeurd is</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">plus-que-parfait</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">conditionnel passé</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Si j'avais su, je serais venu.</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Na si staat nooit een futur en nooit een conditionnel.</strong> <em>Si j'aurais</em> en <em>s'il fera</em> zijn dus altijd fout."
+    }
+   ]
+  },
+  {
+   "kop": "De accord van het voltooid deelwoord",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Geval</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Regel</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">met être</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het deelwoord gaat mee met het onderwerp</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">elles sont parties · nous nous sommes levés</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">met avoir, lijdend voorwerp erachter</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geen accord</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">elle a acheté des fleurs</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">met avoir, lijdend voorwerp ervóór (que, le, la, les)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">accord met dat voorwerp</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">les photos que j'ai prises · ces chansons, je les ai entendues</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wederkerend met een lijdend voorwerp erachter</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geen accord</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">elle s'est lavé les mains</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">passieve zin</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het deelwoord gaat mee met het onderwerp</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ce pont a été dessiné · la lettre a été écrite</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Je <strong>hoort</strong> die e of s meestal niet. Je moet ze dus bij het nalezen <strong>zien</strong>: vraag je bij elk deelwoord met avoir af of er een lijdend voorwerp vóór staat."
+    }
+   ]
+  },
+  {
+   "kop": "De indirecte rede en de passieve zin",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Rechtstreeks</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Indirect, na il a dit / elle a demandé</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">« Je viendrai demain. »</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il a dit qu'il viendrait le lendemain.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">« Tu as fini ? »</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Elle m'a demandé si j'avais fini.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">« Je suis malade. »</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il a dit qu'il était malade.</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Staat de inleiding in het verleden, dan schuiven de tijden een stap terug: présent wordt imparfait, passé composé wordt plus-que-parfait, futur wordt conditionnel. Een ja-neevraag krijgt <strong>si</strong>."
+    },
+    {
+     "soort": "tekst",
+     "html": "De <strong>passieve zin</strong> is être in de tijd van de actieve zin, plus het deelwoord, met <strong>par</strong> voor wie het deed: <em>un architecte a dessiné ce pont</em> wordt <em>ce pont a été dessiné par un architecte</em>."
+    }
+   ]
+  },
+  {
+   "kop": "De kleine woorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woordje</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wanneer</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le, la, l', les</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lijdend voorwerp</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Le film ? Je l'ai vu.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lui, leur</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">meewerkend voorwerp, met à</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">J'ai parlé à Paul → je lui ai parlé.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">à lui, à eux</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">na penser à, bij personen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Je pense souvent à eux.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">y</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een plaats of iets met à</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Je n'y vais pas.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">en</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets met de, du, des, of een hoeveelheid</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Je lui en ai parlé.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dont</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bij een werkwoord met de</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la femme dont je t'ai parlé</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">où</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een plaats of een tijd</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le jour où je suis né</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">celui, celle, le mien, la mienne</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het geslacht van het vervangen woord</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ta voiture est rouge, la mienne est bleue.</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Volgorde:</strong> le, la, les komen vóór lui en leur, en y en en komen achteraan: <em>je le lui ai donné</em>, <em>je lui en ai parlé</em>. In een bevestigend bevel staan ze achter het werkwoord: <em>donne-le-moi</em>."
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Andere valkuilen:</strong> <em>de nouvelles chaussures</em> (de vóór een bijvoeglijk naamwoord in het meervoud), <em>un vieil homme</em>, <em>la plus intelligente</em>, <em>il chante mieux</em> (bijwoord bij een werkwoord), <em>évidemment</em>, <em>au Portugal</em>, <em>aux États-Unis</em>, <em>chacun a</em> (enkelvoud) en <em>personne n'est venu</em> (zonder pas)."
+    }
+   ]
+  },
+  {
+   "kop": "Je eigen tekst nalezen",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<strong>Lees je tekst drie keer na, telkens op één ding.</strong> 1. De <strong>werkwoorden</strong>: juiste tijd, juiste uitgang, en na een voorzetsel een infinitief. 2. De <strong>overeenkomst</strong>: elk bijvoeglijk naamwoord en elk deelwoord. 3. De <strong>kleine woorden</strong>: où of ou, à of a, lidwoord, voorzetsel, voornaamwoord."
+    }
+   ]
+  },
+  {
+   "kop": "Oefen dit ook buiten het scherm",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Op dit platform oefen je lezen, woordenschat en grammatica. Maar <strong>luisteren</strong> is de helft van het examen Frans 1, en Frans 2 bestaat uit <strong>een spreekopdracht die je thuis opneemt</strong>, twee schrijfopdrachten en <strong>een gesprek van tien minuten</strong>. Luisteren en spreken leer je niet achter een scherm. Je leert ze door te luisteren naar mensen die echt Frans spreken, en door zelf je mond open te doen, ook als het hakkelt."
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Deze week:</strong> vertel aan iemand wat je zou gedaan hebben als je vorig weekend meer tijd had gehad, met een si-zin, en luister of je de tijden juist zegt. Doe het één keer, en let daarna op wat je miste of niet gezegd kreeg. Dat is precies je volgende oefening."
+    }
+   ]
+  }
+ ],
+ "onthoud": []
+}

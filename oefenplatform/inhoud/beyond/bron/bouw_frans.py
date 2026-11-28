@@ -32,6 +32,7 @@ en een lijst DEEL2 van twintig vragen, en wordt hier twee hoofdstukken,
 import importlib
 import json
 import pathlib
+import re
 import sys
 
 HIER = pathlib.Path(__file__).parent
@@ -59,6 +60,11 @@ THEMAS = [
     ("fr_verleden", "De verleden tijden en de accord van het deelwoord"),
     ("fr_wijzen", "Futur, conditionnel, subjonctif en de gérondif"),
     ("fr_zinsbouw", "Zinsbouw, indirecte rede en de passieve zin"),
+    # 28 november 2026, na de enquête van een tester die Frans geeft: meer
+    # grammatica en meer leesopdrachten. Achteraan, zodat de hoofdstukken die al
+    # in de databank staan hun plaats houden.
+    ("fr_grammatica", "Grammatica toepassen: zinnen aanvullen en verbeteren"),
+    ("fr_leesteksten", "Begrijpend lezen: langere Franse teksten"),
 ]
 
 def controleer(titel: str, nummer: int, vraag: dict):
@@ -153,10 +159,29 @@ def hoofdstukken_van(modulenaam: str, thema: str) -> list:
             raise SystemExit(f"{titel} heeft {len(vragen)} vragen, verwacht 20")
         for i, vraag in enumerate(vragen, start=1):
             controleer(titel, i, vraag)
-        uit.append(
-            {"titel": titel, "niveau": "beyond-doorstroom", "gratis": False, "vragen": vragen}
-        )
+        hoofdstuk = {"titel": titel, "niveau": "beyond-doorstroom", "gratis": False}
+        if hasattr(mod, f"TEKST{nummer}"):
+            hoofdstuk.update(leestekst_van(titel, getattr(mod, f"TEKST{nummer}"),
+                                           getattr(mod, f"WOORDEN{nummer}")))
+        hoofdstuk["vragen"] = vragen
+        uit.append(hoofdstuk)
     return uit
+
+
+def leestekst_van(titel: str, bron: str, woorden: list) -> dict:
+    """Een lange tekst die bovenaan het hoofdstuk blijft staan, zoals bij
+    begrijpend lezen in Start en Spark. Woorden tussen sterretjes moeten in de
+    woordenlijst staan, en omgekeerd. Een alinea wordt één regel."""
+    stukken = [re.sub(r"\s+", " ", s).strip() for s in re.split(r"\n\s*\n", bron)]
+    tekst = "\n\n".join(s for s in stukken if s)
+    gemarkeerd = {w.lower() for w in re.findall(r"\*([^*\n]+)\*", tekst)}
+    lijst = {w.lower() for w, _ in woorden}
+    if gemarkeerd != lijst:
+        raise SystemExit(f"{titel}: sterretjes en woordenlijst verschillen: {gemarkeerd ^ lijst}")
+    return {
+        "leestekst": tekst.replace("*", ""),
+        "woordenlijst": [{"woord": w, "uitleg": u} for w, u in woorden],
+    }
 
 
 def main():

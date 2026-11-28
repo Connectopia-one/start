@@ -761,3 +761,55 @@ BUNDELS["wat-zie-je-aan-zee"] = dict(
         "Tel de mensen en de dieren op de prent zelf, niet uit je hoofd.",
     ],
 )
+
+# ===========================================================================
+# 28 november 2026: een tweede leestekst, want één was te weinig.
+BUNDELS["nog-een-tekstje-lezen"] = dict(
+    vak=VAK, titel="Nog een tekstje lezen",
+    onder="Een tweede Frans verhaaltje, iets langer, en hoe je de vragen erbij aanpakt.",
+    secties=[
+        dict(kop="Zo pak je een tekst aan", blokken=[
+            ("kader", "<strong>1.</strong> Lees de hele tekst één keer, ook als je niet elk woord "
+                      "kent. <strong>2.</strong> Lees de vraag. <strong>3.</strong> Zoek de "
+                      "<strong>zin</strong> in de tekst waar de vraag over gaat. <strong>4.</strong> "
+                      "Lees die zin traag, en kies dan pas je antwoord."),
+            ("p", "Namen, getallen, dagen en woorden die op het Nederlands lijken, herken je meteen: "
+                  "<em>le parc</em>, <em>le football</em>, <em>la famille</em>. Begin daarmee."),
+        ]),
+        dict(kop="De woorden van dit verhaaltje", blokken=[
+            ("fig", tabel(["Frans", "Nederlands"], [
+                ["le chien", "de hond"], ["le chat", "de kat"],
+                ["la sœur", "de zus"], ["le parc", "het park"],
+                ["le banc", "de bank (om op te zitten)"], ["sous", "onder"],
+                ["la balançoire", "de schommel"], ["le collier", "de halsband"],
+                ["la rue de la gare", "de stationsstraat"], ["le propriétaire", "de eigenaar"],
+                ["des bonbons", "snoepjes"], ["vieux", "oud"],
+            ], "70%"), "Deze woorden komen allemaal in het verhaaltje voor."),
+            ("weetje", "<strong>Namur</strong> is de Franse naam van Namen. Veel Belgische steden "
+                       "hebben een Franse en een Nederlandse naam: Liège en Luik, Mons en Bergen, "
+                       "Gand en Gent."),
+        ]),
+        dict(kop="Zinnetjes die je moet kunnen ontcijferen", blokken=[
+            ("fig", tabel(["Frans", "Wat het betekent"], [
+                ["Hugo a onze ans.", "Hugo is elf jaar. In het Frans heb je jaren: avoir."],
+                ["Il a peur.", "Hij is bang. Ook hier met avoir."],
+                ["Il fait beau.", "Het is mooi weer."],
+                ["Tout à coup …", "Plots, ineens: er gaat iets gebeuren."],
+                ["Il n'a pas de collier.", "Hij heeft geen halsband. Na ne … pas staat de."],
+                ["Moi aussi !", "Ik ook!"],
+                ["Il n'est pas d'accord.", "Hij is het er niet mee eens."],
+            ]), "Avoir gebruik je in het Frans ook bij je leeftijd en bij bang zijn."),
+            ("p", "<strong>Ne … pas</strong> keert een zin om. Lees het altijd mee: <em>il n'a pas "
+                  "de collier</em> betekent net dat de hond <strong>geen</strong> halsband heeft."),
+            ("p", "<strong>Préférer</strong> is liever doen of verkiezen. <em>Léa préfère la "
+                  "balançoire</em>: Léa schommelt liever dan te voetballen."),
+        ]),
+    ],
+    onthoud=[
+        "Lees eerst de hele tekst, ook als je niet elk woord kent.",
+        "Zoek bij elke vraag de zin waar het antwoord staat.",
+        "Leeftijd en bang zijn zeg je met avoir: il a onze ans, il a peur.",
+        "ne … pas keert de zin om: lees het altijd mee.",
+        "Namur is Namen, Liège is Luik, Gand is Gent.",
+    ],
+)

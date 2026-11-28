@@ -1,0 +1,87 @@
+{
+ "vak": "Frans",
+ "titel": "Begrijpend lezen: langere Franse teksten",
+ "onder": "Een langere Franse tekst uit het dagelijkse leven aanpakken: een advertentie, een mail, een kort verhaal.",
+ "secties": [
+  {
+   "kop": "Wat vraagt het examen?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Op het examen lees je niet alleen korte zinnetjes. Je krijgt ook <strong>langere teksten uit het dagelijkse leven</strong>: een advertentie, een mail, een kort verhaal. Je zoekt er gegevens in terug, je legt twee teksten naast elkaar, en je begrijpt wat iemand bedoelt."
+    },
+    {
+     "soort": "tekst",
+     "html": "In dit hoofdstuk staat de tekst <strong>bovenaan</strong> en blijft hij staan terwijl je de vragen maakt. Gekleurde woorden kan je aantikken voor de vertaling."
+    }
+   ]
+  },
+  {
+   "kop": "Zo pak je een langere tekst aan",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<strong>1.</strong> Kijk wat voor tekst het is: een advertentie, een mail, een verhaal. <strong>2.</strong> Lees de tekst één keer helemaal. <strong>3.</strong> Lees de vraag en zoek het stukje tekst waar ze over gaat. <strong>4.</strong> Lees dat stukje traag opnieuw en kies dan je antwoord."
+    },
+    {
+     "soort": "weetje",
+     "html": "Een uur schrijf je in het Frans vaak met een h: <em>14 h 05</em> is vijf over twee 's middags. Een datum staat met de dag eerst: <em>le 15 avril</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Gegevens terugzoeken",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Bij een <strong>advertentie</strong> zoek je gericht: wie zoeken ze, wanneer, hoeveel uur, wat moet je opsturen, en tot wanneer. Soms moet je iets <strong>uitrekenen</strong>: <em>6 heures par jour, 5 jours par semaine</em> is dertig uur per week."
+    },
+    {
+     "soort": "figuur",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Frans</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">plus de 17 ans</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ouder dan 17</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">avant le 15 avril</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vóór 15 april</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">du 1er juillet au 31 août</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van 1 juli tot 31 augustus</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">par jour, par semaine</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">per dag, per week</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gratuit</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gratis</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">il y a une heure</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een uur geleden</td></tr></table>",
+     "onderschrift": "Woorden die in bijna elke praktische tekst staan."
+    }
+   ]
+  },
+  {
+   "kop": "Twee teksten naast elkaar",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Krijg je een advertentie en een mail die erop antwoordt, kijk dan of de mail past bij wat de advertentie vraagt. Soms staat het antwoord op een vraag uit de mail al in de advertentie."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let ook op de <strong>toon</strong>: een advertentie voor jongeren zegt vaak <em>tu</em>, een sollicitatiemail gebruikt altijd <em>vous</em>, met beleefde zinnen zoals <em>je voudrais</em> en <em>je vous remercie d'avance</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Een kort verhaal lezen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een verhaal staat meestal in de <strong>passé composé</strong> (wat er gebeurt: <em>elle a pris le train</em>) en de <strong>imparfait</strong> (hoe het was: <em>elle était fatiguée</em>). Woorden zoals <em>d'abord</em>, <em>puis</em>, <em>après</em> en <em>quand</em> tonen de volgorde."
+    },
+    {
+     "soort": "tekst",
+     "html": "Wat iemand voelt of waarom iemand iets doet, staat er niet altijd letterlijk. Je leidt het af uit wat er gebeurt: wie na een fout een alarm zet, heeft iets geleerd."
+    }
+   ]
+  },
+  {
+   "kop": "Oefen dit ook buiten het scherm",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Op het platform oefen je lezen, woordenschat en grammatica. Een taal leer je pas echt door ze te <strong>gebruiken</strong>: door te luisteren naar mensen die Frans spreken en zelf iets te zeggen, ook als het niet perfect is."
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Deze week:</strong> lees een Franse advertentie of een Frans affiche, en vertel aan iemand in drie zinnen wat er gevraagd of aangeboden wordt."
+    }
+   ]
+  }
+ ],
+ "onthoud": []
+}

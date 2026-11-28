@@ -1,0 +1,59 @@
+{
+ "vak": "Frans",
+ "titel": "Nog een tekstje lezen",
+ "onder": "Een tweede Frans verhaaltje, iets langer, en hoe je de vragen erbij aanpakt.",
+ "secties": [
+  {
+   "kop": "Zo pak je een tekst aan",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<strong>1.</strong> Lees de hele tekst één keer, ook als je niet elk woord kent. <strong>2.</strong> Lees de vraag. <strong>3.</strong> Zoek de <strong>zin</strong> in de tekst waar de vraag over gaat. <strong>4.</strong> Lees die zin traag, en kies dan pas je antwoord."
+    },
+    {
+     "soort": "tekst",
+     "html": "Namen, getallen, dagen en woorden die op het Nederlands lijken, herken je meteen: <em>le parc</em>, <em>le football</em>, <em>la famille</em>. Begin daarmee."
+    }
+   ]
+  },
+  {
+   "kop": "De woorden van dit verhaaltje",
+   "blokken": [
+    {
+     "soort": "figuur",
+     "html": "<table style=\"width:70%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Frans</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le chien</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de hond</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le chat</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de kat</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la sœur</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de zus</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le parc</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het park</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le banc</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de bank (om op te zitten)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sous</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onder</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la balançoire</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de schommel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le collier</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de halsband</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la rue de la gare</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de stationsstraat</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le propriétaire</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de eigenaar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">des bonbons</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">snoepjes</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vieux</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">oud</td></tr></table>",
+     "onderschrift": "Deze woorden komen allemaal in het verhaaltje voor."
+    },
+    {
+     "soort": "weetje",
+     "html": "<strong>Namur</strong> is de Franse naam van Namen. Veel Belgische steden hebben een Franse en een Nederlandse naam: Liège en Luik, Mons en Bergen, Gand en Gent."
+    }
+   ]
+  },
+  {
+   "kop": "Zinnetjes die je moet kunnen ontcijferen",
+   "blokken": [
+    {
+     "soort": "figuur",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Frans</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat het betekent</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hugo a onze ans.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hugo is elf jaar. In het Frans heb je jaren: avoir.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il a peur.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hij is bang. Ook hier met avoir.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il fait beau.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Het is mooi weer.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Tout à coup …</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Plots, ineens: er gaat iets gebeuren.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il n'a pas de collier.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hij heeft geen halsband. Na ne … pas staat de.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Moi aussi !</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ik ook!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il n'est pas d'accord.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hij is het er niet mee eens.</td></tr></table>",
+     "onderschrift": "Avoir gebruik je in het Frans ook bij je leeftijd en bij bang zijn."
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Ne … pas</strong> keert een zin om. Lees het altijd mee: <em>il n'a pas de collier</em> betekent net dat de hond <strong>geen</strong> halsband heeft."
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Préférer</strong> is liever doen of verkiezen. <em>Léa préfère la balançoire</em>: Léa schommelt liever dan te voetballen."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Lees eerst de hele tekst, ook als je niet elk woord kent.",
+  "Zoek bij elke vraag de zin waar het antwoord staat.",
+  "Leeftijd en bang zijn zeg je met avoir: il a onze ans, il a peur.",
+  "ne … pas keert de zin om: lees het altijd mee.",
+  "Namur is Namen, Liège is Luik, Gand is Gent."
+ ]
+}

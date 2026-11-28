@@ -1014,7 +1014,180 @@ LEZEN = [
     },
 ]
 
-# ══════════════════════════════════════════════════ de zeven hoofdstukken
+# ══════════════════════════════════════════════════ 8. Nog een tekstje lezen
+
+# Toegevoegd op 28 november 2026: één leestekst was te weinig. Een tweede
+# verhaaltje, iets langer, ook weer alleen in de tegenwoordige tijd en met
+# woorden uit de hoofdstukken hiervoor. Nieuwe woorden staan tussen
+# *sterretjes* en worden eronder uitgelegd.
+
+TEKST2 = """\
+Hugo a onze ans. Il habite à Namur avec ses parents et sa petite sœur Léa.
+Dans la famille, il y a aussi un chat gris. Il s'appelle Pilou.
+
+Le mercredi après-midi, Hugo et Léa vont au parc avec leur papa. Il fait beau
+et il y a beaucoup d'enfants. Hugo joue au football avec ses amis. Léa préfère
+la *balançoire*.
+
+*Tout à coup*, Hugo voit un petit chien noir sous un banc. Le chien est seul et
+il a *peur*. Il n'a pas de *collier*. « Papa, regarde ! Le pauvre chien ! »
+crie Hugo.
+
+Le papa parle avec une dame à côté du banc. Elle connaît le chien : il
+s'appelle Max et il habite dans la rue de la gare. Hugo et son papa
+*ramènent* le chien chez lui.
+
+Le *propriétaire* de Max est un vieux monsieur. Il est très content et il
+donne des bonbons aux enfants. « Merci beaucoup ! Max est mon meilleur ami. »
+
+Le soir, Hugo dit à ses parents : « Moi aussi, je veux un chien ! » Son papa
+rit : « Et Pilou ? Il n'est pas d'accord, je pense. »
+"""
+
+WOORDENLIJST2 = [
+    ("balançoire", "de schommel"),
+    ("Tout à coup", "plots, ineens"),
+    ("peur", "angst: il a peur betekent hij is bang"),
+    ("collier", "de halsband"),
+    ("ramènent", "van ramener, terugbrengen"),
+    ("propriétaire", "de eigenaar, van wie het dier is"),
+]
+
+LEZEN2 = [
+    {
+        "type": "meerkeuze",
+        "vraag": "Hoe oud is Hugo?",
+        "opties": ["9 jaar", "10 jaar", "11 jaar", "12 jaar"],
+        "antwoord": 2,
+        "uitleg": "Er staat Hugo a onze ans. Onze is elf. Let op: in het Frans heb je jaren, ook al zeg je in het Nederlands hij is elf.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "In welke stad woont Hugo?",
+        "opties": ["in Brussel", "in Namen", "in Luik", "in Parijs"],
+        "antwoord": 1,
+        "uitleg": "Il habite à Namur. Namur is de Franse naam van Namen, een stad in Wallonië.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Wie is Pilou?",
+        "opties": ["de hond van Hugo", "de kat van de familie", "het zusje van Hugo", "een vriend van Hugo"],
+        "antwoord": 1,
+        "uitleg": "Dans la famille, il y a aussi un chat gris. Il s'appelle Pilou. Un chat is een kat. Het zusje heet Léa.",
+    },
+    {
+        "type": "invultekst",
+        "vraag": "Welke kleur heeft Pilou? Antwoord met het Franse woord uit de tekst.",
+        "antwoord": "gris",
+        "uitleg": "Un chat gris: een grijze kat. Ook hier staat de kleur achter het woord.",
+    },
+    {
+        "type": "waarofniet",
+        "vraag": "Hugo gaat op woensdagnamiddag naar het park.",
+        "antwoord": True,
+        "uitleg": "Klopt. Le mercredi après-midi: op woensdagnamiddag. Après-midi is de namiddag.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Wie gaat er mee naar het park?",
+        "opties": ["de mama", "de papa", "de grootmoeder", "niemand, ze gaan alleen"],
+        "antwoord": 1,
+        "uitleg": "Hugo et Léa vont au parc avec leur papa.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Wat doet Hugo in het park?",
+        "opties": ["hij speelt voetbal", "hij schommelt", "hij leest een boek", "hij eet een ijsje"],
+        "antwoord": 0,
+        "uitleg": "Hugo joue au football avec ses amis. Jouer au football is voetballen.",
+    },
+    {
+        "type": "waarofniet",
+        "vraag": "Léa speelt mee voetbal met Hugo en zijn vrienden.",
+        "antwoord": False,
+        "uitleg": "Niet waar. Léa préfère la balançoire: Léa schommelt liever. Préférer is liever doen of verkiezen.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Waar ziet Hugo de hond?",
+        "opties": ["onder een bank", "achter een boom", "naast de schommel", "bij de ingang van het park"],
+        "antwoord": 0,
+        "uitleg": "Hugo voit un petit chien noir sous un banc. Sous is onder, un banc is een bank om op te zitten.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Hoe voelt de hond zich?",
+        "opties": ["blij", "moe", "bang", "boos"],
+        "antwoord": 2,
+        "uitleg": "Il a peur: hij is bang. In het Frans zeg je letterlijk hij heeft angst, met avoir.",
+    },
+    {
+        "type": "invultekst",
+        "vraag": "Welk Frans woord in de tekst betekent de halsband?",
+        "antwoord": "collier",
+        "uitleg": "Il n'a pas de collier: hij heeft geen halsband. Na ne ... pas staat de, en niet un.",
+    },
+    {
+        "type": "waarofniet",
+        "vraag": "Op de halsband van de hond staat zijn naam.",
+        "antwoord": False,
+        "uitleg": "Niet waar. Il n'a pas de collier: de hond heeft geen halsband. Daarom weet Hugo eerst niet van wie hij is.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Hoe komen ze te weten waar de hond woont?",
+        "opties": ["Het staat op een briefje.", "Een vrouw bij de bank kent de hond.", "Hugo kent de hond van school.", "De hond loopt zelf naar huis."],
+        "antwoord": 1,
+        "uitleg": "Le papa parle avec une dame à côté du banc. Elle connaît le chien: une dame is een vrouw, en elle connaît betekent ze kent.",
+    },
+    {
+        "type": "invultekst",
+        "vraag": "Hoe heet de hond?",
+        "antwoord": "Max",
+        "uitleg": "De vrouw zegt het: il s'appelle Max. Je kent s'appeler uit het hoofdstuk Mezelf voorstellen: je m'appelle ...",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "In welke straat woont de hond?",
+        "opties": ["in de stationsstraat", "in de kerkstraat", "in de schoolstraat", "in de parkstraat"],
+        "antwoord": 0,
+        "uitleg": "Il habite dans la rue de la gare. La rue is de straat en la gare is het station.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Van wie is de hond?",
+        "opties": ["van een jonge vrouw", "van een oude meneer", "van een kind uit de klas van Hugo", "van de buurman van Hugo"],
+        "antwoord": 1,
+        "uitleg": "Le propriétaire de Max est un vieux monsieur. Vieux betekent oud, en un monsieur is een meneer.",
+    },
+    {
+        "type": "waarofniet",
+        "vraag": "De eigenaar geeft de kinderen snoepjes.",
+        "antwoord": True,
+        "uitleg": "Klopt. Il donne des bonbons aux enfants. Des bonbons zijn snoepjes.",
+    },
+    {
+        "type": "meerkeuze",
+        "vraag": "Wat wil Hugo 's avonds?",
+        "opties": ["een kat", "een hond", "een fiets", "een nieuwe bal"],
+        "antwoord": 1,
+        "uitleg": "Moi aussi, je veux un chien! Je veux betekent ik wil, en moi aussi is ik ook.",
+    },
+    {
+        "type": "waarofniet",
+        "vraag": "De papa denkt dat Pilou blij zou zijn met een hond.",
+        "antwoord": False,
+        "uitleg": "Niet waar. Hij zegt: Il n'est pas d'accord, je pense. Hij denkt dat de kat het er niet mee eens is.",
+    },
+    {
+        "type": "invultekst",
+        "vraag": "Welk Frans woord in de tekst betekent de schommel?",
+        "antwoord": ["balançoire", "balancoire"],
+        "uitleg": "Léa préfère la balançoire. De ç onder de c spreek je uit als een s.",
+    },
+]
+
+# ══════════════════════════════════════════════════ de hoofdstukken
 
 HOOFDSTUKKEN = [
     ("Woorden voor elke dag", WOORDEN, None, None),
@@ -1024,4 +1197,5 @@ HOOFDSTUKKEN = [
     ("Zinnen bouwen", ZINNEN, None, None),
     ("Op school en onderweg", SCHOOL, None, None),
     ("Een tekstje lezen", LEZEN, TEKST, WOORDENLIJST),
+    ("Nog een tekstje lezen", LEZEN2, TEKST2, WOORDENLIJST2),
 ]

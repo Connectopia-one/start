@@ -7288,6 +7288,940 @@
           "uitleg": "Het werkwoord volgt élèves, dus meervoud. Absents krijgt daarom ook een s."
         }
       ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Hier, je … au cinéma avec mes amis.' Welke vorm van aller past?",
+          "opties": [
+            "suis allé",
+            "ai allé",
+            "allais",
+            "irai"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hier wijst op één afgeronde gebeurtenis in het verleden: de passé composé. Aller is een bewegingswerkwoord en neemt être: je suis allé."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Quand j'étais petit, je … tous les étés chez mes grands-parents.' Welke vorm van passer past?",
+          "opties": [
+            "passais",
+            "ai passé",
+            "passe",
+            "passerai"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tous les étés toont een gewoonte van vroeger, en een gewoonte in het verleden staat in de imparfait: je passais."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen staat de passé composé juist?",
+          "opties": [
+            "Elle est arrivée à huit heures.",
+            "Nous avons fini nos devoirs.",
+            "Ils ont partis en vacances.",
+            "J'ai venu avec le bus."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Arriver, partir en venir nemen être: elle est arrivée, ils sont partis, je suis venu. Finir neemt avoir: nous avons fini."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de passé récent in: 'Le bus … partir, tu dois attendre le suivant.' Twee woorden.",
+          "antwoord": [
+            "vient de"
+          ],
+          "uitleg": "Iets wat net gebeurd is, zeg je met venir de en een infinitief: le bus vient de partir, de bus is net vertrokken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Je vais téléphoner à Marc ce soir' staat een futur proche.",
+          "antwoord": true,
+          "uitleg": "Aller in de présent met een infinitief is de futur proche: iets wat je straks gaat doen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zet in de futur simple: 'L'année prochaine, je (avoir) … dix-huit ans.'",
+          "opties": [
+            "aurai",
+            "aurais",
+            "avais",
+            "ai eu"
+          ],
+          "antwoord": 0,
+          "uitleg": "Avoir heeft in de futur de stam aur-: j'aurai, tu auras. Aurais met een s is de conditionnel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Je … un café, s'il vous plaît.' Welke vorm is het beleefdst?",
+          "opties": [
+            "voudrais",
+            "veux",
+            "voulais",
+            "voudrai"
+          ],
+          "antwoord": 0,
+          "uitleg": "Beleefd iets vragen doe je met de conditionnel: je voudrais. Je veux klinkt in een café of winkel te bot."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Je voudrai' en 'je voudrais' betekenen hetzelfde.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Je voudrai is de futur (ik zal willen), je voudrais de conditionnel (ik zou willen). Je hoort het verschil bijna niet, maar je ziet het aan de s."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin is een juiste gebiedende wijs?",
+          "opties": [
+            "Ferme la porte, s'il te plaît.",
+            "Fermes la porte, s'il te plaît.",
+            "Tu ferme la porte, s'il te plaît.",
+            "Fermé la porte, s'il te plaît."
+          ],
+          "antwoord": 0,
+          "uitleg": "De impératif is de tu-vorm zonder tu. Bij werkwoorden op -er valt de s weg: tu fermes wordt ferme."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'S'il fait beau samedi, nous … à la mer.' Welke vorm van aller past volgens de regel si plus présent, dan futur?",
+          "opties": [
+            "irons",
+            "irions",
+            "allions",
+            "sommes allés"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na si met een présent volgt in de hoofdzin de futur. Aller heeft in de futur de stam ir-: nous irons."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de juiste vorm van se lever in: 'Le matin, nous nous … à sept heures.' Eén woord.",
+          "antwoord": [
+            "levons"
+          ],
+          "uitleg": "Bij een wederkerend werkwoord past het voornaamwoord bij het onderwerp: nous nous levons. Het werkwoord krijgt de gewone nous-uitgang -ons."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Hier, elle … son travail à six heures.' Welke passé composé van finir past?",
+          "opties": [
+            "a fini",
+            "est finie",
+            "a finie",
+            "est fini"
+          ],
+          "antwoord": 0,
+          "uitleg": "Finir neemt avoir. Met avoir verandert het deelwoord hier niet: elle a fini."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Pendant que je lisais, mon frère … la télé.' Welke vorm van regarder past?",
+          "opties": [
+            "regardait",
+            "a regardé",
+            "regarde",
+            "regardera"
+          ],
+          "antwoord": 0,
+          "uitleg": "Pendant que toont twee dingen die tegelijk aan de gang waren. Allebei beschrijvingen van een situatie, dus allebei imparfait: je lisais, il regardait."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Nous sommes restés à la maison' krijgt restés een s, omdat nous meervoud is.",
+          "antwoord": true,
+          "uitleg": "Bij être gaat het deelwoord mee met het onderwerp. Nous is meervoud, dus restés."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke werkwoorden vormen de passé composé met être?",
+          "opties": [
+            "venir",
+            "tomber",
+            "manger",
+            "finir"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Werkwoorden van beweging of verandering van plaats, zoals venir, tomber, aller en partir, nemen être. Manger en finir nemen avoir."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Il pleut, alors … ton parapluie !' Welke vorm past?",
+          "opties": [
+            "prends",
+            "prend",
+            "prendre",
+            "pris"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dit is een bevel aan tu: de tu-vorm zonder tu. Bij prendre blijft de s staan, want het werkwoord eindigt niet op -er: prends."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de futur simple van être in: 'Demain, tu … en vacances.' Eén woord.",
+          "antwoord": [
+            "seras"
+          ],
+          "uitleg": "Être heeft in de futur de stam ser-: je serai, tu seras, il sera."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Quand je suis sorti, il … depuis une heure.' Welke vorm van pleuvoir past?",
+          "opties": [
+            "pleuvait",
+            "a plu",
+            "pleut",
+            "pleuvra"
+          ],
+          "antwoord": 0,
+          "uitleg": "De regen was al een uur bezig toen je naar buiten ging. Een situatie die aan de gang was, staat in de imparfait: il pleuvait."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'J'ai mangé' en 'je mangeais' kan je in het Frans altijd door elkaar gebruiken.",
+          "antwoord": false,
+          "uitleg": "Niet waar. J'ai mangé (passé composé) is één afgeronde handeling. Je mangeais (imparfait) is een gewoonte of iets wat bezig was."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen staat de conditionnel?",
+          "opties": [
+            "Je voudrais un renseignement.",
+            "Tu pourrais m'aider ?",
+            "Je pourrai venir demain.",
+            "Nous avons pu partir."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "De conditionnel heeft de stam van de futur en de uitgangen van de imparfait: je voudrais, tu pourrais. Je pourrai zonder s is de futur, nous avons pu de passé composé."
+        }
+      ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Je n'ai pas … voiture.' Wat past op de stippels?",
+          "opties": [
+            "de",
+            "une",
+            "la",
+            "des"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na een ontkenning wordt un, une, du, de la of des gewoon de: je n'ai pas de voiture."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen zijn juist?",
+          "opties": [
+            "Je voudrais un kilo de tomates.",
+            "Il y a beaucoup de monde.",
+            "Je voudrais un kilo des tomates.",
+            "Il y a beaucoup des gens."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Na een hoeveelheid (un kilo, beaucoup, un peu, une bouteille) staat gewoon de: un kilo de tomates, beaucoup de monde, beaucoup de gens."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul in: 'Nous allons … cinéma ce soir.' Eén woord.",
+          "antwoord": [
+            "au"
+          ],
+          "uitleg": "Cinéma is mannelijk: à en le worden samen au."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Marie cherche … clés.' Welk woord past?",
+          "opties": [
+            "ses",
+            "sa",
+            "son",
+            "leurs"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het bezittelijk woordje volgt het naamwoord: clés is meervoud, dus ses. Leurs gebruik je als er meerdere bezitters zijn."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Tu connais Paul ? — Oui, je … connais bien.' Welk woord past?",
+          "opties": [
+            "le",
+            "lui",
+            "la",
+            "en"
+          ],
+          "antwoord": 0,
+          "uitleg": "Connaître quelqu'un heeft geen à: Paul is het lijdend voorwerp, dus le."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Tu téléphones à tes parents ? — Oui, je … téléphone tous les jours.' Welk woord past?",
+          "opties": [
+            "leur",
+            "les",
+            "lui",
+            "y"
+          ],
+          "antwoord": 0,
+          "uitleg": "Téléphoner à quelqu'un: tes parents is het meewerkend voorwerp, meervoud. Dat wordt leur."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'J'en ai deux' vervangt en een woord met een hoeveelheid, bijvoorbeeld in een antwoord op 'Tu as des frères ?'.",
+          "antwoord": true,
+          "uitleg": "En vervangt een naamwoord met de, du of des ervoor, ook als je er een getal bij zegt: des frères? J'en ai deux."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Le garçon … porte un pull rouge est mon cousin.' Welk woord past?",
+          "opties": [
+            "qui",
+            "que",
+            "où",
+            "dont"
+          ],
+          "antwoord": 0,
+          "uitleg": "De jongen draagt de trui: hij is het onderwerp van de bijzin. Dan gebruik je qui."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'La maison … nous habitons est vieille.' Welk woord past?",
+          "opties": [
+            "où",
+            "que",
+            "qui",
+            "quand"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het gaat om een plaats: het huis waar we wonen. Dat is où."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Mes parents ont acheté une … voiture.' Welke vorm van nouveau past?",
+          "opties": [
+            "nouvelle",
+            "nouveau",
+            "nouvel",
+            "nouveaux"
+          ],
+          "antwoord": 0,
+          "uitleg": "Voiture is vrouwelijk enkelvoud, dus nouvelle. Nouvel gebruik je vóór een mannelijk woord met een klinker: un nouvel ami."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen staat het bijvoeglijk naamwoord juist?",
+          "opties": [
+            "J'ai une robe verte.",
+            "Il a des yeux bleus.",
+            "Elle porte un pantalon noire.",
+            "Nous avons une rouge voiture."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Een kleur staat achter het naamwoord en past zich aan: une robe verte, des yeux bleus. Pantalon is mannelijk, dus noir, en een kleur staat nooit vooraan."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Maak een bijwoord op -ment van 'lent'. Eén woord.",
+          "antwoord": [
+            "lentement"
+          ],
+          "uitleg": "Je vertrekt van de vrouwelijke vorm: lent, lente, lentement."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Paul is groter dan zijn broer. Welk woord past? 'Paul est … grand que son frère.'",
+          "opties": [
+            "plus",
+            "aussi",
+            "moins",
+            "le plus"
+          ],
+          "antwoord": 0,
+          "uitleg": "Groter dan is plus ... que. Aussi ... que is even groot, moins ... que is kleiner."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Elle chante très bon' is een juiste zin.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Bij een werkwoord hoort het bijwoord bien: elle chante très bien. Bon hoort bij een naamwoord: un bon gâteau."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Kies het voorzetsel: 'Mon frère travaille … Allemagne.'",
+          "opties": [
+            "en",
+            "au",
+            "à",
+            "aux"
+          ],
+          "antwoord": 0,
+          "uitleg": "Allemagne is een vrouwelijk land, en dan staat er en. Au staat bij een mannelijk land, aux bij een land in het meervoud."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'J'habite en Liège' is juist, want Liège is een vrouwelijk woord.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Bij een stad staat altijd à, of het woord nu mannelijk of vrouwelijk is: j'habite à Liège."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een bericht aan een klasgenote: 'Salut Léa ! Je suis malade aujourd'hui, je ne peux pas venir a l'école. Tu peux me donner les devoirs ?' Welk stukje is fout geschreven?",
+          "opties": [
+            "a l'école",
+            "je suis malade",
+            "Tu peux",
+            "me donner"
+          ],
+          "antwoord": 0,
+          "uitleg": "Naar school is à l'école, met een accent. A zonder accent is een vorm van avoir: il a."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke stukjes zijn fout geschreven?",
+          "opties": [
+            "est-ce que il y a",
+            "pour quatre personnes",
+            "mon amie est végétarienne",
+            "des tables libre"
+          ],
+          "antwoord": [
+            0,
+            3
+          ],
+          "uitleg": "Que wordt qu' voor een klinker: est-ce qu'il y a. En libre gaat mee met tables: des tables libres. Mon amie is juist, want voor een vrouwelijk woord met een klinker wordt ma mon."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het aanwijzend woordje in: '… arbre est très vieux.' Eén woord.",
+          "antwoord": [
+            "cet"
+          ],
+          "uitleg": "Vóór een mannelijk woord dat met een klinker begint, wordt ce cet: cet arbre, cet homme."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Les filles sont contentes' is juist geschreven.",
+          "antwoord": true,
+          "uitleg": "Content gaat mee met les filles: vrouwelijk meervoud, dus contentes."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "leestekst": "Texte A — une annonce\n\nLe camping Les Trois Rivières, à Durbuy, cherche des jeunes pour l'été !\n\nTu as plus de 17 ans ? Tu aimes travailler avec les gens ? Nous cherchons deux animateurs pour le club des enfants (de 4 à 10 ans), une personne pour l'accueil et la réception, et trois aides en cuisine pour le restaurant du camping.\n\nPériode : du 1er juillet au 31 août. Tu peux aussi travailler un seul mois. Horaire : 6 heures par jour, 5 jours par semaine. Le logement est gratuit, dans une tente pour le personnel.\n\nPour l'accueil, tu dois parler français et néerlandais. L'anglais est un atout.\n\nEnvoie ton CV et une courte lettre de motivation avant le 15 avril à Madame Claire Henrard, par mail ou par la poste.\n\nTexte B — un mail\n\nMadame Henrard,\n\nJ'ai lu votre annonce sur le site de l'école et je voudrais travailler au club des enfants en juillet. J'ai 18 ans et je suis en sixième année. Depuis deux ans, je suis moniteur dans un mouvement de jeunesse, le samedi après-midi. Je joue aussi de la guitare et je connais beaucoup de jeux.\n\nJe ne pourrai pas travailler en août, parce que je pars en vacances avec ma famille. Est-ce que c'est un problème ?\n\nVous trouverez mon CV en pièce jointe. Je suis libre pour un entretien le mercredi.\n\nJe vous remercie d'avance.\n\nThomas Wouters",
+      "woordenlijst": [
+        {
+          "woord": "logement",
+          "uitleg": "de plek waar je verblijft en slaapt"
+        },
+        {
+          "woord": "atout",
+          "uitleg": "een troef, een pluspunt"
+        },
+        {
+          "woord": "mouvement de jeunesse",
+          "uitleg": "een jeugdbeweging"
+        },
+        {
+          "woord": "pièce jointe",
+          "uitleg": "een bijlage bij een mail"
+        },
+        {
+          "woord": "entretien",
+          "uitleg": "hier: een sollicitatiegesprek"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat voor tekst is tekst A?",
+          "opties": [
+            "een vacature, een jobaanbieding",
+            "een reclame voor een vakantie",
+            "een krantenartikel",
+            "een gebruiksaanwijzing"
+          ],
+          "antwoord": 0,
+          "uitleg": "De camping cherche des jeunes pour l'été: hij zoekt jongeren om te werken, met de uren, de periode en hoe je kan solliciteren."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie zoekt de camping?",
+          "opties": [
+            "jongeren die in de zomer willen werken",
+            "kinderen voor de kinderclub",
+            "gezinnen die op vakantie willen",
+            "leerkrachten voor een zomerschool"
+          ],
+          "antwoord": 0,
+          "uitleg": "Cherche des jeunes pour l'été: jongeren voor de zomer. De kinderen komen naar de club, maar die zoekt de camping niet."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Je moet ouder zijn dan … jaar. Vul het getal uit de advertentie in cijfers in.",
+          "antwoord": [
+            "17"
+          ],
+          "uitleg": "Tu as plus de 17 ans ? Plus de betekent meer dan."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoeveel mensen zoekt de camping in totaal? Schrijf het getal in cijfers.",
+          "antwoord": [
+            "6"
+          ],
+          "uitleg": "Deux animateurs, une personne pour l'accueil et trois aides en cuisine: twee plus één plus drie is zes."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Je moet de hele zomer werken, twee maanden lang.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Tu peux aussi travailler un seul mois: je mag ook maar één maand werken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoeveel uur werk je per week?",
+          "opties": [
+            "30 uur",
+            "6 uur",
+            "5 uur",
+            "36 uur"
+          ],
+          "antwoord": 0,
+          "uitleg": "6 heures par jour, 5 jours par semaine: zes uur per dag, vijf dagen per week, samen dertig uur."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Het personeel moet niet betalen om op de camping te slapen.",
+          "antwoord": true,
+          "uitleg": "Klopt. Le logement est gratuit, dans une tente pour le personnel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke talen moet je zeker spreken voor de job aan het onthaal?",
+          "opties": [
+            "Frans",
+            "Nederlands",
+            "Engels",
+            "Duits"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Tu dois parler français et néerlandais. Engels is mooi meegenomen, maar niet verplicht. Duits staat er niet in."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Tot welke datum kan je solliciteren?",
+          "antwoord": [
+            "15 april",
+            "15 avril",
+            "15/4",
+            "15/04"
+          ],
+          "uitleg": "Avant le 15 avril: vóór 15 april."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat moet je opsturen?",
+          "opties": [
+            "je cv en een korte motivatiebrief",
+            "alleen een recente foto van jezelf",
+            "je laatste rapport van school",
+            "een toestemmingsbrief van je ouders"
+          ],
+          "antwoord": 0,
+          "uitleg": "Envoie ton CV et une courte lettre de motivation. Een lettre de motivation is een brief waarin je uitlegt waarom je de job wil."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Voor welke job solliciteert Thomas?",
+          "opties": [
+            "animator in de kinderclub",
+            "onthaal en receptie",
+            "hulp in de keuken",
+            "kampleider van de camping"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je voudrais travailler au club des enfants: hij wil bij de kinderclub werken, als animator."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat vertelt Thomas over zijn ervaring?",
+          "opties": [
+            "Hij is al twee jaar monitor in een jeugdbeweging.",
+            "Hij heeft vorige zomer al op een camping gewerkt.",
+            "Hij heeft nog nooit met kinderen gewerkt.",
+            "Hij werkt al twee jaar in een restaurant."
+          ],
+          "antwoord": 0,
+          "uitleg": "Depuis deux ans, je suis moniteur: sinds twee jaar is hij monitor. Depuis met een présent betekent dat hij het nu nog altijd is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan Thomas nog meer voor de kinderen doen?",
+          "opties": [
+            "muziek maken met zijn gitaar",
+            "veel spelletjes spelen",
+            "kookles geven",
+            "zwemles geven"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Je joue aussi de la guitare et je connais beaucoup de jeux. Aussi toont dat hij nog iets extra's aanbiedt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Thomas kan in augustus niet werken.",
+          "antwoord": true,
+          "uitleg": "Klopt. Je ne pourrai pas travailler en août. Je pourrai is de futur van pouvoir."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom kan Thomas in augustus niet werken?",
+          "opties": [
+            "Hij gaat op vakantie met zijn gezin.",
+            "Hij moet naar school.",
+            "Hij werkt dan in de jeugdbeweging.",
+            "Hij moet studeren voor examens."
+          ],
+          "antwoord": 0,
+          "uitleg": "Parce que je pars en vacances avec ma famille. Parce que geeft de reden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Is dat volgens de advertentie een probleem?",
+          "opties": [
+            "Nee, je mag ook maar één maand werken.",
+            "Ja, je moet de twee maanden werken.",
+            "Ja, in augustus is de camping dicht.",
+            "Dat staat niet in de advertentie."
+          ],
+          "antwoord": 0,
+          "uitleg": "Hier leg je de twee teksten naast elkaar. Thomas vraagt het, en het antwoord staat al in tekst A: tu peux aussi travailler un seul mois."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Est-ce que c'est un problème ?' Wat doet Thomas met deze zin?",
+          "opties": [
+            "Hij stelt een vraag.",
+            "Hij geeft een bevel.",
+            "Hij bedankt de lezer.",
+            "Hij geeft zijn mening."
+          ],
+          "antwoord": 0,
+          "uitleg": "Est-ce que vooraan en een vraagteken achteraan: het is een vraag. Hij wil weten of het erg is dat hij in augustus niet kan."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Thomas spreekt mevrouw Henrard aan met tu.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Hij schrijft beleefd, met vous: votre annonce, vous trouverez, je vous remercie. De advertentie zelf gebruikt wel tu."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke beleefde zinnen staan in de mail?",
+          "opties": [
+            "Je vous remercie d'avance.",
+            "Je voudrais travailler au club des enfants.",
+            "Salut, ça va ?",
+            "Envoie-moi ta réponse !"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Je vous remercie d'avance en je voudrais (de conditionnel) zijn beleefd. Salut en een bevel met tu passen niet in een sollicitatiemail."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Op welke dag kan Thomas op gesprek komen?",
+          "opties": [
+            "op woensdag",
+            "op zaterdag",
+            "op maandag",
+            "elke dag"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je suis libre pour un entretien le mercredi: op woensdag. Op zaterdagnamiddag is hij monitor."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "leestekst": "Le mauvais train\n\nSamedi dernier, Sarah avait rendez-vous avec sa cousine Emma à Bruxelles. Elles voulaient aller ensemble à un concert. Sarah habite à Gand, et elle a pris le train de 14 h 05.\n\nDans le train, elle a mis ses écouteurs et elle a écouté de la musique. Elle était fatiguée, parce qu'elle a beaucoup étudié cette semaine pour ses examens. Après quelques minutes, elle s'est endormie.\n\nQuand elle s'est réveillée, le train était arrêté dans une gare. Sarah a regardé par la fenêtre : « Liège-Guillemins ». Liège ! Elle n'a pas compris. Elle a demandé à une dame à côté d'elle : « Pardon, madame, ce train ne va pas à Bruxelles ? » La dame a souri : « Si, il est passé à Bruxelles il y a une heure. »\n\nSarah a vite téléphoné à Emma. Emma a d'abord été fâchée, puis elle a ri. « Tu es incroyable ! Le concert commence à 17 h 30. Prends le premier train dans l'autre sens, je t'attends à la gare. »\n\nSarah est arrivée à Bruxelles à 17 h 05. Les deux cousines ont couru jusqu'à la salle de concert. Elles sont arrivées juste à temps.\n\nDans le train du retour, ce soir-là, Sarah n'a pas fermé les yeux une seule fois. Elle a mis une alarme sur son téléphone, au cas où.",
+      "woordenlijst": [
+        {
+          "woord": "écouteurs",
+          "uitleg": "oortjes"
+        },
+        {
+          "woord": "fâchée",
+          "uitleg": "boos"
+        },
+        {
+          "woord": "dans l'autre sens",
+          "uitleg": "in de andere richting, terug"
+        },
+        {
+          "woord": "au cas où",
+          "uitleg": "voor het geval dat"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke stad woont Sarah?",
+          "opties": [
+            "in Gent",
+            "in Brussel",
+            "in Luik",
+            "in Antwerpen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Sarah habite à Gand. Gand is de Franse naam van Gent."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom ging Sarah naar Brussel?",
+          "opties": [
+            "om met Emma naar een concert te gaan",
+            "om in Brussel een examen af te leggen",
+            "om er haar tante en oom te bezoeken",
+            "om er een nieuwe gsm te gaan kopen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Elles voulaient aller ensemble à un concert. Emma is haar nicht: sa cousine."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe laat vertrok de trein van Sarah? Schrijf het uur zoals in de tekst.",
+          "antwoord": [
+            "14 h 05",
+            "14h05",
+            "14.05",
+            "14:05"
+          ],
+          "uitleg": "Elle a pris le train de 14 h 05."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Sarah las een boek in de trein.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Ze luisterde naar muziek: elle a écouté de la musique."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom was Sarah moe?",
+          "opties": [
+            "Ze had veel gestudeerd voor haar examens.",
+            "Ze was laat gaan slapen na een feestje.",
+            "Ze had de hele dag gewerkt.",
+            "Ze was ziek."
+          ],
+          "antwoord": 0,
+          "uitleg": "Parce qu'elle a beaucoup étudié cette semaine pour ses examens. Parce que geeft de reden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar werd Sarah wakker?",
+          "opties": [
+            "in Luik",
+            "in Brussel",
+            "in Gent",
+            "in Namen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ze ziet het bord Liège-Guillemins: dat is het station van Luik."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Si, il est passé à Bruxelles il y a une heure.' Wat bedoelt de dame?",
+          "opties": [
+            "De trein is al lang voorbij Brussel.",
+            "De trein komt binnen een uur in Brussel aan.",
+            "De trein rijdt niet naar Brussel.",
+            "De trein is in Brussel gestopt met rijden."
+          ],
+          "antwoord": 0,
+          "uitleg": "Il y a une heure is een uur geleden. Si is ja op een ontkennende vraag: ja, de trein ging wel langs Brussel, maar dat is al een uur geleden."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De dame naast Sarah wordt boos.",
+          "antwoord": false,
+          "uitleg": "Niet waar. La dame a souri: ze glimlacht."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe reageert Emma aan de telefoon?",
+          "opties": [
+            "eerst is ze boos",
+            "daarna lacht ze",
+            "ze begint te huilen",
+            "ze hangt meteen op"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Emma a d'abord été fâchée, puis elle a ri. D'abord en puis geven de volgorde aan: eerst, daarna."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat moet Sarah volgens Emma doen?",
+          "opties": [
+            "de eerste trein terug nemen",
+            "naar huis gaan",
+            "in Luik blijven slapen",
+            "een taxi nemen naar Brussel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Prends le premier train dans l'autre sens: neem de eerste trein in de andere richting. Prends is een gebiedende wijs."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe laat begint het concert? Schrijf het uur zoals in de tekst.",
+          "antwoord": [
+            "17 h 30",
+            "17h30",
+            "17.30",
+            "17:30"
+          ],
+          "uitleg": "Le concert commence à 17 h 30."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar wacht Emma op Sarah?",
+          "opties": [
+            "aan het station",
+            "aan de concertzaal",
+            "bij haar thuis",
+            "in de trein"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je t'attends à la gare: ik wacht op je aan het station."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De twee nichten kwamen nog net op tijd voor het concert.",
+          "antwoord": true,
+          "uitleg": "Klopt. Elles sont arrivées juste à temps."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe laat kwam Sarah in Brussel aan? Schrijf het uur zoals in de tekst.",
+          "antwoord": [
+            "17 h 05",
+            "17h05",
+            "17.05",
+            "17:05"
+          ],
+          "uitleg": "Sarah est arrivée à Bruxelles à 17 h 05, vijfentwintig minuten voor het concert."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet Sarah op de terugweg?",
+          "opties": [
+            "Ze blijft wakker en zet een wekker.",
+            "Ze slaapt opnieuw de hele weg naar huis.",
+            "Ze belt haar mama.",
+            "Ze luistert naar het concert."
+          ],
+          "antwoord": 0,
+          "uitleg": "Sarah n'a pas fermé les yeux une seule fois. Elle a mis une alarme: ze doet geen oog dicht, en ze zet toch een alarm voor de zekerheid."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke stukjes uit de tekst staan in de passé composé?",
+          "opties": [
+            "elle a pris",
+            "elle s'est endormie",
+            "elle était fatiguée",
+            "Sarah habite"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "De passé composé is een hulpwerkwoord (avoir of être) met een deelwoord: a pris, s'est endormie. Était is een imparfait en habite een présent."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Emma a d'abord été fâchée, puis elle a ri.' Welk verband legt puis?",
+          "opties": [
+            "een volgorde in de tijd",
+            "een oorzaak",
+            "een tegenstelling",
+            "een voorbeeld"
+          ],
+          "antwoord": 0,
+          "uitleg": "Puis betekent daarna. Het toont wat er na iets anders gebeurt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Elle était fatiguée.' Waarom staat était in de imparfait?",
+          "opties": [
+            "het beschrijft hoe ze zich voelde",
+            "het is een korte, afgeronde handeling",
+            "het gebeurt pas later",
+            "het is een beleefde vraag"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hoe iemand zich voelt of hoe iets eruitziet, is een beschrijving, en een beschrijving in het verleden staat in de imparfait."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Sarah heeft uit haar fout geleerd.",
+          "antwoord": true,
+          "uitleg": "Klopt. Op de terugweg doet ze geen oog dicht en zet ze een alarm, au cas où: voor het geval dat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke titels passen ook bij dit verhaal?",
+          "opties": [
+            "Een dutje met gevolgen",
+            "Een reis die anders liep dan gepland",
+            "Een avond zonder muziek",
+            "Sarah mist haar examen"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Sarah valt in slaap en rijdt te ver, dus de reis loopt anders dan gepland. Ze gaat wel naar het concert, en van een gemist examen is geen sprake."
+        }
+      ]
     }
   ]
 }

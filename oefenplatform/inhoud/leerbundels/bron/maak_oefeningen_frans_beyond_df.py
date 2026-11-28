@@ -1519,3 +1519,156 @@ UITLEGBLADEN["oefenbundel-zinsbouw-zinsdelen-en-congruentie-beyond-dubbele-final
         ),
     ],
 )
+
+
+# ============================================================
+# 28 november 2026: meer grammatica en meer leesopdrachten, na de enquête van
+# een tester die zelf Frans geeft. Andere zinnen en teksten dan op het scherm.
+zet("grammatica-toepassen-zinnen-aanvullen-en-verbeteren",
+    titel="Grammatica toepassen: zinnen aanvullen en verbeteren",
+    reeksen=[
+        dict(kop="De juiste tijd kiezen",
+             opdracht="Vul het werkwoord in de juiste tijd in. Kijk eerst naar de tijdswoorden.",
+             oefeningen=[
+                 ("rij", [("Hier, nous (aller) … à la piscine.", "sommes allés"),
+                          ("Quand j'étais petite, je (jouer) … souvent dehors.", "jouais"),
+                          ("Demain, il (faire) … beau.", "fera"),
+                          ("Ce soir, je (aller) … regarder un film.", "vais"),
+                          ("Attends, je (venir) … de finir !", "viens"),
+                          ("Le matin, tu te (lever) … à quelle heure ?", "lèves")],
+                  None, WW),
+             ]),
+        dict(kop="Être of avoir?",
+             opdracht="Zet in de passé composé. Let op de e en de s bij être.",
+             oefeningen=[
+                 ("rij", [("Mes amies (venir) … à la fête.", "sont venues"),
+                          ("Nous (manger) … une pizza.", "avons mangé"),
+                          ("Mon père (tomber) … de l'échelle.", "est tombé"),
+                          ("Tu (prendre) … le bus ?", "as pris"),
+                          ("Elle (rester) … à la maison.", "est restée")],
+                  None, WW),
+             ]),
+        dict(kop="Beleefd vragen en de si-zin",
+             opdracht="Vul het werkwoord in.",
+             oefeningen=[
+                 ("rij", [("Je (vouloir) … une chambre pour deux nuits, s'il vous plaît.", "voudrais"),
+                          ("(pouvoir) … -vous m'aider ?", "Pourriez"),
+                          ("Si tu viens samedi, nous (jouer) … au tennis.", "jouerons"),
+                          ("S'il pleut, je (prendre) … le bus.", "prendrai")],
+                  None, WW),
+                 ("rij", [("(fermer, tu) … la fenêtre !", "Ferme"),
+                          ("(venir, vous) … avec nous !", "Venez")],
+                  "Maak een bevel.", W),
+             ]),
+        dict(kop="Kleine woorden",
+             opdracht="Vul één woord in: de, d', au, en, à, ses, cet of leur.",
+             oefeningen=[
+                 ("rij", [("Je n'ai pas … frère.", "de"),
+                          ("Je voudrais une bouteille … eau.", "d'"),
+                          ("Nous allons … marché.", "au"),
+                          ("Elle part … Espagne.", "en"),
+                          ("Il habite … Namur.", "à"),
+                          ("Paul a perdu … lunettes.", "ses"),
+                          ("… hôtel est très cher.", "Cet"),
+                          ("Tes parents ? Je … écris souvent.", "leur")],
+                  None, W),
+             ]),
+        dict(kop="Qui, que of où?",
+             opdracht="Vul het betrekkelijk voornaamwoord in.",
+             oefeningen=[
+                 ("rij", [("La fille … chante est ma sœur.", "qui"),
+                          ("Le livre … je lis est super.", "que"),
+                          ("Le café … nous allons est fermé.", "où")],
+                  None, W),
+             ]),
+        dict(kop="Bijvoeglijke naamwoorden en bijwoorden",
+             opdracht="Zet het woord in de juiste vorm.",
+             oefeningen=[
+                 ("rij", [("une veste (noir)", "une veste noire"),
+                          ("des chaussures (blanc)", "des chaussures blanches"),
+                          ("une (beau) maison", "une belle maison")],
+                  None, WW),
+                 ("rij", [("doux → …", "doucement"),
+                          ("rapide → …", "rapidement")],
+                  "Maak er een bijwoord op -ment van.", W),
+             ]),
+        dict(kop="Zoek de vier fouten",
+             opdracht="In dit bericht staan vier fouten. Onderstreep ze en schrijf de verbetering.",
+             oefeningen=[
+                 ("tekst",
+                  "<div style='border:1px solid #999;padding:.6em .8em'>"
+                  "<p style='margin:0'>Salut Tom ! Hier, je suis allée a la mer avec ma famille. Il "
+                  "faisait très beau et nous avons mangé des glace. Ma sœur a perdu sa chapeau "
+                  "dans l'eau ! Est-ce que tu viens demain ? Je n'ai pas des devoirs. Bisous, "
+                  "Lina</p></div>"),
+                 ("open", "Schrijf de vier verbeteringen.",
+                  "à la mer · des glaces · son chapeau · pas de devoirs", 3),
+             ]),
+    ])
+
+
+zet("begrijpend-lezen-langere-franse-teksten",
+    titel="Begrijpend lezen: langere Franse teksten",
+    onder="Twee langere teksten en {aantal} oefeningen op papier, met een antwoordblad achteraan.",
+    hoe=HOE_LEZEN,
+    reeksen=[
+        dict(kop="Texte 1", opdracht="Lees de affiche helemaal. De vragen erna gaan alleen hierover.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Grande brocante de la Saint-Jean</h3>"
+                  "<p>Le dimanche 21 juin, la place du village de Wépion organise sa grande "
+                  "brocante. Les vendeurs peuvent s'installer à partir de 6 heures. Pour les "
+                  "visiteurs, la brocante est ouverte de 8 heures à 17 heures.</p>"
+                  "<p>Un emplacement de 4 mètres coûte 10 euros. Pour les enfants de moins de 14 "
+                  "ans, c'est gratuit : ils peuvent vendre leurs jouets et leurs livres sur un coin "
+                  "spécial, près de l'école.</p>"
+                  "<p>Il y aura aussi un bar et des crêpes. L'argent du bar sert à acheter des "
+                  "livres pour la bibliothèque du village.</p>"
+                  "<p>Réservation obligatoire avant le 10 juin, par téléphone au secrétariat de la "
+                  "commune. En cas de pluie, la brocante a lieu dans la salle de sport.</p>"),
+                 ("kort", "Op welke datum is de rommelmarkt?", "zondag 21 juni", WW),
+                 ("kort", "Vanaf hoe laat mogen bezoekers komen?", "8 uur", W),
+                 ("kort", "Hoeveel kost een plaats van 4 meter?", "10 euro", W),
+                 ("waar", "Kinderen onder 14 jaar betalen niets voor een plaats.", True),
+                 ("kies", "Waarvoor dient het geld van de bar?",
+                  ["boeken voor de bibliotheek", "een nieuw speelplein", "de school", "de sporthal"], 0),
+                 ("kort", "Tot wanneer kan je een plaats reserveren?", "tot 10 juni", W),
+                 ("waar", "Als het regent, gaat de rommelmarkt niet door.", False),
+                 ("kies", "Wat voor tekst is dit?",
+                  ["een affiche met informatie", "een verhaal", "een brief aan een vriend",
+                   "een gebruiksaanwijzing"], 0),
+             ]),
+        dict(kop="Texte 2", opdracht="Een kort verhaal. Lees het eerst helemaal.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Le gâteau</h3>"
+                  "<p>Dimanche, c'était l'anniversaire de la grand-mère de Yanis. Il voulait lui "
+                  "faire une surprise : un gâteau au chocolat, comme elle en faisait quand il était "
+                  "petit.</p>"
+                  "<p>Le matin, il a cherché la recette sur internet. Il a mélangé le chocolat, le "
+                  "beurre, le sucre et les œufs, et il a mis le gâteau au four. Puis son ami Malik "
+                  "a téléphoné, et ils ont parlé longtemps de football.</p>"
+                  "<p>Tout à coup, Yanis a senti une drôle d'odeur. Le gâteau était tout noir ! Il "
+                  "était trop tard pour en faire un autre, et le magasin était fermé.</p>"
+                  "<p>L'après-midi, il a raconté l'histoire à sa grand-mère. Elle a beaucoup ri. "
+                  "« Mon premier gâteau aussi était brûlé ! Viens, on va le faire ensemble. » Ce "
+                  "jour-là, Yanis a appris la vraie recette de sa grand-mère.</p>"),
+                 ("kort", "Wie is jarig?", "de grootmoeder van Yanis", WL),
+                 ("open", "Welke verrassing wilde Yanis maken?",
+                  "Een chocoladetaart, zoals zijn grootmoeder vroeger maakte.", 2),
+                 ("kies", "Waarom is de taart verbrand?",
+                  ["Yanis zat lang te bellen met Malik", "de oven was kapot",
+                   "het recept was fout", "zijn grootmoeder was te laat"], 0),
+                 ("waar", "Yanis kocht in de winkel een nieuwe taart.", False),
+                 ("kies", "Hoe reageert de grootmoeder?",
+                  ["ze lacht en wil samen een taart maken", "ze is boos", "ze is verdrietig",
+                   "ze zegt niets"], 0),
+                 ("kort", "Welk woord in de laatste alinea toont dat de grootmoeder dezelfde fout "
+                          "maakte?", "aussi", W),
+                 ("kies", "„Le gâteau était tout noir.” Waarom staat était in de imparfait?",
+                  ["het beschrijft hoe de taart eruitzag", "het is een korte handeling",
+                   "het gebeurt later", "het is een bevel"], 0),
+                 ("open", "Wat heeft Yanis op het einde geleerd? Denk aan twee dingen.",
+                  "Het echte recept van zijn grootmoeder, en dat een fout niet erg is.", 2),
+             ]),
+    ])
