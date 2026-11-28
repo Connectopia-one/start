@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<circle cx="150" cy="250" r="55" fill="#f3d9b1" stroke="#b5651d" stroke-width="4" />
+<circle cx="150" cy="250" r="18" fill="#7a4b8c" stroke="#7a4b8c" stroke-width="1" />
+<line x1="131.18889211708822" y1="301.68309414322493" x2="112.37778423417643" y2="353.3661882864499" stroke="#b5651d" stroke-width="5" stroke-linecap="round"/>
+<line x1="112.37778423417643" y1="353.3661882864499" x2="92.0559899608063" y2="367.9272554695523" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="112.37778423417643" y1="353.3661882864499" x2="118.58550824238722" y2="377.5832104534688" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="102.36860279185586" y1="277.5" x2="54.73720558371174" y2="305.0" stroke="#b5651d" stroke-width="5" stroke-linecap="round"/>
+<line x1="54.73720558371174" y1="305.0" x2="29.810134437278" y2="303.0918270359765" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="54.73720558371174" y1="305.0" x2="43.92619627215388" y2="327.5415633367655" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="95.83557358432856" y1="240.44935022831882" x2="41.671147168657114" y2="230.89870045663764" stroke="#b5651d" stroke-width="5" stroke-linecap="round"/>
+<line x1="41.671147168657114" y1="230.89870045663764" x2="23.802452772113288" y2="213.4141426823351" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="41.671147168657114" y1="230.89870045663764" x2="18.899995945193478" y2="241.21735695630613" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="114.64668146724033" y1="207.86755562845622" x2="79.29336293448065" y2="165.73511125691243" stroke="#b5651d" stroke-width="5" stroke-linecap="round"/>
+<line x1="79.29336293448065" y1="165.73511125691243" x2="76.84400598438714" y2="140.8553875741416" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="79.29336293448065" y1="165.73511125691243" x2="55.21694452972604" y2="159.0026468641961" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="140.44935022831882" y1="195.83557358432856" x2="130.89870045663767" y2="141.67114716865711" stroke="#b5651d" stroke-width="5" stroke-linecap="round"/>
+<line x1="130.89870045663767" y1="141.67114716865711" x2="141.21735695630613" y2="118.89999594519347" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="130.89870045663767" y1="141.67114716865711" x2="113.41414268233514" y2="123.80245277211328" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="177.5" y1="202.3686027918559" x2="205.0" y2="154.73720558371176" stroke="#b5651d" stroke-width="5" stroke-linecap="round"/>
+<line x1="205.0" y1="154.73720558371176" x2="227.54156333676548" y2="143.9261962721539" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="205.0" y1="154.73720558371176" x2="203.0918270359765" y2="129.810134437278" stroke="#b5651d" stroke-width="3" stroke-linecap="round"/>
+<line x1="205" y1="250" x2="680" y2="250" stroke="#b5651d" stroke-width="6" stroke-linecap="round"/>
+<rect x="240" y="232" width="72" height="36" rx="16" fill="#fbf0b8" stroke="#e8c547" stroke-width="3" />
+<rect x="330" y="232" width="72" height="36" rx="16" fill="#fbf0b8" stroke="#e8c547" stroke-width="3" />
+<rect x="420" y="232" width="72" height="36" rx="16" fill="#fbf0b8" stroke="#e8c547" stroke-width="3" />
+<rect x="510" y="232" width="72" height="36" rx="16" fill="#fbf0b8" stroke="#e8c547" stroke-width="3" />
+<rect x="600" y="232" width="72" height="36" rx="16" fill="#fbf0b8" stroke="#e8c547" stroke-width="3" />
+<line x1="680" y1="250" x2="731.9615242270663" y2="220.0" stroke="#b5651d" stroke-width="4" stroke-linecap="round"/>
+<circle cx="737.157676649773" cy="217.0" r="9" fill="#b5651d" stroke="#b5651d" stroke-width="1" />
+<line x1="680" y1="250" x2="740.0" y2="250.0" stroke="#b5651d" stroke-width="4" stroke-linecap="round"/>
+<circle cx="746.0" cy="250.0" r="9" fill="#b5651d" stroke="#b5651d" stroke-width="1" />
+<line x1="680" y1="250" x2="731.9615242270663" y2="280.0" stroke="#b5651d" stroke-width="4" stroke-linecap="round"/>
+<circle cx="737.157676649773" cy="283.0" r="9" fill="#b5651d" stroke="#b5651d" stroke-width="1" />
+<line x1="60" y1="60" x2="68.9740424801741" y2="185.63659472243742" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="70,200 61.0,184.4 76.7,183.3" fill="#b03a2e"/>
+<text x="78" y="74" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+<line x1="70" y1="450" x2="91.80865610831886" y2="354.041913123397" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="95,340 99.0,357.5 83.8,354.1" fill="#b03a2e"/>
+<text x="88" y="464" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+<text x="600" y="120" font-size="24" text-anchor="middle" fill="#b03a2e">korte uitlopers die</text>
+<text x="600" y="150" font-size="24" text-anchor="middle" fill="#b03a2e">signalen opvangen</text>
+</svg>

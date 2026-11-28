@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="90" y1="160" x2="725.6" y2="160.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="740,160 723.8,167.8 723.8,152.2" fill="#24331b"/>
+<line x1="90" y1="470" x2="90.0" y2="44.4" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="90,30 97.8,46.2 82.2,46.2" fill="#24331b"/>
+<text x="730" y="145" font-size="24" text-anchor="end" fill="#24331b">t (s)</text>
+<text x="104" y="50" font-size="24" text-anchor="start" fill="#24331b">v (m/s)</text>
+<line x1="230" y1="152" x2="230" y2="168" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="230" y="140" font-size="22" text-anchor="middle" fill="#24331b">1</text>
+<line x1="370" y1="152" x2="370" y2="168" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="370" y="140" font-size="22" text-anchor="middle" fill="#24331b">2</text>
+<line x1="510" y1="152" x2="510" y2="168" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="510" y="140" font-size="22" text-anchor="middle" fill="#24331b">3</text>
+<line x1="650" y1="152" x2="650" y2="168" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="650" y="140" font-size="22" text-anchor="middle" fill="#24331b">4</text>
+<line x1="82" y1="250" x2="98" y2="250" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="70" y="258" font-size="22" text-anchor="end" fill="#24331b">-2</text>
+<line x1="82" y1="340" x2="98" y2="340" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="70" y="348" font-size="22" text-anchor="end" fill="#24331b">-4</text>
+<line x1="82" y1="430" x2="98" y2="430" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="70" y="438" font-size="22" text-anchor="end" fill="#24331b">-6</text>
+<rect x="90" y="160" width="420" height="180" rx="0" fill="#f6dcae" stroke="none" stroke-width="0" />
+<line x1="90" y1="340" x2="510" y2="340" stroke="#3b6fa0" stroke-width="6" stroke-linecap="round"/>
+<text x="300" y="270" font-size="44" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

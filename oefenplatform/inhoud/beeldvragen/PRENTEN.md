@@ -1,6 +1,6 @@
 # Beelden bij gewone vragen
 
-Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (enkel publiek domein of CC0) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.
+Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (publiek domein, CC0 of CC BY, met naam van de maker) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.
 
 ## boost-doorstroom/aardrijkskunde.json
 
@@ -253,4 +253,510 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Neerslag-, gas-, neutralisatie- en redoxreacties — deel 2, vraag 5: `foto-magnesium.webp` (foto) — Een lint magnesium dat fel wit brandt in een tang
   - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
   - vraag: In de reactie 2 Mg + O₂ → 2 MgO: wat gebeurt er met magnesium?
+
+## boost-doorstroom/biologie.json
+
+- Homeostase en waterhuishouding bij planten — deel 1, vraag 5: `cel-turgor.svg` — Twee plantencellen: links een cel met een volle vacuole die tegen de celwand duwt, rechts een cel waarvan de vacuole is leeggelopen
+  - vraag: Hoe noem je de druk van het vocht in de vacuole waardoor een plantencel stevig blijft staan?
+- Homeostase en waterhuishouding bij planten — deel 1, vraag 8: `huidmondje.svg` — Een huidmondje in de opperhuid van een blad, gezien van bovenaf: twee boonvormige cellen rond een opening
+  - vraag: Welke twee cellen vormen samen een huidmondje en regelen of het open of dicht staat?
+- Homeostase en waterhuishouding bij planten — deel 2, vraag 7: `vaatbundel.svg` — Doorsnede van een stengel met een vaatbundel: buisjes voor water naar boven en buisjes voor suikers naar boven en beneden
+  - vraag: Hoe noem je het geheel waarin xyleem en floëem samen liggen?
+- Homeostase en waterhuishouding bij planten — deel 2, vraag 15: `tropie-kiemplant.svg` — Een kiemplantje op de vensterbank: de wortel groeit naar beneden, de stengel buigt naar het raam
+  - vraag: Dat een wortel naar beneden groeit en een stengel naar boven, is een voorbeeld van tropie.
+- Van prikkel tot reactie en het zenuwstelsel — deel 1, vraag 7: `foto-reflexboog.webp` (foto) — Hand op een hete kookplaat: prikkel, gevoelszenuw naar het ruggenmerg, bewegingszenuw naar de spier; 'Hoe noem je deze korte weg?'
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe noem je de korte weg die een prikkel bij een reflex aflegt?
+- Van prikkel tot reactie en het zenuwstelsel — deel 1, vraag 9: `foto-kniepeesreflex.webp` (foto) — Een arts tikt met een reflexhamer net onder de knieschijf en het onderbeen schiet vooruit
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Welke reflex test een arts met een tikje net onder de knieschijf?
+- Van prikkel tot reactie en het zenuwstelsel — deel 2, vraag 8: `neuron-dendrieten.svg` — Tekening van een zenuwcel: cellichaam met kern, korte vertakte uitlopers en een lang axon met een schede
+  - vraag: Hoe noem je de korte uitlopers van een neuron die signalen opvangen?
+- Van prikkel tot reactie en het zenuwstelsel — deel 2, vraag 10: `neuron-ranvier.svg` — Tekening van een zenuwcel met een lang axon dat in stukjes omhuld is, met kleine open plekjes tussen de stukjes
+  - vraag: Hoe noem je de onderbrekingen in de myelineschede, waar de impuls van de ene naar de volgende springt?
+- Van prikkel tot reactie en het zenuwstelsel — deel 2, vraag 13: `synaps.svg` — Een synaps: het eindknopje van een zenuwcel met blaasjes, een smalle spleet en de volgende cel met receptoren
+  - vraag: Wat gebeurt er in een synaps tussen twee neuronen?
+- Het oog — deel 1, vraag 1: `foto-oog-doorsnede.webp` (foto) — Doorsnede van het oog zonder namen
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Door welk doorzichtig deel komt het licht het oog binnen?
+- Het oog — deel 1, vraag 3: `foto-oog-vooraanzicht.webp` (foto) — Close-up van een oog met iris en pupil
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe noem je de opening in het midden van de iris waar het licht door gaat?
+- Het oog — deel 2, vraag 6: `blinde-vlek.svg` — Achterkant van het oog: het netvlies en de plaats waar de oogzenuw het oog verlaat
+  - vraag: Hoe noem je de plaats waar de oogzenuw het netvlies verlaat en er geen lichtgevoelige cellen zijn?
+- Het oog — deel 2, vraag 13: `bijziend.svg` — Een oog waarbij de lichtstralen van ver weg al vóór het netvlies samenkomen; voor het oog staat een bril met een vraagteken
+  - vraag: Welke lens corrigeert bijziendheid?
+- Het oor en het evenwicht — deel 1, vraag 5: `foto-oor-middenoor.webp` (foto) — Doorsnede van het oor zonder namen (bewerking naar NIH/NIDCD, Parts of the Ear, publiek domein)
+  - bron: Connectopia, gemaakt met AI (bewerking naar NIH/NIDCD, Parts of the Ear, publiek domein), eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe heten de drie gehoorbeentjes in het middenoor?
+- Het oor en het evenwicht — deel 1, vraag 8: `oor-slakkenhuis.svg` — Doorsnede van het oor: oorschelp, gehoorgang, trommelvel, gehoorbeentjes, een opgerold deel en de zenuw; bij het opgerolde deel staat een vraagteken
+  - vraag: Hoe noem je het spiraalvormige deel van het inwendige oor waarin het gehoor zit?
+- Het oor en het evenwicht — deel 2, vraag 6: `foto-evenwicht-kanaal.webp` (foto) — Inwendig oor met een uitvergroot halfcirkelvormig kanaal: vloeistof stroomt langs zintuighaartjes
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe merkt het oor dat je hoofd begint te draaien?
+- Het oor en het evenwicht — deel 2, vraag 12: `wagenziek.svg` — Een kind leest op de achterbank van een rijdende auto
+  - vraag: Waarom word je soms wagenziek als je in een rijdende auto leest?
+- De spieren en de klieren — deel 1, vraag 5: `foto-arm-spierpaar.webp` (foto) — Gebogen arm met de spieren aan de voor- en achterkant van de bovenarm
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Wat is een antagonistisch spierpaar?
+- De spieren en de klieren — deel 1, vraag 8: `sarcomeer.svg` — Een sarcomeer: dunne draden vast aan twee platen aan de zijkant, dikke draden in het midden; de platen hebben een vraagteken
+  - vraag: Wat begrenst een sarcomeer aan beide kanten?
+- De spieren en de klieren — deel 2, vraag 10: `glucose-maaltijd.svg` — Grafiek van het suikergehalte in het bloed over enkele uren, met een maaltijd aangeduid; het verdere verloop is een vraagteken
+  - vraag: Je eet een boterham met confituur. Wat gebeurt er daarna?
+- De spieren en de klieren — deel 2, vraag 17: `schildklier.svg` — Een hals en een hoofd in zijaanzicht met een plek onderaan de hals vooraan, gemarkeerd met een vraagteken
+  - vraag: Welke klier in de hals regelt met haar hormoon de snelheid van de stofwisseling?
+- Voortplanting en de menstruatiecyclus — deel 1, vraag 5: `vrouwelijke-organen.svg` — Schema van de baarmoeder met twee buizen naar de eierstokken; een eicel en zaadcellen ontmoeten elkaar in een buis met een vraagteken
+  - vraag: Waar vindt de bevruchting bij de mens meestal plaats?
+- Voortplanting en de menstruatiecyclus — deel 1, vraag 13: `foto-navelstreng.webp` (foto) — Ongeboren kind in de baarmoeder, met het koord naar de placenta
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe noem je het koord dat het kind met de placenta verbindt?
+- Voortplanting en de menstruatiecyclus — deel 2, vraag 4: `cyclus-28-dagen.svg` — Een tijdbalk van 28 dagen: de menstruatie in de eerste dagen, een rijpend blaasje, en halverwege een moment met een vraagteken
+  - vraag: Hoe noem je het vrijkomen van de eicel uit de eierstok?
+- Voortplanting en de menstruatiecyclus — deel 2, vraag 10: `hormoon-cyclus.svg` — Grafiek over 28 dagen: één hormoon van de eierstok stijgt in de eerste helft, een ander overheerst in de tweede helft
+  - vraag: Welk hormoon van de eierstok overheerst in de eerste helft van de cyclus?
+- Biodiversiteit en micro-organismen — deel 1, vraag 11: `foto-ecoduct.webp` (foto) — Een natuurbrug met dieren over een autosnelweg
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Een ecoduct of natuurbrug is bedoeld om versnipperde gebieden weer met elkaar te verbinden.
+- Biodiversiteit en micro-organismen — deel 2, vraag 3: `virus-bacterie.svg` — Een bacterie met eigen celinhoud en een veel kleiner virus dat enkel uit een eiwitmantel met erfelijk materiaal bestaat
+  - vraag: Waarom is een virus geen gewoon levend wezen?
+- Biodiversiteit en micro-organismen — deel 2, vraag 9: `gist-deeg.svg` — Twee kommen deeg: in de ene met een onbekend ingrediënt is het deeg na een uur hoog gerezen, in de andere niet
+  - vraag: Welk micro-organisme laat brooddeeg rijzen?
+- Gedrag en interactie — deel 1, vraag 7: `foto-pavlov-hond.webp` (foto) — Een hond kwijlt bij het geluid van een belletje, de voerbak is leeg
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe noem je het leren waarbij een dier een prikkel aan een gevolg koppelt, zoals een hond die kwijlt bij het geluid van zijn bak?
+- Gedrag en interactie — deel 1, vraag 16: `inprenting.svg` — Een rij jonge ganzen die achter een wandelende man aan loopt in plaats van achter hun moeder
+  - vraag: Wat is inprenting?
+- Gedrag en interactie — deel 2, vraag 7: `foto-teek-hond.webp` (foto) — Een hond met een teek in de nek, uitvergroot
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe noem je een organisme dat op of in een ander leeft en het schade toebrengt zonder het meteen te doden?
+- Gedrag en interactie — deel 2, vraag 18: `foto-twee-vogels-boom.webp` (foto) — Een koolmees in de kruin en een bonte specht op de stam van dezelfde boom
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Twee vogelsoorten eten insecten in dezelfde bomen, maar de ene zoekt in de kruin en de andere op de stam. Wat besluit je?
+- Materie- en energiestromen in een ecosysteem — deel 1, vraag 9: `plant-dag-nacht.svg` — Een plant overdag in de zon en dezelfde plant 's nachts onder de maan, met pijlen voor gassen in en uit en vraagtekens
+  - vraag: Waarom geeft een plant bij daglicht netto zuurstofgas af en in het donker netto koolstofdioxide?
+- Materie- en energiestromen in een ecosysteem — deel 1, vraag 19: `waterplant-belletjes.svg` — Een waterplant in een buisje water onder een lamp; uit de plant stijgen belletjes op die je kan tellen
+  - vraag: Een onderzoeker zet een waterplant in een buisje in het licht en meet de gasbelletjes. Wat meet zij?
+- Materie- en energiestromen in een ecosysteem — deel 2, vraag 5: `voedselweb.svg` — Een voedselweb met gras, konijn, muis, vos, uil en sprinkhaan, met pijlen die tonen wie door wie gegeten wordt
+  - vraag: Waarom geeft een voedselweb de werkelijkheid beter weer dan een voedselketen?
+- Materie- en energiestromen in een ecosysteem — deel 2, vraag 7: `energiepiramide.svg` — Een piramide met vier lagen: planten onderaan, daarboven planteneters, dan kleine en grote vleeseters; elke laag is veel smaller
+  - vraag: Waarom wordt een energiepiramide naar boven toe smaller?
+- Kringlopen, voedselrelaties en de mens — deel 1, vraag 3: `foto-koolstofkringloop.webp` (foto) — CO2 in de lucht: een pijl naar een boom, pijlen van een koe en een fabriek naar de lucht
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Welk proces haalt koolstofdioxide uit de lucht en zet de koolstof in organische stof om?
+- Kringlopen, voedselrelaties en de mens — deel 1, vraag 12: `wortelknolletjes.svg` — Wortel van een klaverplant met kleine bolletjes erop; een vergrootglas toont dat er bacteriën in zitten
+  - vraag: Klaver en bonen kunnen met hulp van bacteriën in hun wortelknolletjes stikstof uit de lucht gebruiken.
+- Kringlopen, voedselrelaties en de mens — deel 2, vraag 4: `draagkracht.svg` — Grafiek van een populatie die eerst snel groeit en daarna rond een stippellijn blijft schommelen; de stippellijn heeft een vraagteken
+  - vraag: Wat is de draagkracht van een gebied?
+- Kringlopen, voedselrelaties en de mens — deel 2, vraag 7: `successie.svg` — Vier tekeningen naast elkaar van hetzelfde stuk grond in de tijd: kale grond, dan grassen, dan struiken, dan een bos
+  - vraag: Hoe noem je het geleidelijk veranderen van een levensgemeenschap, zoals een kale bodem die bos wordt?
+- Levensreddend handelen — deel 1, vraag 16: `aed-toestel.svg` — Een AED-toestel met een groen hartje en een bliksemteken, twee kleefelektroden en een knop
+  - vraag: Wat doet een AED?
+- Levensreddend handelen — deel 2, vraag 3: `foto-brandwond-kraan.webp` (foto) — Een hand onder lauw stromend water aan de kraan
+  - bron: Shixart1985, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Person_rinsing_a_hand_under_a_black_faucet_at_a_bathroom_sink.jpg
+  - vraag: Hoe lang koel je een brandwond met lauw stromend water?
+- Wetenschappelijk onderzoek en STEM — deel 1, vraag 5: `proef-licht-plant.svg` — Twee groepen plantjes: de ene onder een felle lamp, de andere onder een zwakke lamp, met een meetlat ernaast
+  - vraag: Je onderzoekt of meer licht een plant sneller doet groeien. Wat is de afhankelijke variabele?
+- Wetenschappelijk onderzoek en STEM — deel 1, vraag 17: `proef-twee-factoren.svg` — Twee bakken plantjes: de ene staat bij de verwarming met een thermometer op 26 °C, de andere aan het raam op 16 °C; de ene bak krijgt ook meer licht
+  - vraag: Een proef met twee groepen plantjes geeft een verschil in lengte, maar de ene groep stond ook warmer. Wat is het probleem?
+- Wetenschappelijk onderzoek en STEM — deel 2, vraag 3: `microscoop.svg` — Een lichtmicroscoop met het oculair bovenaan en de objectieven onderaan de tubus; beide hebben een vraagteken met een getal
+  - vraag: Je kijkt door een oculair van 10 keer met een objectief van 40 keer. Hoeveel keer is de totale vergroting?
+- Wetenschappelijk onderzoek en STEM — deel 2, vraag 11: `grafiek-assen.svg` — Lege grafiek met twee assen en vraagtekens: wat komt op de horizontale en wat op de verticale as
+  - vraag: Wat zet je bij een grafiek op de horizontale as?
+
+## boost-doorstroom/fysica.json
+
+- Grootheden, eenheden en nauwkeurig meten — deel 1, vraag 5: `snelheidsmeter.svg` — Snelheidsmeter van een auto waarvan de naald op 72 km/h staat
+  - vraag: Een snelheid van \(72\) km/h omgerekend naar de SI-eenheid is:
+- Grootheden, eenheden en nauwkeurig meten — deel 1, vraag 15: `potlood-meetlat.svg` — Een potlood naast een meetlat: de punt valt tussen twee streepjes
+  - vraag: Een meting met een meetinstrument geeft altijd de exacte waarde van een grootheid.
+- Grootheden, eenheden en nauwkeurig meten — deel 2, vraag 9: `drie-maatcilinders.svg` — Drie maatcilinders van 10 mL, 100 mL en 1 L, en een kan met 0,8 L water dat je wil afmeten
+  - vraag: Je moet \(0{,}8\) L water afmeten. Welke maatcilinder is het geschiktst?
+- Grootheden, eenheden en nauwkeurig meten — deel 2, vraag 11: `veer-grafiek.svg` — Grafiek van de veerkracht tegen de lengteverandering: een rechte door de oorsprong, met een stijgingsdriehoekje en een vraagteken
+  - vraag: In een grafiek van de veerkracht in functie van de lengteverandering van een veer krijg je een rechte door de oorsprong. Wat betekent de steilheid van die rechte?
+- Eenparig rechtlijnige beweging — deel 1, vraag 2: `atletiekpiste.svg` — Een atletiekpiste van 400 m met een loper bij de start- en aankomstlijn
+  - vraag: Een loper legt één volledige ronde van \(400\) m af op een piste. Wat geldt?
+- Eenparig rechtlijnige beweging — deel 1, vraag 10: `getallenas-wandelaar.svg` — Een x-as in meter: een wandelaar vertrekt bij 20 m en stopt bij 95 m
+  - vraag: Een wandelaar vertrekt op positie \(x_{0} = 20\) m en wandelt in de positieve zin tot \(x = 95\) m. Hoe groot is de verplaatsing?
+- Eenparig rechtlijnige beweging — deel 2, vraag 3: `xt-stilstand.svg` — Een x(t)-grafiek met eerst een stijgende rechte, dan een horizontaal stuk met een vraagteken, dan weer stijgend
+  - vraag: Een x(t)-grafiek loopt een tijd lang horizontaal. Wat doet het voorwerp dan?
+- Eenparig rechtlijnige beweging — deel 2, vraag 8: `vt-oppervlakte.svg` — Een v(t)-grafiek met een horizontale lijn op −4 m/s van 0 tot 3 s; het vlak tussen de lijn en de tijdas is gekleurd
+  - vraag: In een v(t)-grafiek staat een horizontale lijn op \(-4\) m/s gedurende \(3{,}0\) s. Hoe groot is de verplaatsing?
+- Versnelde beweging, vrije val en verticale worp — deel 1, vraag 4: `vt-schuin.svg` — Een v(t)-grafiek met een schuine rechte die stijgt vanaf de oorsprong
+  - vraag: In een v(t)-grafiek is de lijn een schuine rechte die stijgt. Wat doet het voorwerp?
+- Versnelde beweging, vrije val en verticale worp — deel 1, vraag 11: `vt-a-en-b.svg` — Een v(t)-grafiek met twee stijgende rechten vanuit de oorsprong: A is steiler dan B
+  - vraag: Twee voorwerpen staan in dezelfde v(t)-grafiek. De rechte van A is steiler dan die van B. Wat geldt?
+- Versnelde beweging, vrije val en verticale worp — deel 2, vraag 4: `worp-omhoog.svg` — Een bal die recht omhoog gegooid wordt: pijlen voor de snelheid onderweg, bovenaan een vraagteken
+  - vraag: Welke uitspraken over het hoogste punt van een verticale worp naar boven zijn juist? Kruis alles aan wat juist is.
+- Versnelde beweging, vrije val en verticale worp — deel 2, vraag 10: `parachutist.svg` — Een parachutist aan een open valscherm, met een pijl naar beneden voor de zwaartekracht en een pijl naar boven voor de luchtweerstand
+  - vraag: Een parachutist valt eerst sneller en sneller, maar bereikt daarna een constante snelheid. Welke uitspraken zijn juist? Kruis alles aan wat juist is.
+- Krachten, krachtenbalans en zwaartekracht — deel 1, vraag 2: `boek-op-tafel.svg` — Een boek dat stil op een tafel ligt, met twee krachtpijlen: één naar beneden en één naar boven, elk met een vraagteken
+  - vraag: Een boek ligt stil op een tafel. Welke krachten werken erop?
+- Krachten, krachtenbalans en zwaartekracht — deel 1, vraag 7: `slee-touw.svg` — Een kind trekt een slee met een touw dat schuin omhoog loopt; de trekkracht langs het touw is getekend
+  - vraag: Een slee wordt met een koord onder een hoek naar voren getrokken. In welke twee componenten ontbind je die kracht het best?
+- Krachten, krachtenbalans en zwaartekracht — deel 2, vraag 7: `twee-veren.svg` — Twee verschillende veren met eenzelfde blokje eraan: veer A rekt verder uit dan veer B
+  - vraag: Je hangt dezelfde massa aan twee verschillende veren. Veer A rekt verder uit dan veer B. Wat geldt?
+- Archimedeskracht, moment en evenwicht — deel 1, vraag 8: `schip-en-bout.svg` — Een bak water: een groot stalen schip drijft, een kleine stalen bout ligt op de bodem
+  - vraag: Waarom drijft een zwaar stalen schip, terwijl een stalen bout zinkt?
+- Archimedeskracht, moment en evenwicht — deel 1, vraag 11: `foto-dynamometer-water.webp` (foto) — Twee dynamometers met dezelfde steen: in de lucht 50 N, in water 32 N
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Een steen van \(50\) N hangt aan een dynamometer en wordt in water gedompeld. De dynamometer wijst \(32\) N aan. Hoe groot is de archimedeskracht?
+- Archimedeskracht, moment en evenwicht — deel 2, vraag 5: `moersleutels.svg` — Een moer die je losdraait: met een korte en met een lange sleutel, met dezelfde handkracht aan het uiteinde
+  - vraag: Waarom gaat een moer losdraaien makkelijker met een lange sleutel dan met een korte?
+- Archimedeskracht, moment en evenwicht — deel 2, vraag 7: `wip-kinderen.svg` — Een wip met een draaipunt in het midden: links een kind van 30 kg op 1,2 m, rechts een kind van 36 kg op een onbekende afstand
+  - vraag: Op een wip zit links een kind van \(30\) kg op \(1{,}2\) m van het draaipunt. Rechts zit een kind van \(36\) kg. Op welke afstand moet dat zitten voor evenwicht?
+- Druk bij vaste stoffen en in vloeistoffen — deel 1, vraag 5: `sneeuwschoenen.svg` — Twee mensen in de sneeuw: de ene met gewone schoenen zakt diep weg, de andere met grote sneeuwschoenen blijft bovenop
+  - vraag: Waarom zak je met sneeuwschoenen minder diep in de sneeuw?
+- Druk bij vaste stoffen en in vloeistoffen — deel 1, vraag 9: `blok-twee-zijden.svg` — Hetzelfde blok op een tafel: links liggend op zijn grootste zijde, rechts rechtop op zijn kleinste zijde
+  - vraag: Je legt hetzelfde blok op zijn kleinste zijde in plaats van op zijn grootste. Wat gebeurt er met de druk op de tafel?
+- Druk bij vaste stoffen en in vloeistoffen — deel 2, vraag 7: `hydraulische-pers.svg` — Een hydraulische pers: een kleine zuiger links met een kleine kracht naar beneden, een grote zuiger rechts die een auto omhoog duwt
+  - vraag: In een hydraulische pers duw je op een kleine zuiger en komt er een grote kracht uit de grote zuiger. Hoe kan dat?
+- Druk bij vaste stoffen en in vloeistoffen — deel 2, vraag 12: `vaten-zelfde-diepte.svg` — Een smalle buis en een breed vat gevuld met water tot dezelfde hoogte, met op dezelfde diepte een punt A en een punt B
+  - vraag: De hydrostatische druk op dezelfde diepte is in een smalle buis even groot als in een breed vat.
+- Gassen, temperatuur en de gaswetten — deel 1, vraag 1: `gas-deeltjes-vat.svg` — Een gesloten vat met gasdeeltjes die alle kanten op bewegen en tegen de wanden botsen
+  - vraag: Hoe ontstaat de druk van een gas op de wand van zijn vat? Kruis alles aan wat juist is.
+- Gassen, temperatuur en de gaswetten — deel 1, vraag 7: `luchtlagen-berg.svg` — Een berg met een dorpje onderaan en een klimmer bovenaan; de luchtdeeltjes zitten onderaan dicht op elkaar en bovenaan ver uit elkaar
+  - vraag: Waarom neemt de luchtdruk af als je hoger komt in de atmosfeer?
+- Gassen, temperatuur en de gaswetten — deel 2, vraag 4: `spuit-samendrukken.svg` — Een afgesloten spuit met lucht: eerst 3,0 L bij 2,0 bar, daarna samengedrukt tot 1,0 L bij dezelfde temperatuur
+  - vraag: Een gas van \(3{,}0\) L bij \(2{,}0\) bar wordt bij gelijke temperatuur samengedrukt tot \(1{,}0\) L. Wat is de nieuwe druk?
+- Gassen, temperatuur en de gaswetten — deel 2, vraag 14: `spuitbus-zon.svg` — Een spuitbus die in de felle zon op een vensterbank ligt
+  - vraag: Een spuitbus mag in de zon liggen, want de druk in een gesloten vat verandert niet met de temperatuur.
+- Arbeid, energie, vermogen en rendement — deel 1, vraag 5: `doos-dragen.svg` — Iemand draagt een doos horizontaal door een kamer: de kracht van de armen wijst omhoog, de verplaatsing horizontaal
+  - vraag: Je draagt een doos horizontaal door een kamer. Welke arbeid verricht de kracht waarmee je de doos omhoog houdt?
+- Arbeid, energie, vermogen en rendement — deel 1, vraag 8: `optillen-3m.svg` — Een krat van 5,0 kg wordt van de grond 3,0 m omhoog getild tot op een plank
+  - vraag: Een massa van \(5{,}0\) kg wordt \(3{,}0\) m omhoog getild. Hoeveel potentiële gravitationele energie komt erbij?
+- Arbeid, energie, vermogen en rendement — deel 2, vraag 6: `sankey-lamp.svg` — Energiestroomdiagram van een lamp: 60 J elektrische energie komt binnen, een smalle pijl van 9 J licht gaat verder, een brede pijl warmte buigt af
+  - vraag: Een lamp krijgt \(60\) J elektrische energie en geeft \(9{,}0\) J licht. Wat is het rendement?
+- Arbeid, energie, vermogen en rendement — deel 2, vraag 8: `bal-valt-muur.svg` — Een bal valt van een muur naar beneden, met de snelheid die onderweg groter wordt
+  - vraag: Een bal valt van een muur. Welke omzetting gebeurt er tijdens de val?
+- Warmte, faseovergangen en de warmtebalans — deel 1, vraag 3: `warmtetransport-drie.svg` — Een pan op een vuur met drie soorten warmtetransport aangeduid door A, B en C: door het handvat, door het bewegende water en als straling naar de hand
+  - vraag: Welke vormen van warmtetransport bestaan er?
+- Warmte, faseovergangen en de warmtebalans — deel 1, vraag 15: `metaal-en-hout.svg` — Een metalen lepel en een houten lepel die al uren in dezelfde kamer liggen, met een thermometer die 20 °C aangeeft
+  - vraag: Metaal en hout van dezelfde temperatuur voelen even koud aan.
+- Warmte, faseovergangen en de warmtebalans — deel 2, vraag 2: `fasen-driehoek.svg` — Drie toestanden vast, vloeibaar en gas met pijlen ertussen; de pijl van vast rechtstreeks naar gas heeft een vraagteken
+  - vraag: Hoe noemt men de overgang van vast rechtstreeks naar gas?
+- Warmte, faseovergangen en de warmtebalans — deel 2, vraag 5: `opwarmingscurve.svg` — Opwarmingscurve van ijs: de temperatuur stijgt, blijft dan een tijd vlak op 0 °C (met vraagteken), stijgt dan weer
+  - vraag: Wat betekent een horizontaal stuk in een opwarmingscurve van een stof?
+- Elektrische stroom, spanning en weerstand — deel 1, vraag 3: `lamp-230v.svg` — Een gloeilamp op 230 V waar een stroom van 0,50 A door loopt
+  - vraag: Door een lamp staat \(230\) V en er loopt \(0{,}50\) A. Hoe groot is haar weerstand?
+- Elektrische stroom, spanning en weerstand — deel 1, vraag 7: `ampere-waar.svg` — Een stroomkring met een bron en een lamp; een ampèremeter met een vraagteken: hoe moet die erin?
+  - vraag: Hoe sluit je een ampèremeter aan?
+- Elektrische stroom, spanning en weerstand — deel 2, vraag 4: `parallel-30-60.svg` — Een schakeling met twee weerstanden van 30 Ω en 60 Ω in parallel over een bron
+  - vraag: Twee weerstanden van \(30\) \(\Omega\) en \(60\) \(\Omega\) staan parallel. Hoe groot is de substitutieweerstand?
+- Elektrische stroom, spanning en weerstand — deel 2, vraag 8: `kerstsnoer-serie.svg` — Een snoer lampjes achter elkaar in één kring met een bron; één lampje is stuk en alle lampjes zijn uit
+  - vraag: Een kerstboomsnoer in serie gaat helemaal uit als één lampje stuk is. Waarom?
+- Licht: weerkaatsing, breking en lenzen — deel 1, vraag 7: `vlakke-spiegel.svg` — Een kind staat 2 m voor een vlakke spiegel; achter de spiegel zie je een vaag spiegelbeeld op een onbekende afstand
+  - vraag: Hoe ver lijkt het beeld in een vlakke spiegel achter de spiegel te liggen?
+- Licht: weerkaatsing, breking en lenzen — deel 1, vraag 9: `kernschaduw.svg` — Een kleine lamp, een bal en een scherm: achter de bal ligt een donkere zone op het scherm, met een vraagteken
+  - vraag: Hoe ontstaat er een kernschaduw achter een voorwerp?
+- Licht: weerkaatsing, breking en lenzen — deel 2, vraag 4: `stok-in-water.svg` — Een stok die schuin in een bak water staat en aan het wateroppervlak geknikt lijkt
+  - vraag: Waarom lijkt een stok die schuin in het water staat, geknikt?
+- Licht: weerkaatsing, breking en lenzen — deel 2, vraag 8: `bolle-lens-ver.svg` — Een bolle lens met de brandpunten F en 2F aan beide kanten; een voorwerpspijl staat verder dan 2F, het beeld is een vraagteken
+  - vraag: Een voorwerp staat verder van een bolle lens dan het dubbele van de brandpuntsafstand. Welk beeld krijg je?
+- Veilig werken, meten en onderzoek — deel 1, vraag 3: `multimeter-draaiknop.svg` — De draaiknop van een multimeter met standen zoals DCV, ACV, DCA en Ω
+  - vraag: Welke stand van een multimeter gebruik je om een gelijkspanning te meten?
+- Veilig werken, meten en onderzoek — deel 1, vraag 6: `meniscus-aflezen.svg` — Een vergrote maatcilinder met een holle vloeistofrand en drie leeslijnen A, B en C
+  - vraag: Waar lees je het peil van een vloeistof in een maatcilinder af?
+- Veilig werken, meten en onderzoek — deel 2, vraag 10: `bekers-afkoelen.svg` — Drie bekers van glas, metaal en piepschuim met heet water en een thermometer in elk
+  - vraag: Je onderzoekt hoe snel water afkoelt in verschillende bekers. Wat houd je gelijk?
+
+## boost-doorstroom/natuurwetenschappen.json
+
+- Water en homeostase bij planten — deel 1, vraag 6: `wortelharen.svg` — Een wortelpunt onder de grond met heel veel fijne uitstulpinkjes; een vergrootglas toont één uitstulping met waterdruppeltjes ernaartoe
+  - vraag: Met welk deel neemt een plant het grootste deel van haar water op?
+- Water en homeostase bij planten — deel 1, vraag 17: `biologie-boost/huidmondje.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe heten de twee boonvormige cellen die samen een huidmondje openen en sluiten?
+- Water en homeostase bij planten — deel 2, vraag 13: `biologie-boost/tropie-kiemplant.svg` (hergebruikt uit een ander vak)
+  - vraag: Een plant op de vensterbank groeit duidelijk naar het raam toe. Hoe komt dat?
+- Van prikkel tot reactie, en het oog — deel 2, vraag 4: `biologie-boost/foto-oog-vooraanzicht.webp` (hergebruikt uit een ander vak)
+  - vraag: Hoe heet de opening in het midden van de iris waardoor het licht naar binnen gaat?
+- Het zenuwstelsel — deel 1, vraag 9: `biologie-boost/neuron-ranvier.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe heet de onderbreking in de myelineschede waar de impuls als het ware naartoe springt?
+- Het zenuwstelsel — deel 2, vraag 18: `biologie-boost/foto-reflexboog.webp` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de hele weg die een impuls bij een reflex aflegt, van receptor tot effector?
+- Spieren, klieren en hormonen — deel 1, vraag 4: `biologie-boost/foto-arm-spierpaar.webp` (hergebruikt uit een ander vak)
+  - vraag: Wat betekent het dat de biceps en de triceps elkaars antagonist zijn?
+- Spieren, klieren en hormonen — deel 2, vraag 5: `foto-hypofyse.webp` (foto) — Doorsnede van het hoofd met een kleine klier onderaan de hersenen in het rood
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Hoe heet de klier onderaan de hersenen die veel andere klieren aanstuurt?
+- Spieren, klieren en hormonen — deel 2, vraag 9: `biologie-boost/glucose-maaltijd.svg` (hergebruikt uit een ander vak)
+  - vraag: Je glucosegehalte in het bloed stijgt na een maaltijd. Wat gebeurt er? Kruis alles aan wat juist is.
+- Voortplanting en de hormonale regeling — deel 1, vraag 5: `biologie-boost/cyclus-28-dagen.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je het vrijkomen van de eicel uit de eierstok, rond het midden van de cyclus?
+- Voortplanting en de hormonale regeling — deel 1, vraag 18: `biologie-boost/vrouwelijke-organen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waar vindt de bevruchting normaal plaats?
+- Biodiversiteit en micro-organismen — deel 2, vraag 1: `biologie-boost/gist-deeg.svg` (hergebruikt uit een ander vak)
+  - vraag: Welk micro-organisme laat brood rijzen?
+- Gedrag, interactie en ecosystemen — deel 1, vraag 4: `biologie-boost/foto-pavlov-hond.webp` (hergebruikt uit een ander vak)
+  - vraag: Een hond kwijlt bij het geluid van de voerbak, nog voor hij eten ziet. Hoe heet dat?
+- Gedrag, interactie en ecosystemen — deel 1, vraag 10: `biologie-boost/foto-teek-hond.webp` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de interactie waarbij het ene organisme voordeel heeft en het andere er schade van ondervindt?
+- Gedrag, interactie en ecosystemen — deel 2, vraag 6: `biologie-boost/voedselweb.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom is een voedselweb een betere voorstelling dan één voedselketen?
+- Gedrag, interactie en ecosystemen — deel 2, vraag 18: `biologie-boost/energiepiramide.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom zijn er in een ecosysteem veel meer planten dan toproofdieren?
+- Mengsels en zuivere stoffen — deel 1, vraag 1: `chemie-boost/deeltjes-stof-mengsel.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat is een zuivere stof?
+- Mengsels en zuivere stoffen — deel 1, vraag 5: `chemie-boost/suspensie-sap.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je een mengsel van vaste deeltjes die zweven in een vloeistof?
+- Mengsels en zuivere stoffen — deel 2, vraag 11: `chromatografie.svg` — Een strook papier in een bekerglas met een laagje water: de stip van een stift is opgeschoven en uit elkaar gegaan in verschillende kleurvlekken
+  - vraag: Wat gebeurt er bij chromatografie?
+- Enkelvoudige en samengestelde stoffen, en chemische reacties — deel 1, vraag 13: `chemie-boost/grafiet-diamant.svg` (hergebruikt uit een ander vak)
+  - vraag: Grafiet en diamant zijn allebei opgebouwd uit koolstof. Hoe komt het dat ze zo verschillen?
+- Enkelvoudige en samengestelde stoffen, en chemische reacties — deel 2, vraag 12: `chemie-boost/balans-gesloten-fles.svg` (hergebruikt uit een ander vak)
+  - vraag: Je verbrandt magnesium in een afgesloten vat en weegt opnieuw. Wat lees je af?
+- Enkelvoudige en samengestelde stoffen, en chemische reacties — deel 2, vraag 14: `chemie-boost/energiediagram-as.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke assen staan er op een energiediagram van een reactie?
+- De bouw van het atoom en het periodiek systeem — deel 1, vraag 1: `chemie-boost/atoommodel.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke deeltjes zitten in de atoomkern?
+- De bouw van het atoom en het periodiek systeem — deel 1, vraag 8: `chemie-boost/kern-stadion.svg` (hergebruikt uit een ander vak)
+  - vraag: Waar zit bijna de hele massa van een atoom?
+- De bouw van het atoom en het periodiek systeem — deel 2, vraag 19: `chemie-boost/pse-kolom.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je een verticale kolom in het periodiek systeem?
+- Chemische bindingen en roosters — deel 2, vraag 1: `chemie-boost/ionen-zout.svg` (hergebruikt uit een ander vak)
+  - vraag: Welk roostertype hoort bij keukenzout?
+- Chemische bindingen en roosters — deel 2, vraag 8: `chemie-boost/grafiet-diamant.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom geleidt grafiet elektriciteit en diamant niet, terwijl ze allebei uit koolstof bestaan?
+- Stoffen classificeren en benoemen — deel 2, vraag 2: `chemie-boost/alkanen-reeks.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoeveel koolstofatomen heeft butaan?
+- Stoffen in water, reacties en berekeningen — deel 1, vraag 1: `chemie-boost/zout-dissocieert.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat gebeurt er met een zout als het in water oplost?
+- Stoffen in water, reacties en berekeningen — deel 1, vraag 7: `chemie-boost/ph-schaal.svg` (hergebruikt uit een ander vak)
+  - vraag: Een oplossing met pH \(3\) is zuurder dan een oplossing met pH \(5\).
+- Rechtlijnige bewegingen — deel 1, vraag 9: `fysica-boost/xt-stilstand.svg` (hergebruikt uit een ander vak)
+  - vraag: Een x(t)-grafiek loopt een tijdje vlak. Wat doet de puntmassa dan?
+- Rechtlijnige bewegingen — deel 1, vraag 20: `fietser-heen-terug.svg` — Een fietser rijdt 10 km naar het oosten en daarna 10 km terug naar het westen, tot aan het startpunt
+  - vraag: Een fietser rijdt \(10\) kilometer naar het oosten en daarna \(10\) kilometer terug naar het westen. Wat is zijn verplaatsing?
+- Rechtlijnige bewegingen — deel 2, vraag 12: `fysica-boost/vt-a-en-b.svg` (hergebruikt uit een ander vak)
+  - vraag: Twee auto's hebben elk een v(t)-grafiek die vanuit nul stijgt, de ene steiler dan de andere. Wat weet je?
+- Vrije val, verticale worp en krachten — deel 1, vraag 4: `fysica-boost/worp-omhoog.svg` (hergebruikt uit een ander vak)
+  - vraag: Je gooit een bal recht naar boven. Wat gebeurt er in het hoogste punt?
+- Vrije val, verticale worp en krachten — deel 1, vraag 13: `fysica-boost/boek-op-tafel.svg` (hergebruikt uit een ander vak)
+  - vraag: Een boek ligt stil op een tafel. Welke krachten werken erop?
+- Vrije val, verticale worp en krachten — deel 1, vraag 14: `fysica-boost/parachutist.svg` (hergebruikt uit een ander vak)
+  - vraag: Een parachutist valt na een tijdje met een constante snelheid. Wat weet je dan?
+- Vrije val, verticale worp en krachten — deel 2, vraag 7: `fysica-boost/twee-veren.svg` (hergebruikt uit een ander vak)
+  - vraag: Een veer met een grotere veerconstante rekt bij dezelfde kracht minder uit.
+- Vrije val, verticale worp en krachten — deel 2, vraag 8: `krachten-90-graden.svg` — Twee krachten van 30 N en 40 N die in hetzelfde punt aangrijpen en loodrecht op elkaar staan
+  - vraag: Twee krachten van \(30\) en \(40\) newton werken op hetzelfde punt en maken een hoek van \(90\) graden. Hoe groot is de resultante?
+- Druk en de gaswetten — deel 1, vraag 4: `fysica-boost/sneeuwschoenen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom zak je met sneeuwschoenen minder diep weg in de sneeuw?
+- Druk en de gaswetten — deel 1, vraag 14: `fysica-boost/hydraulische-pers.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom staat een hydraulische pers met een kleine kracht een grote kracht te leveren?
+- Druk en de gaswetten — deel 1, vraag 16: `fysica-boost/blok-twee-zijden.svg` (hergebruikt uit een ander vak)
+  - vraag: Je legt dezelfde baksteen eerst op zijn platte kant en dan op zijn smalle kant. Wat verandert er?
+- Druk en de gaswetten — deel 2, vraag 1: `fysica-boost/gas-deeltjes-vat.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe ontstaat de druk van een gas volgens het deeltjesmodel?
+- Druk en de gaswetten — deel 2, vraag 16: `ballon-koelkast.svg` — Links een stevig opgeblazen ballon bij kamertemperatuur, rechts dezelfde ballon die wat slapper is na een uur in de koelkast
+  - vraag: Waarom loopt een ballon die je in de koelkast legt, wat leeg?
+- Arbeid, energie, vermogen en rendement — deel 1, vraag 3: `fysica-boost/doos-dragen.svg` (hergebruikt uit een ander vak)
+  - vraag: Een kracht die loodrecht op de verplaatsing staat, verricht geen arbeid.
+- Arbeid, energie, vermogen en rendement — deel 1, vraag 8: `fysica-boost/bal-valt-muur.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke energieomzetting gebeurt er bij een vallende steen?
+- Arbeid, energie, vermogen en rendement — deel 2, vraag 14: `schommel.svg` — Een kind op een schommel: in het hoogste punt links, door het laagste punt in het midden en weer hoog rechts
+  - vraag: Welke uitspraken over de energiebalans van een slingerende schommel zijn juist? Kruis alles aan wat juist is.
+- Warmte en faseovergangen — deel 1, vraag 4: `fysica-boost/warmtetransport-drie.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke vormen van warmtetransport zijn er? Kruis alles aan wat juist is.
+- Warmte en faseovergangen — deel 1, vraag 13: `tegels-en-tapijt.svg` — Een blote voet op een tegelvloer en een blote voet op een tapijt, in dezelfde kamer van 20 °C
+  - vraag: Waarom voelt een tegelvloer kouder aan dan een tapijt bij dezelfde temperatuur?
+- Warmte en faseovergangen — deel 2, vraag 5: `fysica-boost/fasen-driehoek.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de overgang van vast rechtstreeks naar gas?
+- Warmte en faseovergangen — deel 2, vraag 11: `fysica-boost/opwarmingscurve.svg` (hergebruikt uit een ander vak)
+  - vraag: Een smeltcurve van een zuivere stof heeft een vlak stuk. Wat gebeurt er in dat stuk?
+- Elektriciteit en de wet van Ohm — deel 1, vraag 4: `kring-12-volt.svg` — Een stroomkring met een bron van 12 V en een weerstand van 4 Ω, met een ampèremeter met een vraagteken
+  - vraag: Je legt \(12\) volt over een weerstand van \(4\) ohm. Hoe groot is de stroomsterkte?
+- Elektriciteit en de wet van Ohm — deel 2, vraag 20: `stekkerdoos-vol.svg` — Een stekkerdoos aan één stopcontact met een wasmachine, een oven, een waterkoker en een strijkijzer erop aangesloten
+  - vraag: Je zekering slaat af zodra je de wasmachine en de oven samen aanzet. Wat is er aan de hand?
+
+## boost-doorstroom/geschiedenis.json
+
+- Het historisch referentiekader — deel 1, vraag 2: `tijdbalk-periodes.svg` — Een tijdbalk met de westerse periodes in vakjes; het vakje meteen na de klassieke oudheid heeft een vraagteken
+  - vraag: Welke periode komt meteen na de klassieke oudheid?
+- Het historisch referentiekader — deel 1, vraag 13: `vier-domeinen.svg` — Vier vakjes voor de maatschappelijke domeinen politiek, economisch, sociaal en cultureel, en een kerkje met een vraagteken: in welk vakje hoort het?
+  - vraag: In welk maatschappelijk domein hoort een godsdienst thuis?
+- Het historisch referentiekader — deel 2, vraag 2: `ruraal-stedelijk.svg` — Links een landschap met velden, een boerderij en bomen, rechts een stad met huizen en een kerktoren; erboven de vraag wat ruraal betekent
+  - vraag: Wat betekent 'ruraal'?
+- Het historisch referentiekader — deel 2, vraag 8: `tijdbalk-476.svg` — Een tijdbalk van 300 tot 700 met een rode streep bij 476: links staat klassieke oudheid, rechts een volgende periode
+  - vraag: Het einde van het West-Romeinse Rijk wordt gebruikt als grens tussen de klassieke oudheid en de middeleeuwen.
+- Van Rome naar de Franken — deel 1, vraag 14: `erfrecht-verdeling.svg` — Een koning met een kroon en drie zonen; het rijk wordt bij zijn dood in drie stukken verdeeld
+  - vraag: Wat houdt het Frankische erfrecht in?
+- Van Rome naar de Franken — deel 2, vraag 12: `verdun-drie-delen.svg` — Schets van een groot rijk dat in drie stroken uiteenvalt, met pijlen uit elkaar
+  - vraag: Is het Verdrag van Verdun een voorbeeld van eenheid of van verdeeldheid?
+- Standen, domein en stad — deel 1, vraag 14: `drieslagstelsel.svg` — Drie velden van een dorp: op het eerste wintergraan, op het tweede zomergraan, het derde ligt er ongebruikt bij en heeft een vraagteken
+  - vraag: Hoe noem je het deel van de grond dat een jaar niet bewerkt wordt om te herstellen?
+- Standen, domein en stad — deel 1, vraag 20: `drie-standen-prent.svg` — Een prent zoals in een middeleeuws handschrift: een geestelijke die bidt, een ridder met zwaard en een boer met een spade, met een pennenveer erbij
+  - vraag: Waarom is de voorstelling van de drie standen zelf een bron die je kritisch moet bekijken?
+- Standen, domein en stad — deel 2, vraag 2: `stad-aan-rivier.svg` — Een middeleeuwse stad met een muur en een kerktoren aan een brede rivier, met schepen die aanmeren
+  - vraag: Waarom ontstonden veel steden aan een rivier?
+- Standen, domein en stad — deel 2, vraag 13: `belfort-en-kerk.svg` — Twee torens naast elkaar: een kerktoren met een kruis en een belfort met een klok en een wapenschild
+  - vraag: Het belfort was het wereldlijke tegenbeeld van de kerktoren: het luidde de klok van de stad en bewaarde haar oorkonden.
+- Geloof, kunst en macht in de middeleeuwen — deel 1, vraag 14: `bogen-rond-spits.svg` — Twee vensters naast elkaar: links een ronde boog, rechts een boog met een punt bovenaan die een vraagteken heeft
+  - vraag: Hoe noem je de boog met een punt bovenaan, kenmerkend voor de gotiek?
+- Geloof, kunst en macht in de middeleeuwen — deel 2, vraag 12: `zijderoute.svg` — Schets van Europa links en China rechts, verbonden door een lange stippellijn over land met kamelen, en een lijn over zee
+  - vraag: Hoe noem je de handelswegen die het Westen met China verbonden?
+- De 'Nieuwe' Wereld en de driehoekshandel — deel 1, vraag 3: `astrolabium.svg` — Een rond koperen meetinstrument met een ring om het op te hangen, een schaalverdeling en een draaibaar vizier
+  - vraag: Welk instrument gebruikte een zeevaarder om op open zee zijn breedtegraad te bepalen?
+- De 'Nieuwe' Wereld en de driehoekshandel — deel 2, vraag 1: `driehoekshandel.svg` — Schema van een driehoek van scheepsroutes over de oceaan tussen drie werelddelen, met pijlen; de namen van de hoekpunten zijn vraagtekens
+  - vraag: Welke drie hoekpunten had de driehoekshandel?
+- De 'Nieuwe' Wereld en de driehoekshandel — deel 2, vraag 3: `driehoekshandel-oversteek.svg` — Schema van de driehoekshandel tussen Europa, West-Afrika en Amerika; de oversteek van Afrika naar Amerika is rood
+  - vraag: Hoe noemt men de oversteek van Afrika naar Amerika in de driehoekshandel?
+- Humanisme, Reformatie, renaissance en barok — deel 1, vraag 4: `drukpers.svg` — Een oude houten drukpers met een grote schroef en een hendel, en een stapel bedrukte bladen
+  - vraag: De boekdrukkunst hielp de ideeën van de humanisten snel verspreiden.
+- Humanisme, Reformatie, renaissance en barok — deel 1, vraag 9: `kerkdeur-stellingen.svg` — Een grote houten kerkdeur waarop iemand een blad met een lange lijst punten vastnagelt; erboven het jaartal 1517
+  - vraag: Welke monnik hing in 1517 zijn stellingen tegen de aflaathandel op?
+- Humanisme, Reformatie, renaissance en barok — deel 2, vraag 3: `perspectief.svg` — Een tekening van een lange gang met tegels en zuilen: alle lijnen lopen naar één punt in het midden
+  - vraag: Het perspectief laat toe om op een plat vlak de indruk van diepte te wekken.
+- Vorsten, opstand en de Verlichting — deel 1, vraag 3: `zonne-embleem.svg` — Een gouden zon met een gezicht en stralen, het teken dat een Franse koning voor zichzelf koos
+  - vraag: Welke Franse koning noemde men de Zonnekoning?
+- Vorsten, opstand en de Verlichting — deel 2, vraag 3: `drie-machten.svg` — Drie zuilen onder één dak: wetgevende macht, uitvoerende macht en rechterlijke macht; boven het dak een vraagteken bij de denker achter het idee
+  - vraag: Welke filosoof verdedigde de scheiding der machten?
+- Amerika, Frankrijk en de industriële omwenteling — deel 1, vraag 9: `burcht-parijs.svg` — Een zware burcht met acht ronde torens en een gracht, die op 14 juli 1789 bestormd werd
+  - vraag: Welke gevangenis in Parijs werd op 14 juli 1789 bestormd?
+- Amerika, Frankrijk en de industriële omwenteling — deel 2, vraag 3: `stoommachine.svg` — Schema van een machine: een ketel met vuur eronder, stoom die een zuiger in een cilinder heen en weer duwt, en een groot vliegwiel
+  - vraag: Welke machine zette warmte om in beweging en dreef de fabrieken aan?
+- Het Ottomaanse Rijk en samenlevingen vergelijken — deel 1, vraag 18: `moskee-koepels.svg` — Een gebouw met een grote centrale koepel, kleinere halve koepels eromheen en vier slanke torens met een spitse punt
+  - vraag: Waaraan herken je Ottomaanse bouwkunst?
+- Het Ottomaanse Rijk en samenlevingen vergelijken — deel 2, vraag 18: `anachronisme.svg` — Een middeleeuwse ridder in harnas die op een smartphone kijkt
+  - vraag: Wat is een anachronisme?
+- Redeneren met historische bronnen — deel 1, vraag 4: `bron-oud-nieuw.svg` — Links een oude oorkonde met een zegel uit de middeleeuwen, rechts een modern geschiedenisboek over de middeleeuwen
+  - vraag: Wat is het verschil tussen een primaire en een secundaire bron?
+- Redeneren met historische bronnen — deel 1, vraag 14: `scherven-en-munt.svg` — Opgegraven voorwerpen: scherven van een pot, een munt en een stuk van een muur in de grond
+  - vraag: Hoe noem je een bron die geen woorden gebruikt maar een voorwerp of gebouw is?
+
+## spark/aardrijkskunde.json
+
+- Een kaart lezen — deel 2, vraag 19: `foto-horizon.webp` (foto) — Een vlak polderlandschap met de lijn in de verte waar lucht en land elkaar raken
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: De denkbeeldige lijn in de verte waar de lucht en de aarde elkaar lijken te raken, heet de ___.
+- De lagen van een landschap — deel 1, vraag 13: `foto-bodem-trechters.webp` (foto) — Drie trechters met drie soorten grond waar water verschillend snel doorloopt
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Welke bodemsoort houdt het water het langst vast?
+- De lagen van een landschap — deel 2, vraag 12: `foto-lintbebouwing.webp` (foto) — Luchtbeeld van een lange weg met aan beide kanten één rij huizen tussen de weiden
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Langs een gewestweg staan huizen in één rij aan beide kanten, kilometers ver. Hoe heet dat?
+- De lagen van een landschap — deel 2, vraag 14: `foto-groeve.webp` (foto) — Een grote open put waar steen uitgegraven wordt, met graafmachines en dumpers
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Een put waaruit steen of zand gehaald wordt, noem je een ___.
+- De aarde beweegt en slijt — deel 1, vraag 1: `foto-as-dorp.webp` (foto) — Een dorp met daken, auto's en velden onder een laag grijze as
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: In een streek staat op een ochtend een laag grijze as over de velden en de daken. Wat is daar gebeurd?
+- De aarde beweegt en slijt — deel 1, vraag 9: `foto-krater.webp` (foto) — Een vulkaan schuin van bovenaf, met de trechtervormige opening bovenaan
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: De trechtervormige opening bovenaan een vulkaan heet de ___.
+- De aarde beweegt en slijt — deel 2, vraag 1: `foto-muur-brokkelt.webp` (foto) — Een oude muur waarvan de stenen afbrokkelen, met gruis onderaan
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Aan een oude kerk brokkelen de stenen aan de buitenkant af. Wat gebeurt daar?
+- De aarde beweegt en slijt — deel 2, vraag 11: `foto-duin.webp` (foto) — Een zandheuvel met helmgras aan de kust
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Een heuvel van zand die door de wind is opgewaaid, noem je een ___.
+- Het weer en zijn uitschieters — deel 2, vraag 1: `foto-straat-blank.webp` (foto) — Een dorpsstraat die blank staat naast een akker waar modder afgespoeld is
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Na een nacht met heel veel regen staat een straat blank en is een stuk van een akker weggespoeld. Wat gebeurde er?
+- De mens verandert het landschap — deel 1, vraag 11: `foto-terril.webp` (foto) — Een hoge heuvel van donker afvalgesteente naast een oude mijntoren
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: De kunstmatige heuvel van afvalgesteente naast een oude steenkoolmijn heet een ___.
+- De mens verandert het landschap — deel 2, vraag 15: `foto-wadi.webp` (foto) — Een ondiepe, met gras begroeide kom met regenwater naast een bedrijfsgebouw
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Een bedrijf legt op zijn terrein een wadi aan, een ondiepe kom waar regenwater in kan zakken. Onder welke P van het 5P-model valt dat vooral?
+- Het landschap op het terrein — deel 2, vraag 3: `foto-knotwilgen.webp` (foto) — Een rij knotwilgen langs een gracht in een weide
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Je ziet in het midden van een weide een rij knotwilgen langs een gracht. Wat is dat?
+
+## spark/natuurwetenschappen.json
+
+- Cellen, weefsels en organen — deel 2, vraag 20: `foto-uicellen.webp` (foto) — Uicellen zoals je ze door een microscoop ziet
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom bekijk je een stukje ui onder een microscoop en niet met een loep?
+- Fotosynthese en de plant — deel 2, vraag 6: `foto-plant-groen-geel.webp` (foto) — Twee dezelfde potplanten: de ene groen, de andere bleek en geel
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom worden de bladeren van een plant in een donkere kast na een tijd geel?
+- Ecologie en biodiversiteit — deel 2, vraag 11: `foto-ijsbeer.webp` (foto) — Een ijsbeer op het ijs
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom heeft een ijsbeer een dikke vetlaag en kleine oren?
+- Ecologie en biodiversiteit — deel 2, vraag 12: `foto-haas-en-vos.webp` (foto) — De kop van een haas en van een vos van voren, zodat je ziet waar de ogen staan
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Een haas heeft ogen aan de zijkant van zijn kop, een vos vooraan. Wat verklaart dat?
+- Ecologie en biodiversiteit — deel 2, vraag 15: `foto-sneeuwhaas.webp` (foto) — Een haas met witte wintervacht in de sneeuw
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom is een wintervacht van een haas in de sneeuw wit?
+- Ecologie en biodiversiteit — deel 2, vraag 16: `foto-algen-vijver.webp` (foto) — Een vijver vol groene algen naast een akker waar mest uitgereden wordt
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: In een vijver wordt mest van een akker gespoeld. Er komen enorm veel algen. Wat gebeurt er daarna?
+- Ecologie en biodiversiteit — deel 2, vraag 18: `foto-zwammen-stam.webp` (foto) — Zwammen en paddenstoelen op een omgevallen, half vergane boomstam
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Welke rol speelt een schimmel op een dode boomstam?
+- Materie, stoffen en mengsels — deel 2, vraag 2: `foto-spoorstaven.webp` (foto) — Een kleine opening tussen twee spoorstaven
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom laten ze bij spoorstaven en bruggen een kleine opening?
+- Materie, stoffen en mengsels — deel 2, vraag 5: `foto-beslagen-raam.webp` (foto) — De binnenkant van een raam vol druppeltjes, met sneeuw buiten
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom beslaat de binnenkant van een raam in de winter?
+- Materie, stoffen en mengsels — deel 2, vraag 19: `foto-kaars.webp` (foto) — Een brandende kaars met een plasje gesmolten was rond de lont
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Een kaars brandt. Welke twee verschijnselen zie je tegelijk?
+- Massadichtheid — deel 2, vraag 16: `foto-soep-vet.webp` (foto) — Een kom soep van bovenaf met vetoogjes bovenop
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom drijft een vetlaag bovenop de soep?
+
+## spark/geschiedenis.json
+
+- De prehistorie — deel 1, vraag 23: `foto-menhir.webp` (foto) — Eén grote, rechtopstaande steen in een veld, met mensen ernaast
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Hoe heet één grote, rechtopstaande steen uit de prehistorie? (één woord)
+- De prehistorie — deel 2, vraag 22: `foto-vuursteenmijn.webp` (foto) — Een mijngang in wit krijt met donkere knollen vuursteen in de wand
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waar in België vind je prehistorische vuursteenmijnen die werelderfgoed zijn?
+- Mesopotamië en Egypte — deel 1, vraag 15: `foto-mummie.webp` (foto) — Een Egyptische mummie in een beschilderde sarcofaag
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom mummificeerden de Egyptenaren hun doden?
+- Het oude Griekenland — deel 1, vraag 13: `foto-berg-wolken.webp` (foto) — Een hoge berg in Griekenland met wolken rond de top
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Op welke berg woonden de Griekse goden volgens de verhalen? (één woord)
+- Het oude Griekenland — deel 2, vraag 16: `foto-drie-zuilen.webp` (foto) — De bovenkanten van drie Griekse zuilen: eenvoudig, met krullen, met bladeren
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Welke zuilstijlen kenden de Grieken?
+- Het Romeinse Rijk — deel 1, vraag 20: `foto-romeinse-weg.webp` (foto) — Een oude Romeinse weg van grote platte stenen met resten van zuilen
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Welke sporen van de Romeinen zie je vandaag nog?
+- Het Romeinse Rijk — deel 1, vraag 23: `foto-romeinse-muur.webp` (foto) — Resten van een Romeinse stadsmuur in een park
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Hoe heet de oudste stad van België, uit de Romeinse tijd? (één woord)
+- Bronnen, kunst en beeldvorming — deel 1, vraag 9: `foto-potscherven.webp` (foto) — Potscherven in de grond van een opgraving, met een borsteltje en een meetlatje
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Een potscherf uit een opgraving is welke soort bron?
+- Bronnen, kunst en beeldvorming — deel 1, vraag 23: `foto-mozaiek-vloer.webp` (foto) — Een Romeinse vloermozaïek met een figuur met lier tussen dieren, met sierranden
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Een mozaïek op de vloer van een Romeinse villa is vooral gemaakt om te...
+- Bronnen, kunst en beeldvorming — deel 2, vraag 10: `foto-farao-strijdwagen.webp` (foto) — Een tempelmuur met een reusachtige farao op een strijdwagen die kleine vijanden verplettert
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom liet Ramses zijn 'overwinning' op tempelmuren uithouwen?
+
+## spark/techniek.json
+
+- Materialen en grondstoffen — deel 1, vraag 20: `foto-soldeertin-medaille-klink.webp` (foto) — Een rolletje soldeertin, een bronzen medaille en een messing deurklink naast elkaar
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Soldeertin, brons en messing hebben iets gemeen. Wat?
+- De elektrische stroomkring — deel 1, vraag 9: `foto-heggenschaar.webp` (foto) — Een elektrische heggenschaar met twee handgrepen, op elke handgreep een knop
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom staan de twee schakelaars van een heggenschaar in serie?
+- De elektrische stroomkring — deel 2, vraag 16: `foto-soldeerbout.webp` (foto) — Een soldeerbout in zijn standaard op een werktafel, met een printplaatje en soldeertin ernaast
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarvoor dient een soldeerbout?
+- Krachten en stevigheid in een constructie — deel 1, vraag 1: `foto-hangbrug.webp` (foto) — Een hangbrug met hoge pijlers, dikke draagkabels en vele verticale ophangkabels
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Welke kracht werkt er op de ophangkabels van een brug?
+- Krachten en stevigheid in een constructie — deel 1, vraag 16: `foto-fietsframe-buis.webp` (foto) — Close-up van een fietsframe met een doorgezaagd stuk buis
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom is een fietsframe gemaakt van buizen en niet van massieve staven?
+- Krachten en stevigheid in een constructie — deel 2, vraag 15: `foto-golfplaat-vlak.webp` (foto) — Een golfplaat en een vlakke plaat naast elkaar
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom is een golfplaat steviger dan een vlakke plaat van dezelfde dikte?
+- Transport en overbrengingen — deel 1, vraag 17: `foto-ketting-riem.webp` (foto) — Een fietsketting rond een tandwiel naast een riem rond een wiel van een machine
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Wat is een voordeel van een ketting boven een riem?
+- Biotechnische systemen — deel 1, vraag 17: `foto-weckpotten.webp` (foto) — Glazen weckpotten met fruit en een rubberen ring in een grote kookpot met water
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Wat gebeurt er bij wecken?
+- Biotechnische systemen — deel 2, vraag 8: `foto-twee-flessen.webp` (foto) — Een donkergroene wijnfles naast een doorzichtige fles op een vensterbank in de zon
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
+  - vraag: Waarom zit rode wijn in een donkere fles?
 

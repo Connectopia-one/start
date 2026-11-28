@@ -200,6 +200,11 @@ def main():
             raise SystemExit(f"{meerdere} van de {meerkeuze} meerkeuzevragen is {deel:.0%}; mikken op 20 à 30 %")
         print(f"\n{meerdere} van de {meerkeuze} meerkeuzevragen ({deel:.0%}) hebben meerdere juiste antwoorden.")
 
+    # Beelden bij een paar vragen (inhoud/beeldvragen/).
+    from beeldvragen.koppeling import voeg_beelden_toe
+    met_beeld = voeg_beelden_toe("spark/natuurwetenschappen.json", hoofdstukken)
+    print(f"{met_beeld} vragen met een beeld")
+
     DOEL.write_text(json.dumps({"hoofdstukken": hoofdstukken}, ensure_ascii=False, indent=2) + "\n",
                     encoding="utf-8")
     totaal = sum(len(h["vragen"]) for h in hoofdstukken)

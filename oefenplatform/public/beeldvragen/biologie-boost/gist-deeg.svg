@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 90 280 C 80 140, 340 140, 330 280 Z" fill="#f3e0b5" stroke="#7a5230" stroke-width="3" stroke-linejoin="round" />
+<path d="M 80 280 L 340 280 L 300 400 L 120 400 Z" fill="#9fc0de" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<text x="210" y="450" font-size="30" text-anchor="middle" fill="#b03a2e" font-weight="bold">met ?</text>
+<path d="M 475 290 C 490 250, 670 250, 685 290 Z" fill="#f3e0b5" stroke="#7a5230" stroke-width="3" stroke-linejoin="round" />
+<path d="M 450 280 L 710 280 L 670 400 L 490 400 Z" fill="#9fc0de" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<text x="580" y="450" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">zonder</text>
+<text x="400" y="60" font-size="26" text-anchor="middle" fill="#8a8470">na één uur op een warme plaats</text>
+<circle cx="160.80705468858878" cy="266.98360286675063" r="4.631654493254298" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="246.8670461168894" cy="196.81482144406021" r="5.237204924645425" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="299.8431370492642" cy="206.751810551113" r="7.2093421753605345" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="202.6440772990314" cy="226.25059449105143" r="6.474913469445888" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="154.6015516036828" cy="256.4417018906377" r="4.447828117202948" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="162.15293270814698" cy="191.59930449793447" r="5.333837305015989" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="193.37949533297228" cy="262.16514403293024" r="5.895377104207945" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="140.47156691054397" cy="210.668536482553" r="8.95801198535534" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="131.35596252639934" cy="239.61343695493474" r="5.886025671203766" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="238.95177089012986" cy="217.0750869717712" r="7.456502858029861" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="209.564496298213" cy="241.97770924378105" r="8.506874800023299" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+<circle cx="224.6765780859492" cy="201.37103832168373" r="4.321867486078882" fill="#ffffff" stroke="#7a5230" stroke-width="1" />
+</svg>

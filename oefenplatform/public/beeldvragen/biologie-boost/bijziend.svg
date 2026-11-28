@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<circle cx="430" cy="250" r="190" fill="#ffffff" stroke="#24331b" stroke-width="6" />
+<path d="M 430 60 A 190 190 0 0 1 430 440" fill="none" stroke="#e9a3a0" stroke-width="10" stroke-linejoin="round" />
+<ellipse cx="245" cy="250" rx="30" ry="120" fill="#bcd6ee" stroke="#3b6fa0" stroke-width="3" fill-opacity="0.5"/>
+<path d="M 260 160 L 260 205 M 260 295 L 260 340" fill="none" stroke="#5a8a4a" stroke-width="14" stroke-linejoin="round" />
+<ellipse cx="290" cy="250" rx="26" ry="56" fill="#fff3c4" stroke="#b5651d" stroke-width="3" />
+<path d="M 612 225 L 760 210 L 760 290 L 612 275" fill="#e8c547" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M 30 190 L 290 200 L 520 250 L 600 280" fill="none" stroke="#e8c547" stroke-width="5" stroke-linejoin="round" />
+<path d="M 30 310 L 290 300 L 520 250 L 600 220" fill="none" stroke="#e8c547" stroke-width="5" stroke-linejoin="round" />
+<circle cx="520" cy="250" r="9" fill="#b03a2e" stroke="#b03a2e" stroke-width="1" />
+<rect x="120" y="150" width="40" height="200" rx="20" fill="#ffffff" stroke="#b03a2e" stroke-width="4" stroke-dasharray="10 6"/>
+<text x="140" y="130" font-size="24" text-anchor="middle" fill="#b03a2e" font-weight="bold">welke lens?</text>
+<text x="520" y="470" font-size="22" text-anchor="middle" fill="#b03a2e">beeld valt vóór het netvlies</text>
+</svg>

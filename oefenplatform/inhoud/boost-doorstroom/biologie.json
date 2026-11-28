@@ -59,7 +59,8 @@
             "turgordruk",
             "de turgor"
           ],
-          "uitleg": "Een cel vol water duwt tegen haar celwand. Die druk heet turgor, en zij houdt een niet-houtige plant rechtop."
+          "uitleg": "Een cel vol water duwt tegen haar celwand. Die druk heet turgor, en zij houdt een niet-houtige plant rechtop.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/cel-turgor.svg"
         },
         {
           "type": "meerkeuze",
@@ -89,7 +90,8 @@
             "de pigmentcellen"
           ],
           "antwoord": 0,
-          "uitleg": "Een huidmondje bestaat uit twee sluitcellen. Vullen ze zich met water, dan bollen ze op en gaat de opening ertussen open."
+          "uitleg": "Een huidmondje bestaat uit twee sluitcellen. Vullen ze zich met water, dan bollen ze op en gaat de opening ertussen open.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/huidmondje.svg"
         },
         {
           "type": "waarofniet",
@@ -286,7 +288,8 @@
             "de vaatbundel",
             "vaatbundels"
           ],
-          "uitleg": "Xyleem en floëem liggen naast elkaar in één streng, de vaatbundel. In een blad zie je die als een nerf."
+          "uitleg": "Xyleem en floëem liggen naast elkaar in één streng, de vaatbundel. In een blad zie je die als een nerf.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/vaatbundel.svg"
         },
         {
           "type": "meerkeuze",
@@ -374,7 +377,8 @@
           "type": "waarofniet",
           "vraag": "Dat een wortel naar beneden groeit en een stengel naar boven, is een voorbeeld van tropie.",
           "antwoord": true,
-          "uitleg": "Dat is geotropie, de reactie op de zwaartekracht. De richting van de prikkel bepaalt de richting van de groei, dus is het een tropie."
+          "uitleg": "Dat is geotropie, de reactie op de zwaartekracht. De richting van de prikkel bepaalt de richting van de groei, dus is het een tropie.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/tropie-kiemplant.svg"
         },
         {
           "type": "invultekst",
@@ -504,7 +508,8 @@
             "de reflexboog",
             "reflexbogen"
           ],
-          "uitleg": "De reflexboog gaat van receptor naar ruggemerg en meteen weer naar de spier, zonder omweg langs de grote hersenen."
+          "uitleg": "De reflexboog gaat van receptor naar ruggemerg en meteen weer naar de spier, zonder omweg langs de grote hersenen.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-reflexboog.webp"
         },
         {
           "type": "meerkeuze",
@@ -528,7 +533,8 @@
             "de terugtrekreflex"
           ],
           "antwoord": 0,
-          "uitleg": "Het tikje rekt de pees uit, en de spier trekt zich meteen samen zodat het onderbeen opveert. Dat is de kniepeesreflex."
+          "uitleg": "Het tikje rekt de pees uit, en de spier trekt zich meteen samen zodat het onderbeen opveert. Dat is de kniepeesreflex.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-kniepeesreflex.webp"
         },
         {
           "type": "waarofniet",
@@ -743,7 +749,8 @@
             "dendriet",
             "de dendrieten"
           ],
-          "uitleg": "Dendrieten zijn de vertakte uitlopers rond het cellichaam. Zij nemen de signalen van andere cellen aan."
+          "uitleg": "Dendrieten zijn de vertakte uitlopers rond het cellichaam. Zij nemen de signalen van andere cellen aan.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/neuron-dendrieten.svg"
         },
         {
           "type": "meerkeuze",
@@ -765,7 +772,8 @@
             "knoop van ranvier",
             "insnoeringen van ranvier"
           ],
-          "uitleg": "Tussen twee cellen van Schwann ligt telkens een kaal stukje axon. Die knopen van Ranvier laten de impuls sprongsgewijs doorgaan."
+          "uitleg": "Tussen twee cellen van Schwann ligt telkens een kaal stukje axon. Die knopen van Ranvier laten de impuls sprongsgewijs doorgaan.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/neuron-ranvier.svg"
         },
         {
           "type": "meerkeuze",
@@ -795,7 +803,8 @@
             "de twee celkernen wisselen hun erfelijk materiaal uit"
           ],
           "antwoord": 0,
-          "uitleg": "Er zit een spleet tussen de twee cellen. Het eindknopje lost die op met een boodschapperstof die op de membraanreceptor van de volgende cel past."
+          "uitleg": "Er zit een spleet tussen de twee cellen. Het eindknopje lost die op met een boodschapperstof die op de membraanreceptor van de volgende cel past.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/synaps.svg"
         },
         {
           "type": "invultekst",
@@ -881,7 +890,8 @@
             "het netvlies"
           ],
           "antwoord": 0,
-          "uitleg": "Het hoornvlies is het doorzichtige voorste stukje van de buitenste laag. Het buigt het licht ook al een eerste keer af."
+          "uitleg": "Het hoornvlies is het doorzichtige voorste stukje van de buitenste laag. Het buigt het licht ook al een eerste keer af.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-oog-doorsnede.webp"
         },
         {
           "type": "meerkeuze",
@@ -902,7 +912,8 @@
             "pupil",
             "de pupil"
           ],
-          "uitleg": "De pupil is geen structuur maar een opening. Hij ziet zwart omdat het licht dat erin valt, niet meer terugkomt."
+          "uitleg": "De pupil is geen structuur maar een opening. Hij ziet zwart omdat het licht dat erin valt, niet meer terugkomt.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-oog-vooraanzicht.webp"
         },
         {
           "type": "meerkeuze",
@@ -1150,7 +1161,8 @@
             "blinde vlek",
             "de blinde vlek"
           ],
-          "uitleg": "Daar lopen alle zenuwvezels samen naar buiten, dus is er geen plaats voor staafjes of kegeltjes. Op die plek zie je niets."
+          "uitleg": "Daar lopen alle zenuwvezels samen naar buiten, dus is er geen plaats voor staafjes of kegeltjes. Op die plek zie je niets.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/blinde-vlek.svg"
         },
         {
           "type": "meerkeuze",
@@ -1220,7 +1232,8 @@
             "een cilindrische lens, die in één richting anders buigt"
           ],
           "antwoord": 0,
-          "uitleg": "Bij bijziendheid komt het licht te vroeg samen, dus moet je het eerst wat spreiden. Dat doet een holle of negatieve lens."
+          "uitleg": "Bij bijziendheid komt het licht te vroeg samen, dus moet je het eerst wat spreiden. Dat doet een holle of negatieve lens.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/bijziend.svg"
         },
         {
           "type": "meerkeuze",
@@ -1360,7 +1373,8 @@
             "aambeeld, slakkenhuis en sleutelbeen"
           ],
           "antwoord": 0,
-          "uitleg": "De namen komen van hun vorm. Ze vormen een kettinkje van het trommelvel naar het inwendige oor."
+          "uitleg": "De namen komen van hun vorm. Ze vormen een kettinkje van het trommelvel naar het inwendige oor.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-oor-middenoor.webp"
         },
         {
           "type": "waarofniet",
@@ -1388,7 +1402,8 @@
             "het slakkenhuis",
             "cochlea"
           ],
-          "uitleg": "Het slakkenhuis of de cochlea is een met vloeistof gevulde buis die opgerold ligt als een slakkenschelp. Daarin ligt het orgaan van Corti."
+          "uitleg": "Het slakkenhuis of de cochlea is een met vloeistof gevulde buis die opgerold ligt als een slakkenschelp. Daarin ligt het orgaan van Corti.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/oor-slakkenhuis.svg"
         },
         {
           "type": "meerkeuze",
@@ -1581,7 +1596,8 @@
             "het trommelvel bolt naar binnen bij elke draai"
           ],
           "antwoord": 0,
-          "uitleg": "Het bot draait mee met je hoofd, maar de vloeistof komt pas later op gang. Dat verschil duwt de haartjes om en levert een signaal."
+          "uitleg": "Het bot draait mee met je hoofd, maar de vloeistof komt pas later op gang. Dat verschil duwt de haartjes om en levert een signaal.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-evenwicht-kanaal.webp"
         },
         {
           "type": "invultekst",
@@ -1648,7 +1664,8 @@
             "de vloeistof in het slakkenhuis loopt bij rijden naar één kant"
           ],
           "antwoord": 0,
-          "uitleg": "Je hersenen krijgen twee tegenstrijdige berichten. Dat conflict geeft misselijkheid, en naar buiten kijken helpt omdat de berichten dan weer kloppen."
+          "uitleg": "Je hersenen krijgen twee tegenstrijdige berichten. Dat conflict geeft misselijkheid, en naar buiten kijken helpt omdat de berichten dan weer kloppen.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/wagenziek.svg"
         },
         {
           "type": "waarofniet",
@@ -1792,7 +1809,8 @@
             "een spier die aan twee botten tegelijk vastzit en er geen tegenspeler heeft"
           ],
           "antwoord": 0,
-          "uitleg": "Een spier kan enkel trekken, niet duwen. Daarom is er voor elke beweging een tegenspeler die het gewricht de andere kant op trekt."
+          "uitleg": "Een spier kan enkel trekken, niet duwen. Daarom is er voor elke beweging een tegenspeler die het gewricht de andere kant op trekt.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-arm-spierpaar.webp"
         },
         {
           "type": "waarofniet",
@@ -1820,7 +1838,8 @@
             "een myelineschede"
           ],
           "antwoord": 0,
-          "uitleg": "De Z-platen zijn de dwarse schotjes waar de dunne filamenten aan vasthangen. Van de ene Z-plaat tot de volgende is één sarcomeer."
+          "uitleg": "De Z-platen zijn de dwarse schotjes waar de dunne filamenten aan vasthangen. Van de ene Z-plaat tot de volgende is één sarcomeer.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/sarcomeer.svg"
         },
         {
           "type": "meerkeuze",
@@ -2058,7 +2077,8 @@
             "het bloedglucosegehalte blijft gelijk, want hormonen werken enkel bij inspanning"
           ],
           "antwoord": 0,
-          "uitleg": "Stijgt het gehalte, dan treedt insuline op. Dat is een feedbacksysteem: het gevolg van het eten stuurt zelf de bijsturing aan."
+          "uitleg": "Stijgt het gehalte, dan treedt insuline op. Dat is een feedbacksysteem: het gevolg van het eten stuurt zelf de bijsturing aan.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/glucose-maaltijd.svg"
         },
         {
           "type": "meerkeuze",
@@ -2133,7 +2153,8 @@
             "schildklier",
             "de schildklier"
           ],
-          "uitleg": "De schildklier maakt thyroxine. Te weinig maakt traag en koud, te veel maakt onrustig en doet vermageren."
+          "uitleg": "De schildklier maakt thyroxine. Te weinig maakt traag en koud, te veel maakt onrustig en doet vermageren.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/schildklier.svg"
         },
         {
           "type": "waarofniet",
@@ -2225,7 +2246,8 @@
             "in de vagina"
           ],
           "antwoord": 0,
-          "uitleg": "De eicel wordt na de ovulatie door de eileider opgenomen, en daar komt de zaadcel haar tegemoet. De bevruchte eicel reist daarna naar de baarmoeder."
+          "uitleg": "De eicel wordt na de ovulatie door de eileider opgenomen, en daar komt de zaadcel haar tegemoet. De bevruchte eicel reist daarna naar de baarmoeder.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/vrouwelijke-organen.svg"
         },
         {
           "type": "invultekst",
@@ -2308,7 +2330,8 @@
             "navelstreng",
             "de navelstreng"
           ],
-          "uitleg": "In de navelstreng lopen twee slagaders en een vene. Daardoor gaan zuurstof en voeding heen en afvalstoffen terug."
+          "uitleg": "In de navelstreng lopen twee slagaders en een vene. Daardoor gaan zuurstof en voeding heen en afvalstoffen terug.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-navelstreng.webp"
         },
         {
           "type": "meerkeuze",
@@ -2434,7 +2457,8 @@
             "de ovulatie",
             "eisprong"
           ],
-          "uitleg": "Bij de ovulatie barst de rijpe follikel open en komt de eicel vrij. Dat gebeurt bij een cyclus van 28 dagen rond dag veertien."
+          "uitleg": "Bij de ovulatie barst de rijpe follikel open en komt de eicel vrij. Dat gebeurt bij een cyclus van 28 dagen rond dag veertien.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/cyclus-28-dagen.svg"
         },
         {
           "type": "waarofniet",
@@ -2492,7 +2516,8 @@
             "het oestrogeen",
             "oestrogenen"
           ],
-          "uitleg": "Oestrogeen komt uit de rijpende follikel en bouwt het baarmoederslijmvlies op. Na de ovulatie neemt progesteron de hoofdrol over."
+          "uitleg": "Oestrogeen komt uit de rijpende follikel en bouwt het baarmoederslijmvlies op. Na de ovulatie neemt progesteron de hoofdrol over.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/hormoon-cyclus.svg"
         },
         {
           "type": "meerkeuze",
@@ -2727,7 +2752,8 @@
           "type": "waarofniet",
           "vraag": "Een ecoduct of natuurbrug is bedoeld om versnipperde gebieden weer met elkaar te verbinden.",
           "antwoord": true,
-          "uitleg": "Zo kunnen dieren toch van het ene gebied naar het andere, en blijft er uitwisseling tussen de groepen bestaan."
+          "uitleg": "Zo kunnen dieren toch van het ene gebied naar het andere, en blijft er uitwisseling tussen de groepen bestaan.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-ecoduct.webp"
         },
         {
           "type": "meerkeuze",
@@ -2874,7 +2900,8 @@
             "het kan buiten een levend lichaam geen ogenblik blijven bestaan"
           ],
           "antwoord": 0,
-          "uitleg": "Een virus is weinig meer dan erfelijk materiaal in een jasje. Zonder cel om te kapen doet het niets."
+          "uitleg": "Een virus is weinig meer dan erfelijk materiaal in een jasje. Zonder cel om te kapen doet het niets.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/virus-bacterie.svg"
         },
         {
           "type": "invultekst",
@@ -2934,7 +2961,8 @@
             "gisten",
             "de gist"
           ],
-          "uitleg": "Gist is een eencellige schimmel. Zij zet suiker om en maakt daarbij koolstofdioxide, en dat gas blaast het deeg op."
+          "uitleg": "Gist is een eencellige schimmel. Zij zet suiker om en maakt daarbij koolstofdioxide, en dat gas blaast het deeg op.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/gist-deeg.svg"
         },
         {
           "type": "meerkeuze",
@@ -3134,7 +3162,8 @@
             "conditioneren",
             "klassieke conditionering"
           ],
-          "uitleg": "Bij conditionering komt een prikkel die eerst niets betekende, voor iets anders te staan. Het dier reageert dan al op het signaal."
+          "uitleg": "Bij conditionering komt een prikkel die eerst niets betekende, voor iets anders te staan. Het dier reageert dan al op het signaal.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-pavlov-hond.webp"
         },
         {
           "type": "meerkeuze",
@@ -3228,7 +3257,8 @@
             "een dier neemt het gedrag over van een soort die de zijne niet is"
           ],
           "antwoord": 0,
-          "uitleg": "Pas uitgekomen eendenkuikens volgen wat ze eerst zien bewegen. Dat venster duurt maar kort en gaat daarna niet meer open."
+          "uitleg": "Pas uitgekomen eendenkuikens volgen wat ze eerst zien bewegen. Dat venster duurt maar kort en gaat daarna niet meer open.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/inprenting.svg"
         },
         {
           "type": "meerkeuze",
@@ -3358,7 +3388,8 @@
             "een parasiet",
             "parasieten"
           ],
-          "uitleg": "Een parasiet heeft er belang bij dat zijn gastheer blijft leven, want die is zijn voeding en zijn woonplaats. Een teek en een lintworm zijn parasieten."
+          "uitleg": "Een parasiet heeft er belang bij dat zijn gastheer blijft leven, want die is zijn voeding en zijn woonplaats. Een teek en een lintworm zijn parasieten.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-teek-hond.webp"
         },
         {
           "type": "meerkeuze",
@@ -3474,7 +3505,8 @@
             "ze vormen samen een symbiose"
           ],
           "antwoord": 0,
-          "uitleg": "Ze eten hetzelfde maar niet op dezelfde plek. Zo'n opdeling verkleint de overlap en laat beide soorten naast elkaar leven."
+          "uitleg": "Ze eten hetzelfde maar niet op dezelfde plek. Zo'n opdeling verkleint de overlap en laat beide soorten naast elkaar leven.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-twee-vogels-boom.webp"
         },
         {
           "type": "meerkeuze",
@@ -3597,7 +3629,8 @@
             "de huidmondjes staan in het donker helemaal dicht"
           ],
           "antwoord": 0,
-          "uitleg": "De celademhaling loopt dag en nacht. Bij licht wordt ze overstemd door de fotosynthese, en in het donker blijft ze alleen over."
+          "uitleg": "De celademhaling loopt dag en nacht. Bij licht wordt ze overstemd door de fotosynthese, en in het donker blijft ze alleen over.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/plant-dag-nacht.svg"
         },
         {
           "type": "invultekst",
@@ -3698,7 +3731,8 @@
             "het stikstofgas dat de plant uit de bodem haalt"
           ],
           "antwoord": 0,
-          "uitleg": "Bij licht overheerst de fotosynthese, en het gas dat dan vrijkomt is zuurstofgas. Zet je de lamp verder weg, dan komen er minder belletjes."
+          "uitleg": "Bij licht overheerst de fotosynthese, en het gas dat dan vrijkomt is zuurstofgas. Zet je de lamp verder weg, dan komen er minder belletjes.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/waterplant-belletjes.svg"
         },
         {
           "type": "meerkeuze",
@@ -3769,7 +3803,8 @@
             "een voedselweb geldt enkel in het water"
           ],
           "antwoord": 0,
-          "uitleg": "Een keten is één draad uit het web. Omdat soorten meerdere verbindingen hebben, is een web een eerlijker beeld."
+          "uitleg": "Een keten is één draad uit het web. Omdat soorten meerdere verbindingen hebben, is een web een eerlijker beeld.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/voedselweb.svg"
         },
         {
           "type": "invultekst",
@@ -3791,7 +3826,8 @@
             "de energie wordt bij elke stap in materie omgezet"
           ],
           "antwoord": 0,
-          "uitleg": "Een koe gebruikt het grootste deel van haar gras zelf en geeft warmte af. Van elke stap blijft maar ongeveer een tiende over voor het volgende niveau."
+          "uitleg": "Een koe gebruikt het grootste deel van haar gras zelf en geeft warmte af. Van elke stap blijft maar ongeveer een tiende over voor het volgende niveau.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/energiepiramide.svg"
         },
         {
           "type": "waarofniet",
@@ -3973,7 +4009,8 @@
             "fotosynthese",
             "de fotosynthese"
           ],
-          "uitleg": "Alleen de fotosynthese brengt koolstof uit de lucht het leven in. Alle organische stof in een ecosysteem begint daar."
+          "uitleg": "Alleen de fotosynthese brengt koolstof uit de lucht het leven in. Alle organische stof in een ecosysteem begint daar.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-koolstofkringloop.webp"
         },
         {
           "type": "waarofniet",
@@ -4063,7 +4100,8 @@
           "type": "waarofniet",
           "vraag": "Klaver en bonen kunnen met hulp van bacteriën in hun wortelknolletjes stikstof uit de lucht gebruiken.",
           "antwoord": true,
-          "uitleg": "Daarom verrijken die gewassen de bodem. Boeren zaaien ze als groenbedekker tussen twee andere gewassen."
+          "uitleg": "Daarom verrijken die gewassen de bodem. Boeren zaaien ze als groenbedekker tussen twee andere gewassen.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/wortelknolletjes.svg"
         },
         {
           "type": "meerkeuze",
@@ -4212,7 +4250,8 @@
             "de hoeveelheid energie die de zon er levert"
           ],
           "antwoord": 0,
-          "uitleg": "Voedsel, water en schuilplaatsen stellen een bovengrens. Boven de draagkracht daalt de populatie weer."
+          "uitleg": "Voedsel, water en schuilplaatsen stellen een bovengrens. Boven de draagkracht daalt de populatie weer.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/draagkracht.svg"
         },
         {
           "type": "waarofniet",
@@ -4243,7 +4282,8 @@
             "successie",
             "de successie"
           ],
-          "uitleg": "Eerst komen pioniers op de kale bodem, dan grassen, dan struiken en ten slotte bomen. Elke stap maakt de volgende mogelijk."
+          "uitleg": "Eerst komen pioniers op de kale bodem, dan grassen, dan struiken en ten slotte bomen. Elke stap maakt de volgende mogelijk.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/successie.svg"
         },
         {
           "type": "meerkeuze",
@@ -4551,7 +4591,8 @@
             "hij beademt het slachtoffer automatisch"
           ],
           "antwoord": 0,
-          "uitleg": "Het toestel beslist zelf. Daardoor kan ook iemand zonder opleiding er geen schade mee doen."
+          "uitleg": "Het toestel beslist zelf. Daardoor kan ook iemand zonder opleiding er geen schade mee doen.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/aed-toestel.svg"
         },
         {
           "type": "waarofniet",
@@ -4626,7 +4667,8 @@
             "twintig minuten",
             "20 min"
           ],
-          "uitleg": "Water eerst, de rest komt later. Twintig minuten lauw stromend water beperkt de schade in de diepte."
+          "uitleg": "Water eerst, de rest komt later. Twintig minuten lauw stromend water beperkt de schade in de diepte.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-brandwond-kraan.webp"
         },
         {
           "type": "meerkeuze",
@@ -4862,7 +4904,8 @@
             "de soort potgrond die je in alle bakjes gebruikt"
           ],
           "antwoord": 0,
-          "uitleg": "De afhankelijke variabele is wat je meet en wat van je instelling afhangt. De lichtsterkte stel je zelf in, dus die is onafhankelijk."
+          "uitleg": "De afhankelijke variabele is wat je meet en wat van je instelling afhangt. De lichtsterkte stel je zelf in, dus die is onafhankelijk.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/proef-licht-plant.svg"
         },
         {
           "type": "meerkeuze",
@@ -4992,7 +5035,8 @@
             "de lengtes zijn in centimeter gemeten in plaats van in millimeter"
           ],
           "antwoord": 0,
-          "uitleg": "Verandert er meer dan één ding, dan is het verband niet meer eenduidig. Dat heet een storende variabele."
+          "uitleg": "Verandert er meer dan één ding, dan is het verband niet meer eenduidig. Dat heet een storende variabele.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/proef-twee-factoren.svg"
         },
         {
           "type": "waarofniet",
@@ -5063,7 +5107,8 @@
             "400 keer",
             "vierhonderd"
           ],
-          "uitleg": "Tien maal veertig is vierhonderd. Zo'n cel van twintig micrometer lijkt dan acht millimeter groot."
+          "uitleg": "Tien maal veertig is vierhonderd. Zo'n cel van twintig micrometer lijkt dan acht millimeter groot.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/microscoop.svg"
         },
         {
           "type": "meerkeuze",
@@ -5143,7 +5188,8 @@
             "de grootste van de twee getallen"
           ],
           "antwoord": 0,
-          "uitleg": "Wat je instelt, komt op de horizontale as; wat je meet, op de verticale. Zo lees je het verband in de juiste richting."
+          "uitleg": "Wat je instelt, komt op de horizontale as; wat je meet, op de verticale. Zo lees je het verband in de juiste richting.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/grafiek-assen.svg"
         },
         {
           "type": "meerkeuze",

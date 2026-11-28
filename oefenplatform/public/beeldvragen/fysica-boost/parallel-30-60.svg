@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 150 100 L 650 100 L 650 400 L 150 400 Z" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<line x1="450" y1="100" x2="450" y2="400" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<rect x="130" y="220" width="40" height="60" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<line x1="142" y1="220" x2="142" y2="280" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="158" y1="234" x2="158" y2="266" stroke="#24331b" stroke-width="8" stroke-linecap="round"/>
+<text x="128" y="220" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">+</text>
+<rect x="436" y="210" width="28" height="80" rx="0" fill="#ffffff" stroke="#24331b" stroke-width="4" />
+<text x="474" y="259" font-size="24" text-anchor="start" fill="#24331b">30 Ω</text>
+<rect x="636" y="210" width="28" height="80" rx="0" fill="#ffffff" stroke="#24331b" stroke-width="4" />
+<text x="674" y="259" font-size="24" text-anchor="start" fill="#24331b">60 Ω</text>
+<text x="330" y="470" font-size="32" text-anchor="middle" fill="#b03a2e" font-weight="bold">R_s = ?</text>
+</svg>

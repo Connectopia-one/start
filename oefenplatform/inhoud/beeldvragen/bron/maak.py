@@ -20,13 +20,21 @@ PLATFORM = HIER.parents[2]
 VAKKEN = [  # module, importbestand (vanaf inhoud/)
     ("ak_boost", "boost-doorstroom/aardrijkskunde.json"),
     ("ch_boost", "boost-doorstroom/chemie.json"),
+    ("bio_boost", "boost-doorstroom/biologie.json"),
+    ("fys_boost", "boost-doorstroom/fysica.json"),
+    ("nw_boost", "boost-doorstroom/natuurwetenschappen.json"),
+    ("gs_boost", "boost-doorstroom/geschiedenis.json"),
+    ("ak_spark", "spark/aardrijkskunde.json"),
+    ("nw_spark", "spark/natuurwetenschappen.json"),
+    ("gs_spark", "spark/geschiedenis.json"),
+    ("tk_spark", "spark/techniek.json"),
 ]
 
 
 def main():
     import importlib
     koppeling, lijst = {}, ["# Beelden bij gewone vragen", "",
-                            "Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (enkel publiek domein of CC0) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.", ""]
+                            "Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (publiek domein, CC0 of CC BY, met naam van de maker) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.", ""]
     for modnaam, bestand in VAKKEN:
         if not (HIER / f"{modnaam}.py").exists():
             continue
@@ -47,7 +55,14 @@ def main():
             if titel not in titels:
                 raise SystemExit(f"Hoofdstuk bestaat niet: {titel}")
             vraag = titels[titel]["vragen"][nr]
-            if naam in fotos:
+            if "/" in naam:
+                # Hergebruik van een beeld uit een ander vak, bv. "fysica-boost/sneeuwschoenen".
+                gevonden = [e for e in ("svg", "webp") if (PLATFORM / "public" / "beeldvragen" / f"{naam}.{e}").exists()]
+                if not gevonden:
+                    raise SystemExit(f"Hergebruikt beeld bestaat niet: {naam}")
+                vak.setdefault(titel, {})[str(nr)] = f"/beeldvragen/{naam}.{gevonden[0]}"
+                lijst.append(f"- {titel}, vraag {nr + 1}: `{naam}.{gevonden[0]}` (hergebruikt uit een ander vak)")
+            elif naam in fotos:
                 if not (doel / f"{naam}.webp").exists() or naam not in bronnen:
                     raise SystemExit(f"Foto ontbreekt of heeft geen bron: {naam}")
                 b = bronnen[naam]

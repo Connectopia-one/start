@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="60" y="60" width="90" height="120" rx="10" fill="#ffffff" stroke="#24331b" stroke-width="4" />
+<circle cx="105" cy="120" r="24" fill="#e6e2d6" stroke="#24331b" stroke-width="3" />
+<path d="M 150 120 C 220 120, 200 360, 260 360" fill="none" stroke="#24331b" stroke-width="5" stroke-linejoin="round" />
+<rect x="260" y="330" width="420" height="60" rx="12" fill="#ffffff" stroke="#24331b" stroke-width="4" />
+<circle cx="320" cy="360" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="3" />
+<path d="M 320 342 C 320 280, 300 250, 280 200" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="235" y="150" width="110" height="50" rx="8" fill="#f6dcae" stroke="#24331b" stroke-width="3" />
+<text x="290" y="182" font-size="18" text-anchor="middle" fill="#24331b" font-weight="bold">wasmachine</text>
+<circle cx="420" cy="360" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="3" />
+<path d="M 420 342 C 420 280, 410 250, 405 200" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="360" y="150" width="110" height="50" rx="8" fill="#f6dcae" stroke="#24331b" stroke-width="3" />
+<text x="415" y="182" font-size="18" text-anchor="middle" fill="#24331b" font-weight="bold">oven</text>
+<circle cx="520" cy="360" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="3" />
+<path d="M 520 342 C 520 280, 520 250, 530 200" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="485" y="150" width="110" height="50" rx="8" fill="#f6dcae" stroke="#24331b" stroke-width="3" />
+<text x="540" y="182" font-size="18" text-anchor="middle" fill="#24331b" font-weight="bold">waterkoker</text>
+<circle cx="620" cy="360" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="3" />
+<path d="M 620 342 C 620 280, 630 250, 655 200" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="610" y="150" width="110" height="50" rx="8" fill="#f6dcae" stroke="#24331b" stroke-width="3" />
+<text x="665" y="182" font-size="18" text-anchor="middle" fill="#24331b" font-weight="bold">strijkijzer</text>
+<text x="400" y="470" font-size="26" text-anchor="middle" fill="#b03a2e" font-weight="bold">De zekering slaat af. Waarom?</text>
+</svg>

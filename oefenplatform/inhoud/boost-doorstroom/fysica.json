@@ -66,7 +66,8 @@
             "\\(259\\) m/s"
           ],
           "antwoord": 0,
-          "uitleg": "Deel door \\(3{,}6\\) om van km/h naar m/s te gaan: \\(72 / 3{,}6 = 20\\) m/s. In één uur zitten \\(3600\\) s en in één kilometer \\(1000\\) m."
+          "uitleg": "Deel door \\(3{,}6\\) om van km/h naar m/s te gaan: \\(72 / 3{,}6 = 20\\) m/s. In één uur zitten \\(3600\\) s en in één kilometer \\(1000\\) m.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/snelheidsmeter.svg"
         },
         {
           "type": "meerkeuze",
@@ -172,7 +173,8 @@
           "type": "waarofniet",
           "vraag": "Een meting met een meetinstrument geeft altijd de exacte waarde van een grootheid.",
           "antwoord": false,
-          "uitleg": "Elk meetinstrument heeft een beperkte nauwkeurigheid, dus een meting benadert de waarde altijd. Daarom geef je een meetresultaat met het juiste aantal beduidende cijfers."
+          "uitleg": "Elk meetinstrument heeft een beperkte nauwkeurigheid, dus een meting benadert de waarde altijd. Daarom geef je een meetresultaat met het juiste aantal beduidende cijfers.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/potlood-meetlat.svg"
         },
         {
           "type": "waarofniet",
@@ -345,7 +347,8 @@
             "een cilinder van \\(50\\) mL met streepjes per \\(0{,}5\\) mL"
           ],
           "antwoord": 0,
-          "uitleg": "Je hebt een cilinder nodig waar \\(0{,}8\\) L in past en die toch fijn genoeg afleest. De cilinders van \\(100\\) mL en \\(50\\) mL zijn te klein, en bij de cilinder van \\(5\\) L zijn de streepjes te grof."
+          "uitleg": "Je hebt een cilinder nodig waar \\(0{,}8\\) L in past en die toch fijn genoeg afleest. De cilinders van \\(100\\) mL en \\(50\\) mL zijn te klein, en bij de cilinder van \\(5\\) L zijn de streepjes te grof.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/drie-maatcilinders.svg"
         },
         {
           "type": "meerkeuze",
@@ -369,7 +372,8 @@
             "de lengte van de veer in rust"
           ],
           "antwoord": 0,
-          "uitleg": "Bij \\(F_{v} = k \\cdot \\Delta l\\) is k de verhouding van de kracht tot de lengteverandering, en dat is net de steilheid van de rechte."
+          "uitleg": "Bij \\(F_{v} = k \\cdot \\Delta l\\) is k de verhouding van de kracht tot de lengteverandering, en dat is net de steilheid van de rechte.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/veer-grafiek.svg"
         },
         {
           "type": "waarofniet",
@@ -470,7 +474,8 @@
             "beide zijn \\(0\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "Na één ronde staat de loper weer op zijn startplaats, dus de verplaatsing is nul. De afgelegde weg is wel de hele \\(400\\) m."
+          "uitleg": "Na één ronde staat de loper weer op zijn startplaats, dus de verplaatsing is nul. De afgelegde weg is wel de hele \\(400\\) m.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/atletiekpiste.svg"
         },
         {
           "type": "meerkeuze",
@@ -581,7 +586,8 @@
             "\\(95\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "De verplaatsing is \\(\\Delta x = x - x_{0} = 95 - 20 = 75\\) m. Ze is positief, want de wandelaar gaat in de zin van de x-as."
+          "uitleg": "De verplaatsing is \\(\\Delta x = x - x_{0} = 95 - 20 = 75\\) m. Ze is positief, want de wandelaar gaat in de zin van de x-as.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/getallenas-wandelaar.svg"
         },
         {
           "type": "meerkeuze",
@@ -704,7 +710,8 @@
             "het versnelt"
           ],
           "antwoord": 0,
-          "uitleg": "De positie verandert niet, dus de snelheid is nul. Dat is een rustpauze."
+          "uitleg": "De positie verandert niet, dus de snelheid is nul. Dat is een rustpauze.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/xt-stilstand.svg"
         },
         {
           "type": "meerkeuze",
@@ -767,7 +774,8 @@
             "\\(-7{,}0\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\Delta x = v \\cdot \\Delta t = -4 \\times 3{,}0 = -12\\) m. Het voorwerp gaat \\(12\\) m tegen de zin van de x-as in."
+          "uitleg": "\\(\\Delta x = v \\cdot \\Delta t = -4 \\times 3{,}0 = -12\\) m. Het voorwerp gaat \\(12\\) m tegen de zin van de x-as in.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/vt-oppervlakte.svg"
         },
         {
           "type": "meerkeuze",
@@ -931,7 +939,8 @@
             "het staat stil"
           ],
           "antwoord": 0,
-          "uitleg": "De snelheid neemt elke seconde met evenveel toe. De steilheid van die rechte is de versnelling."
+          "uitleg": "De snelheid neemt elke seconde met evenveel toe. De steilheid van die rechte is de versnelling.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/vt-schuin.svg"
         },
         {
           "type": "meerkeuze",
@@ -1025,7 +1034,8 @@
             "A vertraagt en B versnelt"
           ],
           "antwoord": 0,
-          "uitleg": "De steilheid van een v(t)-grafiek is de versnelling, dus de steilere rechte hoort bij de grotere versnelling. Over de beginsnelheid zegt de steilheid niets."
+          "uitleg": "De steilheid van een v(t)-grafiek is de versnelling, dus de steilere rechte hoort bij de grotere versnelling. Over de beginsnelheid zegt de steilheid niets.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/vt-a-en-b.svg"
         },
         {
           "type": "waarofniet",
@@ -1160,7 +1170,8 @@
             1,
             4
           ],
-          "uitleg": "Op het hoogste punt keert de beweging om, dus is de snelheid één ogenblik nul. De zwaartekracht blijft wel werken, dus ook de valversnelling."
+          "uitleg": "Op het hoogste punt keert de beweging om, dus is de snelheid één ogenblik nul. De zwaartekracht blijft wel werken, dus ook de valversnelling.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/worp-omhoog.svg"
         },
         {
           "type": "meerkeuze",
@@ -1237,7 +1248,8 @@
             1,
             4
           ],
-          "uitleg": "Zodra de luchtweerstand even groot is als de zwaartekracht, heffen de twee krachten elkaar op. De resulterende kracht is dan nul en de snelheid verandert niet meer."
+          "uitleg": "Zodra de luchtweerstand even groot is als de zwaartekracht, heffen de twee krachten elkaar op. De resulterende kracht is dan nul en de snelheid verandert niet meer.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/parachutist.svg"
         },
         {
           "type": "meerkeuze",
@@ -1348,7 +1360,8 @@
             "de zwaartekracht en de wrijvingskracht"
           ],
           "antwoord": 0,
-          "uitleg": "De zwaartekracht trekt het boek naar beneden en de tafel duwt met de normaalkracht terug. Die twee zijn even groot, dus het boek blijft liggen."
+          "uitleg": "De zwaartekracht trekt het boek naar beneden en de tafel duwt met de normaalkracht terug. Die twee zijn even groot, dus het boek blijft liggen.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/boek-op-tafel.svg"
         },
         {
           "type": "meerkeuze",
@@ -1413,7 +1426,8 @@
             "een component langs het koord en een even grote tegengestelde"
           ],
           "antwoord": 0,
-          "uitleg": "De horizontale component trekt de slee vooruit, de verticale component tilt hem een beetje op en vermindert zo de normaalkracht."
+          "uitleg": "De horizontale component trekt de slee vooruit, de verticale component tilt hem een beetje op en vermindert zo de normaalkracht.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/slee-touw.svg"
         },
         {
           "type": "meerkeuze",
@@ -1629,7 +1643,8 @@
             "veer A ondervindt een grotere kracht"
           ],
           "antwoord": 0,
-          "uitleg": "Bij dezelfde kracht rekt de slappere veer verder uit. Een kleine k betekent dus een slappe veer."
+          "uitleg": "Bij dezelfde kracht rekt de slappere veer verder uit. Een kleine k betekent dus een slappe veer.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/twee-veren.svg"
         },
         {
           "type": "meerkeuze",
@@ -1865,7 +1880,8 @@
             "de archimedeskracht hangt af van de massa van het schip"
           ],
           "antwoord": 0,
-          "uitleg": "Een schip duwt veel water weg omdat het binnenin vol lucht zit. Zijn gemiddelde massadichtheid komt daardoor onder \\(1000\\) kg/\\(\\text{m}^{3}\\)."
+          "uitleg": "Een schip duwt veel water weg omdat het binnenin vol lucht zit. Zijn gemiddelde massadichtheid komt daardoor onder \\(1000\\) kg/\\(\\text{m}^{3}\\).",
+          "afbeelding_url": "/beeldvragen/fysica-boost/schip-en-bout.svg"
         },
         {
           "type": "meerkeuze",
@@ -1908,7 +1924,8 @@
             "\\(50\\) N"
           ],
           "antwoord": 0,
-          "uitleg": "De dynamometer meet wat er na de archimedeskracht overblijft: \\(50 - 32 = 18\\) N."
+          "uitleg": "De dynamometer meet wat er na de archimedeskracht overblijft: \\(50 - 32 = 18\\) N.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/foto-dynamometer-water.webp"
         },
         {
           "type": "waarofniet",
@@ -2044,7 +2061,8 @@
             "het draaipunt verschuift naar de moer toe"
           ],
           "antwoord": 0,
-          "uitleg": "\\(M = F \\cdot d \\cdot \\sin \\alpha\\): verdubbel je d, dan verdubbelt het moment bij dezelfde kracht. Daarom verlengt een monteur soms een sleutel met een buis."
+          "uitleg": "\\(M = F \\cdot d \\cdot \\sin \\alpha\\): verdubbel je d, dan verdubbelt het moment bij dezelfde kracht. Daarom verlengt een monteur soms een sleutel met een buis.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/moersleutels.svg"
         },
         {
           "type": "meerkeuze",
@@ -2073,7 +2091,8 @@
             "\\(1{,}2\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "De momenten moeten gelijk zijn: \\(30 \\times 1{,}2 = 36 \\cdot d\\), dus \\(d = 36 / 36 = 1{,}0\\) m. Het zwaardere kind zit dichter bij het draaipunt."
+          "uitleg": "De momenten moeten gelijk zijn: \\(30 \\times 1{,}2 = 36 \\cdot d\\), dus \\(d = 36 / 36 = 1{,}0\\) m. Het zwaardere kind zit dichter bij het draaipunt.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/wip-kinderen.svg"
         },
         {
           "type": "meerkeuze",
@@ -2267,7 +2286,8 @@
             "de kracht op de sneeuw wordt een stuk kleiner"
           ],
           "antwoord": 0,
-          "uitleg": "Je gewicht verandert niet, maar het verdeelt zich over een veel groter oppervlak. Dezelfde kracht gedeeld door een grotere A geeft een kleinere p."
+          "uitleg": "Je gewicht verandert niet, maar het verdeelt zich over een veel groter oppervlak. Dezelfde kracht gedeeld door een grotere A geeft een kleinere p.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/sneeuwschoenen.svg"
         },
         {
           "type": "meerkeuze",
@@ -2320,7 +2340,8 @@
             "ze wordt nul"
           ],
           "antwoord": 0,
-          "uitleg": "De kracht blijft dezelfde, want de massa verandert niet. De oppervlakte wordt kleiner, dus de druk groter."
+          "uitleg": "De kracht blijft dezelfde, want de massa verandert niet. De oppervlakte wordt kleiner, dus de druk groter.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/blok-twee-zijden.svg"
         },
         {
           "type": "meerkeuze",
@@ -2513,7 +2534,8 @@
             "de kleine zuiger beweegt veel sneller dan de grote"
           ],
           "antwoord": 0,
-          "uitleg": "Uit \\(p = F / A\\) volgt \\(F = p \\cdot A\\). Bij dezelfde druk levert de tien keer grotere zuiger tien keer meer kracht, maar hij komt ook tien keer minder ver."
+          "uitleg": "Uit \\(p = F / A\\) volgt \\(F = p \\cdot A\\). Bij dezelfde druk levert de tien keer grotere zuiger tien keer meer kracht, maar hij komt ook tien keer minder ver.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/hydraulische-pers.svg"
         },
         {
           "type": "meerkeuze",
@@ -2574,7 +2596,8 @@
           "type": "waarofniet",
           "vraag": "De hydrostatische druk op dezelfde diepte is in een smalle buis even groot als in een breed vat.",
           "antwoord": true,
-          "uitleg": "In \\(p = \\rho \\cdot g \\cdot h\\) staat de vorm van het vat niet. Enkel de diepte en de vloeistof tellen mee."
+          "uitleg": "In \\(p = \\rho \\cdot g \\cdot h\\) staat de vorm van het vat niet. Enkel de diepte en de vloeistof tellen mee.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/vaten-zelfde-diepte.svg"
         },
         {
           "type": "waarofniet",
@@ -2663,7 +2686,8 @@
             4,
             5
           ],
-          "uitleg": "Elk deeltje dat tegen de wand botst, duwt er even tegen, en samen geeft dat een constante druk. Snellere deeltjes botsen harder en vaker, dus stijgt de druk met de temperatuur."
+          "uitleg": "Elk deeltje dat tegen de wand botst, duwt er even tegen, en samen geeft dat een constante druk. Snellere deeltjes botsen harder en vaker, dus stijgt de druk met de temperatuur.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/gas-deeltjes-vat.svg"
         },
         {
           "type": "meerkeuze",
@@ -2742,7 +2766,8 @@
             "er zitten minder soorten gas in de lucht"
           ],
           "antwoord": 0,
-          "uitleg": "De luchtdruk komt van het gewicht van alle lucht erboven. Hoger zit er minder lucht boven je, dus is de druk kleiner."
+          "uitleg": "De luchtdruk komt van het gewicht van alle lucht erboven. Hoger zit er minder lucht boven je, dus is de druk kleiner.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/luchtlagen-berg.svg"
         },
         {
           "type": "meerkeuze",
@@ -2919,7 +2944,8 @@
             "\\(3{,}0\\) bar"
           ],
           "antwoord": 0,
-          "uitleg": "Bij constante temperatuur is p.V constant: \\(2{,}0 \\times 3{,}0 = p \\cdot 1{,}0\\), dus \\(p = 6{,}0\\) bar."
+          "uitleg": "Bij constante temperatuur is p.V constant: \\(2{,}0 \\times 3{,}0 = p \\cdot 1{,}0\\), dus \\(p = 6{,}0\\) bar.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/spuit-samendrukken.svg"
         },
         {
           "type": "meerkeuze",
@@ -3031,7 +3057,8 @@
           "type": "waarofniet",
           "vraag": "Een spuitbus mag in de zon liggen, want de druk in een gesloten vat verandert niet met de temperatuur.",
           "antwoord": false,
-          "uitleg": "Bij vast volume is p/T constant, dus de druk stijgt mee met de temperatuur. Daarom staat er op een spuitbus dat ze niet boven \\(50^{\\circ}\\text{C}\\) mag komen."
+          "uitleg": "Bij vast volume is p/T constant, dus de druk stijgt mee met de temperatuur. Daarom staat er op een spuitbus dat ze niet boven \\(50^{\\circ}\\text{C}\\) mag komen.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/spuitbus-zon.svg"
         },
         {
           "type": "waarofniet",
@@ -3150,7 +3177,8 @@
             "evenveel als de zwaartekracht"
           ],
           "antwoord": 0,
-          "uitleg": "De kracht is verticaal en de verplaatsing horizontaal, dus de hoek is \\(90^{\\circ}\\) en \\(\\cos 90^{\\circ}\\) is nul. De arbeid is dan nul, al voelt het zwaar aan."
+          "uitleg": "De kracht is verticaal en de verplaatsing horizontaal, dus de hoek is \\(90^{\\circ}\\) en \\(\\cos 90^{\\circ}\\) is nul. De arbeid is dan nul, al voelt het zwaar aan.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/doos-dragen.svg"
         },
         {
           "type": "meerkeuze",
@@ -3186,7 +3214,8 @@
             "\\(1470\\) J"
           ],
           "antwoord": 0,
-          "uitleg": "\\(E_{p,gr} = m \\cdot g \\cdot h = 5{,}0 \\times 9{,}81 \\times 3{,}0 = 147{,}15\\) J, dus ongeveer \\(147\\) J."
+          "uitleg": "\\(E_{p,gr} = m \\cdot g \\cdot h = 5{,}0 \\times 9{,}81 \\times 3{,}0 = 147{,}15\\) J, dus ongeveer \\(147\\) J.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/optillen-3m.svg"
         },
         {
           "type": "meerkeuze",
@@ -3382,7 +3411,8 @@
             "\\(54\\,\\%\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\eta = 9{,}0 / 60 = 0{,}15\\), dus \\(15\\,\\%\\). De overige \\(51\\) J wordt warmte."
+          "uitleg": "\\(\\eta = 9{,}0 / 60 = 0{,}15\\), dus \\(15\\,\\%\\). De overige \\(51\\) J wordt warmte.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/sankey-lamp.svg"
         },
         {
           "type": "meerkeuze",
@@ -3406,7 +3436,8 @@
             "elastische energie naar stralingsenergie"
           ],
           "antwoord": 0,
-          "uitleg": "De hoogte neemt af en de snelheid toe. De potentiële gravitationele energie wordt dus kinetische energie."
+          "uitleg": "De hoogte neemt af en de snelheid toe. De potentiële gravitationele energie wordt dus kinetische energie.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/bal-valt-muur.svg"
         },
         {
           "type": "meerkeuze",
@@ -3576,7 +3607,8 @@
             "geleiding, convectie en smelten"
           ],
           "antwoord": 0,
-          "uitleg": "Bij geleiding geven de deeltjes hun beweging aan elkaar door, bij convectie beweegt de warme stof zelf, en straling heeft geen stof nodig."
+          "uitleg": "Bij geleiding geven de deeltjes hun beweging aan elkaar door, bij convectie beweegt de warme stof zelf, en straling heeft geen stof nodig.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/warmtetransport-drie.svg"
         },
         {
           "type": "meerkeuze",
@@ -3710,7 +3742,8 @@
           "type": "waarofniet",
           "vraag": "Metaal en hout van dezelfde temperatuur voelen even koud aan.",
           "antwoord": false,
-          "uitleg": "Metaal geleidt de warmte van je hand snel weg, dus voelt het kouder. Hout geleidt slecht, dus blijft je hand daar warm."
+          "uitleg": "Metaal geleidt de warmte van je hand snel weg, dus voelt het kouder. Hout geleidt slecht, dus blijft je hand daar warm.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/metaal-en-hout.svg"
         },
         {
           "type": "waarofniet",
@@ -3785,7 +3818,8 @@
             "condenseren"
           ],
           "antwoord": 0,
-          "uitleg": "Sublimeren slaat de vloeibare fase over. Droogijs doet dat, en rijp op een auto verdwijnt zo ook."
+          "uitleg": "Sublimeren slaat de vloeibare fase over. Droogijs doet dat, en rijp op een auto verdwijnt zo ook.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/fasen-driehoek.svg"
         },
         {
           "type": "meerkeuze",
@@ -3821,7 +3855,8 @@
             "de massa van de stof daalt"
           ],
           "antwoord": 0,
-          "uitleg": "De warmte blijft toestromen, maar gaat volledig naar de faseovergang. Daarom blijft de temperatuur even gelijk."
+          "uitleg": "De warmte blijft toestromen, maar gaat volledig naar de faseovergang. Daarom blijft de temperatuur even gelijk.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/opwarmingscurve.svg"
         },
         {
           "type": "meerkeuze",
@@ -4019,7 +4054,8 @@
             "\\(230\\) \\(\\Omega\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(R = U / I = 230 / 0{,}50 = 460\\) \\(\\Omega\\)."
+          "uitleg": "\\(R = U / I = 230 / 0{,}50 = 460\\) \\(\\Omega\\).",
+          "afbeelding_url": "/beeldvragen/fysica-boost/lamp-230v.svg"
         },
         {
           "type": "meerkeuze",
@@ -4067,7 +4103,8 @@
             "tussen de aarding en de fase"
           ],
           "antwoord": 0,
-          "uitleg": "Een ampèremeter moet de stroom door het onderdeel meten, dus de stroom moet erdoor lopen. Een voltmeter zet je wel parallel."
+          "uitleg": "Een ampèremeter moet de stroom door het onderdeel meten, dus de stroom moet erdoor lopen. Een voltmeter zet je wel parallel.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/ampere-waar.svg"
         },
         {
           "type": "meerkeuze",
@@ -4246,7 +4283,8 @@
             "\\(1{,}5\\) \\(\\Omega\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(R_{s} = (\\tfrac{1}{30} + \\tfrac{1}{60})^{-1} = (\\tfrac{3}{60})^{-1} = 20\\) \\(\\Omega\\). Parallel geeft altijd minder dan de kleinste van de twee."
+          "uitleg": "\\(R_{s} = (\\tfrac{1}{30} + \\tfrac{1}{60})^{-1} = (\\tfrac{3}{60})^{-1} = 20\\) \\(\\Omega\\). Parallel geeft altijd minder dan de kleinste van de twee.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/parallel-30-60.svg"
         },
         {
           "type": "meerkeuze",
@@ -4294,7 +4332,8 @@
             "de stroom zoekt een andere weg"
           ],
           "antwoord": 0,
-          "uitleg": "In serie is er maar één weg. Valt die weg, dan staat de stroom overal stil. Parallel geschakelde lampjes blijven wel branden."
+          "uitleg": "In serie is er maar één weg. Valt die weg, dan staat de stroom overal stil. Parallel geschakelde lampjes blijven wel branden.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/kerstsnoer-serie.svg"
         },
         {
           "type": "meerkeuze",
@@ -4500,7 +4539,8 @@
             "dat hangt van de grootte van de spiegel af"
           ],
           "antwoord": 0,
-          "uitleg": "De beeldafstand is gelijk aan de voorwerpsafstand. Sta je \\(1\\) m voor de spiegel, dan lijkt je beeld \\(1\\) m erachter, dus \\(2\\) m van jou."
+          "uitleg": "De beeldafstand is gelijk aan de voorwerpsafstand. Sta je \\(1\\) m voor de spiegel, dan lijkt je beeld \\(1\\) m erachter, dus \\(2\\) m van jou.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/vlakke-spiegel.svg"
         },
         {
           "type": "meerkeuze",
@@ -4524,7 +4564,8 @@
             "daar wordt het licht gebroken"
           ],
           "antwoord": 0,
-          "uitleg": "In de kernschaduw zie je geen enkel deel van de bron. In de bijschaduw zie je er wel een deel van, dus is het er minder donker."
+          "uitleg": "In de kernschaduw zie je geen enkel deel van de bron. In de bijschaduw zie je er wel een deel van, dus is het er minder donker.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/kernschaduw.svg"
         },
         {
           "type": "meerkeuze",
@@ -4675,7 +4716,8 @@
             "de stok buigt echt door het water"
           ],
           "antwoord": 0,
-          "uitleg": "De stralen van het ondergedompelde deel veranderen van richting aan het oppervlak. Je oog trekt die stralen rechtdoor door, dus zie je dat deel op een andere plaats."
+          "uitleg": "De stralen van het ondergedompelde deel veranderen van richting aan het oppervlak. Je oog trekt die stralen rechtdoor door, dus zie je dat deel op een andere plaats.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/stok-in-water.svg"
         },
         {
           "type": "meerkeuze",
@@ -4726,7 +4768,8 @@
             "virtueel, omgekeerd en kleiner"
           ],
           "antwoord": 0,
-          "uitleg": "Ver van de lens krijg je een reëel, omgekeerd en verkleind beeld. Zo werkt een fototoestel."
+          "uitleg": "Ver van de lens krijg je een reëel, omgekeerd en verkleind beeld. Zo werkt een fototoestel.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/bolle-lens-ver.svg"
         },
         {
           "type": "meerkeuze",
@@ -4875,7 +4918,8 @@
             "AC"
           ],
           "antwoord": 0,
-          "uitleg": "DCV staat voor gelijkspanning, DCA voor gelijkstroom. De \\(\\Omega\\)-stand meet een weerstand."
+          "uitleg": "DCV staat voor gelijkspanning, DCA voor gelijkstroom. De \\(\\Omega\\)-stand meet een weerstand.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/multimeter-draaiknop.svg"
         },
         {
           "type": "meerkeuze",
@@ -4914,7 +4958,8 @@
             "aan de buitenkant van het glas van de cilinder"
           ],
           "antwoord": 0,
-          "uitleg": "Het oppervlak van water staat hol, dus lees je het laagste punt van die meniscus af. Zo meet iedereen op dezelfde manier."
+          "uitleg": "Het oppervlak van water staat hol, dus lees je het laagste punt van die meniscus af. Zo meet iedereen op dezelfde manier.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/meniscus-aflezen.svg"
         },
         {
           "type": "meerkeuze",
@@ -5178,7 +5223,8 @@
             "de eindtemperatuur die je wil bereiken"
           ],
           "antwoord": 0,
-          "uitleg": "Enkel wat je onderzoekt mag verschillen, hier het soort beker. Alle andere omstandigheden houd je gelijk, anders weet je niet waardoor het verschil komt."
+          "uitleg": "Enkel wat je onderzoekt mag verschillen, hier het soort beker. Alle andere omstandigheden houd je gelijk, anders weet je niet waardoor het verschil komt.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/bekers-afkoelen.svg"
         },
         {
           "type": "meerkeuze",

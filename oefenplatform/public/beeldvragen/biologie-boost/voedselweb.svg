@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="362.03523305205516" y1="423.8937352342052" x2="241.84302511206369" y2="327.2757805031181" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="230.61968926392646,318.2537667345674 248.2,322.3 238.3,334.5" fill="#8a8470"/>
+<line x1="400.0" y1="410.0" x2="400.0" y2="348.4" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="400.0,334.0 407.8,350.2 392.2,350.2" fill="#8a8470"/>
+<line x1="440.24922359499624" y1="426.58359213500125" x2="554.2355428317693" y2="353.01413005749026" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="566.334368540005,345.2052622469986 557.0,360.6 548.5,347.4" fill="#8a8470"/>
+<line x1="196.3100817519727" y1="272.03985985376113" x2="224.55914941098166" y2="165.60626971310498" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="228.2532243307031,151.68815883240407 231.7,169.4 216.5,165.3" fill="#8a8470"/>
+<line x1="371.19170201509843" y1="276.9533616120787" x2="296.11044996036196" y2="158.28831373062582" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="288.4110639798688,146.11952350631077 303.7,155.6 290.5,164.0" fill="#8a8470"/>
+<line x1="424.02968461245916" y1="274.6353329090709" x2="481.8302693266121" y2="151.77663599492672" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="487.9604205167211,138.74662270305302 488.1,156.7 474.0,150.1" fill="#8a8470"/>
+<line x1="641.1764705882352" y1="303.52941176470586" x2="667.2885708436438" y2="223.68664367605294" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="671.7647058823529,210.0 674.2,227.8 659.3,223.0" fill="#8a8470"/>
+<line x1="658.0597897806417" y1="169.12661216535156" x2="588.4317266595679" y2="129.4522478405397" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="575.9202802924777,122.32317287926824 593.9,123.5 586.1,137.1" fill="#8a8470"/>
+<line x1="575.4126424380065" y1="325.94660385800057" x2="473.61172785706304" y2="307.2015462115712" stroke="#8a8470" stroke-width="3" stroke-linecap="round"/>
+<polygon points="459.4498100826579,304.59384896093263 476.8,299.8 474.0,315.2" fill="#8a8470"/>
+<rect x="330" y="416" width="140" height="46" rx="20" fill="#e7f2d8" stroke="#24331b" stroke-width="3" />
+<text x="400" y="449" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">gras</text>
+<rect x="110" y="276" width="140" height="46" rx="20" fill="#fff3df" stroke="#24331b" stroke-width="3" />
+<text x="180" y="309" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">konijn</text>
+<rect x="330" y="276" width="140" height="46" rx="20" fill="#fff3df" stroke="#24331b" stroke-width="3" />
+<text x="400" y="309" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">muis</text>
+<rect x="550" y="306" width="140" height="46" rx="20" fill="#fff3df" stroke="#24331b" stroke-width="3" />
+<text x="620" y="339" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">sprinkhaan</text>
+<rect x="180" y="96" width="140" height="46" rx="20" fill="#fff3df" stroke="#24331b" stroke-width="3" />
+<text x="250" y="129" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">vos</text>
+<rect x="450" y="86" width="140" height="46" rx="20" fill="#fff3df" stroke="#24331b" stroke-width="3" />
+<text x="520" y="119" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">uil</text>
+<rect x="630" y="156" width="140" height="46" rx="20" fill="#fff3df" stroke="#24331b" stroke-width="3" />
+<text x="700" y="189" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">merel</text>
+</svg>

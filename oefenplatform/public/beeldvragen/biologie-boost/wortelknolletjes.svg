@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="120" width="800" height="380" rx="0" fill="#d8bf98" stroke="none" stroke-width="0" />
+<path d="M 200 120 L 200 85" fill="none" stroke="#2f4a22" stroke-width="8" stroke-linejoin="round" />
+<circle cx="170.55513627132908" cy="63.0" r="22" fill="#6e9a4c" stroke="#2f4a22" stroke-width="3" />
+<circle cx="200.0" cy="46.0" r="22" fill="#6e9a4c" stroke="#2f4a22" stroke-width="3" />
+<circle cx="229.44486372867092" cy="63.0" r="22" fill="#6e9a4c" stroke="#2f4a22" stroke-width="3" />
+<path d="M 200 120 C 200 220, 180 300, 200 440 M 200 200 C 240 240, 280 260, 330 260 M 195 300 C 150 330, 120 360, 100 420 M 198 360 C 240 380, 260 420, 300 450" fill="none" stroke="#efe3c5" stroke-width="7" stroke-linejoin="round" />
+<circle cx="240" cy="238" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="290" cy="258" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="150" cy="340" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="118" cy="390" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="240" cy="390" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="280" cy="435" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="205" cy="250" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="192" cy="330" r="13" fill="#f3c2a8" stroke="#7a5230" stroke-width="3" />
+<circle cx="560" cy="300" r="140" fill="#fbe7da" stroke="#8a8470" stroke-width="6" />
+<line x1="300" y1="260" x2="425" y2="270" stroke="#8a8470" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<ellipse cx="618.6680167523326" cy="364.39080846394535" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(124 618.6680167523326 364.39080846394535)"/>
+<ellipse cx="612.4433661425434" cy="207.36454874344426" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(37 612.4433661425434 207.36454874344426)"/>
+<ellipse cx="592.5637125767535" cy="294.050851412889" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(95 592.5637125767535 294.050851412889)"/>
+<ellipse cx="523.8771336825786" cy="204.37796007498812" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(125 523.8771336825786 204.37796007498812)"/>
+<ellipse cx="620.3830966325207" cy="345.96496652440317" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(105 620.3830966325207 345.96496652440317)"/>
+<ellipse cx="642.1145393525142" cy="307.85008770533165" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(24 642.1145393525142 307.85008770533165)"/>
+<ellipse cx="498.5969751528175" cy="310.72303309965685" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(67 498.5969751528175 310.72303309965685)"/>
+<ellipse cx="592.5800147702773" cy="322.0094065154938" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(22 592.5800147702773 322.0094065154938)"/>
+<ellipse cx="628.856464959233" cy="267.11640356516284" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(23 628.856464959233 267.11640356516284)"/>
+<ellipse cx="532.4281173948687" cy="281.9889736246787" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(64 532.4281173948687 281.9889736246787)"/>
+<ellipse cx="549.0424828225687" cy="218.75607483918793" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(50 549.0424828225687 218.75607483918793)"/>
+<ellipse cx="600.1494393272978" cy="359.2821721601241" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(24 600.1494393272978 359.2821721601241)"/>
+<ellipse cx="650.2746007527159" cy="317.7139593702015" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(51 650.2746007527159 317.7139593702015)"/>
+<ellipse cx="625.5808384051978" cy="382.5351675754481" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(124 625.5808384051978 382.5351675754481)"/>
+<ellipse cx="562.9302322505158" cy="328.91436214749893" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(178 562.9302322505158 328.91436214749893)"/>
+<ellipse cx="638.4816753946318" cy="300.73812153395266" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(7 638.4816753946318 300.73812153395266)"/>
+<ellipse cx="586.6956900974757" cy="248.9791417147923" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(110 586.6956900974757 248.9791417147923)"/>
+<ellipse cx="520.864881213575" cy="317.8313480609427" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(22 520.864881213575 317.8313480609427)"/>
+<ellipse cx="560.0314308406097" cy="335.72328168938037" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(50 560.0314308406097 335.72328168938037)"/>
+<ellipse cx="483.3648786071068" cy="332.5482342658708" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(79 483.3648786071068 332.5482342658708)"/>
+<ellipse cx="603.8006672206881" cy="275.9613401945595" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(57 603.8006672206881 275.9613401945595)"/>
+<ellipse cx="487.6211091836441" cy="241.97705512345405" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(178 487.6211091836441 241.97705512345405)"/>
+<ellipse cx="564.4281065650623" cy="237.74933334895596" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(43 564.4281065650623 237.74933334895596)"/>
+<ellipse cx="463.4117499708939" cy="266.58241235873965" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(171 463.4117499708939 266.58241235873965)"/>
+<ellipse cx="584.0530514994537" cy="261.2249052146556" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(96 584.0530514994537 261.2249052146556)"/>
+<ellipse cx="565.4747661786758" cy="257.8298391801636" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(173 565.4747661786758 257.8298391801636)"/>
+<ellipse cx="544.5777311830669" cy="349.2626070951336" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(101 544.5777311830669 349.2626070951336)"/>
+<ellipse cx="479.19631359126197" cy="288.25067169265606" rx="12" ry="6" fill="#7a4b8c" stroke="none" stroke-width="0" transform="rotate(22 479.19631359126197 288.25067169265606)"/>
+<line x1="660" y1="400" x2="740" y2="480" stroke="#8a8470" stroke-width="16" stroke-linecap="round"/>
+<text x="560" y="480" font-size="22" text-anchor="middle" fill="#24331b">in een knolletje</text>
+</svg>

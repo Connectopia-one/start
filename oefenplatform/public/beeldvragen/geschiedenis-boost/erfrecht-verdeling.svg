@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="300" y="40" width="200" height="160" rx="20" fill="#f3e3c3" stroke="#24331b" stroke-width="3" />
+<circle cx="400" cy="69.60000000000001" r="21.599999999999998" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="400" y1="91.2" x2="400" y2="141.6" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="400" y1="141.6" x2="380.8" y2="180" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="400" y1="141.6" x2="419.2" y2="180" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="373.6" y1="108.0" x2="426.4" y2="108.0" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<polygon points="375,92 380,72 392,84 400,66 408,84 420,72 425,92" fill="#e8c547" stroke="#24331b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="400" y1="205" x2="153.83585971300488" y2="276.0088866212486" stroke="#8a8470" stroke-width="4" stroke-linecap="round"/>
+<polygon points="140,280 153.4,268.0 157.7,283.0" fill="#8a8470"/>
+<rect x="30" y="290" width="220" height="150" rx="10" fill="#c8dbe9" stroke="#24331b" stroke-width="3" />
+<circle cx="140" cy="336.4" r="14.4" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="140" y1="350.8" x2="140" y2="384.4" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="140" y1="384.4" x2="127.2" y2="410" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="140" y1="384.4" x2="152.8" y2="410" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="122.4" y1="362.0" x2="157.6" y2="362.0" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="400" y1="205" x2="400.0" y2="265.6" stroke="#8a8470" stroke-width="4" stroke-linecap="round"/>
+<polygon points="400,280 392.2,263.8 407.8,263.8" fill="#8a8470"/>
+<rect x="290" y="290" width="220" height="150" rx="10" fill="#d8e6c8" stroke="#24331b" stroke-width="3" />
+<circle cx="400" cy="336.4" r="14.4" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="400" y1="350.8" x2="400" y2="384.4" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="400" y1="384.4" x2="387.2" y2="410" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="400" y1="384.4" x2="412.8" y2="410" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="382.4" y1="362.0" x2="417.6" y2="362.0" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="400" y1="205" x2="646.1641402869951" y2="276.00888662124856" stroke="#8a8470" stroke-width="4" stroke-linecap="round"/>
+<polygon points="660,280 642.3,283.0 646.6,268.0" fill="#8a8470"/>
+<rect x="550" y="290" width="220" height="150" rx="10" fill="#f6dcae" stroke="#24331b" stroke-width="3" />
+<circle cx="660" cy="336.4" r="14.4" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="660" y1="350.8" x2="660" y2="384.4" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="660" y1="384.4" x2="647.2" y2="410" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="660" y1="384.4" x2="672.8" y2="410" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="642.4" y1="362.0" x2="677.6" y2="362.0" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<text x="400" y="480" font-size="24" text-anchor="middle" fill="#b03a2e" font-weight="bold">Wat gebeurt er telkens met het rijk?</text>
+</svg>

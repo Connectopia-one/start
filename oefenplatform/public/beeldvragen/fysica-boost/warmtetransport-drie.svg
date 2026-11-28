@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="240" y="420" width="320" height="30" rx="4" fill="#555" stroke="#24331b" stroke-width="3" />
+<path d="M 300 420 c -20 -30 10 -40 0 -70 c 25 25 30 50 0 70 Z" fill="#b5651d" stroke="#b03a2e" stroke-width="2" stroke-linejoin="round" />
+<path d="M 360 420 c -20 -30 10 -40 0 -70 c 25 25 30 50 0 70 Z" fill="#b5651d" stroke="#b03a2e" stroke-width="2" stroke-linejoin="round" />
+<path d="M 420 420 c -20 -30 10 -40 0 -70 c 25 25 30 50 0 70 Z" fill="#b5651d" stroke="#b03a2e" stroke-width="2" stroke-linejoin="round" />
+<path d="M 480 420 c -20 -30 10 -40 0 -70 c 25 25 30 50 0 70 Z" fill="#b5651d" stroke="#b03a2e" stroke-width="2" stroke-linejoin="round" />
+<path d="M 220 200 L 580 200 L 560 350 L 240 350 Z" fill="#8a96a3" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="236" y="220" width="328" height="126" rx="0" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<rect x="580" y="205" width="180" height="24" rx="8" fill="#5a5a5a" stroke="#24331b" stroke-width="3" />
+<path d="M 330 320 C 300 260, 340 240, 380 250" fill="none" stroke="#b03a2e" stroke-width="4" marker-end="url(#kopb03a2e)"/>
+<path d="M 470 260 C 500 280, 470 320, 430 320" fill="none" stroke="#b03a2e" stroke-width="4" marker-end="url(#kopb03a2e)"/>
+<text x="400" y="300" font-size="32" text-anchor="middle" fill="#b03a2e" font-weight="bold">B</text>
+<line x1="600" y1="190" x2="725.6" y2="190.0" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="740,190 723.8,197.8 723.8,182.2" fill="#b03a2e"/>
+<text x="680" y="170" font-size="32" text-anchor="middle" fill="#b03a2e" font-weight="bold">A</text>
+<path d="M 170 390 q 10 -10 0 -20 q -10 -10 0 -20 q 10 -10 0 -20" fill="none" stroke="#b5651d" stroke-width="4"/>
+<circle cx="110" cy="330" r="34" fill="#f2c9a5" stroke="#24331b" stroke-width="3" />
+<text x="165" y="450" font-size="32" text-anchor="middle" fill="#b03a2e" font-weight="bold">C</text>
+<text x="400" y="60" font-size="28" text-anchor="middle" fill="#b03a2e" font-weight="bold">Hoe heten A, B en C?</text>
+</svg>

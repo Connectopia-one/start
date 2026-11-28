@@ -71,7 +71,7 @@ class Prent:
         kleuren = {DONKER, ROOD, BLAUW, ORANJE, GROEN, GRIJS, PAARS}
         defs = "".join(
             f'<marker id="kop{k[1:]}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="{k}"/></marker>'
-            for k in kleuren)
+            for k in sorted(kleuren))
         return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {self.b} {self.h}" width="{self.b}" height="{self.h}" {FONT}>\n'
                 f'<defs>{defs}</defs>\n<rect width="{self.b}" height="{self.h}" fill="#ffffff"/>\n'
                 + "\n".join(self.s) + "\n</svg>\n")

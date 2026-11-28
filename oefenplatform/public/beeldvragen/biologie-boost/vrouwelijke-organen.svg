@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 330 160 C 330 300, 360 360, 400 360 C 440 360, 470 300, 470 160 Z" fill="#e9a3a0" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="380" y="360" width="40" height="100" rx="8" fill="#e9a3a0" stroke="#24331b" stroke-width="4" />
+<path d="M 340 175 C 260 120, 200 120, 130 170" fill="none" stroke="#e9a3a0" stroke-width="22" stroke-linejoin="round" />
+<path d="M 460 175 C 540 120, 600 120, 670 170" fill="none" stroke="#e9a3a0" stroke-width="22" stroke-linejoin="round" />
+<ellipse cx="130" cy="230" rx="50" ry="32" fill="#f3c2a8" stroke="#24331b" stroke-width="3" />
+<ellipse cx="670" cy="230" rx="50" ry="32" fill="#f3c2a8" stroke="#24331b" stroke-width="3" />
+<circle cx="560" cy="135" r="14" fill="#fff3c4" stroke="#b5651d" stroke-width="3" />
+<circle cx="470" cy="160" r="5" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<path d="M 465 160 l -18 8" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round" />
+<circle cx="490" cy="156" r="5" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<path d="M 485 156 l -18 8" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round" />
+<circle cx="510" cy="152" r="5" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<path d="M 505 152 l -18 8" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round" />
+<circle cx="530" cy="148" r="5" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<path d="M 525 148 l -18 8" fill="none" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round" />
+<line x1="640" y1="50" x2="579.8253828051842" y2="114.47280413730269" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="570,125 575.3,107.8 586.8,118.5" fill="#b03a2e"/>
+<text x="622" y="64" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+<text x="400" y="490" font-size="24" text-anchor="middle" fill="#b03a2e" font-weight="bold">Waar vindt de bevruchting meestal plaats?</text>
+</svg>

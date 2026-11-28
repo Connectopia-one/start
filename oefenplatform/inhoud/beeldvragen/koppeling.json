@@ -201,5 +201,491 @@
     "Veilig werken, meten en onderzoek — deel 2": {
       "13": "/beeldvragen/chemie-boost/grafiek-proef.svg"
     }
+  },
+  "boost-doorstroom/biologie.json": {
+    "Homeostase en waterhuishouding bij planten — deel 1": {
+      "4": "/beeldvragen/biologie-boost/cel-turgor.svg",
+      "7": "/beeldvragen/biologie-boost/huidmondje.svg"
+    },
+    "Homeostase en waterhuishouding bij planten — deel 2": {
+      "6": "/beeldvragen/biologie-boost/vaatbundel.svg",
+      "14": "/beeldvragen/biologie-boost/tropie-kiemplant.svg"
+    },
+    "Van prikkel tot reactie en het zenuwstelsel — deel 1": {
+      "6": "/beeldvragen/biologie-boost/foto-reflexboog.webp",
+      "8": "/beeldvragen/biologie-boost/foto-kniepeesreflex.webp"
+    },
+    "Van prikkel tot reactie en het zenuwstelsel — deel 2": {
+      "7": "/beeldvragen/biologie-boost/neuron-dendrieten.svg",
+      "9": "/beeldvragen/biologie-boost/neuron-ranvier.svg",
+      "12": "/beeldvragen/biologie-boost/synaps.svg"
+    },
+    "Het oog — deel 1": {
+      "0": "/beeldvragen/biologie-boost/foto-oog-doorsnede.webp",
+      "2": "/beeldvragen/biologie-boost/foto-oog-vooraanzicht.webp"
+    },
+    "Het oog — deel 2": {
+      "5": "/beeldvragen/biologie-boost/blinde-vlek.svg",
+      "12": "/beeldvragen/biologie-boost/bijziend.svg"
+    },
+    "Het oor en het evenwicht — deel 1": {
+      "4": "/beeldvragen/biologie-boost/foto-oor-middenoor.webp",
+      "7": "/beeldvragen/biologie-boost/oor-slakkenhuis.svg"
+    },
+    "Het oor en het evenwicht — deel 2": {
+      "5": "/beeldvragen/biologie-boost/foto-evenwicht-kanaal.webp",
+      "11": "/beeldvragen/biologie-boost/wagenziek.svg"
+    },
+    "De spieren en de klieren — deel 1": {
+      "4": "/beeldvragen/biologie-boost/foto-arm-spierpaar.webp",
+      "7": "/beeldvragen/biologie-boost/sarcomeer.svg"
+    },
+    "De spieren en de klieren — deel 2": {
+      "9": "/beeldvragen/biologie-boost/glucose-maaltijd.svg",
+      "16": "/beeldvragen/biologie-boost/schildklier.svg"
+    },
+    "Voortplanting en de menstruatiecyclus — deel 1": {
+      "4": "/beeldvragen/biologie-boost/vrouwelijke-organen.svg",
+      "12": "/beeldvragen/biologie-boost/foto-navelstreng.webp"
+    },
+    "Voortplanting en de menstruatiecyclus — deel 2": {
+      "3": "/beeldvragen/biologie-boost/cyclus-28-dagen.svg",
+      "9": "/beeldvragen/biologie-boost/hormoon-cyclus.svg"
+    },
+    "Biodiversiteit en micro-organismen — deel 1": {
+      "10": "/beeldvragen/biologie-boost/foto-ecoduct.webp"
+    },
+    "Biodiversiteit en micro-organismen — deel 2": {
+      "2": "/beeldvragen/biologie-boost/virus-bacterie.svg",
+      "8": "/beeldvragen/biologie-boost/gist-deeg.svg"
+    },
+    "Gedrag en interactie — deel 1": {
+      "6": "/beeldvragen/biologie-boost/foto-pavlov-hond.webp",
+      "15": "/beeldvragen/biologie-boost/inprenting.svg"
+    },
+    "Gedrag en interactie — deel 2": {
+      "6": "/beeldvragen/biologie-boost/foto-teek-hond.webp",
+      "17": "/beeldvragen/biologie-boost/foto-twee-vogels-boom.webp"
+    },
+    "Materie- en energiestromen in een ecosysteem — deel 1": {
+      "8": "/beeldvragen/biologie-boost/plant-dag-nacht.svg",
+      "18": "/beeldvragen/biologie-boost/waterplant-belletjes.svg"
+    },
+    "Materie- en energiestromen in een ecosysteem — deel 2": {
+      "4": "/beeldvragen/biologie-boost/voedselweb.svg",
+      "6": "/beeldvragen/biologie-boost/energiepiramide.svg"
+    },
+    "Kringlopen, voedselrelaties en de mens — deel 1": {
+      "2": "/beeldvragen/biologie-boost/foto-koolstofkringloop.webp",
+      "11": "/beeldvragen/biologie-boost/wortelknolletjes.svg"
+    },
+    "Kringlopen, voedselrelaties en de mens — deel 2": {
+      "3": "/beeldvragen/biologie-boost/draagkracht.svg",
+      "6": "/beeldvragen/biologie-boost/successie.svg"
+    },
+    "Levensreddend handelen — deel 1": {
+      "15": "/beeldvragen/biologie-boost/aed-toestel.svg"
+    },
+    "Levensreddend handelen — deel 2": {
+      "2": "/beeldvragen/biologie-boost/foto-brandwond-kraan.webp"
+    },
+    "Wetenschappelijk onderzoek en STEM — deel 1": {
+      "4": "/beeldvragen/biologie-boost/proef-licht-plant.svg",
+      "16": "/beeldvragen/biologie-boost/proef-twee-factoren.svg"
+    },
+    "Wetenschappelijk onderzoek en STEM — deel 2": {
+      "2": "/beeldvragen/biologie-boost/microscoop.svg",
+      "10": "/beeldvragen/biologie-boost/grafiek-assen.svg"
+    }
+  },
+  "boost-doorstroom/fysica.json": {
+    "Grootheden, eenheden en nauwkeurig meten — deel 1": {
+      "4": "/beeldvragen/fysica-boost/snelheidsmeter.svg",
+      "14": "/beeldvragen/fysica-boost/potlood-meetlat.svg"
+    },
+    "Grootheden, eenheden en nauwkeurig meten — deel 2": {
+      "8": "/beeldvragen/fysica-boost/drie-maatcilinders.svg",
+      "10": "/beeldvragen/fysica-boost/veer-grafiek.svg"
+    },
+    "Eenparig rechtlijnige beweging — deel 1": {
+      "1": "/beeldvragen/fysica-boost/atletiekpiste.svg",
+      "9": "/beeldvragen/fysica-boost/getallenas-wandelaar.svg"
+    },
+    "Eenparig rechtlijnige beweging — deel 2": {
+      "2": "/beeldvragen/fysica-boost/xt-stilstand.svg",
+      "7": "/beeldvragen/fysica-boost/vt-oppervlakte.svg"
+    },
+    "Versnelde beweging, vrije val en verticale worp — deel 1": {
+      "3": "/beeldvragen/fysica-boost/vt-schuin.svg",
+      "10": "/beeldvragen/fysica-boost/vt-a-en-b.svg"
+    },
+    "Versnelde beweging, vrije val en verticale worp — deel 2": {
+      "3": "/beeldvragen/fysica-boost/worp-omhoog.svg",
+      "9": "/beeldvragen/fysica-boost/parachutist.svg"
+    },
+    "Krachten, krachtenbalans en zwaartekracht — deel 1": {
+      "1": "/beeldvragen/fysica-boost/boek-op-tafel.svg",
+      "6": "/beeldvragen/fysica-boost/slee-touw.svg"
+    },
+    "Krachten, krachtenbalans en zwaartekracht — deel 2": {
+      "6": "/beeldvragen/fysica-boost/twee-veren.svg"
+    },
+    "Archimedeskracht, moment en evenwicht — deel 1": {
+      "7": "/beeldvragen/fysica-boost/schip-en-bout.svg",
+      "10": "/beeldvragen/fysica-boost/foto-dynamometer-water.webp"
+    },
+    "Archimedeskracht, moment en evenwicht — deel 2": {
+      "4": "/beeldvragen/fysica-boost/moersleutels.svg",
+      "6": "/beeldvragen/fysica-boost/wip-kinderen.svg"
+    },
+    "Druk bij vaste stoffen en in vloeistoffen — deel 1": {
+      "4": "/beeldvragen/fysica-boost/sneeuwschoenen.svg",
+      "8": "/beeldvragen/fysica-boost/blok-twee-zijden.svg"
+    },
+    "Druk bij vaste stoffen en in vloeistoffen — deel 2": {
+      "6": "/beeldvragen/fysica-boost/hydraulische-pers.svg",
+      "11": "/beeldvragen/fysica-boost/vaten-zelfde-diepte.svg"
+    },
+    "Gassen, temperatuur en de gaswetten — deel 1": {
+      "0": "/beeldvragen/fysica-boost/gas-deeltjes-vat.svg",
+      "6": "/beeldvragen/fysica-boost/luchtlagen-berg.svg"
+    },
+    "Gassen, temperatuur en de gaswetten — deel 2": {
+      "3": "/beeldvragen/fysica-boost/spuit-samendrukken.svg",
+      "13": "/beeldvragen/fysica-boost/spuitbus-zon.svg"
+    },
+    "Arbeid, energie, vermogen en rendement — deel 1": {
+      "4": "/beeldvragen/fysica-boost/doos-dragen.svg",
+      "7": "/beeldvragen/fysica-boost/optillen-3m.svg"
+    },
+    "Arbeid, energie, vermogen en rendement — deel 2": {
+      "5": "/beeldvragen/fysica-boost/sankey-lamp.svg",
+      "7": "/beeldvragen/fysica-boost/bal-valt-muur.svg"
+    },
+    "Warmte, faseovergangen en de warmtebalans — deel 1": {
+      "2": "/beeldvragen/fysica-boost/warmtetransport-drie.svg",
+      "14": "/beeldvragen/fysica-boost/metaal-en-hout.svg"
+    },
+    "Warmte, faseovergangen en de warmtebalans — deel 2": {
+      "1": "/beeldvragen/fysica-boost/fasen-driehoek.svg",
+      "4": "/beeldvragen/fysica-boost/opwarmingscurve.svg"
+    },
+    "Elektrische stroom, spanning en weerstand — deel 1": {
+      "2": "/beeldvragen/fysica-boost/lamp-230v.svg",
+      "6": "/beeldvragen/fysica-boost/ampere-waar.svg"
+    },
+    "Elektrische stroom, spanning en weerstand — deel 2": {
+      "3": "/beeldvragen/fysica-boost/parallel-30-60.svg",
+      "7": "/beeldvragen/fysica-boost/kerstsnoer-serie.svg"
+    },
+    "Licht: weerkaatsing, breking en lenzen — deel 1": {
+      "6": "/beeldvragen/fysica-boost/vlakke-spiegel.svg",
+      "8": "/beeldvragen/fysica-boost/kernschaduw.svg"
+    },
+    "Licht: weerkaatsing, breking en lenzen — deel 2": {
+      "3": "/beeldvragen/fysica-boost/stok-in-water.svg",
+      "7": "/beeldvragen/fysica-boost/bolle-lens-ver.svg"
+    },
+    "Veilig werken, meten en onderzoek — deel 1": {
+      "2": "/beeldvragen/fysica-boost/multimeter-draaiknop.svg",
+      "5": "/beeldvragen/fysica-boost/meniscus-aflezen.svg"
+    },
+    "Veilig werken, meten en onderzoek — deel 2": {
+      "9": "/beeldvragen/fysica-boost/bekers-afkoelen.svg"
+    }
+  },
+  "boost-doorstroom/natuurwetenschappen.json": {
+    "Water en homeostase bij planten — deel 1": {
+      "5": "/beeldvragen/natuurwetenschappen-boost/wortelharen.svg",
+      "16": "/beeldvragen/biologie-boost/huidmondje.svg"
+    },
+    "Water en homeostase bij planten — deel 2": {
+      "12": "/beeldvragen/biologie-boost/tropie-kiemplant.svg"
+    },
+    "Van prikkel tot reactie, en het oog — deel 2": {
+      "3": "/beeldvragen/biologie-boost/foto-oog-vooraanzicht.webp"
+    },
+    "Het zenuwstelsel — deel 1": {
+      "8": "/beeldvragen/biologie-boost/neuron-ranvier.svg"
+    },
+    "Het zenuwstelsel — deel 2": {
+      "17": "/beeldvragen/biologie-boost/foto-reflexboog.webp"
+    },
+    "Spieren, klieren en hormonen — deel 1": {
+      "3": "/beeldvragen/biologie-boost/foto-arm-spierpaar.webp"
+    },
+    "Spieren, klieren en hormonen — deel 2": {
+      "4": "/beeldvragen/natuurwetenschappen-boost/foto-hypofyse.webp",
+      "8": "/beeldvragen/biologie-boost/glucose-maaltijd.svg"
+    },
+    "Voortplanting en de hormonale regeling — deel 1": {
+      "4": "/beeldvragen/biologie-boost/cyclus-28-dagen.svg",
+      "17": "/beeldvragen/biologie-boost/vrouwelijke-organen.svg"
+    },
+    "Biodiversiteit en micro-organismen — deel 2": {
+      "0": "/beeldvragen/biologie-boost/gist-deeg.svg"
+    },
+    "Gedrag, interactie en ecosystemen — deel 1": {
+      "3": "/beeldvragen/biologie-boost/foto-pavlov-hond.webp",
+      "9": "/beeldvragen/biologie-boost/foto-teek-hond.webp"
+    },
+    "Gedrag, interactie en ecosystemen — deel 2": {
+      "5": "/beeldvragen/biologie-boost/voedselweb.svg",
+      "17": "/beeldvragen/biologie-boost/energiepiramide.svg"
+    },
+    "Mengsels en zuivere stoffen — deel 1": {
+      "0": "/beeldvragen/chemie-boost/deeltjes-stof-mengsel.svg",
+      "4": "/beeldvragen/chemie-boost/suspensie-sap.svg"
+    },
+    "Mengsels en zuivere stoffen — deel 2": {
+      "10": "/beeldvragen/natuurwetenschappen-boost/chromatografie.svg"
+    },
+    "Enkelvoudige en samengestelde stoffen, en chemische reacties — deel 1": {
+      "12": "/beeldvragen/chemie-boost/grafiet-diamant.svg"
+    },
+    "Enkelvoudige en samengestelde stoffen, en chemische reacties — deel 2": {
+      "11": "/beeldvragen/chemie-boost/balans-gesloten-fles.svg",
+      "13": "/beeldvragen/chemie-boost/energiediagram-as.svg"
+    },
+    "De bouw van het atoom en het periodiek systeem — deel 1": {
+      "0": "/beeldvragen/chemie-boost/atoommodel.svg",
+      "7": "/beeldvragen/chemie-boost/kern-stadion.svg"
+    },
+    "De bouw van het atoom en het periodiek systeem — deel 2": {
+      "18": "/beeldvragen/chemie-boost/pse-kolom.svg"
+    },
+    "Chemische bindingen en roosters — deel 2": {
+      "0": "/beeldvragen/chemie-boost/ionen-zout.svg",
+      "7": "/beeldvragen/chemie-boost/grafiet-diamant.svg"
+    },
+    "Stoffen classificeren en benoemen — deel 2": {
+      "1": "/beeldvragen/chemie-boost/alkanen-reeks.svg"
+    },
+    "Stoffen in water, reacties en berekeningen — deel 1": {
+      "0": "/beeldvragen/chemie-boost/zout-dissocieert.svg",
+      "6": "/beeldvragen/chemie-boost/ph-schaal.svg"
+    },
+    "Rechtlijnige bewegingen — deel 1": {
+      "8": "/beeldvragen/fysica-boost/xt-stilstand.svg",
+      "19": "/beeldvragen/natuurwetenschappen-boost/fietser-heen-terug.svg"
+    },
+    "Rechtlijnige bewegingen — deel 2": {
+      "11": "/beeldvragen/fysica-boost/vt-a-en-b.svg"
+    },
+    "Vrije val, verticale worp en krachten — deel 1": {
+      "3": "/beeldvragen/fysica-boost/worp-omhoog.svg",
+      "12": "/beeldvragen/fysica-boost/boek-op-tafel.svg",
+      "13": "/beeldvragen/fysica-boost/parachutist.svg"
+    },
+    "Vrije val, verticale worp en krachten — deel 2": {
+      "6": "/beeldvragen/fysica-boost/twee-veren.svg",
+      "7": "/beeldvragen/natuurwetenschappen-boost/krachten-90-graden.svg"
+    },
+    "Druk en de gaswetten — deel 1": {
+      "3": "/beeldvragen/fysica-boost/sneeuwschoenen.svg",
+      "13": "/beeldvragen/fysica-boost/hydraulische-pers.svg",
+      "15": "/beeldvragen/fysica-boost/blok-twee-zijden.svg"
+    },
+    "Druk en de gaswetten — deel 2": {
+      "0": "/beeldvragen/fysica-boost/gas-deeltjes-vat.svg",
+      "15": "/beeldvragen/natuurwetenschappen-boost/ballon-koelkast.svg"
+    },
+    "Arbeid, energie, vermogen en rendement — deel 1": {
+      "2": "/beeldvragen/fysica-boost/doos-dragen.svg",
+      "7": "/beeldvragen/fysica-boost/bal-valt-muur.svg"
+    },
+    "Arbeid, energie, vermogen en rendement — deel 2": {
+      "13": "/beeldvragen/natuurwetenschappen-boost/schommel.svg"
+    },
+    "Warmte en faseovergangen — deel 1": {
+      "3": "/beeldvragen/fysica-boost/warmtetransport-drie.svg",
+      "12": "/beeldvragen/natuurwetenschappen-boost/tegels-en-tapijt.svg"
+    },
+    "Warmte en faseovergangen — deel 2": {
+      "4": "/beeldvragen/fysica-boost/fasen-driehoek.svg",
+      "10": "/beeldvragen/fysica-boost/opwarmingscurve.svg"
+    },
+    "Elektriciteit en de wet van Ohm — deel 1": {
+      "3": "/beeldvragen/natuurwetenschappen-boost/kring-12-volt.svg"
+    },
+    "Elektriciteit en de wet van Ohm — deel 2": {
+      "19": "/beeldvragen/natuurwetenschappen-boost/stekkerdoos-vol.svg"
+    }
+  },
+  "boost-doorstroom/geschiedenis.json": {
+    "Het historisch referentiekader — deel 1": {
+      "1": "/beeldvragen/geschiedenis-boost/tijdbalk-periodes.svg",
+      "12": "/beeldvragen/geschiedenis-boost/vier-domeinen.svg"
+    },
+    "Het historisch referentiekader — deel 2": {
+      "1": "/beeldvragen/geschiedenis-boost/ruraal-stedelijk.svg",
+      "7": "/beeldvragen/geschiedenis-boost/tijdbalk-476.svg"
+    },
+    "Van Rome naar de Franken — deel 1": {
+      "13": "/beeldvragen/geschiedenis-boost/erfrecht-verdeling.svg"
+    },
+    "Van Rome naar de Franken — deel 2": {
+      "11": "/beeldvragen/geschiedenis-boost/verdun-drie-delen.svg"
+    },
+    "Standen, domein en stad — deel 1": {
+      "13": "/beeldvragen/geschiedenis-boost/drieslagstelsel.svg",
+      "19": "/beeldvragen/geschiedenis-boost/drie-standen-prent.svg"
+    },
+    "Standen, domein en stad — deel 2": {
+      "1": "/beeldvragen/geschiedenis-boost/stad-aan-rivier.svg",
+      "12": "/beeldvragen/geschiedenis-boost/belfort-en-kerk.svg"
+    },
+    "Geloof, kunst en macht in de middeleeuwen — deel 1": {
+      "13": "/beeldvragen/geschiedenis-boost/bogen-rond-spits.svg"
+    },
+    "Geloof, kunst en macht in de middeleeuwen — deel 2": {
+      "11": "/beeldvragen/geschiedenis-boost/zijderoute.svg"
+    },
+    "De 'Nieuwe' Wereld en de driehoekshandel — deel 1": {
+      "2": "/beeldvragen/geschiedenis-boost/astrolabium.svg"
+    },
+    "De 'Nieuwe' Wereld en de driehoekshandel — deel 2": {
+      "0": "/beeldvragen/geschiedenis-boost/driehoekshandel.svg",
+      "2": "/beeldvragen/geschiedenis-boost/driehoekshandel-oversteek.svg"
+    },
+    "Humanisme, Reformatie, renaissance en barok — deel 1": {
+      "3": "/beeldvragen/geschiedenis-boost/drukpers.svg",
+      "8": "/beeldvragen/geschiedenis-boost/kerkdeur-stellingen.svg"
+    },
+    "Humanisme, Reformatie, renaissance en barok — deel 2": {
+      "2": "/beeldvragen/geschiedenis-boost/perspectief.svg"
+    },
+    "Vorsten, opstand en de Verlichting — deel 1": {
+      "2": "/beeldvragen/geschiedenis-boost/zonne-embleem.svg"
+    },
+    "Vorsten, opstand en de Verlichting — deel 2": {
+      "2": "/beeldvragen/geschiedenis-boost/drie-machten.svg"
+    },
+    "Amerika, Frankrijk en de industriële omwenteling — deel 1": {
+      "8": "/beeldvragen/geschiedenis-boost/burcht-parijs.svg"
+    },
+    "Amerika, Frankrijk en de industriële omwenteling — deel 2": {
+      "2": "/beeldvragen/geschiedenis-boost/stoommachine.svg"
+    },
+    "Het Ottomaanse Rijk en samenlevingen vergelijken — deel 1": {
+      "17": "/beeldvragen/geschiedenis-boost/moskee-koepels.svg"
+    },
+    "Het Ottomaanse Rijk en samenlevingen vergelijken — deel 2": {
+      "17": "/beeldvragen/geschiedenis-boost/anachronisme.svg"
+    },
+    "Redeneren met historische bronnen — deel 1": {
+      "3": "/beeldvragen/geschiedenis-boost/bron-oud-nieuw.svg",
+      "13": "/beeldvragen/geschiedenis-boost/scherven-en-munt.svg"
+    }
+  },
+  "spark/aardrijkskunde.json": {
+    "Een kaart lezen — deel 2": {
+      "18": "/beeldvragen/aardrijkskunde-spark/foto-horizon.webp"
+    },
+    "De lagen van een landschap — deel 1": {
+      "12": "/beeldvragen/aardrijkskunde-spark/foto-bodem-trechters.webp"
+    },
+    "De lagen van een landschap — deel 2": {
+      "11": "/beeldvragen/aardrijkskunde-spark/foto-lintbebouwing.webp",
+      "13": "/beeldvragen/aardrijkskunde-spark/foto-groeve.webp"
+    },
+    "De aarde beweegt en slijt — deel 1": {
+      "0": "/beeldvragen/aardrijkskunde-spark/foto-as-dorp.webp",
+      "8": "/beeldvragen/aardrijkskunde-spark/foto-krater.webp"
+    },
+    "De aarde beweegt en slijt — deel 2": {
+      "0": "/beeldvragen/aardrijkskunde-spark/foto-muur-brokkelt.webp",
+      "10": "/beeldvragen/aardrijkskunde-spark/foto-duin.webp"
+    },
+    "Het weer en zijn uitschieters — deel 2": {
+      "0": "/beeldvragen/aardrijkskunde-spark/foto-straat-blank.webp"
+    },
+    "De mens verandert het landschap — deel 1": {
+      "10": "/beeldvragen/aardrijkskunde-spark/foto-terril.webp"
+    },
+    "De mens verandert het landschap — deel 2": {
+      "14": "/beeldvragen/aardrijkskunde-spark/foto-wadi.webp"
+    },
+    "Het landschap op het terrein — deel 2": {
+      "2": "/beeldvragen/aardrijkskunde-spark/foto-knotwilgen.webp"
+    }
+  },
+  "spark/natuurwetenschappen.json": {
+    "Cellen, weefsels en organen — deel 2": {
+      "19": "/beeldvragen/natuurwetenschappen-spark/foto-uicellen.webp"
+    },
+    "Fotosynthese en de plant — deel 2": {
+      "5": "/beeldvragen/natuurwetenschappen-spark/foto-plant-groen-geel.webp"
+    },
+    "Ecologie en biodiversiteit — deel 2": {
+      "10": "/beeldvragen/natuurwetenschappen-spark/foto-ijsbeer.webp",
+      "11": "/beeldvragen/natuurwetenschappen-spark/foto-haas-en-vos.webp",
+      "14": "/beeldvragen/natuurwetenschappen-spark/foto-sneeuwhaas.webp",
+      "15": "/beeldvragen/natuurwetenschappen-spark/foto-algen-vijver.webp",
+      "17": "/beeldvragen/natuurwetenschappen-spark/foto-zwammen-stam.webp"
+    },
+    "Materie, stoffen en mengsels — deel 2": {
+      "1": "/beeldvragen/natuurwetenschappen-spark/foto-spoorstaven.webp",
+      "4": "/beeldvragen/natuurwetenschappen-spark/foto-beslagen-raam.webp",
+      "18": "/beeldvragen/natuurwetenschappen-spark/foto-kaars.webp"
+    },
+    "Massadichtheid — deel 2": {
+      "15": "/beeldvragen/natuurwetenschappen-spark/foto-soep-vet.webp"
+    }
+  },
+  "spark/geschiedenis.json": {
+    "De prehistorie — deel 1": {
+      "22": "/beeldvragen/geschiedenis-spark/foto-menhir.webp"
+    },
+    "De prehistorie — deel 2": {
+      "21": "/beeldvragen/geschiedenis-spark/foto-vuursteenmijn.webp"
+    },
+    "Mesopotamië en Egypte — deel 1": {
+      "14": "/beeldvragen/geschiedenis-spark/foto-mummie.webp"
+    },
+    "Het oude Griekenland — deel 1": {
+      "12": "/beeldvragen/geschiedenis-spark/foto-berg-wolken.webp"
+    },
+    "Het oude Griekenland — deel 2": {
+      "15": "/beeldvragen/geschiedenis-spark/foto-drie-zuilen.webp"
+    },
+    "Het Romeinse Rijk — deel 1": {
+      "19": "/beeldvragen/geschiedenis-spark/foto-romeinse-weg.webp",
+      "22": "/beeldvragen/geschiedenis-spark/foto-romeinse-muur.webp"
+    },
+    "Bronnen, kunst en beeldvorming — deel 1": {
+      "8": "/beeldvragen/geschiedenis-spark/foto-potscherven.webp",
+      "22": "/beeldvragen/geschiedenis-spark/foto-mozaiek-vloer.webp"
+    },
+    "Bronnen, kunst en beeldvorming — deel 2": {
+      "9": "/beeldvragen/geschiedenis-spark/foto-farao-strijdwagen.webp"
+    }
+  },
+  "spark/techniek.json": {
+    "Materialen en grondstoffen — deel 1": {
+      "19": "/beeldvragen/techniek-spark/foto-soldeertin-medaille-klink.webp"
+    },
+    "De elektrische stroomkring — deel 1": {
+      "8": "/beeldvragen/techniek-spark/foto-heggenschaar.webp"
+    },
+    "De elektrische stroomkring — deel 2": {
+      "15": "/beeldvragen/techniek-spark/foto-soldeerbout.webp"
+    },
+    "Krachten en stevigheid in een constructie — deel 1": {
+      "0": "/beeldvragen/techniek-spark/foto-hangbrug.webp",
+      "15": "/beeldvragen/techniek-spark/foto-fietsframe-buis.webp"
+    },
+    "Krachten en stevigheid in een constructie — deel 2": {
+      "14": "/beeldvragen/techniek-spark/foto-golfplaat-vlak.webp"
+    },
+    "Transport en overbrengingen — deel 1": {
+      "16": "/beeldvragen/techniek-spark/foto-ketting-riem.webp"
+    },
+    "Biotechnische systemen — deel 1": {
+      "16": "/beeldvragen/techniek-spark/foto-weckpotten.webp"
+    },
+    "Biotechnische systemen — deel 2": {
+      "7": "/beeldvragen/techniek-spark/foto-twee-flessen.webp"
+    }
   }
 }

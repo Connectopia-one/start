@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 40 120 C 120 80, 200 100, 230 150 C 260 210, 220 260, 160 280 C 100 300, 50 250, 40 200 Z" fill="#e5efd6" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<text x="130" y="200" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">Europa</text>
+<path d="M 560 120 C 650 80, 760 110, 770 190 C 780 270, 720 320, 640 310 C 570 300, 540 240, 560 120 Z" fill="#f3e3c3" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<text x="660" y="210" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">China</text>
+<path d="M 220 190 C 330 150, 440 150, 560 190" fill="none" stroke="#b5651d" stroke-width="5" stroke-linejoin="round" stroke-dasharray="14 10"/>
+<path d="M 170 290 C 280 420, 520 430, 640 320" fill="none" stroke="#3b6fa0" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 10"/>
+<ellipse cx="330" cy="140" rx="22" ry="12" fill="#7a5230" stroke="#24331b" stroke-width="2" />
+<circle cx="356" cy="124" r="7" fill="#7a5230" stroke="#24331b" stroke-width="2" />
+<line x1="318" y1="150" x2="318" y2="166" stroke="#7a5230" stroke-width="3" stroke-linecap="round"/>
+<line x1="342" y1="150" x2="342" y2="166" stroke="#7a5230" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="450" cy="137" rx="22" ry="12" fill="#7a5230" stroke="#24331b" stroke-width="2" />
+<circle cx="476" cy="121" r="7" fill="#7a5230" stroke="#24331b" stroke-width="2" />
+<line x1="438" y1="147" x2="438" y2="163" stroke="#7a5230" stroke-width="3" stroke-linecap="round"/>
+<line x1="462" y1="147" x2="462" y2="163" stroke="#7a5230" stroke-width="3" stroke-linecap="round"/>
+<text x="400" y="80" font-size="26" text-anchor="middle" fill="#b03a2e" font-weight="bold">Hoe heten deze handelswegen?</text>
+<text x="400" y="470" font-size="22" text-anchor="middle" fill="#8a8470">zijde, porselein en specerijen</text>
+</svg>

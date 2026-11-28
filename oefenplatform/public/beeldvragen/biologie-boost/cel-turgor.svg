@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="80" y="90" width="270" height="300" rx="14" fill="#e7f2d8" stroke="#2f4a22" stroke-width="6" />
+<rect x="98" y="108" width="234" height="264" rx="40" fill="#bcd6ee" stroke="#3b6fa0" stroke-width="3" />
+<line x1="275.0" y1="240.0" x2="308.8" y2="240.0" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="320.0,240.0 307.4,246.1 307.4,233.9" fill="#3b6fa0"/>
+<line x1="257.42640687119285" y1="289.49747468305833" x2="281.3266160752982" y2="313.3976838871636" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="289.2462120245875,321.31727983645294 276.0,316.7 284.6,308.1" fill="#3b6fa0"/>
+<line x1="215.0" y1="310.0" x2="215.0" y2="343.8" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="215.0,355.0 208.9,342.4 221.1,342.4" fill="#3b6fa0"/>
+<line x1="172.57359312880715" y1="289.49747468305833" x2="148.67338392470188" y2="313.3976838871636" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="140.75378797541254,321.31727983645294 145.4,308.1 154.0,316.7" fill="#3b6fa0"/>
+<line x1="155.0" y1="240.0" x2="121.2" y2="240.0" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="110.0,240.0 122.6,233.9 122.6,246.1" fill="#3b6fa0"/>
+<line x1="172.57359312880715" y1="190.50252531694167" x2="148.67338392470182" y2="166.60231611283638" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="140.75378797541248,158.68272016354706 154.0,163.3 145.4,171.9" fill="#3b6fa0"/>
+<line x1="215.0" y1="170.0" x2="214.99999999999997" y2="136.2" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="214.99999999999997,125.0 221.1,137.6 208.9,137.6" fill="#3b6fa0"/>
+<line x1="257.42640687119285" y1="190.50252531694167" x2="281.32661607529815" y2="166.60231611283635" stroke="#3b6fa0" stroke-width="3" stroke-linecap="round"/>
+<polygon points="289.24621202458746,158.682720163547 284.6,171.9 276.0,163.3" fill="#3b6fa0"/>
+<ellipse cx="120" cy="120" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="215" cy="120" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="310" cy="120" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="120" cy="370" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="215" cy="370" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="310" cy="370" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<text x="215" y="430" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">genoeg water</text>
+<rect x="450" y="90" width="270" height="300" rx="14" fill="#e7f2d8" stroke="#2f4a22" stroke-width="6" />
+<path d="M 510 160 C 570 130, 650 170, 660 240 C 670 320, 570 340, 520 300 C 490 260, 480 190, 510 160 Z" fill="#bcd6ee" stroke="#3b6fa0" stroke-width="3" stroke-linejoin="round" />
+<ellipse cx="490" cy="120" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="585" cy="120" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="680" cy="120" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="490" cy="370" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="585" cy="370" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="680" cy="370" rx="14" ry="8" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<text x="585" y="430" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">te weinig water</text>
+<text x="400" y="55" font-size="26" text-anchor="middle" fill="#b03a2e" font-weight="bold">Hoe noem je de druk in de volle vacuole?</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="90" y1="430" x2="735.6" y2="430.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="750,430 733.8,437.8 733.8,422.2" fill="#24331b"/>
+<line x1="90" y1="430" x2="90.0" y2="64.4" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="90,50 97.8,66.2 82.2,66.2" fill="#24331b"/>
+<text x="740" y="416" font-size="24" text-anchor="end" fill="#24331b">t (s)</text>
+<text x="104" y="56" font-size="24" text-anchor="start" fill="#24331b">v (m/s)</text>
+<line x1="90" y1="430" x2="420" y2="90" stroke="#b03a2e" stroke-width="6" stroke-linecap="round"/>
+<line x1="90" y1="430" x2="700" y2="230" stroke="#3b6fa0" stroke-width="6" stroke-linecap="round"/>
+<text x="440" y="95" font-size="32" text-anchor="start" fill="#b03a2e" font-weight="bold">A</text>
+<text x="710" y="225" font-size="32" text-anchor="start" fill="#3b6fa0" font-weight="bold">B</text>
+</svg>

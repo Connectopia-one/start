@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M 220 100 L 580 100 A 150 150 0 0 1 580 400 L 220 400 A 150 150 0 0 1 220 100 Z" fill="#c8553d" stroke="none" stroke-width="0" stroke-linejoin="round" />
+<path d="M 230 160 L 570 160 A 90 90 0 0 1 570 340 L 230 340 A 90 90 0 0 1 230 160 Z" fill="#9cc27a" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+<path d="M 220 100 L 580 100 A 150 150 0 0 1 580 400 L 220 400 A 150 150 0 0 1 220 100 Z" fill="none" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" />
+<line x1="400" y1="340" x2="400" y2="400" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<circle cx="420" cy="325.2" r="11.700000000000001" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="420" y1="336.9" x2="420" y2="364.2" stroke="#24331b" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="420" y1="364.2" x2="409.6" y2="385" stroke="#24331b" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="420" y1="364.2" x2="430.4" y2="385" stroke="#24331b" stroke-width="5.2" stroke-linecap="round"/>
+<line x1="405.7" y1="346.0" x2="434.3" y2="346.0" stroke="#24331b" stroke-width="5.2" stroke-linecap="round"/>
+<path d="M 470 375 L 580 375 A 120 120 0 0 0 580 130" fill="none" stroke="#24331b" stroke-width="5" marker-end="url(#kop24331b)"/>
+<text x="400" y="460" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">start = aankomst</text>
+<text x="400" y="50" font-size="28" text-anchor="middle" fill="#3b6fa0" font-weight="bold">één ronde = 400 m</text>
+</svg>

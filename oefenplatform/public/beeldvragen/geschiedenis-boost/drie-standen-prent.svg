@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="40" y="50" width="720" height="340" rx="10" fill="#f6efdc" stroke="#7a5230" stroke-width="6" />
+<rect x="90" y="80" width="180" height="280" rx="8" fill="#fbf6ea" stroke="#8a8470" stroke-width="2" />
+<circle cx="180" cy="140" r="26" fill="#f2c9a5" stroke="#24331b" stroke-width="3" />
+<rect x="310" y="80" width="180" height="280" rx="8" fill="#fbf6ea" stroke="#8a8470" stroke-width="2" />
+<circle cx="400" cy="140" r="26" fill="#f2c9a5" stroke="#24331b" stroke-width="3" />
+<rect x="530" y="80" width="180" height="280" rx="8" fill="#fbf6ea" stroke="#8a8470" stroke-width="2" />
+<circle cx="620" cy="140" r="26" fill="#f2c9a5" stroke="#24331b" stroke-width="3" />
+<path d="M 140 330 L 150 175 L 210 175 L 220 330 Z" fill="#6d4c7d" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M 360 330 L 370 175 L 430 175 L 440 330 Z" fill="#8a96a3" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M 580 330 L 590 175 L 650 175 L 660 330 Z" fill="#7a5230" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M 170 210 L 190 210 L 180 240 Z" fill="#f2c9a5" stroke="#24331b" stroke-width="2" stroke-linejoin="round" />
+<line x1="440" y1="180" x2="470" y2="330" stroke="#c6ccd4" stroke-width="8" stroke-linecap="round"/>
+<line x1="425" y1="230" x2="455" y2="230" stroke="#24331b" stroke-width="5" stroke-linecap="round"/>
+<line x1="670" y1="170" x2="670" y2="340" stroke="#7a5230" stroke-width="6" stroke-linecap="round"/>
+<rect x="655" y="330" width="30" height="30" rx="2" fill="#9aa3ad" stroke="#24331b" stroke-width="2" />
+<path d="M 700 400 C 680 430, 660 460, 640 480 L 650 470 C 690 450, 720 420, 730 395 Z" fill="#ffffff" stroke="#24331b" stroke-width="2" stroke-linejoin="round" />
+<text x="400" y="440" font-size="26" text-anchor="middle" fill="#b03a2e" font-weight="bold">Wie maakte zo'n prent, en voor wie?</text>
+</svg>

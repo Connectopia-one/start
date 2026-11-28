@@ -40,6 +40,14 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "29 november 2026",
+    titel: "Tekeningen en foto's bij nog meer vakken",
+    tekst:
+      "Na aardrijkskunde en chemie krijgen nu ook biologie, fysica, natuurwetenschappen en geschiedenis in Boost bij een paar vragen per hoofdstuk een tekening of een foto, en in Spark staan er nu foto's bij aardrijkskunde, natuurwetenschappen, geschiedenis en techniek, zoals een duin, een terril, een ijsbeer, een mummie, Griekse zuilen of een Romeins mozaïek. In Boost zie je bijvoorbeeld een doorsnede van het oog of het oor, een neuron, een hond met een teek, een grafiek, een stroomkring, krachten op een blok, een tijdbalk of een kaartje van de driehoekshandel. Zo zie je beter waar de vraag over gaat. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",
+    opVraag: true,
+    link: { tekst: "Naar Boost", href: "/niveaus/boost-doorstroom" },
+  },
+  {
     datum: "28 november 2026",
     titel: "Frans Start en Beyond: meer leesteksten en grammatica",
     tekst:
