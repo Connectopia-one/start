@@ -1,0 +1,79 @@
+{
+ "vak": "Duits",
+ "titel": "Hallo! Begroeten, jezelf voorstellen en Duits uitspreken",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Groeten. Hallo of Guten Tag zeg je overdag. 's Morgens zeg je Guten Morgen, 's avonds Guten Abend. Bij het slapengaan: Gute Nacht. Tot ziens is Auf Wiedersehen, tegen vrienden Tschüs. In het zuiden van Duitsland en in Oostenrijk hoor je ook Grüß Gott en Servus."
+    },
+    {
+     "soort": "tekst",
+     "html": "Jezelf voorstellen. Ich heiße Lena: ik heet Lena. Ich bin zwölf Jahre alt: ik ben twaalf jaar. Ich komme aus Belgien: ik kom uit België. Ich wohne in Hasselt: ik woon in Hasselt. Vragen: Wie heißt du? Wie alt bist du? Woher kommst du? Wo wohnst du?"
+    },
+    {
+     "soort": "tekst",
+     "html": "Uitspraak. Ei klinkt als ai (heißen, drei). Ie klinkt als ie (Liebe). Sch klinkt als sj (Schule). W klinkt als onze w met de lippen tegen de tanden, bijna als v (Wie). V klinkt meestal als f (Vater). Z klinkt als ts (zwölf). De ß is een scherpe s, zoals ss (heißen). Op ä, ö en ü staan twee puntjes: de Umlaut. Ü klinkt als onze uu (Tschüs), ö als eu (schön)."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert goeiedag en tot ziens zeggen in het Duits, en vertellen hoe je heet, hoe oud je bent en waar je woont. Je leert ook hoe je Duitse letters uitspreekt. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Hallo! Ich heiße Lena. Ich bin zwölf Jahre alt. Ich komme aus Belgien und ich wohne in Hasselt. Das ist mein Freund Jonas. Er ist dreizehn. Jonas kommt aus Deutschland, aus Aachen. Aachen liegt ganz nah bei Belgien. Wir sprechen ein bisschen Deutsch und ein bisschen Niederländisch. Und du? Wie heißt du? Wie alt bist du? Tschüs, bis bald!</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>heiße</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">heet (ich heiße: ik heet)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>zwölf</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">twaalf</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Jahre</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">jaren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Belgien</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">België</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>wohne</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">woon</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Freund</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vriend</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>dreizehn</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dertien</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Deutschland</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Duitsland</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>nah</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dichtbij</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>sprechen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">spreken</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>bisschen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">beetje</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>bis bald</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tot snel</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-hallo.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Guten Morgen!</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-dag-zwaaien.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Tschüss!</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-voorstellen.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Ich heiße Tim.</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-blij.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Gut, danke!</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Guten Morgen is goedemorgen. Guten Abend zeg je 's avonds, Gute Nacht bij het slapengaan.</li><li>Tschüs is tot ziens of dag, tegen vrienden. Tegen een volwassene zeg je Auf Wiedersehen.</li><li>Heißen betekent heten. Ich heiße: ik heet.</li><li>Ich bin: ik ben. Je leeftijd zeg je met sein (zijn), net zoals in het Nederlands.</li><li>Wo is waar. Woher is waarvandaan: Woher kommst du? betekent waar kom je vandaan?</li><li>Jonas is dreizehn, dertien. Aachen liegt ganz nah bei Belgien: Aken ligt vlak bij België. Lena komt aus Belgien.</li><li>Als je iets krijgt, zeg je Danke: dank je.</li><li>Ei klinkt in het Duits als ai: haisen, drai.</li><li>De Duitse z klinkt als ts: tswölf. Net zoals in Zeit (tijd) en Zug (trein).</li><li>Ie klinkt als ie, ü klinkt als uu en de w klinkt bijna als een v.</li><li>Wie betekent hoe. Wie heißt du? is letterlijk: hoe heet jij?</li><li>Aus betekent uit. Ich komme aus Belgien: ik kom uit België. Ich wohne in Hasselt: ik woon in Hasselt.</li><li>Danke of danke schön. Bitte betekent alsjeblieft, en ook graag gedaan.</li><li>Wie geht's? betekent hoe gaat het? Gut, danke: goed, dank je.</li><li>Woher is waarvandaan. Je antwoordt met aus: Ich komme aus Belgien.</li><li>Wohnen is wonen. Ich wohne: ik woon.</li><li>Dreizehn is dertien. Ich bin dreizehn: ik ben dertien (jaar).</li><li>Das ist betekent dat is. Ist hoort bij er, sie en es, en ook bij das.</li><li>Grüß Gott en Servus zijn groeten uit het zuiden. In het noorden van Duitsland zegt men vaak Moin.</li><li>Bis is tot, bald is snel of binnenkort. Bis morgen is tot morgen.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Guten Morgen is goedemorgen.",
+  "Tschüs is tot ziens of dag, tegen vrienden.",
+  "Heißen betekent heten.",
+  "Ich bin: ik ben.",
+  "Wo is waar."
+ ]
+}

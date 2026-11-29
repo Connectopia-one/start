@@ -70,6 +70,13 @@ export const updates: Update[] = [
   },
   {
     datum: "29 november 2026",
+    titel: "Nieuw in Spark: een eerste kennismaking met Duits, als extra",
+    tekst:
+      "Op school begint Duits meestal pas in de 2de graad. Voor wie er nu al zin in heeft, staat er in Spark een eerste kennismaking met Duits, als iets extra van ons: het hoort niet bij de examens van de Examencommissie. In tien hoofdstukken leer je jezelf voorstellen, tellen en het uur zeggen, over je familie, je school, je dag, eten en drinken, je hobby's, je kamer, kleren en het weer vertellen. Je ontdekt ook waar men Duits spreekt, zelfs in België. Elk hoofdstuk heeft een kort Duits tekstje, twintig vragen en een paar vragen bij een prent, met een leerbundel, een oefenbundel en een uitlegblad. Je leert ook de eerste grammatica: der, die en das, ich bin en ich habe, en waar het werkwoord in de zin staat. Wie verder wil, kan daarna door naar Duits in Boost.",
+    link: { tekst: "Naar Duits in Spark", href: "/niveaus/spark/duits" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Tekeningen en foto's bij wiskunde in Spark en bij de vakken van Start",
     tekst:
       "Ook wiskunde in Spark en de vakken van Start (wiskunde, wetenschap en techniek, aardrijkskunde en geschiedenis) krijgen nu bij een paar vragen een tekening of een foto. Je ziet bijvoorbeeld een thermometer, een venndiagram, een klok, een strook met breuken, een dobbelsteen, een tijdlijn, een kompas, de Nijl, een middeleeuwse markt, een bouwkraan of een kaars onder een glas. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",

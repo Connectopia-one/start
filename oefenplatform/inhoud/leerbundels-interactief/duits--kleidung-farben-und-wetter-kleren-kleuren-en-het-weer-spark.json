@@ -1,0 +1,83 @@
+{
+ "vak": "Duits",
+ "titel": "Kleidung, Farben und Wetter: kleren, kleuren en het weer",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Kleuren. rot (rood), blau, gelb (geel), grün, schwarz (zwart), weiß (wit), grau, braun (bruin), rosa, lila (paars), orange."
+    },
+    {
+     "soort": "tekst",
+     "html": "Kleren. die Hose (broek), die Jacke (jas), der Pullover, das T-Shirt, das Kleid (jurk), der Rock (rok), die Schuhe (schoenen), die Mütze (muts), der Schal (sjaal), die Handschuhe (handschoenen)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Wat draag je? Ich trage eine blaue Hose: ik draag een blauwe broek. Tragen verandert bij du en er: du trägst, er trägt. Ich ziehe eine Jacke an: ik trek een jas aan."
+    },
+    {
+     "soort": "tekst",
+     "html": "Het weer. Wie ist das Wetter? Hoe is het weer? Die Sonne scheint (de zon schijnt), es regnet (het regent), es schneit (het sneeuwt), es ist windig, es ist kalt, es ist warm. Seizoenen: der Frühling (lente), der Sommer, der Herbst (herfst), der Winter."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert kleuren, kleren en woorden over het weer en de seizoenen. Je zegt wat je vandaag draagt. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Heute ist es kalt und windig. Es ist Herbst und es regnet ein bisschen. Ich trage eine dicke Jacke, einen grauen Pullover und eine schwarze Hose. Meine Mütze ist rot. Meine Schwester trägt Gummistiefel, denn sie springt gern in Pfützen. Im Sommer ist es oft warm. Dann trage ich ein T-Shirt und kurze Hosen. Mein Lieblingswetter? Schnee! Im Winter baue ich einen Schneemann.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>kalt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">koud</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>windig</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">winderig</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Herbst</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">herfst</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>regnet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">regent</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>dicke Jacke</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dikke jas</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Mütze</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">muts</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Gummistiefel</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">regenlaarzen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>springt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">springt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Pfützen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">plassen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>kurze Hosen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">korte broek</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Schnee</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sneeuw</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Schneemann</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sneeuwman</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/seizoen-regen.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Es regnet.</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/seizoen-sneeuw.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">der Winter</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/seizoen-wind.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Es ist windig.</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/seizoen-plas.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Gummistiefel</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Heute ist es kalt und windig. Het regent ook een beetje.</li><li>Meine Mütze ist rot: de muts is rood. De zus springt gern, graag, in plassen. Het lievelingsweer is Schnee, sneeuw.</li><li>Bruin is braun.</li><li>Grün: groen. Die Wände sind grün.</li><li>Die Hose is de broek. Kurze Hosen is een korte broek.</li><li>Sokken zijn Socken.</li><li>Regnen is regenen. Es schneit is het sneeuwt.</li><li>Der Herbst is de herfst. Der Frühling is de lente.</li><li>Tragen krijgt een ä bij du en er, sie, es: sie trägt.</li><li>Du trägst, met ä en -st.</li><li>Kalt is koud, windig is winderig en der Frühling is de lente.</li><li>Im Winter baue ich einen Schneemann.</li><li>Im Sommer trage ich ein T-Shirt und kurze Hosen.</li><li>Jacke is een die-woord: eine Jacke.</li><li>Das Wetter is het weer. Wie ist das Wetter heute?</li><li>Der Schnee: de sneeuw.</li><li>Denn sie springt gern in Pfützen: want ze springt graag in plassen.</li><li>Lila is paars. Rosa is roze.</li><li>Anziehen is aantrekken. Het stukje an gaat naar het einde van de zin.</li><li>Als het koud is, draag je een muts en een sjaal.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Heute ist es kalt und windig.",
+  "Meine Mütze ist rot: de muts is rood.",
+  "Grün: groen.",
+  "Die Hose is de broek.",
+  "Regnen is regenen."
+ ]
+}

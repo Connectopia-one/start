@@ -1,0 +1,79 @@
+{
+ "vak": "Duits",
+ "titel": "Deutschland, Österreich, die Schweiz und Ostbelgien: waar spreekt men Duits?",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Waar spreekt men Duits? In Deutschland (hoofdstad Berlin), Österreich (Oostenrijk, hoofdstad Wien) en in een groot deel van die Schweiz (Zwitserland). Ook in België: in het oosten, rond Eupen en Sankt Vith, spreken ongeveer 80 000 mensen Duits. Dat is de Duitstalige Gemeenschap, ook Ostbelgien genoemd. Duits is dus een van de drie officiële talen van België."
+    },
+    {
+     "soort": "tekst",
+     "html": "Vraagwoorden. Wer? (wie?) Was? (wat?) Wo? (waar?) Woher? (waar vandaan?) Wohin? (waarheen?) Wann? (wanneer?) Wie? (hoe?) Warum? (waarom?) Let op: wer is wie, en wie is hoe. Dat is verwarrend voor wie Nederlands spreekt."
+    },
+    {
+     "soort": "tekst",
+     "html": "Landen en talen. Ich komme aus Belgien. Ich spreche Niederländisch, Französisch und ein bisschen Deutsch. Er kommt aus Österreich. Sie wohnt in der Schweiz."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je ontdekt waar mensen Duits spreken, ook in België. Je leert vraagwoorden zoals wer, was, wo en wie. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Hallo, ich bin Lukas. Ich komme aus Eupen. Eupen liegt in Belgien, ganz nah an der Grenze zu Deutschland. Bei uns spricht man Deutsch, auch in der Schule. Meine Oma wohnt in Wien, in Österreich. Im Sommer fahren wir mit dem Zug zu ihr. Meine Tante wohnt in Zürich, in der Schweiz. Dort spricht man auch Deutsch, aber es klingt ein bisschen anders. Wie viele Sprachen sprichst du?</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1). Feiten over landen en talen: algemene kennis, ook te vinden op de website van de Duitstalige Gemeenschap (ostbelgien.eu).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>komme aus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kom uit</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>liegt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ligt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Grenze</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">grens</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>spricht man</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">spreekt men</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Wien</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Wenen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Österreich</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Oostenrijk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Zug</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">trein</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Tante</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tante</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Schweiz</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Zwitserland</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Dort</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">daar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>klingt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">klinkt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Sprachen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">talen</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/belgie-vlag-de.svg\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Deutschland</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/belgie-vlag-be.svg\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Belgien</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/lezen-trein.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Zug</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Ich komme aus Eupen. Eupen ligt in België, dicht bij Duitsland.</li><li>Bei uns spricht man Deutsch, auch in der Schule. De tante woont in Zürich, in Zwitserland, en daar klinkt het Duits een beetje anders.</li><li>Wien is Wenen. Berlin is de hoofdstad van Duitsland.</li><li>In Ostbelgien, rond Eupen en Sankt Vith, is Duits de taal van de mensen.</li><li>Österreich is Oostenrijk en die Schweiz is Zwitserland. Berlin is de hoofdstad van Duitsland.</li><li>Wer is wie. Opgelet: het Duitse wie betekent hoe.</li><li>Wie geht's? Hoe gaat het? Wie heißt du? Hoe heet je?</li><li>Welke is welcher, welche of welches.</li><li>Woher? betekent waar vandaan? Het antwoord begint met aus.</li><li>Wo? is waar? Het antwoord is een plaats.</li><li>Wer? is wie? Het antwoord is een persoon.</li><li>Kommen: ich komme, du kommst, er kommt.</li><li>Man betekent men: iedereen in het algemeen, niet een man.</li><li>Deutschland: Duitsland. Deutsch is de taal.</li><li>Die Grenze is de grens tussen twee landen.</li><li>Mit dem Zug: met de trein.</li><li>Sprechen verandert bij du en er: du sprichst, er spricht.</li><li>Niederländisch is Nederlands. Französisch is Frans, Englisch is Engels.</li><li>Warum? Waarom? Je antwoordt met weil of denn: omdat, want.</li><li>Wie viele? is hoeveel? Die Sprache is de taal.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Ich komme aus Eupen.",
+  "Bei uns spricht man Deutsch, auch in der Schule.",
+  "Wien is Wenen.",
+  "In Ostbelgien, rond Eupen en Sankt Vith, is Duits de taal van de mensen.",
+  "Österreich is Oostenrijk en die Schweiz is Zwitserland."
+ ]
+}

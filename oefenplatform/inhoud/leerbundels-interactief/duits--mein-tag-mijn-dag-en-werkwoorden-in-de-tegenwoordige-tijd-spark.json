@@ -1,0 +1,83 @@
+{
+ "vak": "Duits",
+ "titel": "Mein Tag: mijn dag en werkwoorden in de tegenwoordige tijd",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Werkwoorden. Het hele werkwoord eindigt op -en: spielen, wohnen, lernen. Je haalt -en weg en zet er een uitgang aan: ich spiele, du spielst, er/sie/es spielt, wir spielen, ihr spielt, sie spielen. Let op: bij du komt -st, bij er -t."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een paar werkwoorden veranderen ook in het midden: essen (eten) wordt du isst, er isst. Fahren (rijden) wordt du fährst, er fährt. Lesen wordt er liest."
+    },
+    {
+     "soort": "tekst",
+     "html": "Werkwoorden die splitsen. aufstehen (opstaan), anziehen (aankleden), fernsehen (tv kijken). Het eerste stukje gaat naar het einde van de zin: Ich stehe um sieben Uhr auf. Net zoals in het Nederlands: ik sta om zeven uur op."
+    },
+    {
+     "soort": "tekst",
+     "html": "Het uur vooraan. Begin je de zin met een tijd, dan komt het werkwoord meteen daarna: Um acht Uhr fahre ich zur Schule."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je vertelt wat je op een gewone dag doet. Je leert hoe Duitse werkwoorden veranderen bij ich, du, er en hoe een werkwoord als aufstehen in twee stukken valt. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Ich stehe jeden Tag um sieben Uhr auf. Zuerst dusche ich, dann ziehe ich mich an. Zum Frühstück esse ich ein Brot mit Käse. Um acht Uhr fahre ich mit dem Fahrrad zur Schule. Mein Bruder fährt mit dem Bus. Nach der Schule mache ich meine Hausaufgaben. Am Abend sehe ich ein bisschen fern oder ich lese ein Buch. Um neun Uhr gehe ich ins Bett.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>stehe</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sta (aufstehen: opstaan)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>jeden Tag</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">elke dag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Zuerst</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eerst</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>dusche</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">douche</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ziehe ich mich an</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kleed ik me aan</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Frühstück</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ontbijt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Käse</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kaas</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Fahrrad</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">fiets</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Hausaufgaben</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">huiswerk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Abend</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">avond</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>sehe</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kijk (fernsehen: tv kijken)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ins Bett</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">naar bed</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-opstaan.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Er steht auf.</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-ontbijt.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">das Frühstück</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/verkeer-fietser.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">mit dem Fahrrad</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/lichaam-slapen.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Er schläft.</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Ich stehe um sieben Uhr auf: ik sta om zeven uur op.</li><li>De schrijver fietst: mit dem Fahrrad. Na school maakt hij of zij huiswerk, en om neun Uhr, negen uur, gaat het naar bed.</li><li>Hausaufgaben zijn taken voor thuis: huiswerk.</li><li>Bij du komt -st: du spielst.</li><li>Bij er, sie, es komt -t: er wohnt.</li><li>Bij wir blijft het hele werkwoord staan: wir lernen.</li><li>Essen verandert bij du en er: du isst, er isst.</li><li>Fahren krijgt een ä bij du en er: du fährst, er fährt.</li><li>Juist is er spielt, ich wohne en du lernst.</li><li>Het stukje auf gaat naar het einde: ich stehe ... auf.</li><li>Fernsehen is tv kijken. Fern betekent ver: beelden van ver weg.</li><li>Begint de zin met een tijd, dan komt het werkwoord meteen daarna: Um acht Uhr fahre ich.</li><li>Het werkwoord staat op de tweede plaats: Am Abend (1) lese (2) ich ein Buch.</li><li>Das Frühstück: het ontbijt.</li><li>Zuerst is eerst, dann is dan. Sich anziehen is zich aankleden.</li><li>Slapen is schlafen.</li><li>Lesen verandert bij du en er: du liest, er liest.</li><li>Ins Bett gehen: naar bed gaan.</li><li>Mit dem Fahrrad: met de fiets.</li><li>Am Abend sehe ich ein bisschen fern oder ich lese ein Buch.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Ich stehe um sieben Uhr auf: ik sta om zeven uur op.",
+  "De schrijver fietst: mit dem Fahrrad.",
+  "Hausaufgaben zijn taken voor thuis: huiswerk.",
+  "Bij er, sie, es komt -t: er wohnt.",
+  "Bij wir blijft het hele werkwoord staan: wir lernen."
+ ]
+}

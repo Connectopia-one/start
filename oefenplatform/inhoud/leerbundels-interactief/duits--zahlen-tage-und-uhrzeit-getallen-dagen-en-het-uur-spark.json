@@ -1,0 +1,79 @@
+{
+ "vak": "Duits",
+ "titel": "Zahlen, Tage und Uhrzeit: getallen, dagen en het uur",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Tellen. eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. Daarna: dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig. Net zoals in het Nederlands zeg je eerst de eenheid: einundzwanzig (21) is één-en-twintig. Tientallen: dreißig (30), vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, hundert."
+    },
+    {
+     "soort": "tekst",
+     "html": "Dagen. Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Mittwoch is woensdag: het midden van de week. Maanden: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember."
+    },
+    {
+     "soort": "tekst",
+     "html": "Het uur. Wie spät ist es? betekent hoe laat is het? Es ist acht Uhr: het is acht uur. Halb neun is half negen, net zoals bij ons. Viertel nach acht is kwart na acht, Viertel vor neun is kwart voor negen. Um is om: um zehn Uhr, om tien uur."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert tellen in het Duits, de dagen van de week en de maanden, en zeggen hoe laat het is. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Heute ist Mittwoch. Am Mittwoch habe ich nur am Morgen Schule. Der Unterricht beginnt um halb neun. Um zwölf Uhr gehe ich nach Hause. Am Nachmittag spiele ich Fußball. Das Training beginnt um Viertel nach drei. Meine Schwester hat am Samstag Geburtstag. Sie wird elf. Ihr Geburtstag ist am vierzehnten Mai.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Heute</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vandaag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Mittwoch</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">woensdag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Morgen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ochtend (am Morgen: 's ochtends)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Unterricht</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">les</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>beginnt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">begint</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>halb neun</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">half negen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>nach Hause</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">naar huis</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Nachmittag</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">namiddag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Viertel nach drei</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kwart na drie</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Schwester</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zus</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Geburtstag</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verjaardag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>wird</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wordt</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/klok-7-00.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Es ist sieben Uhr.</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/klok-9-30.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Es ist halb zehn.</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-tel-appels-4.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">vier</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/tot20-ballonnen-7.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">sieben</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Sieben is 7. Siebzig is 70.</li><li>Zwanzig is twintig. Zwei is 2, zwölf is 12.</li><li>Drei is 3. Ei klinkt als ai: drai.</li><li>Zoals in het Nederlands: eerst de eenheid, dan het tiental. Ein-und-zwanzig: één-en-twintig.</li><li>Fünfzig is 50. Fünfzehn is 15, fünf is 5.</li><li>13 is dreizehn. Let op: zwölf is 12, niet twee.</li><li>Mittwoch is woensdag, letterlijk het midden van de week.</li><li>Freitag (vrijdag), dan Samstag (zaterdag) en Sonntag (zondag).</li><li>Sonntag is zondag, Samstag is zaterdag en März is maart. Mei is Mai.</li><li>Halb neun is half negen, net zoals in het Nederlands.</li><li>Nach is na, vor is voor. Viertel nach drei: kwart na drie.</li><li>Wie spät ist es? Spät betekent laat. Je mag ook vragen: Wie viel Uhr ist es?</li><li>Bij een uur gebruik je um: um halb neun, om half negen. Bij een dag gebruik je am: am Mittwoch.</li><li>Bij een dag gebruik je am: am Samstag, op zaterdag.</li><li>De les begint um halb neun, om half negen. De zus wordt elf (elf jaar) en verjaart am Samstag, op zaterdag.</li><li>Am vierzehnten Mai: op veertien mei. Vierzehn is 14.</li><li>Heute is vandaag. Morgen is morgen, gestern is gisteren.</li><li>Kerstmis (Weihnachten) is op 25 Dezember.</li><li>10 + 5 = 15, fünfzehn. Fünfzig is 50.</li><li>Um zehn Uhr: om tien uur. Uhr betekent uur (en ook klok).</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Zwanzig is twintig.",
+  "Drei is 3.",
+  "Zoals in het Nederlands: eerst de eenheid, dan het tiental.",
+  "Fünfzig is 50.",
+  "13 is dreizehn."
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "vak": "Duits",
+ "titel": "Mein Zimmer: wonen, meubels en waar iets staat",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Het huis. das Haus, die Wohnung (appartement), die Küche (keuken), das Badezimmer (badkamer), das Wohnzimmer (woonkamer), das Schlafzimmer (slaapkamer), der Garten (tuin)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Meubels. das Bett, der Tisch (tafel), der Stuhl (stoel), der Schrank (kast), das Regal (rek), die Lampe, das Sofa, der Teppich (tapijt), das Fenster (raam), die Tür (deur)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Es gibt. Es gibt betekent er is of er zijn. In meinem Zimmer gibt es ein Bett: in mijn kamer is er een bed. Na es gibt wordt ein bij mannelijke woorden einen: Es gibt einen Tisch."
+    },
+    {
+     "soort": "tekst",
+     "html": "Waar? in (in), auf (op), unter (onder), neben (naast), hinter (achter), vor (voor), zwischen (tussen). Na deze woordjes verandert het lidwoord: der en das worden dem, die wordt der. Die Lampe steht auf dem Tisch. Die Katze liegt unter dem Bett. Das Buch liegt in der Schultasche."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je beschrijft je huis en je kamer. Je leert es gibt (er is, er zijn) en kleine woordjes die zeggen waar iets staat: in, auf, unter, neben. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Wir wohnen in einem Haus mit einem kleinen Garten. Mein Zimmer ist oben. Es ist nicht groß, aber es ist gemütlich. In meinem Zimmer gibt es ein Bett, einen Schrank und einen Schreibtisch. Der Schreibtisch steht vor dem Fenster. Auf dem Schreibtisch steht eine Lampe. Neben dem Bett liegt ein blauer Teppich. Meine Katze schläft oft unter dem Bett. Die Wände sind grün.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Garten</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tuin</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>oben</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">boven</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>groß</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">groot</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>gemütlich</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gezellig</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>gibt es</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">is er (es gibt: er is, er zijn)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Schrank</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kast</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Schreibtisch</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bureau</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>vor dem Fenster</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">voor het raam</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Lampe</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lamp</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Teppich</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tapijt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>unter dem Bett</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onder het bed</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Wände</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">muren</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-bed.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">das Bett</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-lamp.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">die Lampe</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-raam.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">das Fenster</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-tafel.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Blumen</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Mein Zimmer ist oben: mijn kamer is boven.</li><li>Es ist nicht groß: de kamer is niet groot. De lamp staat auf dem Schreibtisch, op het bureau. Het tapijt is blauw, de muren zijn grün, groen.</li><li>Meine Katze schläft oft unter dem Bett.</li><li>De zolder is der Dachboden.</li><li>Een zetel is das Sofa of die Couch.</li><li>Es gibt: er is of er zijn.</li><li>Tisch is een der-woord. Na es gibt wordt ein dan einen.</li><li>Neben is naast. Unter is onder, hinter is achter, zwischen is tussen.</li><li>Vor is voor, zwischen is tussen en in is gewoon in.</li><li>Na auf wordt der Tisch dem Tisch: auf dem Tisch.</li><li>Schultasche is een die-woord. Na in wordt die dan der: in der Schultasche.</li><li>Das Fenster: het raam. Het lijkt op venster.</li><li>Gemütlich is gezellig, een warm en fijn gevoel.</li><li>Schreiben is schrijven, der Tisch is de tafel: een schrijftafel, een bureau.</li><li>Unter dem Bett: onder het bed.</li><li>Die Wohnung is een appartement. Na in wordt eine dan einer.</li><li>Neben dem Bett liegt ein blauer Teppich.</li><li>Der Garten: de tuin.</li><li>Die Tür is de deur. Zu is dicht, auf of offen is open.</li><li>Der Garten is de tuin. Stuhl, Sofa en Schrank zijn meubels.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Mein Zimmer ist oben: mijn kamer is boven.",
+  "Es ist nicht groß: de kamer is niet groot.",
+  "Meine Katze schläft oft unter dem Bett.",
+  "Een zetel is das Sofa of die Couch.",
+  "Tisch is een der-woord."
+ ]
+}

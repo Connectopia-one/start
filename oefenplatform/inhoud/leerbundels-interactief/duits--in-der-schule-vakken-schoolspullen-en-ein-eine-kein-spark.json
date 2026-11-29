@@ -1,0 +1,83 @@
+{
+ "vak": "Duits",
+ "titel": "In der Schule: vakken, schoolspullen en ein, eine, kein",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Vakken. Mathe (wiskunde), Deutsch, Englisch, Französisch, Geschichte (geschiedenis), Erdkunde (aardrijkskunde), Biologie, Sport (lichamelijke opvoeding), Kunst (beeld) en Musik."
+    },
+    {
+     "soort": "tekst",
+     "html": "Schoolspullen. der Bleistift (potlood), der Kuli (balpen), der Radiergummi (gom), das Heft (schrift), das Buch (boek), das Lineal (lat), die Schere (schaar), die Schultasche (boekentas)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Kein. Kein betekent geen. Je gebruikt het zoals ein: kein Heft, keine Schere. Ich habe keinen Kuli: ik heb geen balpen (mannelijk woord na haben: keinen)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Sein. ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie sind. Mathe ist toll: wiskunde is tof. Zo zeg je wat je van een vak vindt: toll, super, interessant, langweilig (saai), schwer (moeilijk), leicht (gemakkelijk)."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert de Duitse namen van vakken en schoolspullen. Je leert ook ein, eine en kein (geen) en het werkwoord sein (zijn). Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Ich bin im ersten Jahr der Sekundarschule. Mein Lieblingsfach ist Biologie, denn ich mag Tiere. Mathe ist schwer, aber unsere Lehrerin erklärt gut. Englisch ist leicht für mich. Geschichte finde ich langweilig. In meiner Schultasche habe ich zwei Hefte, ein Buch und ein Mäppchen. Heute habe ich keinen Kuli. Mein Freund Ben leiht mir einen Kuli. Danke, Ben!</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ersten Jahr</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eerste jaar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Sekundarschule</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">middelbare school</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Lieblingsfach</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lievelingsvak</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>denn</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">want</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>schwer</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">moeilijk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Lehrerin</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lerares</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>erklärt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">legt uit</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>leicht</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gemakkelijk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>langweilig</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">saai</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Schultasche</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">boekentas</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Mäppchen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">pennenzak</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>keinen Kuli</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geen balpen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>leiht</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leent (uit)</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-schaar.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">die Schere</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-boekentas.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">die Schultasche</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-gom.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">der Radiergummi</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-juf.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">die Lehrerin</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Erdkunde komt van Erde, de aarde: aardrijkskunde.</li><li>Geschichte is geschiedenis als vak. Het kan ook een verhaal betekenen, maar als vak is het geschiedenis.</li><li>De boekentas is die Schultasche.</li><li>Das Buch, het boek. Ch na een u klinkt als de g in boeg.</li><li>Langweilig is saai. Het lijkt op lang, maar het betekent iets anders: een les die lang lijkt duren.</li><li>Mathe ist schwer: wiskunde is moeilijk. Er zitten zwei Hefte in de tas. De schrijver heeft geen balpen, en Ben leent er een uit.</li><li>Denn ich mag Tiere: want ik hou van dieren.</li><li>Er, sie, es ist. Mathe ist schwer: wiskunde is moeilijk.</li><li>Bij ich hoort bin: ich bin.</li><li>Bij wir hoort sind: wir sind, wij zijn.</li><li>Kein betekent geen.</li><li>Schere is een die-woord, dus keine Schere, net zoals eine Schere.</li><li>Bleistift is een der-woord. Na haben wordt ein dan einen.</li><li>Juist is ein Bleistift (der), eine Schultasche (die) en kein Buch (das).</li><li>Leicht is gemakkelijk en ook licht. Schwer is moeilijk en ook zwaar.</li><li>Mein Lieblingsfach ist ...: mijn lievelingsvak is ...</li><li>Mathe is kort voor Mathematik.</li><li>Das Mäppchen is de pennenzak met je potloden en balpennen.</li><li>Erklären is uitleggen. Die Lehrerin is de lerares, der Lehrer de leraar.</li><li>In Duitse scholen heet de turnles Sport.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Erdkunde komt van Erde, de aarde: aardrijkskunde.",
+  "Geschichte is geschiedenis als vak.",
+  "De boekentas is die Schultasche.",
+  "Das Buch, het boek.",
+  "Langweilig is saai."
+ ]
+}

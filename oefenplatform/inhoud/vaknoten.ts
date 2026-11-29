@@ -175,6 +175,15 @@ export const vaknoten: Record<string, string> = {
     "goede basis heeft. De leerstof volgt het leerplan Klassieke talen van de " +
     "1ste graad van Katholiek Onderwijs Vlaanderen (oktober 2024).",
 
+  "spark/duits":
+    "Duits in Spark is iets extra van Connectopia: een eerste kennismaking " +
+    "met Duits (niveau A1) voor wie er zin in heeft. Het hoort niet bij de " +
+    "examens van de Examencommissie, en op school begint Duits meestal pas " +
+    "in de 2de graad. In tien hoofdstukken leer je de eerste woorden en de " +
+    "eerste grammatica, met een kort Duits tekstje bij elk hoofdstuk. Wie " +
+    "verder wil, kan daarna door naar Duits in Boost. Alles is schriftelijk: " +
+    "lezen, schrijven, woorden en grammatica.",
+
   "boost-doorstroom/frans": fransVolgorde,
 
   "boost-dubbele-finaliteit/frans": fransVolgorde,

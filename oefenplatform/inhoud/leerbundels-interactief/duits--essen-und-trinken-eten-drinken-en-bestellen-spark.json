@@ -1,0 +1,79 @@
+{
+ "vak": "Duits",
+ "titel": "Essen und Trinken: eten, drinken en bestellen",
+ "onder": "De uitleg, een Duits tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Duits in Spark is iets extra van Connectopia: een eerste kennismaking met Duits voor wie er zin in heeft. Het hoort niet bij de examens van de Examencommissie. Op school begint Duits meestal pas in de 2de graad. Wie verder wil, gaat daarna naar Duits in Boost.</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Eten en drinken. das Brot (brood), das Brötchen (broodje), der Käse (kaas), die Wurst (worst), der Apfel (appel), die Banane, das Ei (ei), die Pommes (frieten), das Wasser, die Milch, der Saft (sap), der Kakao (chocomelk), das Eis (ijsje)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Wat vind je lekker? Ich mag Pizza: ik hou van pizza. Ich esse gern Nudeln: ik eet graag pasta. Ich trinke nicht gern Milch: ik drink niet graag melk. Lecker betekent lekker. Ich habe Hunger: ik heb honger. Ich habe Durst: ik heb dorst."
+    },
+    {
+     "soort": "tekst",
+     "html": "Bestellen. Ich möchte ...: ik wil graag ... Ich möchte einen Kakao, bitte. Was kostet das? Hoeveel kost dat? Bitte is alsjeblieft, danke is dank je. Die Rechnung, bitte: de rekening, alsjeblieft."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert woorden voor eten en drinken, zeggen wat je lekker vindt en iets bestellen in een café. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"de\"><em>Lena und Jonas sind im Café. Der Kellner fragt: Was möchtet ihr? Lena sagt: Ich möchte einen Apfelsaft und ein Stück Kuchen, bitte. Jonas hat großen Hunger. Er möchte Pommes mit Ketchup und ein Wasser. Jonas mag keinen Kuchen, aber er isst gern Eis. Das Essen ist lecker. Am Ende fragt Lena: Was kostet das? Der Kellner sagt: Zwölf Euro, bitte.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Kellner</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ober</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>fragt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vraagt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>möchtet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">willen graag (ihr möchtet: jullie willen graag)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Apfelsaft</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">appelsap</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Stück</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">stuk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Kuchen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">taart, cake</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>großen Hunger</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">veel honger</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Pommes</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">frieten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>isst gern</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eet graag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Eis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ijs</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>lecker</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lekker</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>kostet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kost</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Kijk en leer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<div style=\"display:flex;flex-wrap:wrap;gap:10px\"><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-lekker.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Lecker!</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/ready/fr-vies.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Das mag ich nicht.</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/spel-ijsje.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">das Eis</strong></div></div><div style=\"flex:1 1 45%;border:1px solid #e4ded0;border-radius:12px;padding:8px;break-inside:avoid\"><img src=\"/examenvormen/launchpad/vormen-pizza.webp\" style=\"max-height:44mm;max-width:100%;display:block;margin:4px auto\" alt=\"\"><div style=\"margin-top:6px;text-align:center\"><strong lang=\"de\">Eine Pizza, bitte.</strong></div></div></div>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Ich möchte einen Apfelsaft und ein Stück Kuchen.</li><li>Jonas drinkt ein Wasser en mag keinen Kuchen. Ze betalen zwölf Euro, twaalf euro.</li><li>Der Kellner brengt het eten in een café of restaurant: de ober.</li><li>De appel is der Apfel.</li><li>Das Wasser: het water.</li><li>Ich möchte ... bitte: ik wil graag ... alsjeblieft.</li><li>Durst is dorst, Hunger is honger.</li><li>Ich habe Hunger: ik heb honger. Hunger krijgt een hoofdletter, het is een zelfstandig naamwoord.</li><li>Gern zet je na het werkwoord om te zeggen dat je iets graag doet: ich esse gern.</li><li>Kuchen is een der-woord. Na mögen wordt kein dan keinen, net zoals einen.</li><li>Was kostet das? Hoeveel kost dat?</li><li>Das Eis is ijs, het ei is das Ei. Die Pommes zijn frieten. Bitte is alsjeblieft, danke is dank je.</li><li>Nicht gern: niet graag.</li><li>Die Rechnung: de rekening.</li><li>Zwölf Euro: twaalf euro.</li><li>Bij du hoort möchtest: Was möchtest du? Wat wil jij graag?</li><li>Danke of danke schön: dank je.</li><li>Das Brötchen is een klein broodje, zoals een pistolet.</li><li>Lecker: lekker. Das ist lecker! Dat is lekker!</li><li>Er möchte Pommes mit Ketchup: hij wil frieten met ketchup.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Ich möchte einen Apfelsaft und ein Stück Kuchen.",
+  "Jonas drinkt ein Wasser en mag keinen Kuchen.",
+  "Der Kellner brengt het eten in een café of restaurant: de ober.",
+  "Ich möchte .",
+  "Durst is dorst, Hunger is honger."
+ ]
+}

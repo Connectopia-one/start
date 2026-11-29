@@ -1,0 +1,3485 @@
+{
+ "hoofdstukken": [
+  {
+   "titel": "Hallo! Begroeten, jezelf voorstellen en Duits uitspreken",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je leert goeiedag en tot ziens zeggen in het Duits, en vertellen hoe je heet, hoe oud je bent en waar je woont. Je leert ook hoe je Duitse letters uitspreekt. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nGroeten. Hallo of Guten Tag zeg je overdag. 's Morgens zeg je Guten Morgen, 's avonds Guten Abend. Bij het slapengaan: Gute Nacht. Tot ziens is Auf Wiedersehen, tegen vrienden Tschüs. In het zuiden van Duitsland en in Oostenrijk hoor je ook Grüß Gott en Servus.\n\nJezelf voorstellen. Ich heiße Lena: ik heet Lena. Ich bin zwölf Jahre alt: ik ben twaalf jaar. Ich komme aus Belgien: ik kom uit België. Ich wohne in Hasselt: ik woon in Hasselt. Vragen: Wie heißt du? Wie alt bist du? Woher kommst du? Wo wohnst du?\n\nUitspraak. Ei klinkt als ai (heißen, drei). Ie klinkt als ie (Liebe). Sch klinkt als sj (Schule). W klinkt als onze w met de lippen tegen de tanden, bijna als v (Wie). V klinkt meestal als f (Vater). Z klinkt als ts (zwölf). De ß is een scherpe s, zoals ss (heißen). Op ä, ö en ü staan twee puntjes: de Umlaut. Ü klinkt als onze uu (Tschüs), ö als eu (schön).\n\nDe tekst\n\nHallo! Ich *heiße* Lena. Ich bin *zwölf* *Jahre* alt. Ich komme aus *Belgien* und ich *wohne* in Hasselt. Das ist mein *Freund* Jonas. Er ist *dreizehn*. Jonas kommt aus *Deutschland*, aus Aachen. Aachen liegt ganz *nah* bei Belgien. Wir *sprechen* ein *bisschen* Deutsch und ein bisschen Niederländisch. Und du? Wie heißt du? Wie alt bist du? Tschüs, *bis bald*!\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "heiße",
+     "uitleg": "heet (ich heiße: ik heet)"
+    },
+    {
+     "woord": "zwölf",
+     "uitleg": "twaalf"
+    },
+    {
+     "woord": "Jahre",
+     "uitleg": "jaren"
+    },
+    {
+     "woord": "Belgien",
+     "uitleg": "België"
+    },
+    {
+     "woord": "wohne",
+     "uitleg": "woon"
+    },
+    {
+     "woord": "Freund",
+     "uitleg": "vriend"
+    },
+    {
+     "woord": "dreizehn",
+     "uitleg": "dertien"
+    },
+    {
+     "woord": "Deutschland",
+     "uitleg": "Duitsland"
+    },
+    {
+     "woord": "nah",
+     "uitleg": "dichtbij"
+    },
+    {
+     "woord": "sprechen",
+     "uitleg": "spreken"
+    },
+    {
+     "woord": "bisschen",
+     "uitleg": "beetje"
+    },
+    {
+     "woord": "bis bald",
+     "uitleg": "tot snel"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Het is acht uur 's morgens. Hoe groet je in het Duits?",
+     "opties": [
+      "Auf Wiedersehen!",
+      "Gute Nacht!",
+      "Guten Abend!",
+      "Guten Morgen!"
+     ],
+     "antwoord": 3,
+     "uitleg": "Guten Morgen is goedemorgen. Guten Abend zeg je 's avonds, Gute Nacht bij het slapengaan."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zeg je tegen een vriend als je weggaat?",
+     "opties": [
+      "Guten Tag!",
+      "Hallo!",
+      "Tschüs!",
+      "Danke!"
+     ],
+     "antwoord": 2,
+     "uitleg": "Tschüs is tot ziens of dag, tegen vrienden. Tegen een volwassene zeg je Auf Wiedersehen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Ich heiße Lena?",
+     "opties": [
+      "Ik heet Lena.",
+      "Ik roep Lena.",
+      "Ik ben Lena kwijt.",
+      "Ik woon bij Lena."
+     ],
+     "antwoord": 0,
+     "uitleg": "Heißen betekent heten. Ich heiße: ik heet."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Ich ___ zwölf Jahre alt. (ik ben twaalf jaar)",
+     "antwoord": [
+      "bin"
+     ],
+     "uitleg": "Ich bin: ik ben. Je leeftijd zeg je met sein (zijn), net zoals in het Nederlands."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe vraag je: waar woon jij?",
+     "opties": [
+      "Wie alt bist du?",
+      "Wie heißt du?",
+      "Woher kommst du?",
+      "Wo wohnst du?"
+     ],
+     "antwoord": 3,
+     "uitleg": "Wo is waar. Woher is waarvandaan: Woher kommst du? betekent waar kom je vandaan?"
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Lena woont in Hasselt.",
+      "Jonas is twaalf jaar.",
+      "Jonas komt uit Aken.",
+      "Aken ligt ver van België.",
+      "Lena en Jonas spreken een beetje Duits.",
+      "Lena komt uit Duitsland."
+     ],
+     "antwoord": [
+      true,
+      false,
+      true,
+      false,
+      true,
+      false
+     ],
+     "uitleg": "Jonas is dreizehn, dertien. Aachen liegt ganz nah bei Belgien: Aken ligt vlak bij België. Lena komt aus Belgien."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel de Duitse groet aan het moment waarop je hem zegt.",
+     "paren": [
+      [
+       "Guten Morgen",
+       "'s morgens"
+      ],
+      [
+       "Guten Abend",
+       "'s avonds"
+      ],
+      [
+       "Gute Nacht",
+       "voor het slapengaan"
+      ],
+      [
+       "Auf Wiedersehen",
+       "als je weggaat"
+      ]
+     ],
+     "extra": [
+      "als je iets krijgt"
+     ],
+     "uitleg": "Als je iets krijgt, zeg je Danke: dank je."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe spreek je ei uit in heißen en drei?",
+     "opties": [
+      "als ei in ei",
+      "als ai",
+      "als ee",
+      "als ie"
+     ],
+     "antwoord": 1,
+     "uitleg": "Ei klinkt in het Duits als ai: haisen, drai."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe klinkt de z in zwölf?",
+     "opties": [
+      "als z in zon",
+      "als s",
+      "als ts",
+      "als dz"
+     ],
+     "antwoord": 2,
+     "uitleg": "De Duitse z klinkt als ts: tswölf. Net zoals in Zeit (tijd) en Zug (trein)."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt deze uitspraak?",
+     "rijen": [
+      "Sch in Schule klinkt als sj.",
+      "V in Vater klinkt meestal als f.",
+      "Ie in Liebe klinkt als ai.",
+      "De ß in heißen klinkt als een scherpe s.",
+      "Ü in Tschüs klinkt als oe.",
+      "W in Wie klinkt als onze oe."
+     ],
+     "antwoord": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Ie klinkt als ie, ü klinkt als uu en de w klinkt bijna als een v."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Wie|Wo|Woher]] heißt du? Ich heiße Jonas.",
+     "uitleg": "Wie betekent hoe. Wie heißt du? is letterlijk: hoe heet jij?"
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Ich komme [[*aus|in|nach]] Belgien.",
+     "uitleg": "Aus betekent uit. Ich komme aus Belgien: ik kom uit België. Ich wohne in Hasselt: ik woon in Hasselt."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor dank je.",
+     "antwoord": [
+      "danke",
+      "danke schön",
+      "dankeschön"
+     ],
+     "uitleg": "Danke of danke schön. Bitte betekent alsjeblieft, en ook graag gedaan."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat antwoord je op Wie geht's?",
+     "opties": [
+      "Ich heiße Tom.",
+      "Aus Belgien.",
+      "Gut, danke!",
+      "Ich bin zwölf."
+     ],
+     "antwoord": 2,
+     "uitleg": "Wie geht's? betekent hoe gaat het? Gut, danke: goed, dank je."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Woher kommst du?",
+     "opties": [
+      "Hoe oud ben je?",
+      "Waar kom je vandaan?",
+      "Waar woon je nu?",
+      "Waar ga je naartoe?"
+     ],
+     "antwoord": 1,
+     "uitleg": "Woher is waarvandaan. Je antwoordt met aus: Ich komme aus Belgien."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Ich ___ in Genk. (ik woon in Genk)",
+     "antwoord": [
+      "wohne"
+     ],
+     "uitleg": "Wohnen is wonen. Ich wohne: ik woon."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zegt Jonas als hij zegt: Ich bin dreizehn?",
+     "opties": [
+      "Hij heeft drie broers.",
+      "Hij komt om drie uur.",
+      "Hij is dertien jaar.",
+      "Hij woont op nummer dertien."
+     ],
+     "antwoord": 2,
+     "uitleg": "Dreizehn is dertien. Ich bin dreizehn: ik ben dertien (jaar)."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Das [[*ist|bin|bist]] mein Freund Jonas.",
+     "uitleg": "Das ist betekent dat is. Ist hoort bij er, sie en es, en ook bij das."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke groet hoor je vooral in Oostenrijk en het zuiden van Duitsland?",
+     "opties": [
+      "Bonjour",
+      "Grüß Gott",
+      "Goedemiddag",
+      "Moin"
+     ],
+     "antwoord": 1,
+     "uitleg": "Grüß Gott en Servus zijn groeten uit het zuiden. In het noorden van Duitsland zegt men vaak Moin."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent bis bald?",
+     "opties": [
+      "tot nooit",
+      "tot snel",
+      "tot morgen",
+      "tot vanavond"
+     ],
+     "antwoord": 1,
+     "uitleg": "Bis is tot, bald is snel of binnenkort. Bis morgen is tot morgen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Twee vrienden zien elkaar 's morgens op de speelplaats. Wat zeggen ze?",
+     "opties": [
+      "Tschüss!",
+      "Guten Morgen!",
+      "Danke schön!",
+      "Gute Nacht!"
+     ],
+     "antwoord": 1,
+     "uitleg": "'s Morgens zeg je Guten Morgen. Gute Nacht zeg je voor je gaat slapen.",
+     "afbeelding_url": "/examenvormen/ready/fr-hallo.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Na school gaat de jongen naar huis en hij zwaait. Wat zegt hij?",
+     "opties": [
+      "Hallo!",
+      "Tschüss!",
+      "Guten Tag!",
+      "Bitte!"
+     ],
+     "antwoord": 1,
+     "uitleg": "Tschüss zeg je als je weggaat, tegen vrienden. Tegen een volwassene zeg je Auf Wiedersehen.",
+     "afbeelding_url": "/examenvormen/ready/fr-dag-zwaaien.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "De jongen stelt zich voor aan de klas. Wat zegt hij?",
+     "opties": [
+      "Du heißt Tim.",
+      "Er heißt Tim.",
+      "Ich habe Tim.",
+      "Ich heiße Tim."
+     ],
+     "antwoord": 3,
+     "uitleg": "Ich heiße Tim: ik heet Tim. Du heißt is jij heet, er heißt is hij heet.",
+     "afbeelding_url": "/examenvormen/ready/fr-voorstellen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Iemand vraagt aan de jongen: Wie geht's? Wat antwoordt hij?",
+     "opties": [
+      "Schlecht.",
+      "Nicht so gut.",
+      "Gut, danke!",
+      "Ich bin krank."
+     ],
+     "antwoord": 2,
+     "uitleg": "Hij lacht en steekt zijn duim op: Gut, danke! Het gaat goed, dank je.",
+     "afbeelding_url": "/examenvormen/ready/fr-blij.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Zahlen, Tage und Uhrzeit: getallen, dagen en het uur",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je leert tellen in het Duits, de dagen van de week en de maanden, en zeggen hoe laat het is. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nTellen. eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. Daarna: dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig. Net zoals in het Nederlands zeg je eerst de eenheid: einundzwanzig (21) is één-en-twintig. Tientallen: dreißig (30), vierzig, fünfzig, sechzig, siebzig, achtzig, neunzig, hundert.\n\nDagen. Montag, Dienstag, Mittwoch, Donnerstag, Freitag, Samstag, Sonntag. Mittwoch is woensdag: het midden van de week. Maanden: Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember.\n\nHet uur. Wie spät ist es? betekent hoe laat is het? Es ist acht Uhr: het is acht uur. Halb neun is half negen, net zoals bij ons. Viertel nach acht is kwart na acht, Viertel vor neun is kwart voor negen. Um is om: um zehn Uhr, om tien uur.\n\nDe tekst\n\n*Heute* ist *Mittwoch*. Am Mittwoch habe ich nur am *Morgen* Schule. Der *Unterricht* *beginnt* um *halb neun*. Um zwölf Uhr gehe ich *nach Hause*. Am *Nachmittag* spiele ich Fußball. Das Training beginnt um *Viertel nach drei*. Meine *Schwester* hat am Samstag *Geburtstag*. Sie *wird* elf. Ihr Geburtstag ist am vierzehnten Mai.\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "Heute",
+     "uitleg": "vandaag"
+    },
+    {
+     "woord": "Mittwoch",
+     "uitleg": "woensdag"
+    },
+    {
+     "woord": "Morgen",
+     "uitleg": "ochtend (am Morgen: 's ochtends)"
+    },
+    {
+     "woord": "Unterricht",
+     "uitleg": "les"
+    },
+    {
+     "woord": "beginnt",
+     "uitleg": "begint"
+    },
+    {
+     "woord": "halb neun",
+     "uitleg": "half negen"
+    },
+    {
+     "woord": "nach Hause",
+     "uitleg": "naar huis"
+    },
+    {
+     "woord": "Nachmittag",
+     "uitleg": "namiddag"
+    },
+    {
+     "woord": "Viertel nach drei",
+     "uitleg": "kwart na drie"
+    },
+    {
+     "woord": "Schwester",
+     "uitleg": "zus"
+    },
+    {
+     "woord": "Geburtstag",
+     "uitleg": "verjaardag"
+    },
+    {
+     "woord": "wird",
+     "uitleg": "wordt"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 7 in het Duits?",
+     "opties": [
+      "zehn",
+      "siebzig",
+      "sechs",
+      "sieben"
+     ],
+     "antwoord": 3,
+     "uitleg": "Sieben is 7. Siebzig is 70."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal is zwanzig?",
+     "opties": [
+      "2",
+      "200",
+      "12",
+      "20"
+     ],
+     "antwoord": 3,
+     "uitleg": "Zwanzig is twintig. Zwei is 2, zwölf is 12."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ in het Duits: 3",
+     "antwoord": [
+      "drei"
+     ],
+     "uitleg": "Drei is 3. Ei klinkt als ai: drai."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 21 in het Duits?",
+     "opties": [
+      "zwanzigundeins",
+      "zweiundeins",
+      "zwanzigeins",
+      "einundzwanzig"
+     ],
+     "antwoord": 3,
+     "uitleg": "Zoals in het Nederlands: eerst de eenheid, dan het tiental. Ein-und-zwanzig: één-en-twintig."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal is fünfzig?",
+     "opties": [
+      "50",
+      "5",
+      "55",
+      "15"
+     ],
+     "antwoord": 0,
+     "uitleg": "Fünfzig is 50. Fünfzehn is 15, fünf is 5."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het Duitse getal aan het cijfer.",
+     "paren": [
+      [
+       "elf",
+       "11"
+      ],
+      [
+       "zwölf",
+       "12"
+      ],
+      [
+       "sechzehn",
+       "16"
+      ],
+      [
+       "dreißig",
+       "30"
+      ]
+     ],
+     "extra": [
+      "13"
+     ],
+     "uitleg": "13 is dreizehn. Let op: zwölf is 12, niet twee."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke dag is Mittwoch?",
+     "opties": [
+      "woensdag",
+      "vrijdag",
+      "maandag",
+      "middag"
+     ],
+     "antwoord": 0,
+     "uitleg": "Mittwoch is woensdag, letterlijk het midden van de week."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke dag komt na Freitag?",
+     "opties": [
+      "Sonntag",
+      "Samstag",
+      "Donnerstag",
+      "Montag"
+     ],
+     "antwoord": 1,
+     "uitleg": "Freitag (vrijdag), dan Samstag (zaterdag) en Sonntag (zondag)."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit?",
+     "rijen": [
+      "Dienstag is dinsdag.",
+      "Donnerstag is donderdag.",
+      "Sonntag is zaterdag.",
+      "Montag is maandag.",
+      "Samstag is zondag.",
+      "März is mei."
+     ],
+     "antwoord": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Sonntag is zondag, Samstag is zaterdag en März is maart. Mei is Mai."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Es ist halb neun. Hoe laat is het?",
+     "opties": [
+      "kwart na negen",
+      "negen uur",
+      "half tien",
+      "half negen"
+     ],
+     "antwoord": 3,
+     "uitleg": "Halb neun is half negen, net zoals in het Nederlands."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je kwart na drie?",
+     "opties": [
+      "Viertel nach drei",
+      "drei Uhr",
+      "halb drei",
+      "Viertel vor drei"
+     ],
+     "antwoord": 0,
+     "uitleg": "Nach is na, vor is voor. Viertel nach drei: kwart na drie."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Wie ___ ist es? (hoe laat is het?)",
+     "antwoord": [
+      "spät"
+     ],
+     "uitleg": "Wie spät ist es? Spät betekent laat. Je mag ook vragen: Wie viel Uhr ist es?"
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Der Unterricht beginnt [[*um|am|im]] halb neun.",
+     "uitleg": "Bij een uur gebruik je um: um halb neun, om half negen. Bij een dag gebruik je am: am Mittwoch."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Am|Um|Im]] Samstag hat meine Schwester Geburtstag.",
+     "uitleg": "Bij een dag gebruik je am: am Samstag, op zaterdag."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Vandaag is het woensdag.",
+      "De les begint om negen uur.",
+      "Om twaalf uur gaat de schrijver naar huis.",
+      "De voetbaltraining begint om kwart na drie.",
+      "De zus wordt twaalf.",
+      "De zus verjaart op zondag."
+     ],
+     "antwoord": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "De les begint um halb neun, om half negen. De zus wordt elf (elf jaar) en verjaart am Samstag, op zaterdag."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wanneer verjaart de zus volgens de tekst?",
+     "opties": [
+      "op 14 mei",
+      "op 4 mei",
+      "op 11 mei",
+      "op 14 maart"
+     ],
+     "antwoord": 0,
+     "uitleg": "Am vierzehnten Mai: op veertien mei. Vierzehn is 14."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Heute ist Montag?",
+     "opties": [
+      "Gisteren was het maandag.",
+      "Morgen is het maandag.",
+      "Vandaag is het maandag.",
+      "Elke maandag."
+     ],
+     "antwoord": 2,
+     "uitleg": "Heute is vandaag. Morgen is morgen, gestern is gisteren."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ de Duitse maand waarin Kerstmis valt.",
+     "antwoord": [
+      "Dezember"
+     ],
+     "uitleg": "Kerstmis (Weihnachten) is op 25 Dezember."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel is zehn plus fünf?",
+     "opties": [
+      "zwölf",
+      "fünfzehn",
+      "elf",
+      "fünfzig"
+     ],
+     "antwoord": 1,
+     "uitleg": "10 + 5 = 15, fünfzehn. Fünfzig is 50."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je: om tien uur?",
+     "opties": [
+      "am zehn Uhr",
+      "zehn um Uhr",
+      "im zehn Uhr",
+      "um zehn Uhr"
+     ],
+     "antwoord": 3,
+     "uitleg": "Um zehn Uhr: om tien uur. Uhr betekent uur (en ook klok)."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wie spät ist es?",
+     "opties": [
+      "Es ist sieben Uhr.",
+      "Es ist elf Uhr.",
+      "Es ist acht Uhr.",
+      "Es ist halb sieben."
+     ],
+     "antwoord": 0,
+     "uitleg": "De kleine wijzer staat op 7 en de grote op 12: sieben Uhr, zeven uur.",
+     "afbeelding_url": "/examenvormen/launchpad/klok-7-00.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe laat is het op de klok? Kies het Duits.",
+     "opties": [
+      "Es ist zehn Uhr.",
+      "Es ist halb neun.",
+      "Es ist neun Uhr.",
+      "Es ist halb zehn."
+     ],
+     "antwoord": 3,
+     "uitleg": "Het is half tien. Net zoals in het Nederlands zeg je halb zehn: een half uur vóór tien.",
+     "afbeelding_url": "/examenvormen/launchpad/klok-9-30.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wie viele Äpfel siehst du?",
+     "opties": [
+      "drei",
+      "vier",
+      "fünf",
+      "vierzehn"
+     ],
+     "antwoord": 1,
+     "uitleg": "Er liggen vier appels: vier Äpfel. Vierzehn is 14.",
+     "afbeelding_url": "/examenvormen/ready/fr-tel-appels-4.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Tel de ballonnen. Hoeveel zijn het in het Duits?",
+     "opties": [
+      "sieben",
+      "sechs",
+      "acht",
+      "siebzehn"
+     ],
+     "antwoord": 0,
+     "uitleg": "Het zijn er zeven: sieben. Siebzehn is 17.",
+     "afbeelding_url": "/examenvormen/launchpad/tot20-ballonnen-7.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Meine Familie: familie, huisdieren en der, die, das",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je leert je familie en je huisdieren voorstellen. Je leert ook de drie Duitse lidwoorden der, die en das, en het werkwoord haben (hebben). Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nDer, die, das. Het Duits heeft drie woorden voor de en het. Der voor mannelijke woorden (der Vater, der Hund), die voor vrouwelijke (die Mutter, die Katze), das voor onzijdige (das Kind, das Pferd). In het meervoud is het altijd die: die Kinder. Leer het lidwoord er altijd bij. Duitse zelfstandige naamwoorden schrijf je altijd met een hoofdletter.\n\nEin en eine. Een is ein bij der- en das-woorden (ein Bruder, ein Kind) en eine bij die-woorden (eine Schwester).\n\nHaben. ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie haben. Ich habe eine Schwester: ik heb een zus. Na haben wordt ein bij mannelijke woorden einen: Ich habe einen Bruder, ich habe einen Hund.\n\nMijn en jouw. mein Vater, meine Mutter, mein Kind. dein Bruder, deine Schwester. Bij die-woorden en in het meervoud komt er een e bij: meine Eltern.\n\nDe tekst\n\nDas ist meine Familie. Mein *Vater* heißt Peter und meine *Mutter* heißt Anna. Ich habe einen *Bruder* und eine *Schwester*. Mein Bruder Tim ist neun. Meine Schwester Mia ist sechzehn. Meine *Oma* wohnt *bei uns*. Wir haben auch *Haustiere*: einen *Hund* und zwei *Katzen*. Der Hund heißt Bello. Die Katzen *schlafen* *den ganzen Tag*. Hast du auch *Geschwister*?\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "Vater",
+     "uitleg": "vader"
+    },
+    {
+     "woord": "Mutter",
+     "uitleg": "moeder"
+    },
+    {
+     "woord": "Bruder",
+     "uitleg": "broer"
+    },
+    {
+     "woord": "Schwester",
+     "uitleg": "zus"
+    },
+    {
+     "woord": "Oma",
+     "uitleg": "oma"
+    },
+    {
+     "woord": "bei uns",
+     "uitleg": "bij ons"
+    },
+    {
+     "woord": "Haustiere",
+     "uitleg": "huisdieren"
+    },
+    {
+     "woord": "Hund",
+     "uitleg": "hond"
+    },
+    {
+     "woord": "Katzen",
+     "uitleg": "katten"
+    },
+    {
+     "woord": "schlafen",
+     "uitleg": "slapen"
+    },
+    {
+     "woord": "den ganzen Tag",
+     "uitleg": "de hele dag"
+    },
+    {
+     "woord": "Geschwister",
+     "uitleg": "broers en zussen"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent die Mutter?",
+     "opties": [
+      "de oma",
+      "de vader",
+      "de zus",
+      "de moeder"
+     ],
+     "antwoord": 3,
+     "uitleg": "Die Mutter is de moeder. Der Vater is de vader."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent der Bruder?",
+     "opties": [
+      "de zus",
+      "de neef",
+      "de vader",
+      "de broer"
+     ],
+     "antwoord": 3,
+     "uitleg": "Der Bruder is de broer. Die Schwester is de zus."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent die Geschwister?",
+     "opties": [
+      "de kinderen",
+      "de ouders",
+      "de grootouders",
+      "broers en zussen"
+     ],
+     "antwoord": 3,
+     "uitleg": "Geschwister zijn je broers en zussen samen. Die Eltern zijn de ouders, die Großeltern de grootouders."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "De vader heet Peter.",
+      "Tim is negen jaar.",
+      "Mia is zes jaar.",
+      "Oma woont bij hen in huis.",
+      "Ze hebben twee honden.",
+      "De katten slapen de hele dag."
+     ],
+     "antwoord": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      true
+     ],
+     "uitleg": "Mia ist sechzehn: zestien. Ze hebben einen Hund, één hond, en zwei Katzen, twee katten."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Der|Die|Das]] Hund heißt Bello.",
+     "uitleg": "Hund is een der-woord: der Hund."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Die|Der|Das]] Katze schläft.",
+     "uitleg": "Katze is een die-woord: die Katze."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Das|Der|Die]] Kind spielt.",
+     "uitleg": "Kind is een das-woord: das Kind. In het meervoud: die Kinder."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk lidwoord krijgt een woord in het meervoud?",
+     "opties": [
+      "altijd die",
+      "altijd das",
+      "geen lidwoord",
+      "altijd der"
+     ],
+     "antwoord": 0,
+     "uitleg": "In het meervoud is het lidwoord altijd die: die Kinder, die Hunde, die Katzen."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan met haben: Ich ___ eine Schwester.",
+     "antwoord": [
+      "habe"
+     ],
+     "uitleg": "Ich habe: ik heb."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan met haben: Er ___ einen Hund.",
+     "antwoord": [
+      "hat"
+     ],
+     "uitleg": "Er hat: hij heeft. Ich habe, du hast, er hat."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Du [[*hast|habe|hat]] zwei Katzen.",
+     "uitleg": "Bij du hoort hast: du hast, jij hebt."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Ich habe [[*einen|eine|ein]] Bruder.",
+     "uitleg": "Bruder is een der-woord. Na haben wordt ein dan einen: ich habe einen Bruder."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Meine|Mein|Meinen]] Mutter heißt Anna.",
+     "uitleg": "Mutter is een die-woord: meine Mutter. Bij der- en das-woorden is het mein: mein Vater."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Is het lidwoord juist?",
+     "rijen": [
+      "der Vater",
+      "die Schwester",
+      "das Pferd",
+      "die Hund",
+      "der Katze",
+      "die Kind"
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Juist is der Hund, die Katze en das Kind."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het dier aan de vertaling.",
+     "paren": [
+      [
+       "der Hund",
+       "de hond"
+      ],
+      [
+       "die Katze",
+       "de kat"
+      ],
+      [
+       "das Pferd",
+       "het paard"
+      ],
+      [
+       "der Vogel",
+       "de vogel"
+      ]
+     ],
+     "extra": [
+      "de vis"
+     ],
+     "uitleg": "De vis is der Fisch."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarom schrijf je Hund met een hoofdletter?",
+     "opties": [
+      "Het is de naam van een dier.",
+      "Het is eigenlijk een Engels woord.",
+      "Het staat helemaal vooraan in de zin.",
+      "Elk zelfstandig naamwoord krijgt er een."
+     ],
+     "antwoord": 3,
+     "uitleg": "In het Duits schrijf je alle zelfstandige naamwoorden met een hoofdletter: der Hund, die Schule, das Haus."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe vraag je: heb jij ook broers of zussen?",
+     "opties": [
+      "Hat du auch Geschwister?",
+      "Hast du auch Geschwister?",
+      "Habe du auch Geschwister?",
+      "Bist du auch Geschwister?"
+     ],
+     "antwoord": 1,
+     "uitleg": "Bij du hoort hast: Hast du auch Geschwister?"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is die Oma van je moeder voor jou?",
+     "opties": [
+      "je tante langs moederskant",
+      "je oudere zus",
+      "je overgrootmoeder",
+      "je nicht"
+     ],
+     "antwoord": 2,
+     "uitleg": "De oma van je moeder is je overgrootmoeder: die Urgroßmutter of Uroma."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor vader (zonder lidwoord).",
+     "antwoord": [
+      "Vater"
+     ],
+     "uitleg": "Der Vater: de vader. De v klinkt als f: fater."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Wir haben einen Hund?",
+     "opties": [
+      "We willen een hond.",
+      "We hebben een hond.",
+      "We zien een hond.",
+      "We zijn een hond."
+     ],
+     "antwoord": 1,
+     "uitleg": "Wir haben: wij hebben."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Dit is een gezin. Hoeveel kinderen zie je? Kies het Duits.",
+     "opties": [
+      "drei Kinder",
+      "vier Kinder",
+      "ein Kind",
+      "zwei Kinder"
+     ],
+     "antwoord": 3,
+     "uitleg": "Je ziet een jongen en een meisje: zwei Kinder. In het meervoud is het die Kinder.",
+     "afbeelding_url": "/examenvormen/launchpad/samen-gezin.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welches Tier ist das?",
+     "opties": [
+      "der Vogel",
+      "die Katze",
+      "das Pferd",
+      "der Hund"
+     ],
+     "antwoord": 1,
+     "uitleg": "Dit is een kat: die Katze. Het is een die-woord.",
+     "afbeelding_url": "/examenvormen/launchpad/lezen-kat.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is het Duitse woord voor dit dier, met lidwoord?",
+     "opties": [
+      "das Hund",
+      "die Hund",
+      "der Hund",
+      "der Katze"
+     ],
+     "antwoord": 2,
+     "uitleg": "Der Hund: de hond. Hund is een der-woord.",
+     "afbeelding_url": "/examenvormen/launchpad/zin-hond-blaft.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Je zus is jarig. Wat zeg je tegen haar?",
+     "opties": [
+      "Alles Gute zum Geburtstag!",
+      "Viel Glück bei der Prüfung!",
+      "Guten Appetit und gute Nacht!",
+      "Herzlich willkommen in Hasselt!"
+     ],
+     "antwoord": 0,
+     "uitleg": "Alles Gute zum Geburtstag: gelukkige verjaardag. Der Geburtstag is de verjaardag.",
+     "afbeelding_url": "/examenvormen/launchpad/samen-verjaardag.webp"
+    }
+   ]
+  },
+  {
+   "titel": "In der Schule: vakken, schoolspullen en ein, eine, kein",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je leert de Duitse namen van vakken en schoolspullen. Je leert ook ein, eine en kein (geen) en het werkwoord sein (zijn). Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nVakken. Mathe (wiskunde), Deutsch, Englisch, Französisch, Geschichte (geschiedenis), Erdkunde (aardrijkskunde), Biologie, Sport (lichamelijke opvoeding), Kunst (beeld) en Musik.\n\nSchoolspullen. der Bleistift (potlood), der Kuli (balpen), der Radiergummi (gom), das Heft (schrift), das Buch (boek), das Lineal (lat), die Schere (schaar), die Schultasche (boekentas).\n\nKein. Kein betekent geen. Je gebruikt het zoals ein: kein Heft, keine Schere. Ich habe keinen Kuli: ik heb geen balpen (mannelijk woord na haben: keinen).\n\nSein. ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie sind. Mathe ist toll: wiskunde is tof. Zo zeg je wat je van een vak vindt: toll, super, interessant, langweilig (saai), schwer (moeilijk), leicht (gemakkelijk).\n\nDe tekst\n\nIch bin im *ersten Jahr* der *Sekundarschule*. Mein *Lieblingsfach* ist Biologie, *denn* ich mag Tiere. Mathe ist *schwer*, aber unsere *Lehrerin* *erklärt* gut. Englisch ist *leicht* für mich. Geschichte finde ich *langweilig*. In meiner *Schultasche* habe ich zwei Hefte, ein Buch und ein *Mäppchen*. Heute habe ich *keinen Kuli*. Mein Freund Ben *leiht* mir einen Kuli. Danke, Ben!\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "ersten Jahr",
+     "uitleg": "eerste jaar"
+    },
+    {
+     "woord": "Sekundarschule",
+     "uitleg": "middelbare school"
+    },
+    {
+     "woord": "Lieblingsfach",
+     "uitleg": "lievelingsvak"
+    },
+    {
+     "woord": "denn",
+     "uitleg": "want"
+    },
+    {
+     "woord": "schwer",
+     "uitleg": "moeilijk"
+    },
+    {
+     "woord": "Lehrerin",
+     "uitleg": "lerares"
+    },
+    {
+     "woord": "erklärt",
+     "uitleg": "legt uit"
+    },
+    {
+     "woord": "leicht",
+     "uitleg": "gemakkelijk"
+    },
+    {
+     "woord": "langweilig",
+     "uitleg": "saai"
+    },
+    {
+     "woord": "Schultasche",
+     "uitleg": "boekentas"
+    },
+    {
+     "woord": "Mäppchen",
+     "uitleg": "pennenzak"
+    },
+    {
+     "woord": "keinen Kuli",
+     "uitleg": "geen balpen"
+    },
+    {
+     "woord": "leiht",
+     "uitleg": "leent (uit)"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk vak is Erdkunde?",
+     "opties": [
+      "aardrijkskunde",
+      "wiskunde",
+      "geschiedenis",
+      "biologie"
+     ],
+     "antwoord": 0,
+     "uitleg": "Erdkunde komt van Erde, de aarde: aardrijkskunde."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Geschichte?",
+     "opties": [
+      "muziek",
+      "een verhaal",
+      "aardrijkskunde",
+      "geschiedenis"
+     ],
+     "antwoord": 3,
+     "uitleg": "Geschichte is geschiedenis als vak. Het kan ook een verhaal betekenen, maar als vak is het geschiedenis."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het schoolwoord aan de vertaling.",
+     "paren": [
+      [
+       "der Bleistift",
+       "het potlood"
+      ],
+      [
+       "das Heft",
+       "het schrift"
+      ],
+      [
+       "die Schere",
+       "de schaar"
+      ],
+      [
+       "das Lineal",
+       "de lat"
+      ]
+     ],
+     "extra": [
+      "de boekentas"
+     ],
+     "uitleg": "De boekentas is die Schultasche."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor boek (zonder lidwoord).",
+     "antwoord": [
+      "Buch"
+     ],
+     "uitleg": "Das Buch, het boek. Ch na een u klinkt als de g in boeg."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent langweilig?",
+     "opties": [
+      "lang",
+      "saai",
+      "traag",
+      "moeilijk"
+     ],
+     "antwoord": 1,
+     "uitleg": "Langweilig is saai. Het lijkt op lang, maar het betekent iets anders: een les die lang lijkt duren."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Het lievelingsvak is biologie.",
+      "De schrijver vindt wiskunde gemakkelijk.",
+      "Engels is gemakkelijk.",
+      "Geschiedenis vindt de schrijver saai.",
+      "In de boekentas zitten drie schriften.",
+      "Ben vergeet zijn balpen."
+     ],
+     "antwoord": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Mathe ist schwer: wiskunde is moeilijk. Er zitten zwei Hefte in de tas. De schrijver heeft geen balpen, en Ben leent er een uit."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarom vindt de schrijver biologie het leukst?",
+     "opties": [
+      "omdat het van dieren houdt",
+      "omdat de lerares goed uitlegt",
+      "omdat Ben in dezelfde klas zit",
+      "omdat het zo gemakkelijk is"
+     ],
+     "antwoord": 0,
+     "uitleg": "Denn ich mag Tiere: want ik hou van dieren."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan met sein: Mathe ___ schwer.",
+     "antwoord": [
+      "ist"
+     ],
+     "uitleg": "Er, sie, es ist. Mathe ist schwer: wiskunde is moeilijk."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Ich [[*bin|ist|bist]] im ersten Jahr.",
+     "uitleg": "Bij ich hoort bin: ich bin."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Wir [[*sind|seid|ist]] in der Schule.",
+     "uitleg": "Bij wir hoort sind: wir sind, wij zijn."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Ich habe kein Heft?",
+     "opties": [
+      "Ik heb het schrift niet nodig.",
+      "Ik wil een schrift.",
+      "Ik heb geen schrift.",
+      "Ik heb een schrift."
+     ],
+     "antwoord": 2,
+     "uitleg": "Kein betekent geen."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Ich habe [[*keine|kein|keinen]] Schere.",
+     "uitleg": "Schere is een die-woord, dus keine Schere, net zoals eine Schere."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Hast du [[*einen|eine|ein]] Bleistift?",
+     "uitleg": "Bleistift is een der-woord. Na haben wordt ein dan einen."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Is dit juist Duits?",
+     "rijen": [
+      "ein Buch",
+      "eine Schere",
+      "kein Heft",
+      "eine Bleistift",
+      "ein Schultasche",
+      "keine Buch"
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Juist is ein Bleistift (der), eine Schultasche (die) en kein Buch (das)."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord betekent gemakkelijk?",
+     "opties": [
+      "leicht",
+      "langweilig",
+      "toll",
+      "schwer"
+     ],
+     "antwoord": 0,
+     "uitleg": "Leicht is gemakkelijk en ook licht. Schwer is moeilijk en ook zwaar."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je: mijn lievelingsvak is muziek?",
+     "opties": [
+      "Musik hat mein Lieblingsfach.",
+      "Mein Lieblingsfach sind Musik.",
+      "Mein Lieblingsfach ist Musik.",
+      "Ich bin Lieblingsfach Musik."
+     ],
+     "antwoord": 2,
+     "uitleg": "Mein Lieblingsfach ist ...: mijn lievelingsvak is ..."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor wiskunde dat leerlingen gebruiken (kort woord).",
+     "antwoord": [
+      "Mathe"
+     ],
+     "uitleg": "Mathe is kort voor Mathematik."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is ein Mäppchen?",
+     "opties": [
+      "een klein boekje",
+      "een kaart",
+      "een pennenzak",
+      "een map met bladen"
+     ],
+     "antwoord": 2,
+     "uitleg": "Das Mäppchen is de pennenzak met je potloden en balpennen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent unsere Lehrerin erklärt gut?",
+     "opties": [
+      "Onze lerares legt goed uit.",
+      "Onze lerares kijkt goed na.",
+      "Onze lerares is lief.",
+      "Onze lerares leert goed."
+     ],
+     "antwoord": 0,
+     "uitleg": "Erklären is uitleggen. Die Lehrerin is de lerares, der Lehrer de leraar."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk vak is Sport?",
+     "opties": [
+      "techniek",
+      "turnen",
+      "muziekles",
+      "beeld"
+     ],
+     "antwoord": 1,
+     "uitleg": "In Duitse scholen heet de turnles Sport."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Was ist das?",
+     "opties": [
+      "das Lineal",
+      "die Schere",
+      "das Heft",
+      "der Kuli"
+     ],
+     "antwoord": 1,
+     "uitleg": "Dit is een schaar: die Schere.",
+     "afbeelding_url": "/examenvormen/ready/fr-schaar.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is het Duitse woord voor wat je ziet?",
+     "opties": [
+      "die Schultasche",
+      "das Mäppchen",
+      "der Radiergummi",
+      "das Buch"
+     ],
+     "antwoord": 0,
+     "uitleg": "Een boekentas is die Schultasche: een tas voor school. Das Mäppchen is de pennenzak.",
+     "afbeelding_url": "/examenvormen/ready/fr-boekentas.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe heet dit in het Duits?",
+     "opties": [
+      "die Schere",
+      "das Lineal",
+      "der Bleistift",
+      "der Radiergummi"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een gom is der Radiergummi. Radieren is uitgommen.",
+     "afbeelding_url": "/examenvormen/ready/fr-gom.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wie is dit? Kies het Duits.",
+     "opties": [
+      "die Lehrerin",
+      "die Schwester",
+      "die Mutter",
+      "der Lehrer"
+     ],
+     "antwoord": 0,
+     "uitleg": "Een lerares is die Lehrerin. Een leraar is der Lehrer.",
+     "afbeelding_url": "/examenvormen/ready/fr-juf.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Mein Tag: mijn dag en werkwoorden in de tegenwoordige tijd",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je vertelt wat je op een gewone dag doet. Je leert hoe Duitse werkwoorden veranderen bij ich, du, er en hoe een werkwoord als aufstehen in twee stukken valt. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nWerkwoorden. Het hele werkwoord eindigt op -en: spielen, wohnen, lernen. Je haalt -en weg en zet er een uitgang aan: ich spiele, du spielst, er/sie/es spielt, wir spielen, ihr spielt, sie spielen. Let op: bij du komt -st, bij er -t.\n\nEen paar werkwoorden veranderen ook in het midden: essen (eten) wordt du isst, er isst. Fahren (rijden) wordt du fährst, er fährt. Lesen wordt er liest.\n\nWerkwoorden die splitsen. aufstehen (opstaan), anziehen (aankleden), fernsehen (tv kijken). Het eerste stukje gaat naar het einde van de zin: Ich stehe um sieben Uhr auf. Net zoals in het Nederlands: ik sta om zeven uur op.\n\nHet uur vooraan. Begin je de zin met een tijd, dan komt het werkwoord meteen daarna: Um acht Uhr fahre ich zur Schule.\n\nDe tekst\n\nIch *stehe* *jeden Tag* um sieben Uhr auf. *Zuerst* *dusche* ich, dann *ziehe ich mich an*. Zum *Frühstück* esse ich ein Brot mit *Käse*. Um acht Uhr fahre ich mit dem *Fahrrad* zur Schule. Mein Bruder fährt mit dem Bus. Nach der Schule mache ich meine *Hausaufgaben*. Am *Abend* *sehe* ich ein bisschen fern oder ich lese ein Buch. Um neun Uhr gehe ich *ins Bett*.\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "stehe",
+     "uitleg": "sta (aufstehen: opstaan)"
+    },
+    {
+     "woord": "jeden Tag",
+     "uitleg": "elke dag"
+    },
+    {
+     "woord": "Zuerst",
+     "uitleg": "eerst"
+    },
+    {
+     "woord": "dusche",
+     "uitleg": "douche"
+    },
+    {
+     "woord": "ziehe ich mich an",
+     "uitleg": "kleed ik me aan"
+    },
+    {
+     "woord": "Frühstück",
+     "uitleg": "ontbijt"
+    },
+    {
+     "woord": "Käse",
+     "uitleg": "kaas"
+    },
+    {
+     "woord": "Fahrrad",
+     "uitleg": "fiets"
+    },
+    {
+     "woord": "Hausaufgaben",
+     "uitleg": "huiswerk"
+    },
+    {
+     "woord": "Abend",
+     "uitleg": "avond"
+    },
+    {
+     "woord": "sehe",
+     "uitleg": "kijk (fernsehen: tv kijken)"
+    },
+    {
+     "woord": "ins Bett",
+     "uitleg": "naar bed"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe laat staat de schrijver op?",
+     "opties": [
+      "om half zeven",
+      "om acht uur",
+      "om negen uur",
+      "om zeven uur"
+     ],
+     "antwoord": 3,
+     "uitleg": "Ich stehe um sieben Uhr auf: ik sta om zeven uur op."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "De schrijver douchet eerst.",
+      "Bij het ontbijt eet de schrijver een boterham met kaas.",
+      "De schrijver gaat met de bus naar school.",
+      "De broer neemt de bus.",
+      "Na school speelt de schrijver eerst buiten.",
+      "De schrijver gaat om tien uur slapen."
+     ],
+     "antwoord": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "De schrijver fietst: mit dem Fahrrad. Na school maakt hij of zij huiswerk, en om neun Uhr, negen uur, gaat het naar bed."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Hausaufgaben?",
+     "opties": [
+      "taken in de klas",
+      "huiswerk",
+      "huisdieren",
+      "huishouden"
+     ],
+     "antwoord": 1,
+     "uitleg": "Hausaufgaben zijn taken voor thuis: huiswerk."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: ich spiele, du ___ (spielen)",
+     "antwoord": [
+      "spielst"
+     ],
+     "uitleg": "Bij du komt -st: du spielst."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: er ___ (wohnen)",
+     "antwoord": [
+      "wohnt"
+     ],
+     "uitleg": "Bij er, sie, es komt -t: er wohnt."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Wir [[*lernen|lernt|lernst]] Deutsch.",
+     "uitleg": "Bij wir blijft het hele werkwoord staan: wir lernen."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Du [[*isst|esst|essen]] ein Brot.",
+     "uitleg": "Essen verandert bij du en er: du isst, er isst."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Mein Bruder [[*fährt|fahrt|fahre]] mit dem Bus.",
+     "uitleg": "Fahren krijgt een ä bij du en er: du fährst, er fährt."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Is de vorm juist?",
+     "rijen": [
+      "ich mache",
+      "du kommst",
+      "sie spielt",
+      "er spielen",
+      "ich wohnt",
+      "du lernt"
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Juist is er spielt, ich wohne en du lernst."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar komt auf in de zin met aufstehen?",
+     "opties": [
+      "Ich stehe um sieben Uhr auf.",
+      "Auf ich stehe um sieben Uhr.",
+      "Ich aufstehe um sieben Uhr.",
+      "Ich stehe auf um sieben Uhr auf."
+     ],
+     "antwoord": 0,
+     "uitleg": "Het stukje auf gaat naar het einde: ich stehe ... auf."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Ich sehe fern?",
+     "opties": [
+      "Ik kijk tv.",
+      "Ik kijk ver.",
+      "Ik zie je straks.",
+      "Ik zie niets."
+     ],
+     "antwoord": 0,
+     "uitleg": "Fernsehen is tv kijken. Fern betekent ver: beelden van ver weg."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Um acht Uhr [[*fahre ich|ich fahre|fahren ich]] zur Schule.",
+     "uitleg": "Begint de zin met een tijd, dan komt het werkwoord meteen daarna: Um acht Uhr fahre ich."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke zin is juist?",
+     "opties": [
+      "Am Abend ein Buch ich lese.",
+      "Am Abend ich lese ein Buch.",
+      "Am Abend lese ich ein Buch.",
+      "Ich am Abend lese ein Buch."
+     ],
+     "antwoord": 2,
+     "uitleg": "Het werkwoord staat op de tweede plaats: Am Abend (1) lese (2) ich ein Buch."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor ontbijt (zonder lidwoord).",
+     "antwoord": [
+      "Frühstück",
+      "Fruhstuck",
+      "Fruehstueck"
+     ],
+     "uitleg": "Das Frühstück: het ontbijt."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Zuerst dusche ich, dann ziehe ich mich an?",
+     "opties": [
+      "Ik douche en ik ga naar bed.",
+      "Eerst kleed ik me aan, dan douche ik.",
+      "Eerst douche ik, dan kleed ik me aan.",
+      "Ik douche nooit 's morgens."
+     ],
+     "antwoord": 2,
+     "uitleg": "Zuerst is eerst, dann is dan. Sich anziehen is zich aankleden."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het werkwoord aan de vertaling.",
+     "paren": [
+      [
+       "aufstehen",
+       "opstaan"
+      ],
+      [
+       "lernen",
+       "leren"
+      ],
+      [
+       "fahren",
+       "rijden"
+      ],
+      [
+       "lesen",
+       "lezen"
+      ]
+     ],
+     "extra": [
+      "slapen"
+     ],
+     "uitleg": "Slapen is schlafen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je: hij leest?",
+     "opties": [
+      "er liest",
+      "er leset",
+      "er lest",
+      "er lesen"
+     ],
+     "antwoord": 0,
+     "uitleg": "Lesen verandert bij du en er: du liest, er liest."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Ich gehe um neun Uhr ins ___. (naar bed)",
+     "antwoord": [
+      "Bett"
+     ],
+     "uitleg": "Ins Bett gehen: naar bed gaan."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe gaat de schrijver naar school?",
+     "opties": [
+      "met de auto",
+      "met de fiets",
+      "te voet",
+      "met de tram"
+     ],
+     "antwoord": 1,
+     "uitleg": "Mit dem Fahrrad: met de fiets."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat doet de schrijver 's avonds volgens de tekst?",
+     "opties": [
+      "voetballen met vrienden",
+      "met de hond wandelen",
+      "eerst huiswerk maken",
+      "tv kijken of lezen"
+     ],
+     "antwoord": 3,
+     "uitleg": "Am Abend sehe ich ein bisschen fern oder ich lese ein Buch."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het is zeven uur 's morgens. Wat doet de jongen?",
+     "opties": [
+      "Er schläft.",
+      "Er liest.",
+      "Er isst.",
+      "Er steht auf."
+     ],
+     "antwoord": 3,
+     "uitleg": "Hij komt net uit bed: er steht auf, hij staat op. Aufstehen splitst: er steht ... auf.",
+     "afbeelding_url": "/examenvormen/ready/fr-opstaan.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welche Mahlzeit ist das?",
+     "opties": [
+      "das Abendessen",
+      "das Mittagessen",
+      "der Nachtisch",
+      "das Frühstück"
+     ],
+     "antwoord": 3,
+     "uitleg": "Brood, eitje, fruitsap en granen: dat is het ontbijt, das Frühstück.",
+     "afbeelding_url": "/examenvormen/ready/fr-ontbijt.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Lukas gaat zo elke dag naar school. Hoe zeg je dat?",
+     "opties": [
+      "mit dem Auto",
+      "mit dem Bus",
+      "mit dem Fahrrad",
+      "zu Fuß"
+     ],
+     "antwoord": 2,
+     "uitleg": "Hij fietst: mit dem Fahrrad. Zu Fuß is te voet.",
+     "afbeelding_url": "/examenvormen/launchpad/verkeer-fietser.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het is negen uur 's avonds. Kies de zin die bij de prent past.",
+     "opties": [
+      "Er schläft.",
+      "Er liest.",
+      "Er duscht.",
+      "Er spielt."
+     ],
+     "antwoord": 0,
+     "uitleg": "De jongen ligt in bed en slaapt: er schläft. Schlafen krijgt bij er een ä.",
+     "afbeelding_url": "/examenvormen/launchpad/lichaam-slapen.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Essen und Trinken: eten, drinken en bestellen",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je leert woorden voor eten en drinken, zeggen wat je lekker vindt en iets bestellen in een café. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nEten en drinken. das Brot (brood), das Brötchen (broodje), der Käse (kaas), die Wurst (worst), der Apfel (appel), die Banane, das Ei (ei), die Pommes (frieten), das Wasser, die Milch, der Saft (sap), der Kakao (chocomelk), das Eis (ijsje).\n\nWat vind je lekker? Ich mag Pizza: ik hou van pizza. Ich esse gern Nudeln: ik eet graag pasta. Ich trinke nicht gern Milch: ik drink niet graag melk. Lecker betekent lekker. Ich habe Hunger: ik heb honger. Ich habe Durst: ik heb dorst.\n\nBestellen. Ich möchte ...: ik wil graag ... Ich möchte einen Kakao, bitte. Was kostet das? Hoeveel kost dat? Bitte is alsjeblieft, danke is dank je. Die Rechnung, bitte: de rekening, alsjeblieft.\n\nDe tekst\n\nLena und Jonas sind im Café. Der *Kellner* *fragt*: Was *möchtet* ihr? Lena sagt: Ich möchte einen *Apfelsaft* und ein *Stück* *Kuchen*, bitte. Jonas hat *großen Hunger*. Er möchte *Pommes* mit Ketchup und ein Wasser. Jonas mag keinen Kuchen, aber er *isst gern* *Eis*. Das Essen ist *lecker*. Am Ende fragt Lena: Was *kostet* das? Der Kellner sagt: Zwölf Euro, bitte.\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "Kellner",
+     "uitleg": "ober"
+    },
+    {
+     "woord": "fragt",
+     "uitleg": "vraagt"
+    },
+    {
+     "woord": "möchtet",
+     "uitleg": "willen graag (ihr möchtet: jullie willen graag)"
+    },
+    {
+     "woord": "Apfelsaft",
+     "uitleg": "appelsap"
+    },
+    {
+     "woord": "Stück",
+     "uitleg": "stuk"
+    },
+    {
+     "woord": "Kuchen",
+     "uitleg": "taart, cake"
+    },
+    {
+     "woord": "großen Hunger",
+     "uitleg": "veel honger"
+    },
+    {
+     "woord": "Pommes",
+     "uitleg": "frieten"
+    },
+    {
+     "woord": "isst gern",
+     "uitleg": "eet graag"
+    },
+    {
+     "woord": "Eis",
+     "uitleg": "ijs"
+    },
+    {
+     "woord": "lecker",
+     "uitleg": "lekker"
+    },
+    {
+     "woord": "kostet",
+     "uitleg": "kost"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat bestelt Lena?",
+     "opties": [
+      "chocomelk en een ijsje",
+      "appelsap en taart",
+      "water en frieten met ketchup",
+      "appelsap en frieten"
+     ],
+     "antwoord": 1,
+     "uitleg": "Ich möchte einen Apfelsaft und ein Stück Kuchen."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Lena en Jonas zitten in een café.",
+      "Jonas heeft veel honger.",
+      "Jonas drinkt cola.",
+      "Jonas eet graag ijs.",
+      "Jonas houdt van taart.",
+      "Ze betalen tien euro."
+     ],
+     "antwoord": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Jonas drinkt ein Wasser en mag keinen Kuchen. Ze betalen zwölf Euro, twaalf euro."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent der Kellner?",
+     "opties": [
+      "de klant",
+      "de ober",
+      "de kelder",
+      "de kok"
+     ],
+     "antwoord": 1,
+     "uitleg": "Der Kellner brengt het eten in een café of restaurant: de ober."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het eten aan de vertaling.",
+     "paren": [
+      [
+       "das Brot",
+       "het brood"
+      ],
+      [
+       "der Käse",
+       "de kaas"
+      ],
+      [
+       "die Wurst",
+       "de worst"
+      ],
+      [
+       "das Ei",
+       "het ei"
+      ]
+     ],
+     "extra": [
+      "de appel"
+     ],
+     "uitleg": "De appel is der Apfel."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor water (zonder lidwoord).",
+     "antwoord": [
+      "Wasser"
+     ],
+     "uitleg": "Das Wasser: het water."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je beleefd: ik wil graag een chocomelk?",
+     "opties": [
+      "Ich habe Kakao gern, bitte.",
+      "Ich bin einen Kakao, bitte.",
+      "Ich möchte einen Kakao, bitte.",
+      "Ich mag einen Kakao, danke."
+     ],
+     "antwoord": 2,
+     "uitleg": "Ich möchte ... bitte: ik wil graag ... alsjeblieft."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Ich habe Durst?",
+     "opties": [
+      "Ik ben moe.",
+      "Ik heb dorst.",
+      "Ik durf niet.",
+      "Ik heb honger."
+     ],
+     "antwoord": 1,
+     "uitleg": "Durst is dorst, Hunger is honger."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Ich habe ___. (ik heb honger)",
+     "antwoord": [
+      "Hunger"
+     ],
+     "uitleg": "Ich habe Hunger: ik heb honger. Hunger krijgt een hoofdletter, het is een zelfstandig naamwoord."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Ich esse [[*gern|lecker|möchte]] Nudeln.",
+     "uitleg": "Gern zet je na het werkwoord om te zeggen dat je iets graag doet: ich esse gern."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Jonas mag [[*keinen|kein|keine]] Kuchen.",
+     "uitleg": "Kuchen is een der-woord. Na mögen wordt kein dan keinen, net zoals einen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat vraag je om te weten hoeveel iets kost?",
+     "opties": [
+      "Wo ist das?",
+      "Was kostet das?",
+      "Was möchtest du?",
+      "Wie spät ist es?"
+     ],
+     "antwoord": 1,
+     "uitleg": "Was kostet das? Hoeveel kost dat?"
+    },
+    {
+     "type": "tabel",
+     "vraag": "Is dit juist?",
+     "rijen": [
+      "Lecker betekent lekker.",
+      "Die Milch is de melk.",
+      "Der Saft is het sap.",
+      "Das Eis is het ei.",
+      "Die Pommes zijn appels.",
+      "Bitte betekent dank je."
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Das Eis is ijs, het ei is das Ei. Die Pommes zijn frieten. Bitte is alsjeblieft, danke is dank je."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Ich trinke nicht gern Milch?",
+     "opties": [
+      "Ik drink niet graag melk.",
+      "Ik drink geen melk meer.",
+      "Ik wil melk drinken.",
+      "Ik drink graag melk."
+     ],
+     "antwoord": 0,
+     "uitleg": "Nicht gern: niet graag."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Die ___, bitte! (de rekening, alsjeblieft)",
+     "antwoord": [
+      "Rechnung"
+     ],
+     "uitleg": "Die Rechnung: de rekening."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel moeten Lena en Jonas betalen?",
+     "opties": [
+      "12 euro",
+      "2 euro",
+      "10 euro",
+      "20 euro"
+     ],
+     "antwoord": 0,
+     "uitleg": "Zwölf Euro: twaalf euro."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Was [[*möchtest|möchte|möchten]] du?",
+     "uitleg": "Bij du hoort möchtest: Was möchtest du? Wat wil jij graag?"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zeg je als iemand je iets geeft?",
+     "opties": [
+      "Hunger!",
+      "Danke!",
+      "Tschüss!",
+      "Bitte schlafen!"
+     ],
+     "antwoord": 1,
+     "uitleg": "Danke of danke schön: dank je."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is ein Brötchen?",
+     "opties": [
+      "een broodje",
+      "een broer",
+      "een koekje",
+      "een brood"
+     ],
+     "antwoord": 0,
+     "uitleg": "Das Brötchen is een klein broodje, zoals een pistolet."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor lekker.",
+     "antwoord": [
+      "lecker"
+     ],
+     "uitleg": "Lecker: lekker. Das ist lecker! Dat is lekker!"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat eet Jonas in het café?",
+     "opties": [
+      "een stuk taart",
+      "soep",
+      "een broodje kaas",
+      "frieten met ketchup"
+     ],
+     "antwoord": 3,
+     "uitleg": "Er möchte Pommes mit Ketchup: hij wil frieten met ketchup."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "De jongen proeft de spaghetti. Wat zegt hij?",
+     "opties": [
+      "Durst!",
+      "Schade!",
+      "Igitt!",
+      "Lecker!"
+     ],
+     "antwoord": 3,
+     "uitleg": "Hij vindt het lekker: Lecker! Igitt betekent bah of vies.",
+     "afbeelding_url": "/examenvormen/ready/fr-lekker.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "De jongen lust de spruitjes niet. Wat zegt hij?",
+     "opties": [
+      "Das mag ich nicht.",
+      "Ich habe Hunger.",
+      "Das ist lecker.",
+      "Das möchte ich."
+     ],
+     "antwoord": 0,
+     "uitleg": "Das mag ich nicht: dat lust ik niet. Mögen is lusten of graag hebben.",
+     "afbeelding_url": "/examenvormen/ready/fr-vies.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Was ist das?",
+     "opties": [
+      "das Ei",
+      "das Eis",
+      "die Wurst",
+      "der Käse"
+     ],
+     "antwoord": 1,
+     "uitleg": "Een ijsje is das Eis. Pas op: das Ei is een ei.",
+     "afbeelding_url": "/examenvormen/launchpad/spel-ijsje.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Je wilt dit bestellen in een café. Wat zeg je?",
+     "opties": [
+      "Eine Pizza, bitte.",
+      "Ein Wasser, bitte.",
+      "Einen Kuchen, bitte.",
+      "Pommes, bitte."
+     ],
+     "antwoord": 0,
+     "uitleg": "Die Pizza is een die-woord: eine Pizza, bitte.",
+     "afbeelding_url": "/examenvormen/launchpad/vormen-pizza.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Hobbys und Freizeit: hobby's en de plaats van het werkwoord",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je vertelt over je hobby's en wat je in je vrije tijd doet. Je leert gern en lieber, en waar het werkwoord in een Duitse zin staat. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nHobby's. Fußball spielen, schwimmen, tanzen, lesen, zeichnen (tekenen), malen (schilderen), Musik hören, Gitarre spielen, reiten (paardrijden), Rad fahren (fietsen), Computerspiele spielen.\n\nGern en lieber. Ich spiele gern Fußball: ik voetbal graag. Ich schwimme lieber: ik zwem liever. Am liebsten lese ich: het liefst lees ik.\n\nHet werkwoord op plaats twee. In een gewone Duitse zin staat het werkwoord op de tweede plaats, net zoals in het Nederlands. Ich spiele am Samstag Fußball. Am Samstag spiele ich Fußball. Je ziet: als je met iets anders begint, komt ich na het werkwoord.\n\nVragen. Bij een ja-neevraag staat het werkwoord vooraan: Spielst du Gitarre? Bij een vraag met een vraagwoord komt het werkwoord op plaats twee: Was machst du gern?\n\nDe tekst\n\nWas machst du in deiner *Freizeit*? Ich heiße Emma und ich habe *viele* Hobbys. Am Mittwoch gehe ich *schwimmen*. Am Samstag spiele ich *Gitarre* in einer *Band*. Ich *zeichne* auch gern, aber *am liebsten* lese ich *Comics*. Mein Freund Noah spielt *lieber* Computerspiele. Er spielt auch Fußball in einem *Verein*. Am Sonntag fahren wir *zusammen* *Rad*.\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "Freizeit",
+     "uitleg": "vrije tijd"
+    },
+    {
+     "woord": "viele",
+     "uitleg": "veel"
+    },
+    {
+     "woord": "schwimmen",
+     "uitleg": "zwemmen"
+    },
+    {
+     "woord": "Gitarre",
+     "uitleg": "gitaar"
+    },
+    {
+     "woord": "Band",
+     "uitleg": "band, muziekgroep"
+    },
+    {
+     "woord": "zeichne",
+     "uitleg": "teken"
+    },
+    {
+     "woord": "am liebsten",
+     "uitleg": "het liefst"
+    },
+    {
+     "woord": "Comics",
+     "uitleg": "strips"
+    },
+    {
+     "woord": "lieber",
+     "uitleg": "liever"
+    },
+    {
+     "woord": "Verein",
+     "uitleg": "club"
+    },
+    {
+     "woord": "zusammen",
+     "uitleg": "samen"
+    },
+    {
+     "woord": "Rad",
+     "uitleg": "fiets (Rad fahren: fietsen)"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat doet Emma op woensdag?",
+     "opties": [
+      "gitaar spelen",
+      "voetballen",
+      "fietsen",
+      "zwemmen"
+     ],
+     "antwoord": 3,
+     "uitleg": "Am Mittwoch gehe ich schwimmen."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Emma speelt gitaar in een band.",
+      "Emma leest het liefst strips.",
+      "Emma tekent niet graag.",
+      "Noah speelt liever computerspelletjes.",
+      "Noah zit bij een basketbalclub.",
+      "Op zaterdag fietsen Emma en Noah samen."
+     ],
+     "antwoord": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Emma zeichnet auch gern: ze tekent ook graag. Noah voetbalt in einem Verein. Ze fietsen am Sonntag, op zondag."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Freizeit?",
+     "opties": [
+      "vriendschap",
+      "vakantie",
+      "vrije tijd",
+      "vrijdag"
+     ],
+     "antwoord": 2,
+     "uitleg": "Frei is vrij, die Zeit is de tijd."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel de hobby aan de vertaling.",
+     "paren": [
+      [
+       "zeichnen",
+       "tekenen"
+      ],
+      [
+       "tanzen",
+       "dansen"
+      ],
+      [
+       "reiten",
+       "paardrijden"
+      ],
+      [
+       "schwimmen",
+       "zwemmen"
+      ]
+     ],
+     "extra": [
+      "zingen"
+     ],
+     "uitleg": "Zingen is singen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Ich spiele gern Fußball?",
+     "opties": [
+      "Ik voetbal het liefst.",
+      "Ik voetbal liever.",
+      "Ik voetbal graag.",
+      "Ik wil voetballen."
+     ],
+     "antwoord": 2,
+     "uitleg": "Gern is graag, lieber is liever, am liebsten is het liefst."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Ich lese gern, aber ich zeichne [[*lieber|gern|liebsten]].",
+     "uitleg": "Lieber is liever. Ich zeichne lieber: ik teken liever."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Am ___ lese ich Comics. (het liefst)",
+     "antwoord": [
+      "liebsten"
+     ],
+     "uitleg": "Am liebsten: het liefst."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke zin is juist?",
+     "opties": [
+      "Am Samstag Gitarre ich spiele.",
+      "Am Samstag ich spiele Gitarre.",
+      "Am Samstag spiele ich Gitarre.",
+      "Ich am Samstag spiele Gitarre."
+     ],
+     "antwoord": 2,
+     "uitleg": "Het werkwoord staat op plaats twee. Begin je met Am Samstag, dan volgt eerst spiele en daarna ich."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe stel je een ja-neevraag?",
+     "opties": [
+      "Gitarre du spielst?",
+      "Du Gitarre spielst?",
+      "Du spielst Gitarre?",
+      "Spielst du Gitarre?"
+     ],
+     "antwoord": 3,
+     "uitleg": "Bij een ja-neevraag staat het werkwoord vooraan: Spielst du ...?"
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Was [[*machst du|du machst|machen du]] gern?",
+     "uitleg": "Na een vraagwoord komt het werkwoord: Was machst du gern?"
+    },
+    {
+     "type": "tabel",
+     "vraag": "Staat het werkwoord op de juiste plaats?",
+     "rijen": [
+      "Ich höre gern Musik.",
+      "Heute spielt Noah Fußball.",
+      "Tanzt du gern?",
+      "Am Sonntag wir fahren Rad.",
+      "Heute Noah spielt Fußball.",
+      "Gern ich lese."
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Juist is Am Sonntag fahren wir Rad, Heute spielt Noah Fußball en Gern lese ich."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor gitaar (zonder lidwoord).",
+     "antwoord": [
+      "Gitarre"
+     ],
+     "uitleg": "Die Gitarre: de gitaar. Gitarre spielen: gitaar spelen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent der Verein?",
+     "opties": [
+      "het veld",
+      "de club",
+      "de wedstrijd",
+      "de vriend"
+     ],
+     "antwoord": 1,
+     "uitleg": "Der Verein is een club, zoals een voetbalclub."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Noah [[*spielt|spielst|spiele]] Computerspiele.",
+     "uitleg": "Bij er, sie, es en een naam komt -t: Noah spielt."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Wir fahren zusammen Rad?",
+     "opties": [
+      "We spelen samen.",
+      "We rijden samen met de auto.",
+      "We fietsen samen.",
+      "We gaan samen naar huis."
+     ],
+     "antwoord": 2,
+     "uitleg": "Rad fahren is fietsen. Zusammen is samen."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Ich höre gern ___. (muziek)",
+     "antwoord": [
+      "Musik"
+     ],
+     "uitleg": "Musik hören: naar muziek luisteren."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe vraag je: wat doe jij in je vrije tijd?",
+     "opties": [
+      "Wo bist du in deiner Freizeit?",
+      "Wann ist deine Freizeit?",
+      "Was machst du in deiner Freizeit?",
+      "Wie heißt du in deiner Freizeit?"
+     ],
+     "antwoord": 2,
+     "uitleg": "Was machst du ...? Wat doe jij ...?"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke hobby heeft Emma het liefst?",
+     "opties": [
+      "zwemmen",
+      "strips lezen",
+      "gitaar spelen",
+      "tekenen"
+     ],
+     "antwoord": 1,
+     "uitleg": "Am liebsten lese ich Comics: het liefst lees ik strips."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is zeichnen?",
+     "opties": [
+      "zoeken",
+      "zingen",
+      "zeilen",
+      "tekenen"
+     ],
+     "antwoord": 3,
+     "uitleg": "Zeichnen is tekenen. Malen is schilderen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar voetbalt Noah?",
+     "opties": [
+      "op school",
+      "op straat",
+      "in de tuin",
+      "bij een club"
+     ],
+     "antwoord": 3,
+     "uitleg": "Er spielt Fußball in einem Verein: bij een club."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Was macht der Junge gern?",
+     "opties": [
+      "Er liest gern.",
+      "Er tanzt gern.",
+      "Er reitet gern.",
+      "Er schwimmt gern."
+     ],
+     "antwoord": 0,
+     "uitleg": "Hij zit met een boek in de zetel: er liest gern, hij leest graag.",
+     "afbeelding_url": "/examenvormen/launchpad/verhaal-lezen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk hobby zie je? Kies de juiste zin.",
+     "opties": [
+      "Er spielt Gitarre.",
+      "Er schwimmt.",
+      "Er reitet.",
+      "Er fährt Rad."
+     ],
+     "antwoord": 3,
+     "uitleg": "Rad fahren is fietsen. Fahren krijgt bij er een ä: er fährt.",
+     "afbeelding_url": "/examenvormen/launchpad/verkeer-fietser.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "De jongen laat een vlieger op. Wat zegt hij?",
+     "opties": [
+      "Ich bin müde.",
+      "Das macht Spaß!",
+      "Ich habe keine Zeit.",
+      "Das ist langweilig."
+     ],
+     "antwoord": 1,
+     "uitleg": "Hij lacht: Das macht Spaß! Dat is leuk. Langweilig is saai.",
+     "afbeelding_url": "/examenvormen/launchpad/seizoen-wind.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe heet dit in het Duits?",
+     "opties": [
+      "der Hund",
+      "die Lampe",
+      "das Buch",
+      "der Ball"
+     ],
+     "antwoord": 3,
+     "uitleg": "Der Ball: de bal. Ball spielen is met de bal spelen.",
+     "afbeelding_url": "/examenvormen/launchpad/lezen-bal.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Mein Zimmer: wonen, meubels en waar iets staat",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je beschrijft je huis en je kamer. Je leert es gibt (er is, er zijn) en kleine woordjes die zeggen waar iets staat: in, auf, unter, neben. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nHet huis. das Haus, die Wohnung (appartement), die Küche (keuken), das Badezimmer (badkamer), das Wohnzimmer (woonkamer), das Schlafzimmer (slaapkamer), der Garten (tuin).\n\nMeubels. das Bett, der Tisch (tafel), der Stuhl (stoel), der Schrank (kast), das Regal (rek), die Lampe, das Sofa, der Teppich (tapijt), das Fenster (raam), die Tür (deur).\n\nEs gibt. Es gibt betekent er is of er zijn. In meinem Zimmer gibt es ein Bett: in mijn kamer is er een bed. Na es gibt wordt ein bij mannelijke woorden einen: Es gibt einen Tisch.\n\nWaar? in (in), auf (op), unter (onder), neben (naast), hinter (achter), vor (voor), zwischen (tussen). Na deze woordjes verandert het lidwoord: der en das worden dem, die wordt der. Die Lampe steht auf dem Tisch. Die Katze liegt unter dem Bett. Das Buch liegt in der Schultasche.\n\nDe tekst\n\nWir wohnen in einem Haus mit einem kleinen *Garten*. Mein Zimmer ist *oben*. Es ist nicht *groß*, aber es ist *gemütlich*. In meinem Zimmer *gibt es* ein Bett, einen *Schrank* und einen *Schreibtisch*. Der Schreibtisch steht *vor dem Fenster*. Auf dem Schreibtisch steht eine *Lampe*. Neben dem Bett liegt ein blauer *Teppich*. Meine Katze schläft oft *unter dem Bett*. Die *Wände* sind grün.\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "Garten",
+     "uitleg": "tuin"
+    },
+    {
+     "woord": "oben",
+     "uitleg": "boven"
+    },
+    {
+     "woord": "groß",
+     "uitleg": "groot"
+    },
+    {
+     "woord": "gemütlich",
+     "uitleg": "gezellig"
+    },
+    {
+     "woord": "gibt es",
+     "uitleg": "is er (es gibt: er is, er zijn)"
+    },
+    {
+     "woord": "Schrank",
+     "uitleg": "kast"
+    },
+    {
+     "woord": "Schreibtisch",
+     "uitleg": "bureau"
+    },
+    {
+     "woord": "vor dem Fenster",
+     "uitleg": "voor het raam"
+    },
+    {
+     "woord": "Lampe",
+     "uitleg": "lamp"
+    },
+    {
+     "woord": "Teppich",
+     "uitleg": "tapijt"
+    },
+    {
+     "woord": "unter dem Bett",
+     "uitleg": "onder het bed"
+    },
+    {
+     "woord": "Wände",
+     "uitleg": "muren"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar is de kamer van de schrijver?",
+     "opties": [
+      "beneden",
+      "naast de keuken",
+      "in de tuin",
+      "boven"
+     ],
+     "antwoord": 3,
+     "uitleg": "Mein Zimmer ist oben: mijn kamer is boven."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Het huis heeft een kleine tuin.",
+      "De kamer is erg groot.",
+      "De kamer is gezellig.",
+      "Het bureau staat voor het raam.",
+      "De lamp staat op het bed.",
+      "De muren zijn blauw."
+     ],
+     "antwoord": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Es ist nicht groß: de kamer is niet groot. De lamp staat auf dem Schreibtisch, op het bureau. Het tapijt is blauw, de muren zijn grün, groen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar slaapt de kat vaak?",
+     "opties": [
+      "in de kast",
+      "onder het bed",
+      "naast het raam",
+      "op het bed"
+     ],
+     "antwoord": 1,
+     "uitleg": "Meine Katze schläft oft unter dem Bett."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel de kamer aan de vertaling.",
+     "paren": [
+      [
+       "die Küche",
+       "de keuken"
+      ],
+      [
+       "das Badezimmer",
+       "de badkamer"
+      ],
+      [
+       "das Wohnzimmer",
+       "de woonkamer"
+      ],
+      [
+       "das Schlafzimmer",
+       "de slaapkamer"
+      ]
+     ],
+     "extra": [
+      "de zolder"
+     ],
+     "uitleg": "De zolder is der Dachboden."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het meubel aan de vertaling.",
+     "paren": [
+      [
+       "der Tisch",
+       "de tafel"
+      ],
+      [
+       "der Stuhl",
+       "de stoel"
+      ],
+      [
+       "der Schrank",
+       "de kast"
+      ],
+      [
+       "das Regal",
+       "het rek"
+      ]
+     ],
+     "extra": [
+      "de zetel"
+     ],
+     "uitleg": "Een zetel is das Sofa of die Couch."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Es gibt einen Schrank?",
+     "opties": [
+      "Hij heeft een kast.",
+      "Het is een kast.",
+      "Er is een kast.",
+      "Ik geef een kast."
+     ],
+     "antwoord": 2,
+     "uitleg": "Es gibt: er is of er zijn."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: In meinem Zimmer gibt es [[*einen|ein|eine]] Tisch.",
+     "uitleg": "Tisch is een der-woord. Na es gibt wordt ein dan einen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent neben?",
+     "opties": [
+      "onder",
+      "achter",
+      "naast",
+      "tussen"
+     ],
+     "antwoord": 2,
+     "uitleg": "Neben is naast. Unter is onder, hinter is achter, zwischen is tussen."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt de vertaling?",
+     "rijen": [
+      "auf: op",
+      "unter: onder",
+      "hinter: achter",
+      "vor: naast",
+      "zwischen: boven",
+      "in: uit"
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Vor is voor, zwischen is tussen en in is gewoon in."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Die Lampe steht auf [[*dem|der|das]] Tisch.",
+     "uitleg": "Na auf wordt der Tisch dem Tisch: auf dem Tisch."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Das Buch liegt in [[*der|dem|die]] Schultasche.",
+     "uitleg": "Schultasche is een die-woord. Na in wordt die dan der: in der Schultasche."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor raam (zonder lidwoord).",
+     "antwoord": [
+      "Fenster"
+     ],
+     "uitleg": "Das Fenster: het raam. Het lijkt op venster."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent gemütlich?",
+     "opties": [
+      "netjes",
+      "gemakkelijk",
+      "gezellig",
+      "klein"
+     ],
+     "antwoord": 2,
+     "uitleg": "Gemütlich is gezellig, een warm en fijn gevoel."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is ein Schreibtisch?",
+     "opties": [
+      "een schrijfboek",
+      "een eettafel",
+      "een bureau",
+      "een schoolbank"
+     ],
+     "antwoord": 2,
+     "uitleg": "Schreiben is schrijven, der Tisch is de tafel: een schrijftafel, een bureau."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Die Katze liegt ___ dem Bett. (onder)",
+     "antwoord": [
+      "unter"
+     ],
+     "uitleg": "Unter dem Bett: onder het bed."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je: ik woon in een appartement?",
+     "opties": [
+      "Ich habe in einer Wohnung.",
+      "Ich wohne in einer Wohnung.",
+      "Ich wohne in einem Garten.",
+      "Ich bin eine Wohnung."
+     ],
+     "antwoord": 1,
+     "uitleg": "Die Wohnung is een appartement. Na in wordt eine dan einer."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat ligt er naast het bed?",
+     "opties": [
+      "een groene lamp",
+      "een blauw tapijt",
+      "een kat",
+      "een stoel"
+     ],
+     "antwoord": 1,
+     "uitleg": "Neben dem Bett liegt ein blauer Teppich."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor tuin (zonder lidwoord).",
+     "antwoord": [
+      "Garten"
+     ],
+     "uitleg": "Der Garten: de tuin."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Die Tür ist zu?",
+     "opties": [
+      "De deur is open.",
+      "Het raam is dicht.",
+      "De deur is dicht.",
+      "De tafel is klein."
+     ],
+     "antwoord": 2,
+     "uitleg": "Die Tür is de deur. Zu is dicht, auf of offen is open."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord past niet bij meubels?",
+     "opties": [
+      "der Garten",
+      "das Sofa",
+      "der Schrank",
+      "der Stuhl"
+     ],
+     "antwoord": 0,
+     "uitleg": "Der Garten is de tuin. Stuhl, Sofa en Schrank zijn meubels."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Was ist das?",
+     "opties": [
+      "der Tisch",
+      "das Bett",
+      "die Tür",
+      "der Stuhl"
+     ],
+     "antwoord": 1,
+     "uitleg": "Dit is een bed: das Bett.",
+     "afbeelding_url": "/examenvormen/ready/fr-bed.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is het Duitse woord voor wat je ziet?",
+     "opties": [
+      "die Lampe",
+      "das Fenster",
+      "der Schrank",
+      "das Sofa"
+     ],
+     "antwoord": 0,
+     "uitleg": "Die Lampe: de lamp. Een bureaulamp is eine Schreibtischlampe.",
+     "afbeelding_url": "/examenvormen/ready/fr-lamp.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe heet dit in het Duits?",
+     "opties": [
+      "die Wand",
+      "der Garten",
+      "die Tür",
+      "das Fenster"
+     ],
+     "antwoord": 3,
+     "uitleg": "Das Fenster: het raam. Die Tür is de deur.",
+     "afbeelding_url": "/examenvormen/ready/fr-raam.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Was steht auf dem Tisch?",
+     "opties": [
+      "ein Hund",
+      "ein Bett",
+      "eine Katze",
+      "Blumen"
+     ],
+     "antwoord": 3,
+     "uitleg": "Op de tafel staan bloemen in een vaas: Blumen. Auf dem Tisch: op de tafel.",
+     "afbeelding_url": "/examenvormen/ready/fr-tafel.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Kleidung, Farben und Wetter: kleren, kleuren en het weer",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je leert kleuren, kleren en woorden over het weer en de seizoenen. Je zegt wat je vandaag draagt. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nKleuren. rot (rood), blau, gelb (geel), grün, schwarz (zwart), weiß (wit), grau, braun (bruin), rosa, lila (paars), orange.\n\nKleren. die Hose (broek), die Jacke (jas), der Pullover, das T-Shirt, das Kleid (jurk), der Rock (rok), die Schuhe (schoenen), die Mütze (muts), der Schal (sjaal), die Handschuhe (handschoenen).\n\nWat draag je? Ich trage eine blaue Hose: ik draag een blauwe broek. Tragen verandert bij du en er: du trägst, er trägt. Ich ziehe eine Jacke an: ik trek een jas aan.\n\nHet weer. Wie ist das Wetter? Hoe is het weer? Die Sonne scheint (de zon schijnt), es regnet (het regent), es schneit (het sneeuwt), es ist windig, es ist kalt, es ist warm. Seizoenen: der Frühling (lente), der Sommer, der Herbst (herfst), der Winter.\n\nDe tekst\n\nHeute ist es *kalt* und *windig*. Es ist *Herbst* und es *regnet* ein bisschen. Ich trage eine *dicke Jacke*, einen grauen Pullover und eine schwarze Hose. Meine *Mütze* ist rot. Meine Schwester trägt *Gummistiefel*, denn sie *springt* gern in *Pfützen*. Im Sommer ist es oft warm. Dann trage ich ein T-Shirt und *kurze Hosen*. Mein Lieblingswetter? *Schnee*! Im Winter baue ich einen *Schneemann*.\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1).",
+   "woordenlijst": [
+    {
+     "woord": "kalt",
+     "uitleg": "koud"
+    },
+    {
+     "woord": "windig",
+     "uitleg": "winderig"
+    },
+    {
+     "woord": "Herbst",
+     "uitleg": "herfst"
+    },
+    {
+     "woord": "regnet",
+     "uitleg": "regent"
+    },
+    {
+     "woord": "dicke Jacke",
+     "uitleg": "dikke jas"
+    },
+    {
+     "woord": "Mütze",
+     "uitleg": "muts"
+    },
+    {
+     "woord": "Gummistiefel",
+     "uitleg": "regenlaarzen"
+    },
+    {
+     "woord": "springt",
+     "uitleg": "springt"
+    },
+    {
+     "woord": "Pfützen",
+     "uitleg": "plassen"
+    },
+    {
+     "woord": "kurze Hosen",
+     "uitleg": "korte broek"
+    },
+    {
+     "woord": "Schnee",
+     "uitleg": "sneeuw"
+    },
+    {
+     "woord": "Schneemann",
+     "uitleg": "sneeuwman"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe is het weer vandaag in de tekst?",
+     "opties": [
+      "warm en winderig",
+      "warm en zonnig",
+      "koud en winderig",
+      "het sneeuwt"
+     ],
+     "antwoord": 2,
+     "uitleg": "Heute ist es kalt und windig. Het regent ook een beetje."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Het is herfst.",
+      "De schrijver draagt een grijze trui.",
+      "De muts is blauw.",
+      "De zus draagt regenlaarzen.",
+      "De zus springt niet graag in plassen.",
+      "Het lievelingsweer van de schrijver is zon."
+     ],
+     "antwoord": [
+      true,
+      true,
+      false,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Meine Mütze ist rot: de muts is rood. De zus springt gern, graag, in plassen. Het lievelingsweer is Schnee, sneeuw."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel de kleur aan de vertaling.",
+     "paren": [
+      [
+       "rot",
+       "rood"
+      ],
+      [
+       "gelb",
+       "geel"
+      ],
+      [
+       "schwarz",
+       "zwart"
+      ],
+      [
+       "weiß",
+       "wit"
+      ]
+     ],
+     "extra": [
+      "bruin"
+     ],
+     "uitleg": "Bruin is braun."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor groen.",
+     "antwoord": [
+      "grün",
+      "grun",
+      "gruen"
+     ],
+     "uitleg": "Grün: groen. Die Wände sind grün."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is die Hose?",
+     "opties": [
+      "de broek",
+      "de jas",
+      "de hoed",
+      "de kous"
+     ],
+     "antwoord": 0,
+     "uitleg": "Die Hose is de broek. Kurze Hosen is een korte broek."
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het kledingstuk aan de vertaling.",
+     "paren": [
+      [
+       "die Jacke",
+       "de jas"
+      ],
+      [
+       "das Kleid",
+       "de jurk"
+      ],
+      [
+       "die Mütze",
+       "de muts"
+      ],
+      [
+       "die Schuhe",
+       "de schoenen"
+      ]
+     ],
+     "extra": [
+      "de sokken"
+     ],
+     "uitleg": "Sokken zijn Socken."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Es regnet?",
+     "opties": [
+      "Het regent.",
+      "Het is warm.",
+      "Het sneeuwt.",
+      "Het waait."
+     ],
+     "antwoord": 0,
+     "uitleg": "Regnen is regenen. Es schneit is het sneeuwt."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk seizoen is der Herbst?",
+     "opties": [
+      "de winter",
+      "de lente",
+      "de zomer",
+      "de herfst"
+     ],
+     "antwoord": 3,
+     "uitleg": "Der Herbst is de herfst. Der Frühling is de lente."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Meine Schwester [[*trägt|tragt|trage]] Gummistiefel.",
+     "uitleg": "Tragen krijgt een ä bij du en er, sie, es: sie trägt."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: ich trage, du ___ (tragen)",
+     "antwoord": [
+      "trägst",
+      "tragst",
+      "traegst"
+     ],
+     "uitleg": "Du trägst, met ä en -st."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt de vertaling?",
+     "rijen": [
+      "Die Sonne scheint: de zon schijnt.",
+      "Es schneit: het sneeuwt.",
+      "Es ist warm: het is warm.",
+      "Es ist kalt: het is heet.",
+      "windig: regenachtig",
+      "der Frühling: de zomer"
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Kalt is koud, windig is winderig en der Frühling is de lente."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat bouwt de schrijver in de winter?",
+     "opties": [
+      "een iglo",
+      "een zandkasteel",
+      "een kampvuur",
+      "een sneeuwman"
+     ],
+     "antwoord": 3,
+     "uitleg": "Im Winter baue ich einen Schneemann."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat draagt de schrijver in de zomer?",
+     "opties": [
+      "regenlaarzen en een regenjas",
+      "een muts en een warme sjaal",
+      "een dikke jas en een muts",
+      "een T-shirt en een korte broek"
+     ],
+     "antwoord": 3,
+     "uitleg": "Im Sommer trage ich ein T-Shirt und kurze Hosen."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Ich trage [[*eine|ein|einen]] Jacke.",
+     "uitleg": "Jacke is een die-woord: eine Jacke."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe vraag je hoe het weer is?",
+     "opties": [
+      "Was trägst du?",
+      "Wie ist das Wetter?",
+      "Wo ist das Wetter?",
+      "Wie spät ist es?"
+     ],
+     "antwoord": 1,
+     "uitleg": "Das Wetter is het weer. Wie ist das Wetter heute?"
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor sneeuw (zonder lidwoord).",
+     "antwoord": [
+      "Schnee"
+     ],
+     "uitleg": "Der Schnee: de sneeuw."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarom draagt de zus regenlaarzen?",
+     "opties": [
+      "Het sneeuwt hard.",
+      "Ze springt graag in plassen.",
+      "Ze gaat naar de zee.",
+      "Haar schoenen zijn kapot."
+     ],
+     "antwoord": 1,
+     "uitleg": "Denn sie springt gern in Pfützen: want ze springt graag in plassen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke kleur is lila?",
+     "opties": [
+      "roze",
+      "geel",
+      "lichtblauw",
+      "paars"
+     ],
+     "antwoord": 3,
+     "uitleg": "Lila is paars. Rosa is roze."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Ich ziehe einen Pullover an?",
+     "opties": [
+      "Ik koop een trui.",
+      "Ik was mijn trui.",
+      "Ik doe mijn trui uit.",
+      "Ik trek een trui aan."
+     ],
+     "antwoord": 3,
+     "uitleg": "Anziehen is aantrekken. Het stukje an gaat naar het einde van de zin."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke kleding past bij Es ist kalt?",
+     "opties": [
+      "eine Sonnenbrille",
+      "eine Mütze und ein Schal",
+      "kurze Hosen und Sandalen",
+      "ein T-Shirt ohne Ärmel"
+     ],
+     "antwoord": 1,
+     "uitleg": "Als het koud is, draag je een muts en een sjaal."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wie ist das Wetter?",
+     "opties": [
+      "Es schneit.",
+      "Die Sonne scheint.",
+      "Es ist heiß.",
+      "Es regnet."
+     ],
+     "antwoord": 3,
+     "uitleg": "Er vallen druppels uit de grijze wolken: es regnet, het regent.",
+     "afbeelding_url": "/examenvormen/launchpad/seizoen-regen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welche Jahreszeit ist das?",
+     "opties": [
+      "der Winter",
+      "der Frühling",
+      "der Sommer",
+      "der Herbst"
+     ],
+     "antwoord": 0,
+     "uitleg": "Sneeuw en een sneeuwman: der Winter.",
+     "afbeelding_url": "/examenvormen/launchpad/seizoen-sneeuw.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarom vliegt de vlieger zo goed? Kies het Duits.",
+     "opties": [
+      "Es ist neblig.",
+      "Es ist windig.",
+      "Es regnet.",
+      "Es schneit."
+     ],
+     "antwoord": 1,
+     "uitleg": "Er staat veel wind: es ist windig.",
+     "afbeelding_url": "/examenvormen/launchpad/seizoen-wind.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat draagt het kind aan zijn voeten?",
+     "opties": [
+      "Socken",
+      "Sandalen",
+      "Gummistiefel",
+      "Hausschuhe"
+     ],
+     "antwoord": 2,
+     "uitleg": "Rode regenlaarzen: Gummistiefel. Zo kan je in plassen springen.",
+     "afbeelding_url": "/examenvormen/launchpad/seizoen-plas.webp"
+    }
+   ]
+  },
+  {
+   "titel": "Deutschland, Österreich, die Schweiz und Ostbelgien: waar spreekt men Duits?",
+   "niveau": "spark",
+   "gratis": false,
+   "leestekst": "Waar gaat het over? Je ontdekt waar mensen Duits spreken, ook in België. Je leert vraagwoorden zoals wer, was, wo en wie. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.\n\nWaar spreekt men Duits? In Deutschland (hoofdstad Berlin), Österreich (Oostenrijk, hoofdstad Wien) en in een groot deel van die Schweiz (Zwitserland). Ook in België: in het oosten, rond Eupen en Sankt Vith, spreken ongeveer 80 000 mensen Duits. Dat is de Duitstalige Gemeenschap, ook Ostbelgien genoemd. Duits is dus een van de drie officiële talen van België.\n\nVraagwoorden. Wer? (wie?) Was? (wat?) Wo? (waar?) Woher? (waar vandaan?) Wohin? (waarheen?) Wann? (wanneer?) Wie? (hoe?) Warum? (waarom?) Let op: wer is wie, en wie is hoe. Dat is verwarrend voor wie Nederlands spreekt.\n\nLanden en talen. Ich komme aus Belgien. Ich spreche Niederländisch, Französisch und ein bisschen Deutsch. Er kommt aus Österreich. Sie wohnt in der Schweiz.\n\nDe tekst\n\nHallo, ich bin Lukas. Ich *komme aus* Eupen. Eupen *liegt* in Belgien, ganz nah an der *Grenze* zu Deutschland. Bei uns *spricht man* Deutsch, auch in der Schule. Meine Oma wohnt in *Wien*, in *Österreich*. Im Sommer fahren wir mit dem *Zug* zu ihr. Meine *Tante* wohnt in Zürich, in der *Schweiz*. *Dort* spricht man auch Deutsch, aber es *klingt* ein bisschen anders. Wie viele *Sprachen* sprichst du?\n\nBron: Eigen Duitse tekst van Connectopia, geschreven voor een eerste kennismaking met Duits (niveau A1). Feiten over landen en talen: algemene kennis, ook te vinden op de website van de Duitstalige Gemeenschap (ostbelgien.eu).",
+   "woordenlijst": [
+    {
+     "woord": "komme aus",
+     "uitleg": "kom uit"
+    },
+    {
+     "woord": "liegt",
+     "uitleg": "ligt"
+    },
+    {
+     "woord": "Grenze",
+     "uitleg": "grens"
+    },
+    {
+     "woord": "spricht man",
+     "uitleg": "spreekt men"
+    },
+    {
+     "woord": "Wien",
+     "uitleg": "Wenen"
+    },
+    {
+     "woord": "Österreich",
+     "uitleg": "Oostenrijk"
+    },
+    {
+     "woord": "Zug",
+     "uitleg": "trein"
+    },
+    {
+     "woord": "Tante",
+     "uitleg": "tante"
+    },
+    {
+     "woord": "Schweiz",
+     "uitleg": "Zwitserland"
+    },
+    {
+     "woord": "Dort",
+     "uitleg": "daar"
+    },
+    {
+     "woord": "klingt",
+     "uitleg": "klinkt"
+    },
+    {
+     "woord": "Sprachen",
+     "uitleg": "talen"
+    }
+   ],
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar komt Lukas vandaan?",
+     "opties": [
+      "uit Eupen",
+      "uit Wenen",
+      "uit Berlijn",
+      "uit Zürich"
+     ],
+     "antwoord": 0,
+     "uitleg": "Ich komme aus Eupen. Eupen ligt in België, dicht bij Duitsland."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Klopt dit volgens de tekst?",
+     "rijen": [
+      "Eupen ligt in België.",
+      "In de school van Lukas spreekt men Frans.",
+      "De oma woont in Wenen.",
+      "Ze gaan met de trein naar oma.",
+      "De tante woont in Duitsland.",
+      "Het Duits in Zwitserland klinkt precies hetzelfde."
+     ],
+     "antwoord": [
+      true,
+      false,
+      true,
+      true,
+      false,
+      false
+     ],
+     "uitleg": "Bei uns spricht man Deutsch, auch in der Schule. De tante woont in Zürich, in Zwitserland, en daar klinkt het Duits een beetje anders."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe heet de hoofdstad van Oostenrijk in het Duits?",
+     "opties": [
+      "Bern",
+      "Berlin",
+      "Wien",
+      "Zürich"
+     ],
+     "antwoord": 2,
+     "uitleg": "Wien is Wenen. Berlin is de hoofdstad van Duitsland."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar spreken mensen in België Duits?",
+     "opties": [
+      "rond Eupen",
+      "aan de kust",
+      "in Antwerpen",
+      "rond Namen"
+     ],
+     "antwoord": 0,
+     "uitleg": "In Ostbelgien, rond Eupen en Sankt Vith, is Duits de taal van de mensen."
+    },
+    {
+     "type": "tabel",
+     "vraag": "Is dit waar?",
+     "rijen": [
+      "Duits is een officiële taal in België.",
+      "In Oostenrijk spreekt men Duits.",
+      "In Zwitserland spreken veel mensen Duits.",
+      "Österreich is Australië.",
+      "Die Schweiz is Zweden.",
+      "In Duitsland is de hoofdstad Wenen."
+     ],
+     "antwoord": [
+      true,
+      true,
+      true,
+      false,
+      false,
+      false
+     ],
+     "uitleg": "Österreich is Oostenrijk en die Schweiz is Zwitserland. Berlin is de hoofdstad van Duitsland."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent het vraagwoord wer?",
+     "opties": [
+      "waar",
+      "wat",
+      "hoe",
+      "wie"
+     ],
+     "antwoord": 3,
+     "uitleg": "Wer is wie. Opgelet: het Duitse wie betekent hoe."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent het Duitse vraagwoord wie?",
+     "opties": [
+      "waarom",
+      "hoe",
+      "wanneer",
+      "wie"
+     ],
+     "antwoord": 1,
+     "uitleg": "Wie geht's? Hoe gaat het? Wie heißt du? Hoe heet je?"
+    },
+    {
+     "type": "koppelen",
+     "vraag": "Koppel het vraagwoord aan de vertaling.",
+     "paren": [
+      [
+       "Wo?",
+       "Waar?"
+      ],
+      [
+       "Wann?",
+       "Wanneer?"
+      ],
+      [
+       "Warum?",
+       "Waarom?"
+      ],
+      [
+       "Was?",
+       "Wat?"
+      ]
+     ],
+     "extra": [
+      "Welke?"
+     ],
+     "uitleg": "Welke is welcher, welche of welches."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Woher|Wohin|Wann]] kommst du? Ich komme aus Belgien.",
+     "uitleg": "Woher? betekent waar vandaan? Het antwoord begint met aus."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Wo|Wer|Was]] wohnt deine Oma? In Wien.",
+     "uitleg": "Wo? is waar? Het antwoord is een plaats."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: [[*Wer|Wie|Wo]] ist das? Das ist meine Tante.",
+     "uitleg": "Wer? is wie? Het antwoord is een persoon."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul aan: Ich ___ aus Belgien. (ik kom uit België)",
+     "antwoord": [
+      "komme"
+     ],
+     "uitleg": "Kommen: ich komme, du kommst, er kommt."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Bei uns spricht man Deutsch?",
+     "opties": [
+      "Wij leren Duits op school.",
+      "Wij spreken geen Duits.",
+      "Bij ons spreekt een man Duits.",
+      "Bij ons spreekt men Duits."
+     ],
+     "antwoord": 3,
+     "uitleg": "Man betekent men: iedereen in het algemeen, niet een man."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse woord voor Duitsland.",
+     "antwoord": [
+      "Deutschland"
+     ],
+     "uitleg": "Deutschland: Duitsland. Deutsch is de taal."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent die Grenze?",
+     "opties": [
+      "de grens",
+      "de grote stad",
+      "de groene weide",
+      "de gracht"
+     ],
+     "antwoord": 0,
+     "uitleg": "Die Grenze is de grens tussen twee landen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe reist de familie in de zomer naar oma?",
+     "opties": [
+      "met de auto",
+      "met de fiets",
+      "met de trein",
+      "met het vliegtuig"
+     ],
+     "antwoord": 2,
+     "uitleg": "Mit dem Zug: met de trein."
+    },
+    {
+     "type": "keuzelijst",
+     "vraag": "Vul aan: Er [[*spricht|sprecht|spreche]] Deutsch und Französisch.",
+     "uitleg": "Sprechen verandert bij du en er: du sprichst, er spricht."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke taal is Niederländisch?",
+     "opties": [
+      "Nederlands",
+      "Noors",
+      "Nederduits",
+      "Deens"
+     ],
+     "antwoord": 0,
+     "uitleg": "Niederländisch is Nederlands. Französisch is Frans, Englisch is Engels."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Duitse vraagwoord voor waarom.",
+     "antwoord": [
+      "warum"
+     ],
+     "uitleg": "Warum? Waarom? Je antwoordt met weil of denn: omdat, want."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent Wie viele Sprachen sprichst du?",
+     "opties": [
+      "Waar spreek jij talen?",
+      "Welke talen leer jij?",
+      "Wie spreekt veel talen?",
+      "Hoeveel talen spreek jij?"
+     ],
+     "antwoord": 3,
+     "uitleg": "Wie viele? is hoeveel? Die Sprache is de taal."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Van welk land is deze vlag?",
+     "opties": [
+      "Österreich",
+      "die Schweiz",
+      "Deutschland",
+      "Belgien"
+     ],
+     "antwoord": 2,
+     "uitleg": "Zwart, rood en geel: de vlag van Duitsland, Deutschland. De vlag van België is zwart, geel en rood, en staat rechtop.",
+     "afbeelding_url": "/examenvormen/ready/belgie-vlag-de.svg"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Lukas uit Eupen toont de vlag van zijn land. Welk land is het?",
+     "opties": [
+      "Belgien",
+      "Deutschland",
+      "Italien",
+      "Österreich"
+     ],
+     "antwoord": 0,
+     "uitleg": "Zwart, geel en rood, rechtop: de vlag van België, Belgien. Eupen ligt in België.",
+     "afbeelding_url": "/examenvormen/ready/belgie-vlag-be.svg"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Vul aan: Im Sommer fahren wir mit dem ___ zu Oma.",
+     "opties": [
+      "Bus",
+      "Zug",
+      "Auto",
+      "Schiff"
+     ],
+     "antwoord": 1,
+     "uitleg": "Op de prent zie je een trein: der Zug. Mit dem Zug: met de trein.",
+     "afbeelding_url": "/examenvormen/launchpad/lezen-trein.webp"
+    }
+   ]
+  }
+ ]
+}
