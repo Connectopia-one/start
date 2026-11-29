@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "Genitief, datief en aanspreking: het Romeinse huis",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Genitief: van wie? Villa domini = het huis van de heer. Vaak vertaal je met van.<br>Datief: aan wie, voor wie? Servus domino vinum dat = de slaaf geeft wijn aan de heer. Dat heet het meewerkend voorwerp.<br>Vocatief: de aanspreking. Dave, veni! = Davus, kom!"
+    },
+    {
+     "soort": "tekst",
+     "html": "rosa: genitief rosae (meervoud rosarum), datief rosae (meervoud rosis), vocatief rosa (meervoud rosae).<br>avus: genitief avi (meervoud avorum), datief avo (meervoud avis), vocatief ave (meervoud avi).<br>donum: genitief doni (meervoud donorum), datief dono (meervoud donis)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let op: rosae kan vier dingen zijn: genitief of datief enkelvoud, of nominatief of vocatief meervoud. Kijk naar de rest van de zin. Bij woorden op -us eindigt de vocatief op -e: Marce, Dave. Woorden op -ius krijgen -i: Tullius wordt Tulli."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert drie nieuwe naamvallen. De genitief zegt van wie iets is, de datief zegt aan wie iets gegeven wordt, en de vocatief gebruik je om iemand aan te spreken. Het tekstje speelt in een Romeins huis met een atrium, de grote hal met een opening in het dak."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Ecce villa Marci. Marcus est dominus villae. Atrium villae magnum est. In atrio est impluvium. In impluvio est aqua pluviae. Prope atrium est triclinium. Ibi dominus et amici cenant. Dominus servum vocat: 'Dave, veni!' Davus domino vinum dat. Amici domini vinum laudant. Filia domini, Tullia, columbis cibum dat. 'Tullia,' inquit mater, 'columbae tuae laetae sunt!'</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over het Romeinse huis: zie ook de opgravingen van Pompeii (Parco Archeologico di Pompei).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Ecce</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kijk, zie hier</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>dominus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de heer, de meester van het huis</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Atrium</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de grote hal vooraan in een Romeins huis</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>In atrio</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in het atrium</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>impluvium</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het waterbekken in het atrium, onder de opening in het dak</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>pluviae</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van pluvia, de regen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Prope</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dichtbij</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>triclinium</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de eetkamer, met drie ligbedden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>amici</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de vrienden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cenant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eten (het avondmaal)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>vocat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">roept</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>veni</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kom!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>vinum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de wijn</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cibum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van cibus, het voedsel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>inquit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zegt (tussen een citaat)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mater</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de moeder</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>tuae</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">jouw</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Waar en wanneer hoort niet bij deze naamvallen. Dat komt vaak met de ablatief, in het volgende hoofdstuk.</li><li>Marci is genitief van Marcus: van Marcus.</li><li>Domino is datief enkelvoud: Davus geeft wijn aan de heer. Domino is het meewerkend voorwerp.</li><li>Woorden op -us krijgen in de vocatief -e: Dave, veni! Davus, kom!</li><li>Avo is datief, de genitief is avi. Rosis is datief meervoud, de accusatief meervoud is rosas. Marce is vocatief.</li><li>Kijk telkens naar de rest van de zin: wie bezit iets, wie krijgt iets, of wie wordt aangesproken?</li><li>Atrium villae: het atrium van het huis. Rosae en villae kunnen ook nominatief meervoud zijn, maar dat past hier niet.</li><li>In impluvio est aqua pluviae: in het impluvium staat regenwater. Het viel door de opening in het dak, het compluvium.</li><li>Ibi dominus et amici cenant: daar, in het triclinium. Romeinen aten liggend op drie ligbedden, vandaar tri-.</li><li>Davus is een slaaf (servus). Atrium magnum est: het atrium is groot. De heer roept Davus; de moeder spreekt Tullia aan.</li><li>Amici is het onderwerp (nominatief meervoud), domini genitief bij amici, vinum lijdend voorwerp.</li><li>Columbis is datief meervoud: aan de duiven. Cibum is het lijdend voorwerp: wat geeft ze?</li><li>De accusatief meervoud is rosas. Rosae kan genitief of datief enkelvoud en nominatief of vocatief meervoud zijn.</li><li>Aan de heer: datief domino. Van het huis: genitief villae.</li><li>Woorden op -ius krijgen in de vocatief -i: Tullius wordt Tulli, Iulius wordt Iuli.</li><li>Columbae is hier nominatief meervoud, want sunt (zijn) is meervoud.</li><li>Van de dochter is genitief. Filiae is ook datief, maar die betekent aan de dochter.</li><li>Familie komt van familia, dat staat niet in de lijst. Ook het woord wijn komt van het Latijn: de Romeinen brachten wijnbouw naar onze streken.</li><li>Onderwerp (nominatief), meewerkend voorwerp (datief), lijdend voorwerp (accusatief) en de persoonsvorm achteraan.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Waar en wanneer hoort niet bij deze naamvallen.",
+  "Marci is genitief van Marcus: van Marcus.",
+  "Domino is datief enkelvoud: Davus geeft wijn aan de heer.",
+  "Woorden op -us krijgen in de vocatief -e: Dave, veni! Davus, kom!.",
+  "Avo is datief, de genitief is avi."
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "vak": "Latijn",
+ "titel": "De ablatief: middel, plaats, tijd en scheiding, op reis",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "De ablatief: rosa wordt rosā (meervoud rosis), avus wordt avo (meervoud avis), donum wordt dono (meervoud donis)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Zonder voorzetsel kan de ablatief zeggen:<br>waarmee (middel): carro portat = hij vervoert met een kar.<br>wanneer (tijd): prima hora = in het eerste uur."
+    },
+    {
+     "soort": "tekst",
+     "html": "Met een voorzetsel:<br>in + ablatief: waar? in oppido = in de stad.<br>ex of e, a of ab, de + ablatief: waarvandaan? ex villa = uit het huis.<br>cum + ablatief: met wie? cum servo = met de slaaf."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let op het verschil: in + accusatief betekent waarheen? in oppidum = naar de stad. Ook ad + accusatief betekent naar: ad oppidum."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert de laatste naamval van de modellen rosa, avus en donum: de ablatief. Die zegt waarmee, waar, wanneer of waarvandaan iets gebeurt. In het tekstje gaat Gaius op reis over de Via Appia, de beroemdste weg van Rome."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Prima luce Gaius cum servo ex villa ambulat. Gaius ad oppidum Capuam properat. Via longa est. Multas horas in via Appia ambulant. In via multi carri et equi sunt. Mercator saccos carro portat. Meridie Gaius et servus in umbra sedent. Ex rivo aquam bibunt. Vespera in oppidum veniunt. In oppido taberna est. Ibi Gaius cum amicis cenat et fabulas narrat.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over de Via Appia: aangelegd vanaf 312 voor Christus door Appius Claudius, van Rome naar het zuiden van Italië.</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Prima luce</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bij het eerste licht, bij zonsopgang</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ambulat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wandelt, vertrekt te voet</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>oppidum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de stad</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Capuam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Capua, een stad ten zuiden van Rome</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>properat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">haast zich</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>longa</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lang</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>horas</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van hora, het uur</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>carri</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de karren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>equi</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de paarden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Mercator</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de koopman</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>saccos</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van saccus, de zak</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>carro</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">met de kar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Meridie</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">'s middags</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>umbra</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de schaduw</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>sedent</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zitten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>rivo</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van rivus, de beek</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>bibunt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">drinken</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Vespera</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">'s avonds</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>veniunt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">komen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>taberna</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de herberg, de winkel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>fabulas</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van fabula, het verhaal</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>narrat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vertelt</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Rosā, met een lange a. In een gewone tekst zie je het streepje niet: dan lijkt het op de nominatief rosa.</li><li>Avum, dona en rosas zijn accusatieven. Let op: avo en rosis zijn ook datief. De zin beslist.</li><li>Een ablatief zonder voorzetsel kan het middel geven: hij vervoert de zakken met een kar.</li><li>Een ablatief zonder voorzetsel kan ook een tijd geven: bij het eerste licht.</li><li>Met in staat de ablatief voor een plaats, met ex voor waarvandaan. Zonder voorzetsel: middel of tijd.</li><li>In + ablatief: waar? In + accusatief: waarheen? Eén letter maakt het verschil.</li><li>Ex + ablatief: waarvandaan. In villam en ad villam betekenen naar het huis.</li><li>Cum + ablatief: met wie? Gaius reist met zijn slaaf.</li><li>Gaius ad oppidum Capuam properat: hij haast zich naar de stad Capua. Ad + accusatief: naar.</li><li>Gaius reist cum servo. De koopman vervoert ze met een kar (carro). Ze komen aan vespera, 's avonds.</li><li>Ex rivo aquam bibunt: ze drinken water uit de beek. Ex rivo is een ablatief met ex: waarvandaan.</li><li>Ibi Gaius cum amicis cenat et fabulas narrat: hij eet met vrienden en vertelt verhalen. Fabula geeft het Nederlandse fabel.</li><li>In + ablatief voor de plaats waar hij eet. Ex + ablatief: hij haalt water uit de beek.</li><li>Carro zegt waarmee de koopman de zakken vervoert. Er staat geen voorzetsel bij.</li><li>Naar: ad + accusatief, of in + accusatief (in tabernam). In taberna is: in de herberg.</li><li>De Via Appia werd vanaf 312 voor Christus aangelegd door Appius Claudius. Ze liep van Rome naar het zuiden, later tot Brundisium.</li><li>Ex, a/ab, de en cum gaan met de ablatief. Ad gaat met de accusatief, en in ook als het een richting aangeeft.</li><li>Oppas is een Nederlands woord zonder Latijnse wortel. Uur komt van hora, via het Frans heure.</li><li>Let op de tijdsaanduidingen: prima luce, meridie, vespera. Ze staan allemaal in de ablatief van tijd.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Rosā, met een lange a.",
+  "Avum, dona en rosas zijn accusatieven.",
+  "Een ablatief zonder voorzetsel kan het middel geven: hij vervoert de zakken met een kar.",
+  "Een ablatief zonder voorzetsel kan ook een tijd geven: bij het eerste licht.",
+  "Met in staat de ablatief voor een plaats, met ex voor waarvandaan."
+ ]
+}

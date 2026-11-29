@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "Imperfectum en futurum: naar de thermen en het circus",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Imperfectum: het teken is -ba-. amabam, amabas, amabat, amabamus, amabatis, amabant (ik hield van, ...). Zo ook monebam, regebam, capiebam, audiebam. esse: eram, eras, erat, eramus, eratis, erant. posse: poteram."
+    },
+    {
+     "soort": "tekst",
+     "html": "Futurum bij amare en monere: het teken is -b-. amabo, amabis, amabit, amabimus, amabitis, amabunt (ik zal houden van, ...). Zo ook monebo.<br>Futurum bij regere, capere en audire: -am, dan -e-. regam, reges, reget, regemus, regetis, regent. Zo ook capiam, capies en audiam, audies.<br>esse: ero, eris, erit, erimus, eritis, erunt. posse: potero."
+    },
+    {
+     "soort": "tekst",
+     "html": "Opgelet: reget is futurum (hij zal besturen), regit is praesens (hij bestuurt). Eén letter maakt het verschil."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert twee nieuwe tijden: het imperfectum (de onvoltooid verleden tijd: hij speelde, hij was aan het spelen) en het futurum (de toekomende tijd: hij zal spelen). Titus vertelt over zijn bezoek aan de thermen, en over de wagenrennen van morgen."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Heri Titus cum patre in thermis erat. Primo in palaestra ludebant. Deinde in caldario sedebant: aqua calida erat. Postea in frigidario natabant. Hodie Titus amico narrat: 'Heri in thermis eramus. Cras ad Circum Maximum ambulabimus. Ibi quadrigas spectabimus. Factio prasina vincet!' Amicus: 'Non vincet! Russata vincet!' 'Videbimus,' inquit Titus.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over de thermen en de wagenrennen: J. P. V. D. Balsdon, Life and Leisure in Ancient Rome (Londen, 1969).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Heri</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gisteren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>patre</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zijn vader</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>thermis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de thermen, de openbare baden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Primo</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eerst</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>palaestra</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de sportplaats in de thermen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ludebant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">speelden zij (ludere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Deinde</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">daarna</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>caldario</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het caldarium, het warme bad</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>calida</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">warm</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Postea</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">later, nadien</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>frigidario</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het frigidarium, het koude bad</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>natabant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zwommen zij (natare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Cras</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">morgen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Circum Maximum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het Circus Maximus, de grote renbaan van Rome</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>quadrigas</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van quadriga, een wagen met vier paarden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>spectabimus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zullen we bekijken (spectare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Factio prasina</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de groene ploeg</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>vincet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zal winnen (vincere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Russata</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de rode ploeg</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Videbimus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">we zullen zien (videre)</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Het imperfectum heeft -ba-: amabam, monebam, regebam.</li><li>-ba- is het imperfectum, -t is hij of zij.</li><li>Bij amare is -b- (met -bo, -bis, -bit, -bimus, -bitis, -bunt) het teken van het futurum.</li><li>Bij regere en audire maakt het futurum een e: reget, audient. Het praesens heeft regit en audiunt.</li><li>Erit is futurum: hij zal zijn. Monebo en capiam zijn ook futurum: ik zal waarschuwen, ik zal nemen.</li><li>Bij regere is de e het teken van het futurum. Let dus goed op elke letter.</li><li>Heri Titus cum patre in thermis erat. Erat is imperfectum van esse: hij was.</li><li>Primo (eerst), deinde (daarna), postea (later): de woorden zeggen de volgorde. Het warme caldarium kwam vóór het koude frigidarium.</li><li>Calidus betekent warm: aqua calida erat. Het koude bad was het frigidarium, van frigidus (koud).</li><li>Aqua calida erat: het water was warm. De vriend zegt Non vincet: de rode ploeg zal winnen.</li><li>Ibi quadrigas spectabimus: een quadriga is een wagen met vier paarden. In het Circus Maximus waren wagenrennen.</li><li>Er waren vier ploegen: groen (prasina), rood (russata), wit en blauw. Supporters riepen voor hun kleur, zoals nu voor een voetbalploeg.</li><li>Ambulabimus: wij zullen wandelen. Cras (morgen) past daar ook bij.</li><li>Natabant: zij zwommen. Het teken -ba- toont het imperfectum.</li><li>Heri (gisteren) vraagt een verleden tijd: eramus. Cras (morgen) vraagt een futurum: spectabimus.</li><li>Bij audire maak je het futurum met -am: audiam, audies, audiet. Audibo bestaat niet.</li><li>Videre gaat zoals monere: videbo, videbis, ... videbimus, we zullen zien.</li><li>Thermos (de fles) en thermen komen van een Grieks woord voor warm. Vincent betekent de overwinnaar.</li><li>Het futurum van posse is potero, poteris, poterit, ... poterunt. Poterant is imperfectum: zij konden.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Het imperfectum heeft -ba-: amabam, monebam, regebam.",
+  "-ba- is het imperfectum, -t is hij of zij.",
+  "Bij amare is -b- (met -bo, -bis, -bit, -bimus, -bitis, -bunt) het teken van het futurum.",
+  "Bij regere en audire maakt het futurum een e: reget, audient.",
+  "Erit is futurum: hij zal zijn."
+ ]
+}

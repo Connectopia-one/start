@@ -467,6 +467,13 @@ export const spelKaarten: SpelKaart[] = [
   {
     spel: "begrippenarena",
     school: "middelbaar",
+    niveau: "✨ Spark · Latijn",
+    niveauInSpel: "latijn_spark",
+    tekst: `Ruim vijftig begrippen bij Latijn in Spark: de naamvallen en verbuigingen, de werkwoordstijden, het participium en de AcI, en het leven in Rome, van het atrium tot de thermen. ${zesSpellen}`,
+  },
+  {
+    spel: "begrippenarena",
+    school: "middelbaar",
     niveau: "🚀 Boost · Latijn",
     niveauInSpel: "latijn_boost",
     tekst: `Ruim vijftig begrippen bij de Latijnse teksten: de ablativus absolutus en het gerundivum, de hexameter van Ovidius, Caesar en de druïden, de mythen en de Heksenhamer. ${zesSpellen}`,

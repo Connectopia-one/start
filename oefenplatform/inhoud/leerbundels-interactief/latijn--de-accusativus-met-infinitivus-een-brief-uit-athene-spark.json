@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "De accusativus met infinitivus: een brief uit Athene",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Nederlands: Hij zegt dat ik goed leer. Latijn: Dicit me bene discere. Letterlijk: hij zegt mij goed leren."
+    },
+    {
+     "soort": "tekst",
+     "html": "Zo herken je een AcI:<br>1. Er staat een werkwoord van zeggen, denken, weten, horen of zien: dicit, putat, scit, audit, videt, narrat, scribit, sperat.<br>2. Daarna komt een accusatief (het onderwerp van de bijzin) en een infinitief (de persoonsvorm van de bijzin).<br>3. Vertaal met dat: Puto Graecos doctissimos esse = ik denk dat de Grieken heel geleerd zijn."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let op: se in een AcI verwijst naar het onderwerp van de hoofdzin. Magister dicit se laetum esse = de leraar zegt dat hij (zelf) blij is. Met eum zou het over iemand anders gaan.<br>Het naamwoordelijk gezegde staat ook in de accusatief: te sollicitum esse = dat jij ongerust bent."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Na woorden als zeggen, denken, weten en horen gebruikt het Latijn een speciale constructie: de accusativus met infinitivus, kortweg AcI. Het tekstje is een brief van Marcus, die in Athene studeert, aan zijn vader in Rome."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Marcus patri suo salutem dicit. Pater carissime, scio te de me sollicitum esse. Sed audi: ego valeo. Athenis nunc sum. Magister meus dicit me bene discere. Magister etiam dicit se laetum esse. Puto Graecos doctissimos esse. Heri nuntius narravit naves multas in portu esse. Itaque hanc epistulam tibi mitto. Spero te et matrem valere. Vale!</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Rijke Romeinse jongens gingen vaak in Athene studeren, zoals Marcus, de zoon van Cicero (Cicero, De officiis I, 1).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>salutem dicit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">groet (letterlijk: zegt gezondheid)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>carissime</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">liefste, zeer dierbare</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>scio</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik weet (scire)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>de me</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">over mij</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>sollicitum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ongerust</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>valeo</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik ben gezond, het gaat goed met me (valere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Athenis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in Athene</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>discere</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Puto</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik denk (putare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Graecos</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de Grieken</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>epistulam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van epistula, de brief</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mitto</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik stuur (mittere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Spero</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik hoop (sperare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Vale</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het ga je goed!, dag!</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Een accusatief als onderwerp en een infinitief als persoonsvorm, na een werkwoord van zeggen, denken of weten.</li><li>Me is onderwerp, discere de persoonsvorm van de bijzin. In het Nederlands vertaal je met dat.</li><li>Een AcI volgt na werkwoorden van zeggen, denken, weten, horen of zien. Wandelen, lopen en slapen horen daar niet bij.</li><li>Ik denk dat de Grieken heel geleerd zijn. Graecos staat in de accusatief, maar je vertaalt het als onderwerp.</li><li>In een AcI staat ook het naamwoordelijk gezegde in de accusatief, want het congrueert met het onderwerp Graecos.</li><li>Se verwijst naar het onderwerp van de hoofdzin: de leraar zelf.</li><li>Eum verwijst naar een andere persoon dan het onderwerp. Se verwijst naar het onderwerp zelf.</li><li>Heri nuntius narravit naves multas in portu esse. Itaque hanc epistulam tibi mitto. Een schip kon de brief naar Italië brengen.</li><li>Marcus is Athenis. Hij vindt de Grieken doctissimos. Hij schrijft patri suo, maar groet ook zijn moeder.</li><li>Marcus patri suo salutem dicit: Marcus groet zijn vader. Een brief eindigde met Vale.</li><li>Spero te et matrem valere: ik hoop dat jij en moeder gezond zijn. Ook dat is een AcI, na spero.</li><li>In een AcI staat het onderwerp in de accusatief (te) en de persoonsvorm als infinitief (esse).</li><li>Na scio volgt een AcI: epistulam (accusatief) longam (accusatief) esse (infinitief).</li><li>Athene was de stad van de filosofie. Ook Cicero stuurde zijn zoon Marcus naar Athene om er te studeren.</li><li>Narravit is verleden tijd. Dan vertaal je esse ook in de verleden tijd: dat er ... waren.</li><li>Valere betekent gezond zijn, het goed maken. Vale! is dus letterlijk: wees gezond! Ons woord valide komt ervan.</li><li>Zoek telkens een werkwoord van zeggen, denken, weten of hopen, met een accusatief en een infinitief.</li><li>Brief komt ook uit het Latijn, maar van brevis (kort), niet van een woord in deze lijst.</li><li>Een Romeinse brief begint met een groet en eindigt met Vale.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Een accusatief als onderwerp en een infinitief als persoonsvorm, na een werkwoord van zeggen, denken of weten.",
+  "Me is onderwerp, discere de persoonsvorm van de bijzin.",
+  "Een AcI volgt na werkwoorden van zeggen, denken, weten, horen of zien.",
+  "Ik denk dat de Grieken heel geleerd zijn.",
+  "In een AcI staat ook het naamwoordelijk gezegde in de accusatief, want het congrueert met het onderwerp Graecos."
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "Persoonlijke en bezittelijke voornaamwoorden: mannen en vrouwen in Rome",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Persoonlijke voornaamwoorden (nominatief, genitief, datief, accusatief, ablatief):<br>ego (ik): mei, mihi, me, me. tu (jij): tui, tibi, te, te.<br>nos (wij): nostri, nobis, nos, nobis. vos (jullie): vestri, vobis, vos, vobis.<br>se (zichzelf, wederkerend): sui, sibi, se, se. Se verwijst altijd naar het onderwerp van de zin."
+    },
+    {
+     "soort": "tekst",
+     "html": "Bezittelijke voornaamwoorden gaan zoals bonus, bona, bonum: meus (mijn), tuus (jouw), noster (ons), vester (jullie), suus (zijn, haar, hun).<br>Suus verwijst altijd naar het onderwerp: Cornelia libros suos amat = Cornelia houdt van haar (eigen) boeken.<br>Ze congrueren met het woord waarbij ze horen: filia mea, libros meos. Bij de aanspreking wordt meus mi: mi fili, mijn zoon."
+    },
+    {
+     "soort": "tekst",
+     "html": "Met cum: mecum (met mij), tecum (met jou), nobiscum (met ons). Cum hangt dan achter het voornaamwoord."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert de woorden voor ik, jij, wij, jullie en zichzelf, en de bezittelijke voornaamwoorden mijn, jouw, ons, jullie en zijn of haar. In het tekstje praat Cornelia met haar moeder. Ze vraagt waarom zij niet naar school mag, en haar broers wel."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Cornelia et mater in atrio sedent. Cornelia: 'Mater, cur ego in ludum non eo? Fratres mei in ludo sunt.' Mater: 'Filia mea, tu domi discis. Ego te lanam nere doceo. Etiam ego, cum puella eram, domi discebam. Sed avia tua mihi libros dabat. Nunc tibi libros meos do.' Cornelia laeta est. Libros suos amat. Pater Corneliae in foro est. Ibi de re publica cum amicis suis disputat. Cornelia: 'Feminae in foro non disputant. Sed olim ego quoque disputabo!' Mater ridet: 'Veni mecum, filia. Nos legemus.'</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over vrouwen in Rome: E. Fantham e.a., Women in the Classical World (Oxford, 1994).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">waarom</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>eo</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ga ik (ire, gaan)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Fratres</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de broers (frater)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>domi</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">thuis</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>discis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leer je (discere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>lanam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van lana, de wol</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>nere</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">spinnen (van wol een draad maken)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>doceo</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leer ik aan (docere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cum puella eram</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">toen ik een meisje was</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>discebam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leerde ik (discere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>disputat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">discussieert, debatteert (disputare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Feminae</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de vrouwen (femina)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>olim</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ooit, later eens</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>quoque</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ook</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ridet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lacht (ridere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>legemus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">we zullen lezen (legere)</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Ego, mei, mihi, me, me. Mihi libros dabat: zij gaf mij boeken.</li><li>Te is accusatief van tu: ik leer jou wol spinnen.</li><li>Sibi is wederkerend: aan zichzelf. Aan een andere persoon zeg je met een aanwijzend voornaamwoord: ei, in hoofdstuk 12.</li><li>Tibi is datief, de accusatief is te. Meus betekent mijn. In mecum hangt cum achteraan.</li><li>Suus verwijst naar het onderwerp, maar congrueert met het woord waarbij het staat: libros suos.</li><li>Filia is vrouwelijk nominatief: filia mea. Bezittelijke voornaamwoorden gaan zoals bonus, bona, bonum.</li><li>Bij de aanspreking wordt meus mi, en filius wordt fili.</li><li>Tu domi discis: jij leert thuis. In Rome gingen meisjes uit rijke families soms ook naar de ludus, maar vaak leerden ze thuis.</li><li>De vader is op het forum. Avia tua mihi libros dabat: de grootmoeder gaf boeken. Mater ridet: ze lacht.</li><li>De re publica cum amicis suis disputat: hij praat over de staat met zijn vrienden. Suis verwijst naar de vader, het onderwerp.</li><li>Olim ego quoque disputabo: ooit zal ik ook debatteren. Disputabo is een futurum.</li><li>Disputabo betekent al ik zal debatteren. Ego geeft nadruk, in tegenstelling tot de vrouwen die het niet doen.</li><li>Aan mij: datief mihi. Kom met mij: mecum.</li><li>Noster gaat zoals bonus. Amici is nominatief meervoud mannelijk: amici nostri.</li><li>Nos is wij. Legemus is futurum van legere, net als regemus.</li><li>Romeinse vrouwen konden niet stemmen en geen ambt hebben. Thuis hadden ze wel gezag, en sommige vrouwen waren rijk en machtig.</li><li>Bezittelijke voornaamwoorden gaan zoals bonus en zeggen van wie iets is. Persoonlijke voornaamwoorden staan voor de persoon zelf.</li><li>Mens is een Germaans woord. Ridicuul (belachelijk) komt van ridere, lachen.</li><li>Volg de beurten in het gesprek: Cornelia, mater, Cornelia, mater.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Ego, mei, mihi, me, me.",
+  "Te is accusatief van tu: ik leer jou wol spinnen.",
+  "Sibi is wederkerend: aan zichzelf.",
+  "Tibi is datief, de accusatief is te.",
+  "Suus verwijst naar het onderwerp, maar congrueert met het woord waarbij het staat: libros suos."
+ ]
+}

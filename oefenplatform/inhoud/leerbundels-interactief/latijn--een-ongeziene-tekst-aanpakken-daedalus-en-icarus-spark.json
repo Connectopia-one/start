@@ -1,0 +1,62 @@
+{
+ "vak": "Latijn",
+ "titel": "Een ongeziene tekst aanpakken: Daedalus en Icarus",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Stap 1: voor je leest. Bekijk de titel, de inleiding en eventuele prenten. Welke namen zie je? Wat weet je er al over? Maak een verwachting.<br>Stap 2: lees zin per zin. Zoek eerst de persoonsvorm en het onderwerp. Lees in leeseenheden en volg de Latijnse volgorde.<br>Stap 3: verbanden. Let op signaalwoorden (itaque, sed, deinde, primo, mox) en verwijswoorden (eos, is, ibi). Naar wie of wat verwijzen ze?<br>Stap 4: een woord dat je niet kent. Kijk naar woorden die erop lijken, in het Latijn of in een andere taal, en naar de zin errond. Gebruik de woordenlijst doelgericht.<br>Stap 5: kies een passende vertaling. Een woord kan meer betekenissen hebben: kies wat in de zin past.<br>Stap 6: kijk na of je het begrepen hebt. Kan je in één zin zeggen waarover het gaat? Vertalen is maar één manier om dat te tonen."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je krijgt een tekst die je nog nooit zag. Hoe pak je dat aan? In dit hoofdstuk oefen je de stappen, met een eenvoudige versie van een beroemde mythe: de uitvinder Daedalus en zijn zoon Icarus ontsnappen vliegend uit Kreta."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Daedalus erat faber Atheniensis. Cum filio Icaro in insula Creta habitabat. Rex Minos eos tenebat: e Creta fugere non poterant. Itaque Daedalus alas ex pennis et cera fecit. 'Mi fili,' inquit, 'noli volare prope solem! Cera enim calore liquescit.' Deinde pater et filius volaverunt. Primo Icarus patrem sequebatur. Sed mox, audacia laetus, altius volavit. Sol ceram mollivit; pennae deciderunt. Icarus in mare cecidit. Pater miser filium vocavit: 'Icare, ubi es?' Mare adhuc nomen Icari tenet.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Naar de mythe die Ovidius vertelt in Metamorphoses VIII, 183-235.</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>faber</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de vakman, de uitvinder</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Atheniensis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">uit Athene</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>insula</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het eiland</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>tenebat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hield vast, hield gevangen (tenere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>alas</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van ala, de vleugel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>pennis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van penna, de veer</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cera</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de was</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>volare</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vliegen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>solem</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de zon (sol, solis)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>enim</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">want</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>calore</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">door de warmte (calor)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>liquescit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">smelt (liquescere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mox</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">weldra, al snel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>audacia</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">door zijn durf, door overmoed</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>altius</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hoger</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mollivit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">maakte zacht (mollire)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>deciderunt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vielen naar beneden (decidere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mare</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de zee</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cecidit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">viel (cadere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ubi</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">waar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>adhuc</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nog altijd</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Voor je begint, maak je een verwachting. Bij namen als Daedalus en Icarus denk je misschien al aan vleugels.</li><li>De persoonsvorm (vaak achteraan) en het onderwerp vormen het geraamte van de zin. Daarna voeg je de rest toe.</li><li>Van groot naar klein en terug: eerst het geheel, dan de zinnen, dan opnieuw het geheel.</li><li>Het Franse voler betekent vliegen, en in de zin ervoor maakt Daedalus vleugels. Context en afleiding samen geven de betekenis.</li><li>Eos is mannelijk meervoud accusatief: hen. In de zin ervoor staan Daedalus en zijn zoon.</li><li>Ze konden niet vluchten. Daarom maakte Daedalus vleugels.</li><li>Cera enim calore liquescit: want de was smelt door de warmte. Enim is een signaalwoord van reden.</li><li>De vleugels waren van veren en was. Icarus vloog hoger (altius). Het was Icarus die in de zee viel.</li><li>Sed geeft een tegenstelling: eerst volgde Icarus zijn vader, maar al snel vloog hij te hoog.</li><li>Icarus was blij door zijn overmoed. Laetus is nominatief mannelijk enkelvoud, net als Icarus.</li><li>Altius is de vergrotende trap van het bijwoord alte (hoog): hoger.</li><li>De tekst is chronologisch: itaque, deinde, primo, sed mox.</li><li>Ex + ablatief: uit veren, pennis. In + accusatief: in de zee (waarheen), mare.</li><li>Het deel van de Egeïsche Zee bij het eiland Ikaria heet nog altijd de Icarische Zee. Tenere heeft hier de betekenis bewaren, dragen.</li><li>Veel woorden hebben meer betekenissen. Je kiest de vertaling die past bij de zin: dat heet contextueel vertalen.</li><li>Samenvatten, tekenen, naspelen of een titel bedenken: dat zijn ook manieren om begrip te tonen.</li><li>Icarus negeert de raad van zijn vader en vliegt te hoog. In veel talen zegt men nog: vlieg niet te dicht bij de zon.</li><li>Veer is een Germaans woord. Van penna komt wel het Engelse pen: vroeger schreef men met een ganzenveer.</li><li>Een Nederlands woord dat erop lijkt, kan je op een dwaalspoor zetten: volare heeft niets te maken met vol.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Voor je begint, maak je een verwachting.",
+  "De persoonsvorm (vaak achteraan) en het onderwerp vormen het geraamte van de zin.",
+  "Van groot naar klein en terug: eerst het geheel, dan de zinnen, dan opnieuw het geheel.",
+  "Het Franse voler betekent vliegen, en in de zin ervoor maakt Daedalus vleugels.",
+  "Eos is mannelijk meervoud accusatief: hen."
+ ]
+}

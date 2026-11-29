@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "Latijn lezen: uitspraak, klemtoon en Latijn in onze taal",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Zo spreek je Latijn uit. De c klinkt altijd als k: Cicero zeg je als Kikero. De g klinkt altijd hard, zoals in het Engelse go. De v klinkt als een w: via zeg je als wia. Qu klinkt als kw. Ae klinkt als ai (Caesar = Kaisar), oe als oi, au als in het Nederlandse au. Een i vooraan een woord, voor een klinker, klinkt als j: iam = jam."
+    },
+    {
+     "soort": "tekst",
+     "html": "Zo leg je de klemtoon. Een woord van twee lettergrepen krijgt de klemtoon vooraan: RO-ma. Bij langere woorden kijk je naar de voorlaatste lettergreep. Is die lang, dan krijgt die de klemtoon: a-MĪ-cus. Is die kort, dan schuift de klemtoon één lettergreep naar voren: DO-mi-nus. Het streepje op een klinker (ā, ē, ī, ō, ū) toont dat hij lang is. In gewone teksten staat dat streepje er niet."
+    },
+    {
+     "soort": "tekst",
+     "html": "Latijn in onze taal. Veel woorden komen uit het Latijn: aqua (water) geeft aquarium, schola (school) geeft school, murus (muur) geeft muur. Ook in het Frans en Engels: via geeft via, rex (koning) geeft roi, liber (boek) geeft library."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Latijn is de taal van de oude Romeinen. Je leert het vooral om teksten te lezen. In dit eerste hoofdstuk leer je Latijnse woorden juist uitspreken en zie je hoeveel Latijn er nog in het Nederlands, Frans en Engels zit."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Roma est in Italia. Roma magna est. In Roma sunt viae et templa. In foro sunt multi homines. Ibi Marcus ambulat. Marcus est puer Romanus. Marcus aquam portat. Aqua bona est. Iulia est puella Romana. Iulia in schola est. Iulia librum legit. Magister Iuliam laudat.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>magna</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">groot</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>viae</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wegen, straten (enkelvoud via)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>templa</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tempels</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>foro</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het forum, het marktplein</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>homines</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mensen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Ibi</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">daar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ambulat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wandelt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>puer</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">jongen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>portat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">draagt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>puella</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">meisje</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>schola</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de school</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>legit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leest</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Magister</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de leraar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>laudat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">prijst</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>De c klinkt in het Latijn altijd als k, ook voor een e of een i.</li><li>De v klinkt in het Latijn als een w. Via zeg je dus als wia.</li><li>Ae klinkt als ai: Kaisar. Het Duitse woord Kaiser komt daarvan.</li><li>C klinkt altijd als k, oe klinkt als oi en v als w. Centum zeg je dus als kentum.</li><li>Een woord van twee lettergrepen krijgt de klemtoon altijd vooraan: RO-ma.</li><li>Een lange voorlaatste lettergreep krijgt de klemtoon. Het streepje op de ī toont dat die lang is.</li><li>Is de voorlaatste lettergreep kort, dan schuift de klemtoon één lettergreep naar voren: DO-mi-nus.</li><li>Moeder komt niet van een van deze woorden. Het Latijnse woord voor moeder is mater: dat zie je in maternaal.</li><li>Water is een Germaans woord, zoals het Nederlandse water. Het Latijnse aqua zie je wel in het Franse aquarelle.</li><li>Magna betekent groot. Est betekent is.</li><li>In foro sunt multi homines: op het forum zijn veel mensen. Multi lijkt op multi- in multimedia: veel.</li><li>Marcus aquam portat: Marcus draagt water. Het is Iulia die een boek leest.</li><li>Marcus is puer Romanus, een Romeinse jongen. Aqua bona est: het water is goed. Roma est in Italia.</li><li>Puella is het meisje, puer de jongen. Het Nederlandse woord puber komt van dezelfde stam.</li><li>Een portemonnee draagt je geld: het komt via het Frans porter (dragen) en monnaie (munt). Poort en portaal komen van porta (deur), een ander Latijns woord. Portret komt van een heel ander werkwoord.</li><li>Een laudatio is een lofrede, bijvoorbeeld bij een eredoctoraat. Lauwerkrans komt van laurus, de laurier.</li><li>Een ambulance was eerst een rondtrekkend, wandelend hospitaal. Tempo komt van tempus (tijd), foto uit het Grieks.</li><li>Iulia is in de school en leest een boek. Librum is het boek; aquam is het water dat Marcus draagt.</li><li>De streepjes zijn een hulpje in leerboeken en woordenlijsten. De Romeinen zelf schreven ze niet.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "De c klinkt in het Latijn altijd als k, ook voor een e of een i.",
+  "De v klinkt in het Latijn als een w.",
+  "Ae klinkt als ai: Kaisar.",
+  "C klinkt altijd als k, oe klinkt als oi en v als w.",
+  "Een woord van twee lettergrepen krijgt de klemtoon altijd vooraan: RO-ma."
+ ]
+}

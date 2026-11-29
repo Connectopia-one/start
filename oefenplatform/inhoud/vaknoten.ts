@@ -113,6 +113,16 @@ export const vaknoten: Record<string, string> = {
 
   "spark/frans": fransVolgorde,
 
+  // Kim, 29 november 2026: "zet je duidelijk daarna op het oefenplatform dat
+  // dit iets extra is van ons en niet voor examencommissie".
+  "spark/latijn":
+    "Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de " +
+    "examens van de Examencommissie: die heeft geen Latijn in de 1ste graad. " +
+    "Wij bieden het aan omdat Latijn op school al in het 1ste middelbaar " +
+    "begint, en omdat wie later Latijn in Boost of Beyond kiest, zo een " +
+    "goede basis heeft. De leerstof volgt het leerplan Klassieke talen van de " +
+    "1ste graad van Katholiek Onderwijs Vlaanderen (oktober 2024).",
+
   "boost-doorstroom/frans": fransVolgorde,
 
   "boost-dubbele-finaliteit/frans": fransVolgorde,

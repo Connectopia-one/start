@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "Werkwoorden in het praesens, met esse en posse: naar school in Rome",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "De uitgang zegt wie het doet. Een ego (ik) of tu (jij) is meestal niet nodig.<br>-o of -m: ik, -s: jij, -t: hij of zij, -mus: wij, -tis: jullie, -nt: zij."
+    },
+    {
+     "soort": "tekst",
+     "html": "De vijf vervoegingen, met hun infinitief:<br>amare (houden van): amo, amas, amat, amamus, amatis, amant.<br>monere (waarschuwen): moneo, mones, monet, monemus, monetis, monent.<br>regere (besturen): rego, regis, regit, regimus, regitis, regunt.<br>capere (nemen): capio, capis, capit, capimus, capitis, capiunt.<br>audire (horen): audio, audis, audit, audimus, auditis, audiunt."
+    },
+    {
+     "soort": "tekst",
+     "html": "esse (zijn): sum, es, est, sumus, estis, sunt.<br>posse (kunnen): possum, potes, potest, possumus, potestis, possunt. Na posse volgt een infinitief: dormire non potes = je kan niet slapen."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert werkwoorden vervoegen in de tegenwoordige tijd, het praesens. Het Latijn heeft vijf vervoegingen. Je leert ook esse (zijn) en posse (kunnen). In het tekstje zitten Romeinse kinderen in de klas, in de ludus."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Prima luce pueri et puellae in ludum veniunt. Magister iam in ludo sedet. 'Salvete, discipuli!' inquit magister. 'Salve, magister!' respondent discipuli. Magister: 'Hodie legimus et scribimus. Quid tu facis, Marce?' Marcus: 'Ego stilum capio et in tabula scribo.' Magister: 'Et vos, puellae, quid facitis?' Puellae: 'Nos fabulam legimus.' Sed Sextus dormit. Magister clamat: 'Sexte, dormire non potes! In ludo sumus!' Sextus: 'Ignosce, magister! Nunc vigilo.'</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over de Romeinse school: S. F. Bonner, Education in Ancient Rome (Londen, 1977).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ludum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van ludus, de lagere school</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>veniunt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">komen (venire)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>iam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">al</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>sedet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zit (sedere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Salvete</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">goeiedag (tegen meer personen)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>discipuli</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leerlingen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Salve</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">goeiedag (tegen één persoon)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>respondent</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">antwoorden (respondere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>scribimus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">schrijven we (scribere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Quid</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wat</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>facis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">doe je (facere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>stilum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van stilus, de schrijfstift</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>capio</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">neem ik (capere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>tabula</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het wastafeltje om op te schrijven</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Sed</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">maar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>dormit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">slaapt (dormire)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>clamat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">roept (clamare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Ignosce</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vergeef me</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>vigilo</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ben ik wakker (vigilare)</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>De zesde uitgang -nt betekent zij (meervoud). Het onzijdige het heeft geen eigen uitgang: dat is ook -t.</li><li>-mus betekent wij: amamus, wij houden van.</li><li>-tis betekent jullie. Audiunt is zij horen.</li><li>Amatis is jullie houden van, audit is hij hoort en capiunt is zij nemen.</li><li>Regunt en capiunt lijken op elkaar, maar capere heeft een i: capiunt, net als audiunt.</li><li>Sum, es, est, sumus, estis, sunt. Wij zijn: sumus. In ludo sumus: we zijn op school.</li><li>Possum, potes, potest: hij of zij kan.</li><li>Na posse volgt een infinitief: je kan niet slapen. Dormire eindigt op -re, het teken van de infinitief.</li><li>Salvete is de groet voor meer personen. De leerlingen antwoorden met Salve, magister, want dat is één persoon.</li><li>In tabula scribo: hij schrijft met een stilus in de was van een tabula. Met de platte kant streek je de was weer glad.</li><li>Sextus slaapt, en de leraar roept naar hem. Lezen en schrijven staan op het programma.</li><li>Ignosce, magister! Nunc vigilo: vergeef me, meester, nu ben ik wakker. Vigilo is ik ben wakker, van vigilare.</li><li>Ego en tu zijn niet nodig, maar ze geven nadruk: IK neem mijn stift (en de anderen?).</li><li>Nos is wij, dus -mus. Tu is jij, dus -s.</li><li>Capio hoort bij capere: een korte e, zoals regere. Audio hoort bij audire.</li><li>Possumus is wij kunnen, legere is de infinitief lezen.</li><li>Respondent eindigt op -nt: meervoud. Discipuli is nominatief meervoud. Het werkwoord staat hier vóór het onderwerp.</li><li>Vinger is een Germaans woord. Schrijven komt wel van scribere: de Romeinen brachten het schrift mee.</li><li>Kijk naar de woorden prima luce, hodie en sed: ze helpen je de volgorde te volgen.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "De zesde uitgang -nt betekent zij (meervoud).",
+  "-mus betekent wij: amamus, wij houden van.",
+  "-tis betekent jullie.",
+  "Amatis is jullie houden van, audit is hij hoort en capiunt is zij nemen.",
+  "Regunt en capiunt lijken op elkaar, maar capere heeft een i: capiunt, net als audiunt."
+ ]
+}

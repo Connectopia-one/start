@@ -1,0 +1,1475 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Latijn lezen en de naamvallen — pittig",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke uitspraak van Caesar Ciceronem videt is juist?",
+          "opties": [
+            "Kaisar Kikeronem wiedet",
+            "Sesar Siseronem videt",
+            "Tsjezar Tsjitsjeronem wiedet",
+            "Kaisar Siseronem fiedet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ae klinkt als ai, c altijd als k en v als w. Zo klinkt het Latijn zoals Cicero het zelf sprak."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "De voorlaatste lettergreep van fenestra is lang, die van fabula kort. Waar liggen de klemtonen?",
+          "opties": [
+            "fe-NES-tra en FA-bu-la",
+            "FE-nes-tra en fa-BU-la",
+            "fe-nes-TRA en fa-bu-LA",
+            "FE-nes-tra en FA-bu-la"
+          ],
+          "antwoord": 0,
+          "uitleg": "Lange voorlaatste lettergreep: die krijgt de klemtoon. Korte voorlaatste: de klemtoon schuift naar voren."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke naamval kan de vorm hier zijn? Kies telkens de enige die in de zin past.",
+          "kolommen": [
+            "nominatief",
+            "genitief",
+            "datief",
+            "accusatief",
+            "ablatief"
+          ],
+          "items": [
+            [
+              "rosae in Rosae pulchrae sunt",
+              "nominatief"
+            ],
+            [
+              "rosae in odor rosae",
+              "genitief"
+            ],
+            [
+              "rosae in Rosae aquam dat",
+              "datief"
+            ],
+            [
+              "rosas in Rosas portat",
+              "accusatief"
+            ],
+            [
+              "rosis in Hortum rosis ornat",
+              "ablatief"
+            ]
+          ],
+          "uitleg": "Sunt vraagt een onderwerp, odor (de geur) een genitief, dat een meewerkend voorwerp, portat een lijdend voorwerp en ornat (versiert) een middel: waarmee?"
+        },
+        {
+          "casus": "Lees: Servus domini equum ex agro in villam ducit. Ibi filiae domini equo aquam dant.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is domini in de eerste zin?",
+              "opties": [
+                "genitief: van de heer",
+                "nominatief meervoud: de heren",
+                "datief: aan de heer",
+                "vocatief: heer!"
+              ],
+              "antwoord": 0,
+              "uitleg": "Servus domini: de slaaf van de heer. Er is al een onderwerp (servus) en ducit is enkelvoud, dus domini kan geen nominatief meervoud zijn."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent ex agro in villam?",
+              "opties": [
+                "van het veld naar het huis",
+                "in het veld bij het huis",
+                "met het veld en het huis",
+                "uit het huis naar het veld"
+              ],
+              "antwoord": 0,
+              "uitleg": "Ex + ablatief: waarvandaan. In + accusatief: waarheen."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wie geven het paard water?",
+              "opties": [
+                "de dochters van de heer",
+                "de slaaf van de heer",
+                "de heer zelf met zijn zoon",
+                "de dochter aan de heer"
+              ],
+              "antwoord": 0,
+              "uitleg": "Filiae is hier onderwerp (dant is meervoud). Equo is datief: aan het paard."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Kan dit de vorm zijn?",
+          "rijen": [
+            "avo: datief of ablatief enkelvoud",
+            "dona: nominatief of accusatief meervoud",
+            "rosa: nominatief, vocatief of ablatief enkelvoud",
+            "avi: accusatief meervoud",
+            "rosarum: datief meervoud",
+            "dono: genitief enkelvoud"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Avi is genitief enkelvoud of nominatief meervoud, rosarum genitief meervoud en dono datief of ablatief."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In Magistro discipuli rosas dant is magistro [[*datief: aan de leraar|ablatief: met de leraar|nominatief: de leraar]] en het onderwerp is [[*discipuli|magistro|rosas]].",
+          "uitleg": "Het onderwerp staat niet altijd vooraan. Dant (meervoud) past bij discipuli, nominatief meervoud."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe vertaal je Aquam e puteo hama portat?",
+          "opties": [
+            "Hij draagt water uit de put met een emmer.",
+            "Hij draagt de emmer met water naar de put.",
+            "De put draagt water in een emmer.",
+            "Hij brengt de emmer uit het water naar de put."
+          ],
+          "antwoord": 0,
+          "uitleg": "Aquam is lijdend voorwerp, e puteo (uit de put) is ablatief met e, en hama (met een emmer) is een ablatief van middel zonder voorzetsel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin betekent: de grootvader geeft de jongens geschenken?",
+          "opties": [
+            "Avus pueris dona dat.",
+            "Avum pueri dona dant.",
+            "Avus puerorum dona dat.",
+            "Avo pueri dona dant."
+          ],
+          "antwoord": 0,
+          "uitleg": "Avus is onderwerp (nominatief), pueris meewerkend voorwerp (datief meervoud), dona lijdend voorwerp."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen in silva ambulat en in silvam ambulat?",
+          "opties": [
+            "in het bos wandelt hij, en hij wandelt het bos in",
+            "in het bos wandelt hij, en hij wandelt uit het bos",
+            "beide betekenen hij wandelt in het bos",
+            "het eerste is meervoud, het tweede enkelvoud"
+          ],
+          "antwoord": 0,
+          "uitleg": "In + ablatief geeft de plaats waar, in + accusatief de richting waarheen."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul de juiste vorm in: Puella [[columbis]] cibum dat. Servi [[carro]] saccos portant.",
+          "extra": [
+            "columbas",
+            "carrum"
+          ],
+          "uitleg": "Aan de duiven: datief columbis. Waarmee? Met een kar: ablatief carro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord past niet in de reeks?",
+          "opties": [
+            "rosam (lijdend voorwerp)",
+            "avum (lijdend voorwerp)",
+            "donum (onderwerp)",
+            "dominum (lijdend voorwerp)"
+          ],
+          "antwoord": 2,
+          "uitleg": "Rosam, avum en dominum zijn accusatieven. Donum als onderwerp is een nominatief."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk Nederlands woord komt NIET van het Latijnse aqua?",
+          "opties": [
+            "akker",
+            "aquarium",
+            "aquarel",
+            "aquaduct"
+          ],
+          "antwoord": 0,
+          "uitleg": "Akker is een Germaans woord, al is het verwant met het Latijnse ager. Aquarium, aquarel en aquaduct hebben allemaal met water te maken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt deze afleiding?",
+          "rijen": [
+            "portier komt van porta (deur)",
+            "filiaal komt van filius en filia",
+            "domineren komt van dominus",
+            "familie komt van fama (roem)",
+            "villa komt van vinum (wijn)",
+            "columbarium komt van colere (vereren)"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Familie komt van familia, villa is het Latijnse woord zelf en een columbarium (urnenmuur) heet zo omdat het op een duiventil (columba) lijkt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe spreek je de vriend Marcus aan, en hoe Tullius?",
+          "opties": [
+            "Marce en Tulli",
+            "Marcus en Tullius",
+            "Marci en Tullie",
+            "Marcum en Tullium"
+          ],
+          "antwoord": 0,
+          "uitleg": "Woorden op -us krijgen -e, woorden op -ius krijgen -i in de vocatief."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de woorden in een goede Latijnse zin: de slaven geven de dochter van de heer een roos.",
+          "opties": [
+            "Servi",
+            "filiae",
+            "domini",
+            "rosam",
+            "dant"
+          ],
+          "uitleg": "Onderwerp, meewerkend voorwerp met de genitief erbij, lijdend voorwerp, persoonsvorm achteraan. Andere volgordes kunnen ook, de uitgangen beslissen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In Dona puellae dant is puellae onderwerp. Waaraan zie je dat?",
+          "opties": [
+            "Dant is meervoud en de zin is logisch.",
+            "Puellae staat in het Latijn altijd in de nominatief.",
+            "Het onderwerp staat altijd op de tweede plaats.",
+            "Dona kan in een Latijnse zin nooit onderwerp zijn."
+          ],
+          "antwoord": 0,
+          "uitleg": "Dona kan ook onderwerp zijn, maar de meisjes geven geschenken is de logische zin. De persoonsvorm meervoud en de betekenis beslissen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin bevat een ablatief van tijd?",
+          "opties": [
+            "Prima luce servus laborat.",
+            "Servus cum domino ad forum ambulat.",
+            "Servus ex villa in hortum venit.",
+            "Servus carro saccos in oppidum portat."
+          ],
+          "antwoord": 0,
+          "uitleg": "Prima luce: bij zonsopgang, wanneer? Cum domino is begeleiding, ex villa scheiding, carro middel."
+        },
+        {
+          "type": "open",
+          "vraag": "Leg aan een klasgenoot uit waarom je in het Latijn naar de uitgang moet kijken en niet naar de plaats van een woord. Gebruik een eigen voorbeeldzin.",
+          "antwoord": "Bijvoorbeeld: in Avum puer amat staat avum vooraan, maar het is accusatief: de jongen houdt van de grootvader. Als ik zou vertalen in de volgorde van de woorden, zou ik denken dat de grootvader van de jongen houdt.",
+          "uitleg": "Maak een zin waarin het lijdend voorwerp vooraan staat."
+        }
+      ]
+    },
+    {
+      "titel": "Bijvoeglijke naamwoorden en werkwoordstijden — pittig",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke combinatie is juist?",
+          "opties": [
+            "nauta bonus",
+            "nauta bona",
+            "nautam bonus",
+            "nauta bonum"
+          ],
+          "antwoord": 0,
+          "uitleg": "Nauta gaat zoals rosa, maar een zeeman is mannelijk. Het bijvoeglijk naamwoord congrueert in geslacht, getal en naamval, niet in uitgang."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In Agricolae multi in agris laborant hoort multi bij agricolae. Wat zegt dat over agricolae?",
+          "opties": [
+            "Het is mannelijk nominatief meervoud.",
+            "Het is vrouwelijk genitief enkelvoud.",
+            "Het is vrouwelijk datief enkelvoud.",
+            "Het is onzijdig nominatief meervoud."
+          ],
+          "antwoord": 0,
+          "uitleg": "Multi is mannelijk nominatief meervoud. Agricola (de boer) gaat zoals rosa, maar is mannelijk. Laborant is meervoud: de boeren werken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is de congruentie juist?",
+          "rijen": [
+            "servi miseri sunt",
+            "dona magna",
+            "ancillam bonam",
+            "filiae laetus est",
+            "equos magnas",
+            "donum bonus"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Filia laeta est (of filiae laetae sunt), equos magnos, donum bonum."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke tijd is het?",
+          "kolommen": [
+            "praesens",
+            "imperfectum",
+            "futurum",
+            "perfectum"
+          ],
+          "items": [
+            [
+              "capiunt",
+              "praesens"
+            ],
+            [
+              "capiebant",
+              "imperfectum"
+            ],
+            [
+              "capient",
+              "futurum"
+            ],
+            [
+              "ceperunt",
+              "perfectum"
+            ],
+            [
+              "monet",
+              "praesens"
+            ],
+            [
+              "monebit",
+              "futurum"
+            ],
+            [
+              "monebat",
+              "imperfectum"
+            ],
+            [
+              "monuit",
+              "perfectum"
+            ]
+          ],
+          "uitleg": "Bij capere maakt de e het futurum (capient), bij monere de -bi- (monebit). Het perfectum heeft een eigen stam: cepi, monui."
+        },
+        {
+          "casus": "Lees: Heri Quintus in horto laborabat. Subito avus eum vocavit. Quintus ad avum cucurrit. Cras avus Quinto equum dabit.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom staat laborabat in het imperfectum en vocavit in het perfectum?",
+              "opties": [
+                "Het werken was bezig, het roepen niet.",
+                "Het werken is nu, het roepen gebeurt pas morgen.",
+                "Het werken is af, het roepen was nog bezig.",
+                "Er is geen verschil in betekenis tussen beide."
+              ],
+              "antwoord": 0,
+              "uitleg": "Het imperfectum vertelt wat aan de gang was (hij was aan het werken), het perfectum wat één keer gebeurde (toen riep de grootvader)."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het grondwoord van cucurrit?",
+              "opties": [
+                "currere",
+                "curare",
+                "cucurrere",
+                "cupere"
+              ],
+              "antwoord": 0,
+              "uitleg": "Curro, currere, cucurri: lopen. Het perfectum verdubbelt de eerste lettergreep, zoals dedi van dare."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat zal er morgen gebeuren?",
+              "opties": [
+                "De grootvader zal Quintus een paard geven.",
+                "Quintus zal zijn grootvader een paard geven.",
+                "De grootvader gaf Quintus een paard.",
+                "Quintus zal in de tuin werken."
+              ],
+              "antwoord": 0,
+              "uitleg": "Cras (morgen) en dabit (futurum van dare): hij zal geven. Quinto is datief."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm betekent jullie konden?",
+          "opties": [
+            "poteratis",
+            "potestis",
+            "poteritis",
+            "potuistis"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het imperfectum van posse is poteram, poteras, ... poteratis. Potestis is jullie kunnen, poteritis jullie zullen kunnen, potuistis jullie hebben gekund."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Audiet is [[*futurum: hij zal horen|praesens: hij hoort|imperfectum: hij hoorde]]. Amabit is [[*futurum: hij zal houden van|praesens: hij houdt van|perfectum: hij heeft gehouden van]].",
+          "uitleg": "Bij audire en regere zit de e in het futurum (audiet, reget), bij amare en monere de -bi- (amabit, monebit)."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de stamtijd?",
+          "rijen": [
+            "rego, regere, rexi, rectum",
+            "capio, capere, cepi, captum",
+            "sum, esse, fui",
+            "video, videre, videvi",
+            "do, dare, davi",
+            "pono, ponere, poni"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Videre heeft vidi, dare heeft dedi en ponere heeft posui."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vertaling van Magister discipulos monebit, sed illi non audient past?",
+          "opties": [
+            "De leraar zal hen waarschuwen, maar ze zullen niet luisteren.",
+            "De leraar waarschuwde de leerlingen, maar zij luisterden niet.",
+            "De leerlingen zullen de leraar waarschuwen, maar hij luistert niet.",
+            "De leraar waarschuwt de leerlingen, want zij luisteren nooit."
+          ],
+          "antwoord": 0,
+          "uitleg": "Monebit en audient zijn allebei futurum. Discipulos is lijdend voorwerp, illi verwijst naar de leerlingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm hoort in: Cras ad thermas ... (wij zullen gaan wandelen)?",
+          "opties": [
+            "ambulabimus",
+            "ambulabamus",
+            "ambulavimus",
+            "ambulamus"
+          ],
+          "antwoord": 0,
+          "uitleg": "Cras vraagt een futurum: ambulabimus. Ambulabamus is imperfectum, ambulavimus perfectum."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe zeg je: de goede slavinnen werken?",
+          "opties": [
+            "Ancillae bonae laborant.",
+            "Ancillae boni laborant.",
+            "Ancillas bonas laborant.",
+            "Ancilla bona laborant."
+          ],
+          "antwoord": 0,
+          "uitleg": "Onderwerp in de nominatief meervoud vrouwelijk, bonae congrueert, laborant meervoud."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul in: Heri Cornelia in templo [[fuit]]. Cras in foro [[erit]].",
+          "extra": [
+            "erat",
+            "est"
+          ],
+          "uitleg": "Heri met een afgeronde handeling: perfectum fuit. Cras: futurum erit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de infinitief van ceperunt?",
+          "opties": [
+            "capere",
+            "cepere",
+            "capire",
+            "cupere"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ceperunt is perfectum van capio, capere, cepi, captum. Het perfectum verandert de stam: dat moet je kennen uit de stamtijden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zin moet het werkwoord in het imperfectum staan?",
+          "opties": [
+            "Elke dag ging Marcus naar school.",
+            "Gisteren zag Marcus één keer een leeuw.",
+            "Morgen gaat Marcus naar Ostia.",
+            "Nu leest Marcus een boek."
+          ],
+          "antwoord": 0,
+          "uitleg": "Iets wat elke dag gebeurde, vertel je in het imperfectum: cotidie in ludum ibat. Eén keer gebeurd: perfectum."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm van esse past: Vos ... discipuli boni (jullie zijn goede leerlingen)?",
+          "opties": [
+            "estis",
+            "sumus",
+            "sunt",
+            "eratis"
+          ],
+          "antwoord": 0,
+          "uitleg": "Vos is jullie: estis. Eratis is jullie waren."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet deze vormen van amare van verleden naar toekomst.",
+          "opties": [
+            "amabat (hij hield van, toen)",
+            "amat (hij houdt van, nu)",
+            "amabit (hij zal houden van)"
+          ],
+          "uitleg": "Imperfectum, praesens, futurum: -ba-, geen teken, -bi-."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent Romani deos multos colebant?",
+          "opties": [
+            "De Romeinen vereerden veel goden.",
+            "Veel goden vereerden de Romeinen.",
+            "De Romeinen zullen veel goden vereren.",
+            "De Romeinen hebben één god vereerd."
+          ],
+          "antwoord": 0,
+          "uitleg": "Romani is onderwerp, deos multos lijdend voorwerp (multos congrueert met deos). Colebant is imperfectum: iets wat ze lang deden."
+        },
+        {
+          "type": "open",
+          "vraag": "Vertel in drie Latijnse zinnetjes wat Marcus gisteren deed, vandaag doet en morgen zal doen. Gebruik het perfectum, het praesens en het futurum van een werkwoord dat je kent.",
+          "antwoord": "Bijvoorbeeld: Heri Marcus in thermis natavit. Hodie Marcus in ludo legit. Cras Marcus ad Circum ambulabit.",
+          "uitleg": "Gebruik heri, hodie en cras om de tijd duidelijk te maken."
+        }
+      ]
+    },
+    {
+      "titel": "Verbuigingen en voornaamwoorden — pittig",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm van miles (de soldaat, genitief militis) is de accusatief meervoud?",
+          "opties": [
+            "milites",
+            "militum",
+            "militibus",
+            "milis"
+          ],
+          "antwoord": 0,
+          "uitleg": "De derde verbuiging: miles, militis, militi, militem, milite; meervoud milites, militum, militibus, milites, militibus. Milites is nominatief én accusatief meervoud."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk onzijdig woord van de derde verbuiging heeft als meervoud flumina?",
+          "opties": [
+            "flumen, fluminis",
+            "fluvius, fluvii",
+            "fluctus, fluctus",
+            "flumina, fluminae"
+          ],
+          "antwoord": 0,
+          "uitleg": "Flumen, fluminis (de rivier) is onzijdig zoals corpus: corpora, flumina."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Kan het deze naamval zijn?",
+          "rijen": [
+            "duce: ablatief enkelvoud",
+            "corpori: datief enkelvoud",
+            "rei: genitief of datief enkelvoud",
+            "manuum: genitief meervoud",
+            "fortem: onzijdig accusatief",
+            "rem: genitief meervoud",
+            "ducum: datief meervoud",
+            "exercitui: accusatief"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Het onzijdige van fortis is forte. Rem is accusatief enkelvoud, ducum genitief meervoud en exercitui datief."
+        },
+        {
+          "casus": "Lees: Dux militibus fortibus dona dedit. Milites ducem fortem laudaverunt. Eius nomen etiam hodie notum est.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom staat er fortibus bij militibus?",
+              "opties": [
+                "Het congrueert: datief meervoud.",
+                "Fortibus is een ablatief van middel.",
+                "Fortibus hoort bij dona.",
+                "Het is een genitief bij dux."
+              ],
+              "antwoord": 0,
+              "uitleg": "Militibus fortibus: aan de dappere soldaten. Allebei datief meervoud, allebei derde verbuiging."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Naar wie verwijst eius?",
+              "opties": [
+                "naar de leider",
+                "naar de soldaten",
+                "naar de geschenken",
+                "naar de lezer"
+              ],
+              "antwoord": 0,
+              "uitleg": "Eius is enkelvoud: zijn naam. In de zin ervoor is de leider (ducem) degene die geprezen wordt."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent etiam hodie notum est?",
+              "opties": [
+                "is ook vandaag nog bekend",
+                "was vandaag nog niet bekend",
+                "zal morgen pas bekend zijn",
+                "is vandaag al vergeten"
+              ],
+              "antwoord": 0,
+              "uitleg": "Etiam is ook, hodie vandaag. Notum is onzijdig, zoals nomen."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In Romani rem publicam suam amabant is rem [[*accusatief van res|ablatief van res|genitief van res]] en suam verwijst naar [[*de Romeinen|de republiek|iemand anders]].",
+          "uitleg": "Rem publicam is lijdend voorwerp. Suus verwijst naar het onderwerp van de zin: de Romeinen hielden van hun eigen staat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen Marcus librum suum legit en Marcus librum eius legit?",
+          "opties": [
+            "Eerst zijn eigen boek, dan dat van een ander.",
+            "Het eerste is nu, het tweede was in het verleden.",
+            "Het eerste is meervoud, het tweede is enkelvoud.",
+            "Er is geen verschil, beide zinnen zijn juist."
+          ],
+          "antwoord": 0,
+          "uitleg": "Suus verwijst naar het onderwerp (Marcus zelf), eius naar iemand anders die eerder genoemd werd."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Persoonlijk, bezittelijk of aanwijzend voornaamwoord?",
+          "kolommen": [
+            "persoonlijk",
+            "bezittelijk",
+            "aanwijzend"
+          ],
+          "items": [
+            [
+              "nobis",
+              "persoonlijk"
+            ],
+            [
+              "vester",
+              "bezittelijk"
+            ],
+            [
+              "haec",
+              "aanwijzend"
+            ],
+            [
+              "sibi",
+              "persoonlijk"
+            ],
+            [
+              "suos",
+              "bezittelijk"
+            ],
+            [
+              "idem",
+              "aanwijzend"
+            ]
+          ],
+          "uitleg": "Persoonlijk: ik, jij, wij, zichzelf. Bezittelijk: mijn, jullie, zijn eigen. Aanwijzend: deze, dezelfde."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm past: Pater ... (deze dochter) amat?",
+          "opties": [
+            "hanc filiam",
+            "haec filia",
+            "hunc filiam",
+            "hoc filiam"
+          ],
+          "antwoord": 0,
+          "uitleg": "Filiam is accusatief vrouwelijk: hanc filiam. Haec is de nominatief, hunc mannelijk, hoc onzijdig."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe vertaal je Ipse dux in prima acie pugnabat?",
+          "opties": [
+            "De leider zelf vocht in de eerste linie.",
+            "Dezelfde leider vocht in de eerste linie.",
+            "Die leider vocht met zichzelf.",
+            "De leider vocht voor zichzelf."
+          ],
+          "antwoord": 0,
+          "uitleg": "Ipse betekent zelf, idem dezelfde. Acies is de slaglinie, vijfde verbuiging zoals res."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over signaal- en verwijswoorden?",
+          "rijen": [
+            "Nam geeft een reden: want.",
+            "Tunc verwijst naar een tijd die al genoemd is.",
+            "Ibi verwijst naar een plaats die al genoemd is.",
+            "Itaque geeft een tegenstelling.",
+            "Sed betekent daarna.",
+            "Eos verwijst altijd naar vrouwen."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Itaque geeft een gevolg (daarom), sed een tegenstelling (maar). Eos is mannelijk meervoud; eas is vrouwelijk."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord past: Milites fessi erant; ... in castris dormiverunt (daarom)?",
+          "opties": [
+            "itaque",
+            "sed",
+            "nam",
+            "etiam"
+          ],
+          "antwoord": 0,
+          "uitleg": "De soldaten waren moe, daarom sliepen ze in het kamp. Itaque geeft het gevolg."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm van dies hoort bij: op de laatste dag?",
+          "opties": [
+            "ultimo die",
+            "ultimum diem",
+            "ultimi diei",
+            "ultima dies"
+          ],
+          "antwoord": 0,
+          "uitleg": "Wanneer? Een ablatief van tijd: ultimo die. Dies gaat zoals res: die is de ablatief."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul in: Mater [[mihi]] fabulam narrat. Ego [[eam]] libenter audio.",
+          "extra": [
+            "me",
+            "eum"
+          ],
+          "uitleg": "Aan mij: datief mihi. Ik luister graag naar haar (de moeder, of de fabula): eam is vrouwelijk accusatief."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de genitief meervoud van res?",
+          "opties": [
+            "rerum",
+            "reorum",
+            "rebus",
+            "rei"
+          ],
+          "antwoord": 0,
+          "uitleg": "Res, rei, rei, rem, re; meervoud res, rerum, rebus, res, rebus."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In Hostes urbem oppugnabant; Romani eam fortiter defenderunt verwijst eam naar:",
+          "opties": [
+            "de stad",
+            "de vijanden",
+            "de Romeinen",
+            "de aanval"
+          ],
+          "antwoord": 0,
+          "uitleg": "Eam is vrouwelijk enkelvoud accusatief. Urbs is vrouwelijk: de Romeinen verdedigden de stad dapper."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het meervoud aan het enkelvoud.",
+          "paren": [
+            [
+              "corpora",
+              "corpus"
+            ],
+            [
+              "duces",
+              "dux"
+            ],
+            [
+              "manus",
+              "manus"
+            ],
+            [
+              "res",
+              "res"
+            ],
+            [
+              "flumina",
+              "flumen"
+            ]
+          ],
+          "extra": [
+            "fructum"
+          ],
+          "uitleg": "Bij manus en res zijn enkelvoud en meervoud in de nominatief gelijk. Fructum is een accusatief enkelvoud, geen meervoud."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vertaling van Nos vobiscum ad forum ibimus past?",
+          "opties": [
+            "Wij zullen met jullie naar het forum gaan.",
+            "Jullie zullen met ons naar het forum gaan.",
+            "Wij gingen met jullie naar het forum.",
+            "Wij zullen jullie naar het forum brengen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Vobiscum is cum vobis: met jullie. Ibimus is het futurum van ire."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf twee Latijnse zinnetjes over een leider en zijn soldaten. Gebruik in de tweede zin een verwijswoord dat naar de eerste zin verwijst.",
+          "antwoord": "Bijvoorbeeld: Dux milites vocat. Ei ducem audiunt. Of: Milites in castris sunt. Ibi dux eos laudat.",
+          "uitleg": "Verwijswoorden zijn bijvoorbeeld is, eum, eos, ibi en tunc."
+        }
+      ]
+    },
+    {
+      "titel": "Passief, deponentia, trappen en onregelmatige werkwoorden — pittig",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Zet om naar het passief: Milites urbem defendunt.",
+          "opties": [
+            "Urbs a militibus defenditur.",
+            "Urbem milites defenduntur.",
+            "Milites ab urbe defenduntur.",
+            "Urbs militibus defendit."
+          ],
+          "antwoord": 0,
+          "uitleg": "Het lijdend voorwerp urbem wordt onderwerp urbs, het onderwerp milites wordt handelende persoon a militibus. Defenditur: wordt verdedigd."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom staat er a bij a magistro, maar niet bij baculo in Puer a magistro baculo punitur?",
+          "opties": [
+            "De leraar is een persoon, de stok een ding.",
+            "Baculo is een datief en geen ablatief.",
+            "Na punitur mag maar één voorzetsel staan.",
+            "Magistro is meervoud, baculo enkelvoud."
+          ],
+          "antwoord": 0,
+          "uitleg": "De jongen wordt door de leraar met een stok gestraft. Door wie (persoon): a + ablatief. Waarmee (ding): ablatief zonder voorzetsel."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Gewoon passief of deponens?",
+          "kolommen": [
+            "passief: er wordt iets gedaan",
+            "deponens: actieve betekenis"
+          ],
+          "items": [
+            [
+              "laudatur",
+              "passief: er wordt iets gedaan"
+            ],
+            [
+              "hortatur",
+              "deponens: actieve betekenis"
+            ],
+            [
+              "vocantur",
+              "passief: er wordt iets gedaan"
+            ],
+            [
+              "loquuntur",
+              "deponens: actieve betekenis"
+            ],
+            [
+              "sequitur",
+              "deponens: actieve betekenis"
+            ],
+            [
+              "portatur",
+              "passief: er wordt iets gedaan"
+            ]
+          ],
+          "uitleg": "Laudare, vocare en portare hebben ook actieve vormen. Hortari, loqui en sequi bestaan alleen met passieve vormen."
+        },
+        {
+          "casus": "Lees: Dux milites hortatur: 'Sequimini me! Nolite timere!' Milites ducem secuti sunt. Hostes victi sunt.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent hortatur?",
+              "opties": [
+                "hij spoort aan",
+                "hij wordt aangespoord",
+                "hij zal aansporen",
+                "zij sporen aan"
+              ],
+              "antwoord": 0,
+              "uitleg": "Hortari is een deponens: passieve vorm, actieve betekenis."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is Sequimini me?",
+              "opties": [
+                "een imperatief: volg me!",
+                "jullie worden door mij gevolgd",
+                "wij volgen mij overal",
+                "een infinitief: mij volgen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Sequimini is bij een deponens de imperatief meervoud: volg me, soldaten!"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent Hostes victi sunt?",
+              "opties": [
+                "De vijanden zijn overwonnen.",
+                "De vijanden hebben overwonnen.",
+                "De vijanden zullen winnen.",
+                "De vijanden overwinnen nu."
+              ],
+              "antwoord": 0,
+              "uitleg": "Victi sunt is perfectum passief van vincere (vici, victum): ze zijn overwonnen. Secuti sunt is bij een deponens actief: ze hebben gevolgd."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm betekent jullie worden geroepen?",
+          "opties": [
+            "vocamini",
+            "vocatis",
+            "vocabimini",
+            "vocamur"
+          ],
+          "antwoord": 0,
+          "uitleg": "-mini is jullie in het passief. Vocatis is jullie roepen, vocabimini jullie zullen geroepen worden, vocamur wij worden geroepen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de vergelijking?",
+          "rijen": [
+            "Elephantus maior est quam equus.",
+            "Leo fortior est cane.",
+            "Mons Olympus altissimus est.",
+            "Mus maior est quam elephantus.",
+            "Optimus betekent beter.",
+            "Peior is de overtreffende trap van malus."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Een muis is niet groter dan een olifant. Optimus is best, melior beter. Peior is de vergrotende trap: slechter; pessimus is de overtreffende."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In Leo fortior est cane staat cane in de [[*ablatief|accusatief|nominatief]], omdat er geen [[*quam|cum|ex]] staat.",
+          "uitleg": "Na een vergrotende trap staat quam met dezelfde naamval, of de ablatief zonder quam: sterker dan een hond."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk bijwoord past: Gladiator ... pugnat (heel dapper)?",
+          "opties": [
+            "fortissime",
+            "fortissimus",
+            "fortior",
+            "fortis"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hoe vecht hij? Een bijwoord: fortiter, fortius, fortissime. Fortissimus is het bijvoeglijk naamwoord."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe vertaal je Hic gladiator melius pugnat quam ille?",
+          "opties": [
+            "Deze gladiator vecht beter dan die.",
+            "Deze gladiator vecht het best van allemaal.",
+            "Die gladiator vecht beter dan deze.",
+            "Deze gladiator is beter dan die andere."
+          ],
+          "antwoord": 0,
+          "uitleg": "Melius is de vergrotende trap van het bijwoord bene. Hic verwijst naar dichtbij, ille naar verderaf."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Van welk onregelmatig werkwoord is de vorm?",
+          "kolommen": [
+            "ire",
+            "velle",
+            "nolle",
+            "ferre",
+            "fieri"
+          ],
+          "items": [
+            [
+              "eunt",
+              "ire"
+            ],
+            [
+              "vult",
+              "velle"
+            ],
+            [
+              "nolunt",
+              "nolle"
+            ],
+            [
+              "fert",
+              "ferre"
+            ],
+            [
+              "fit",
+              "fieri"
+            ],
+            [
+              "ibant",
+              "ire"
+            ]
+          ],
+          "uitleg": "Ibant is het imperfectum van ire: zij gingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent Puer gladiator fieri non vult; medicus fieri mavult?",
+          "opties": [
+            "Hij wil geen gladiator, maar liever arts worden.",
+            "De jongen kan geen gladiator worden; hij wordt arts.",
+            "De gladiator wil geen jongen zijn, maar liever arts.",
+            "De arts wil liever gladiator worden dan een jongen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Fieri is worden, non vult is wil niet, mavult is wil liever."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm hoort in: Frumentum a nautis in horrea ... (wordt gedragen)?",
+          "opties": [
+            "fertur",
+            "fert",
+            "ferunt",
+            "ferre"
+          ],
+          "antwoord": 0,
+          "uitleg": "Passief, enkelvoud: fertur. A nautis is de handelende persoon."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul in: Nolite [[timere]], amici! Cras Romam [[ibimus]].",
+          "extra": [
+            "timetis",
+            "imus"
+          ],
+          "uitleg": "Noli of nolite met een infinitief: vrees niet. Cras vraagt een futurum: ibimus."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin bevat een deponens in het perfectum?",
+          "opties": [
+            "Mercator diu locutus est.",
+            "Mercator diu laudatus est.",
+            "Mercator diu clamavit.",
+            "Mercator diu loquitur."
+          ],
+          "antwoord": 0,
+          "uitleg": "Locutus est is perfectum van loqui: hij heeft lang gesproken (actief). Laudatus est is gewoon passief: hij is geprezen. Loquitur is praesens."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de vergrotende trap van facilis?",
+          "opties": [
+            "facilior",
+            "facillimus",
+            "facilius est",
+            "facilissimus"
+          ],
+          "antwoord": 0,
+          "uitleg": "Facilior is gemakkelijker. Facillimus is de overtreffende trap, met -limus."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel de vorm aan de vertaling.",
+          "paren": [
+            [
+              "amabitur",
+              "hij zal bemind worden"
+            ],
+            [
+              "amabatur",
+              "hij werd bemind"
+            ],
+            [
+              "amatus est",
+              "hij is bemind geweest"
+            ],
+            [
+              "amari",
+              "bemind worden"
+            ]
+          ],
+          "extra": [
+            "hij bemint"
+          ],
+          "uitleg": "Hij bemint is actief: amat. De andere vormen zijn passief: futurum, imperfectum, perfectum en de infinitief."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt deze vorm van een onregelmatig werkwoord?",
+          "rijen": [
+            "volumus: wij willen",
+            "ferunt: zij dragen",
+            "tuli: ik heb gedragen",
+            "mavis: jij wil niet",
+            "fiunt: zij gaan",
+            "ite: hij gaat"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Mavis is jij wil liever, fiunt is zij worden en ite is de imperatief meervoud: ga!"
+        },
+        {
+          "type": "open",
+          "vraag": "Leg uit wat een deponens is aan iemand die het nog niet kent, met een voorbeeld uit de les.",
+          "antwoord": "Een deponens is een werkwoord dat er passief uitziet (met -tur of -ntur) maar dat je actief vertaalt. Hortatur betekent niet hij wordt aangespoord, maar hij spoort aan. Andere voorbeelden zijn loquitur (hij spreekt) en sequitur (hij volgt).",
+          "uitleg": "Geef minstens één voorbeeld met de vertaling."
+        }
+      ]
+    },
+    {
+      "titel": "Participium, AcI en teksten lezen — pittig",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees: Arion, cantor clarus, in nave ad Graeciam navigabat. Nautae, pecuniam eius cupientes, eum necare volebant. Arion, mortem timens, nautas oravit: 'Sinite me cantare!' Deinde in mare desiluit. Delphinus, cantu motus, Arionem in tergo ad litus portavit. (cantor: zanger; clarus: beroemd; cupientes: begerig naar; sinite: laat toe; delphinus: dolfijn; cantus: het gezang; tergum: de rug; litus: de kust)",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welk woord is een participium praesens?",
+              "opties": [
+                "timens",
+                "motus",
+                "clarus",
+                "cantor"
+              ],
+              "antwoord": 0,
+              "uitleg": "Timens, timentis: vrezend, terwijl hij vreesde. Motus is participium perfectum, clarus een bijvoeglijk naamwoord en cantor een zelfstandig naamwoord."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom wilden de zeelieden Arion doden?",
+              "opties": [
+                "Ze wilden zijn geld.",
+                "Hij zong te luid.",
+                "Hij was een vijand.",
+                "Ze vreesden de dolfijn."
+              ],
+              "antwoord": 0,
+              "uitleg": "Pecuniam eius cupientes: begerig naar zijn geld. Het participium geeft hier de reden."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe vertaal je Delphinus, cantu motus, Arionem portavit het best?",
+              "opties": [
+                "Ontroerd door het gezang droeg de dolfijn hem.",
+                "De dolfijn droeg Arion al zingend naar huis.",
+                "Arion, ontroerd door de dolfijn, droeg hem.",
+                "De dolfijn bewoog het gezang naar Arion toe."
+              ],
+              "antwoord": 0,
+              "uitleg": "Motus is participium perfectum passief en hoort bij delphinus. Cantu is een ablatief: door het gezang."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Naar wie verwijst eius in pecuniam eius?",
+              "opties": [
+                "naar Arion",
+                "naar de zeelieden",
+                "naar de dolfijn",
+                "naar Griekenland"
+              ],
+              "antwoord": 0,
+              "uitleg": "Eius is enkelvoud en verwijst naar iemand anders dan het onderwerp (nautae): naar Arion."
+            },
+            {
+              "type": "volgorde",
+              "vraag": "Zet het verhaal van Arion in de juiste volgorde.",
+              "opties": [
+                "Arion vaart naar Griekenland",
+                "de zeelieden willen hem doden",
+                "Arion vraagt om te mogen zingen",
+                "hij springt in zee",
+                "een dolfijn brengt hem naar de kust"
+              ],
+              "uitleg": "Deinde (daarna) helpt je de volgorde te volgen. Het participium timens zegt waarom Arion smeekt."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin bevat een AcI?",
+          "opties": [
+            "Nautae dicunt Arionem abesse.",
+            "Nautae Arionem in mare iaciunt.",
+            "Arion in mari cum delphino natat.",
+            "Arion, mortem timens, nautas orat."
+          ],
+          "antwoord": 0,
+          "uitleg": "Na dicunt volgt een accusatief (Arionem) met een infinitief (abesse): de zeelieden zeggen dat Arion weg is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe vertaal je Puto te verum dicere?",
+          "opties": [
+            "Ik denk dat jij de waarheid zegt.",
+            "Ik denk dat ik de waarheid zeg.",
+            "Jij denkt dat ik de waarheid spreek.",
+            "Ik zeg jou de waarheid te denken."
+          ],
+          "antwoord": 0,
+          "uitleg": "Puto (ik denk) met een AcI: te (jij, accusatief) verum dicere (de waarheid zeggen)."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In Arion dicit se cantorem esse verwijst se naar [[*Arion zelf|iemand anders|de zeelieden]] en cantorem staat in de accusatief omdat het [[*naamwoordelijk gezegde in de AcI is|lijdend voorwerp van dicit is|een aanspreking is]].",
+          "uitleg": "Se verwijst in een AcI naar het onderwerp van de hoofdzin. Het naamwoordelijk gezegde congrueert met se: accusatief."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over het participium?",
+          "rijen": [
+            "Een participium perfectum is meestal passief.",
+            "Bij een deponens is het participium perfectum actief.",
+            "Een participium congrueert met zijn woord.",
+            "Timens betekent gevreesd.",
+            "Motus is een participium praesens.",
+            "Een participium heeft geen geslacht."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Timens betekent vrezend (praesens). Motus is participium perfectum. Een participium heeft wel geslacht, getal en naamval."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom staat Arionem vooraan in Arionem nautae necare volebant?",
+          "opties": [
+            "om de nadruk op Arion te leggen",
+            "omdat het het onderwerp is",
+            "omdat het een vocatief is",
+            "omdat een accusatief altijd vooraan staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Arionem is lijdend voorwerp; de zeelieden (nautae) zijn het onderwerp. Een woord vooraan zetten geeft nadruk: Arion, die wilden ze doden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zin staat een hyperbaton?",
+          "opties": [
+            "Magnam Arion pecuniam habebat.",
+            "Arion magnam pecuniam habebat.",
+            "Arion pecuniam habebat.",
+            "Pecuniam Arion habebat."
+          ],
+          "antwoord": 0,
+          "uitleg": "Magnam en pecuniam horen bij elkaar, maar Arion staat ertussen. Zo valt magnam extra op: héél veel geld."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul in: Nautae Arionem [[cantantem]] audiverunt. Delphinus, cantu [[motus]], eum servavit.",
+          "extra": [
+            "cantans",
+            "motum"
+          ],
+          "uitleg": "Cantantem hoort bij Arionem (accusatief): ze hoorden Arion zingen. Motus hoort bij delphinus (nominatief)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je kent het woord litus niet. Wat helpt je het best?",
+          "opties": [
+            "Het Franse littoral en de zin.",
+            "Het Nederlandse woord lid of lijst.",
+            "Het Engelse woord little (klein).",
+            "Het Nederlandse woord liter voor water."
+          ],
+          "antwoord": 0,
+          "uitleg": "Littoral (kust) in het Frans, en een dolfijn die iemand naar een plaats brengt: de kust. Dwaalsporen zoals liter of little helpen niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekst past het best bij het verhaal van Arion?",
+          "opties": [
+            "een sage met een wonder",
+            "een brief aan een vriend",
+            "een wet van de staat",
+            "een verslag van een veldslag"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een dolfijn die een zanger redt: een sage met een wonderlijke wending, zoals bij Androclus en de leeuw."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm hoort in: Magister dicit discipulos bene ... (dat de leerlingen goed leren)?",
+          "opties": [
+            "discere",
+            "discunt",
+            "discentes",
+            "discant"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na dicit: een AcI. Discipulos in de accusatief, en de persoonsvorm als infinitief: discere."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe vertaal je Romani hostes fugientes viderunt het best?",
+          "opties": [
+            "De Romeinen zagen de vijanden vluchten.",
+            "De vluchtende Romeinen zagen de vijanden.",
+            "De vijanden zagen de Romeinen vluchten.",
+            "De Romeinen vluchtten voor de vijanden."
+          ],
+          "antwoord": 0,
+          "uitleg": "Fugientes is accusatief, want het hoort bij hostes, het lijdend voorwerp van viderunt."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Participium praesens of participium perfectum?",
+          "kolommen": [
+            "praesens",
+            "perfectum"
+          ],
+          "items": [
+            [
+              "cupientes",
+              "praesens"
+            ],
+            [
+              "motus",
+              "perfectum"
+            ],
+            [
+              "timens",
+              "praesens"
+            ],
+            [
+              "servatus",
+              "perfectum"
+            ],
+            [
+              "natantem",
+              "praesens"
+            ],
+            [
+              "locutus",
+              "perfectum"
+            ]
+          ],
+          "uitleg": "Praesens: -ns, -ntis (tegelijk). Perfectum: -tus of -sus (eerder). Locutus is van het deponens loqui: die gesproken had."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het leesbegrip aan wat het is.",
+          "paren": [
+            [
+              "leeseenheid",
+              "woorden die bij elkaar horen"
+            ],
+            [
+              "signaalwoord",
+              "toont het verband tussen zinnen"
+            ],
+            [
+              "verwijswoord",
+              "staat voor iets wat al genoemd is"
+            ],
+            [
+              "inversie",
+              "een woord vooraan voor de nadruk"
+            ],
+            [
+              "hyperbaton",
+              "woorden die bij elkaar horen, uit elkaar gezet"
+            ]
+          ],
+          "extra": [
+            "een fout van de schrijver"
+          ],
+          "uitleg": "Inversie en hyperbaton zijn geen fouten: de schrijver kiest ze om iets in de verf te zetten."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Volgt er na dit werkwoord vaak een AcI?",
+          "rijen": [
+            "sperat (hoopt)",
+            "narrat (vertelt)",
+            "navigat (vaart)",
+            "desilit (springt naar beneden)",
+            "natat (zwemt)"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Een AcI volgt na werkwoorden van zeggen, denken, weten, hopen of zien. Varen, springen en zwemmen horen daar niet bij."
+        },
+        {
+          "type": "open",
+          "vraag": "Vat het verhaal van Arion samen in twee zinnen. Leg daarna uit welk woord in de tekst zegt waarom de dolfijn hem helpt.",
+          "antwoord": "Arion is een beroemde zanger die op een schip door de zeelieden bedreigd wordt omdat ze zijn geld willen. Hij springt in zee en een dolfijn brengt hem veilig naar de kust. Cantu motus zegt waarom: de dolfijn was ontroerd door zijn gezang.",
+          "uitleg": "Zoek het participium bij delphinus."
+        }
+      ]
+    }
+  ]
+}

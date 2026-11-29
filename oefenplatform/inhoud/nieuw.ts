@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Nieuw in Spark: Latijn, als extra",
+    tekst:
+      "Latijn begint op school al in het 1ste middelbaar. Daarom staat het nu ook in Spark, als iets extra van ons: het hoort niet bij de examens van de Examencommissie. In twintig hoofdstukken leer je Latijn lezen, van de uitspraak en de naamvallen tot de werkwoordstijden, het deelwoord en de accusativus met infinitivus. Elk hoofdstuk heeft een kort Latijns tekstje over het leven in Rome: het huis, de school, de thermen, het leger, de goden en de gladiatoren. Bij elk hoofdstuk horen twintig vragen, een leerbundel, een oefenbundel en een uitlegblad. Er zijn ook pittige vragen, een uitdaging en een eigen niveau in de begrippenarena. De leerstof volgt het leerplan Klassieke talen van de 1ste graad.",
+    link: { tekst: "Naar Latijn in Spark", href: "/niveaus/spark/latijn" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Frans Spark en Boost dubbele finaliteit: meer leesteksten en grammatica",
     tekst:
       "Nu hebben ook Frans in Spark en in Boost dubbele finaliteit de twee nieuwe onderdelen, elk met twee keer twintig vragen. In Grammatica toepassen kies je zelf de juiste vorm of het juiste woordje in een zin, een berichtje of een mail, en zoek je foutjes zoals bij het nalezen. In Begrijpend lezen krijg je een langere Franse tekst die bovenaan blijft staan terwijl je de vragen maakt: in Spark een affiche van een sportkamp en een verhaal over een verdwenen kat, in Boost dubbele finaliteit een infoblad van een kinderopvang en een verhaal over een eerste werkdag in een winkel. Tik op een gekleurd woord voor de vertaling. Bij alles horen een leerbundel en een oefenbundel om af te drukken.",

@@ -1,0 +1,74 @@
+{
+ "vak": "Latijn",
+ "titel": "Bijvoeglijke naamwoorden en congruentie (bonus): slaven en vrije mensen",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Een bijvoeglijk naamwoord heeft drie geslachten: bonus (mannelijk) gaat zoals avus, bona (vrouwelijk) zoals rosa, bonum (onzijdig) zoals donum."
+    },
+    {
+     "soort": "tekst",
+     "html": "Congruentie: het bijvoeglijk naamwoord neemt hetzelfde geslacht, getal en dezelfde naamval aan als het woord waarbij het hoort. Servum bonum: accusatief enkelvoud mannelijk. Ancillae bonae: nominatief meervoud vrouwelijk."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let op: de uitgang is niet altijd gelijk. Nauta (de zeeman) gaat zoals rosa, maar is mannelijk: nauta bonus."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een bijvoeglijk naamwoord kan ook naamwoordelijk gezegde zijn, met esse (zijn): Servus doctus est = de slaaf is geleerd. Ook dan congrueert het met het onderwerp: Servi miseri sunt."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert het bijvoeglijk naamwoord bonus, bona, bonum (goed) en hoe het zich aanpast aan zijn zelfstandig naamwoord. Het tekstje gaat over Syrus, een slaaf uit Griekenland, die na vele jaren vrij wordt."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>In foro est mercatus servorum. Ibi stant multi servi et ancillae. Servi miseri sunt. Mercator servum Graecum laudat: 'Servus meus doctus et bonus est!' Dominus Lucius servum doctum emit. Nunc Syrus in villa Lucii habitat. Syrus filios domini docet. Lucius servum bonum amat. Post multos annos Lucius Syrum liberat. Nunc Syrus libertus est. Libertus pilleum portat. Syrus laetus est.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over slaven en vrijgelatenen in Rome: K. Bradley, Slavery and Society at Rome (Cambridge, 1994).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mercatus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de markt, de verkoop</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>stant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">staan</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ancillae</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de slavinnen, de dienstmeisjes</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>miseri</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ongelukkig, ellendig</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Graecum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Grieks</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>meus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mijn</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>doctus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geleerd, knap</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>emit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">koopt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Nunc</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nu</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>docet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderwijst, geeft les aan</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Post</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">na</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>annos</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van annus, het jaar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>liberat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">maakt vrij, laat vrij</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>libertus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de vrijgelatene</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>pilleum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van pilleus, het vilten mutsje van een vrijgelatene</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Bonus gaat zoals avus, bona zoals rosa en bonum zoals donum.</li><li>Servos is mannelijk: servos bonos. Rosam is vrouwelijk: rosam bonam. Avi is mannelijk nominatief meervoud: avi boni.</li><li>Geslacht, getal en naamval moeten gelijk zijn. De uitgang hoeft niet altijd gelijk te zijn.</li><li>Nauta gaat zoals rosa, maar een zeeman is mannelijk. Dus nauta bonus.</li><li>Met esse vormt een bijvoeglijk naamwoord het naamwoordelijk gezegde: de slaaf is geleerd. Het staat in de nominatief, net als het onderwerp.</li><li>Het naamwoordelijk gezegde congrueert met het onderwerp: servi is nominatief meervoud, dus miseri ook.</li><li>Servum is accusatief enkelvoud mannelijk, dus bonum. Ancillae is nominatief meervoud vrouwelijk, dus miserae.</li><li>In foro est mercatus servorum: op het forum is een slavenmarkt.</li><li>Servus meus doctus et bonus est: zo prijst de koopman hem aan. Lucius koopt servum doctum.</li><li>Lucius Syrum liberat: hij laat hem vrij. Syrus laetus est: hij is blij.</li><li>Een libertus was een slaaf die door zijn heer was vrijgelaten. Het woord liberare (vrijlaten) zit erin.</li><li>Libertus pilleum portat: de pilleus was een vilten muts. Hij was een teken van vrijheid.</li><li>Rijke Romeinen wilden dat hun kinderen ook Grieks leerden, de taal van de wetenschap en de literatuur. Geleerde Griekse slaven gaven die les.</li><li>Mannelijk -us, vrouwelijk -a, onzijdig -um. Doctum kan ook bij donum horen, maar alleen servus kan doctus zijn: een geschenk is niet geleerd.</li><li>Ancillas is accusatief meervoud vrouwelijk, dus bonas.</li><li>Lucius is onderwerp, servum bonum lijdend voorwerp: bonum congrueert met servum.</li><li>Bonus staat er als extra: dat woord gebruik je in het Nederlands gewoon zoals het is. Let op: annuleren komt niet van annus, maar van nullus (geen).</li><li>Bonis bestaat, maar als datief of ablatief meervoud. Bonarum en bonorum zijn genitief meervoud, bono is datief of ablatief.</li><li>Onderwerp in de nominatief meervoud servi, gezegde laeti dat congrueert, en sunt omdat het meervoud is.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Bonus gaat zoals avus, bona zoals rosa en bonum zoals donum.",
+  "Servos is mannelijk: servos bonos.",
+  "Geslacht, getal en naamval moeten gelijk zijn.",
+  "Nauta gaat zoals rosa, maar een zeeman is mannelijk.",
+  "Met esse vormt een bijvoeglijk naamwoord het naamwoordelijk gezegde: de slaaf is geleerd."
+ ]
+}

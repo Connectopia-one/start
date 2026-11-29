@@ -1,0 +1,78 @@
+{
+ "vak": "Latijn",
+ "titel": "Onderwerp en lijdend voorwerp: nominatief en accusatief (rosa, avus, donum)",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Het onderwerp (wie of wat doet iets?) staat in de nominatief. Het lijdend voorwerp (wie of wat ondergaat het?) staat in de accusatief."
+    },
+    {
+     "soort": "tekst",
+     "html": "Drie modellen:<br>rosa (de roos): nominatief rosa, meervoud rosae; accusatief rosam, meervoud rosas.<br>avus (de grootvader): nominatief avus, meervoud avi; accusatief avum, meervoud avos.<br>donum (het geschenk): nominatief donum, meervoud dona; accusatief donum, meervoud dona."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let op: bij donum zijn nominatief en accusatief gelijk. Dan moet je uit de zin afleiden wat onderwerp is."
+    },
+    {
+     "soort": "tekst",
+     "html": "De persoonsvorm staat vaak achteraan. Eindigt hij op -t, dan is het onderwerp enkelvoud. Eindigt hij op -nt, dan is het meervoud."
+    },
+    {
+     "soort": "tekst",
+     "html": "Het Latijn heeft geen lidwoord. Rosa kan dus de roos of een roos betekenen. Kies wat in het Nederlands het best past."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "In het Nederlands zie je aan de plaats in de zin wie iets doet. In het Latijn zie je dat aan de uitgang van het woord. Je leert de eerste twee naamvallen: de nominatief voor het onderwerp en de accusatief voor het lijdend voorwerp. Het tekstje gaat over een Romeinse familie."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Familia Romana in villa habitat. Avus et avia in villa habitant. Avus hortum curat. Avia rosas amat. Filius Quintus equum habet. Quintus equum amat. Filia Cornelia columbam habet. Hodie avus et avia dona dant. Avus Quinto gladium ligneum dat. Cornelia rosam portat. Servi cenam parant. Familia laeta est.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Familia</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de familie, het gezin (met de slaven erbij)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>villa</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de villa, het landhuis</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>habitat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">woont</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>avia</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de grootmoeder</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>hortum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van hortus, de tuin</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>curat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verzorgt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>amat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">houdt van</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Filius</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de zoon</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>equum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van equus, het paard</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>habet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">heeft</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Filia</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de dochter</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>columbam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van columba, de duif</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Hodie</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vandaag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>dant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geven</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Quinto</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aan Quintus</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>gladium</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van gladius, het zwaard</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>ligneum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">houten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Servi</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de slaven</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cenam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van cena, het avondmaal</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>parant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">maken klaar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>laeta</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">blij</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Het onderwerp staat in de nominatief: Avus hortum curat. Avus is het onderwerp.</li><li>Het lijdend voorwerp staat in de accusatief: Avia rosas amat. Rosas is het lijdend voorwerp.</li><li>Rosa en rosae, avus en avi zijn nominatief. Rosam, rosas, avum en avos zijn accusatief: de m of de s achteraan is het teken.</li><li>Avi is nominatief meervoud, de accusatief meervoud is avos. Rosae is nominatief meervoud. Donum kan wel onderwerp zijn: nominatief en accusatief zijn gelijk.</li><li>Avia staat in de nominatief en doet iets: de grootmoeder houdt van rozen.</li><li>Equum is accusatief van equus: Quintus heeft een paard.</li><li>Avia is onderwerp, rosas lijdend voorwerp. In het Latijn staat het werkwoord achteraan; in het Nederlands zet je het vooraan.</li><li>Avus et avia zijn twee personen samen: daarom habitant met -nt, zij wonen.</li><li>Quintus heeft een paard. De slaven (servi) maken het avondmaal klaar. Familia laeta est: de familie is blij.</li><li>Avus Quinto gladium ligneum dat: de grootvader geeft Quintus een houten zwaard. Ligneum zie je terug in lignine, de houtstof.</li><li>Servi cenam parant. Servi is nominatief meervoud van servus, net als avi van avus. In een Romeinse familia hoorden de slaven erbij.</li><li>Rosam is lijdend voorwerp en staat in de accusatief. Servi is onderwerp en staat in de nominatief.</li><li>Bij het model donum zijn nominatief en accusatief gelijk: donum en dona. De betekenis van de zin beslist dan.</li><li>Avus et avia is het onderwerp, dona het lijdend voorwerp en dant betekent geven.</li><li>De rozen ondergaan het: lijdend voorwerp, meervoud, dus accusatief meervoud rosas. Rosam is enkelvoud.</li><li>Het onderwerp staat in de nominatief, en meervoud: avi. Amant met -nt toont dat het onderwerp meervoud is.</li><li>Een filiaal is als een dochter van de hoofdzaak. Een colombofiel is een duivenmelker. Villa staat er als extra: dat woord is in het Nederlands gewoon villa gebleven.</li><li>Laetus, laeta betekent blij. De voornaam Leticia komt van laetitia, blijdschap.</li><li>Onderwerp vooraan, lijdend voorwerp in de accusatief, en de persoonsvorm achteraan: Filia columbam habet.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Het onderwerp staat in de nominatief: Avus hortum curat.",
+  "Het lijdend voorwerp staat in de accusatief: Avia rosas amat.",
+  "Rosa en rosae, avus en avi zijn nominatief.",
+  "Avi is nominatief meervoud, de accusatief meervoud is avos.",
+  "Avia staat in de nominatief en doet iets: de grootmoeder houdt van rozen."
+ ]
+}

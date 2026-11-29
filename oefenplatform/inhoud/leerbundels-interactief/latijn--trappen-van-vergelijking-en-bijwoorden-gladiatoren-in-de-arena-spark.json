@@ -1,0 +1,74 @@
+{
+ "vak": "Latijn",
+ "titel": "Trappen van vergelijking en bijwoorden: gladiatoren in de arena",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "De trappen van vergelijking: stellende trap (fortis, sterk), vergrotende trap (fortior, sterker) en overtreffende trap (fortissimus, de sterkste of heel sterk).<br>Vergrotende trap: -ior (onzijdig -ius), gaat verder als de derde verbuiging: fortior, fortioris.<br>Overtreffende trap: -issimus, -a, -um, gaat zoals bonus. Woorden op -er krijgen -rimus: celer, celerrimus (snelst). Facilis en similis krijgen -limus: facillimus."
+    },
+    {
+     "soort": "tekst",
+     "html": "Onregelmatig: bonus, melior, optimus (goed, beter, best); malus, peior, pessimus (slecht); magnus, maior, maximus (groot); parvus, minor, minimus (klein); multi, plures, plurimi (veel)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Vergelijken: fortior quam Spartacus = sterker dan Spartacus. Zonder quam staat het woord in de ablatief: fortior Spartaco. Zo is ook similis (gelijkend op) met een datief.<br>De overtreffende trap kan ook absoluut zijn: fortissimus = zeer sterk."
+    },
+    {
+     "soort": "tekst",
+     "html": "Bijwoorden: bij bonus-woorden -e (longe, ver), bij de derde verbuiging -(i)ter (fortiter, dapper; celeriter, snel). Vergrotende trap -ius (fortius), overtreffende trap -issime (fortissime). Onregelmatig: bene, melius, optime (goed, beter, best)."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert vergelijken: sterk, sterker, het sterkst. Je leert ook bijwoorden maken: dapper vechten, snel lopen. Het tekstje speelt in het amfitheater, waar twee gladiatoren tegen elkaar vechten."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Hodie in amphitheatro magna turba est. Duo gladiatores in arenam veniunt. Flamma est fortissimus gladiator Romae. Celadus est celerior quam Flamma, sed minor. Gladiatores fortiter pugnant. Celadus celerrime currit, Flamma gladium magnum tenet. Turba magna voce clamat. Post longam pugnam Flamma Celadum vincit. Celadus vulneratus est. Turba clamat: 'Mitte! Bene pugnavit!' Editor ludorum Celadum servat. Hic est optimus dies huius anni!</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over gladiatoren: K. Hopkins en M. Beard, The Colosseum (Londen, 2005).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>amphitheatro</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het amfitheater, zoals het Colosseum</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>turba</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de menigte</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>gladiatores</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de gladiatoren, zwaardvechters (gladiator)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>arenam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van arena, de zandvloer van het amfitheater</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>quam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dan (bij een vergelijking)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>tenet</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">houdt vast (tenere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>voce</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">met de stem (vox, vocis)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>pugnam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van pugna, het gevecht</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>vulneratus est</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">is gewond</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Mitte</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">laat hem gaan!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Editor ludorum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de organisator van de spelen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>servat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">redt, spaart (servare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>huius anni</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van dit jaar</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Vergrotende trap op -ior: fortior, sterker. Fortissimus is de overtreffende trap, fortiter het bijwoord.</li><li>-issimus is de overtreffende trap. Flamma is de sterkste gladiator van Rome.</li><li>Bonissimus bestaat niet: bonus, melior, optimus is onregelmatig. Leer die vormen goed van buiten.</li><li>Minor hoort bij parvus. Celer krijgt -rimus: celerrimus. Peior betekent slechter.</li><li>Na een vergrotende trap staat quam (dan), of het vergeleken woord in de ablatief. Flamma is hier ablatief, met een lange a.</li><li>Een bijwoord zegt hoe iets gebeurt (dapper vechten). Een bijvoeglijk naamwoord zegt iets over een naamwoord (een dappere gladiator).</li><li>Fortiter is een bijwoord: dapper, krachtig. Het zegt hoe ze vechten.</li><li>Bonus heeft een onregelmatig bijwoord: bene, goed. Melius is beter, optime best.</li><li>Celadus est celerior quam Flamma, sed minor: sneller, maar kleiner.</li><li>Celadus is minor, kleiner. De organisator spaart hem (servat). Post longam pugnam: na een lang gevecht.</li><li>Bene pugnavit: hij heeft goed gevochten. Een dappere verliezer kon gespaard worden.</li><li>Editor ludorum Celadum servat. De menigte roept, maar de editor beslist.</li><li>Sterker dan: vergrotende trap fortior. Hoe loopt hij? Heel snel: bijwoord celerrime.</li><li>Optimus is de overtreffende trap van bonus: de beste.</li><li>Het bijwoord krijgt -ius in de vergrotende trap: fortius, dapperder. Fortior is het bijvoeglijk naamwoord.</li><li>Magnus, maior, maximus. Magnissimus bestaat niet.</li><li>De meeste gladiatoren waren slaven of krijgsgevangenen, getraind in een gladiatorenschool. Sommigen werden beroemd, en een enkeling werd vrijgelaten.</li><li>Zwaard is een Germaans woord. Van gladius (zwaard) komt wel gladiator, en de bloem gladiool, met bladeren als zwaarden.</li><li>Post longam pugnam zegt wanneer het gevecht beslist wordt.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Vergrotende trap op -ior: fortior, sterker.",
+  "-issimus is de overtreffende trap.",
+  "Bonissimus bestaat niet: bonus, melior, optimus is onregelmatig.",
+  "Minor hoort bij parvus.",
+  "Na een vergrotende trap staat quam (dan), of het vergeleken woord in de ablatief."
+ ]
+}

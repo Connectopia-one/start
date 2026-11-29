@@ -1,0 +1,285 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Uitdaging — alles door elkaar",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: Romulus, a lupa servatus, urbem novam aedificavit. Wat betekent a lupa servatus?",
+          "opties": [
+            "gered door een wolvin",
+            "terwijl hij een wolvin redde",
+            "met een geredde wolvin",
+            "die een wolvin had gered"
+          ],
+          "antwoord": 0,
+          "uitleg": "Servatus is participium perfectum passief, a lupa de handelende persoon: die door een wolvin gered was."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke naamval is het vetgedrukte woord? Servus DOMINI aquam DOMINO dat; DOMINUS SERVUM laudat; 'DOMINE!' clamat servus.",
+          "kolommen": [
+            "nominatief",
+            "genitief",
+            "datief",
+            "accusatief",
+            "vocatief"
+          ],
+          "items": [
+            [
+              "domini",
+              "genitief"
+            ],
+            [
+              "domino",
+              "datief"
+            ],
+            [
+              "dominus",
+              "nominatief"
+            ],
+            [
+              "servum",
+              "accusatief"
+            ],
+            [
+              "domine",
+              "vocatief"
+            ]
+          ],
+          "uitleg": "De slaaf van de heer geeft water aan de heer; de heer prijst de slaaf; Heer!, roept de slaaf."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt deze vertaling?",
+          "rijen": [
+            "audiebant: zij hoorden",
+            "capiet: hij zal nemen",
+            "laudatus est: hij is geprezen",
+            "hortatur: hij wordt aangespoord",
+            "ibimus: wij gingen",
+            "fortior: het sterkst"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Hortatur is een deponens: hij spoort aan. Ibimus is futurum: wij zullen gaan. Fortior is sterker."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Scio Iuliam laetam esse betekent ik weet [[*dat Julia blij is|dat ik blij ben met Julia|Julia blij te maken]]. Het is een [[*accusativus met infinitivus|ablatief van middel|imperatief]].",
+          "uitleg": "Na scio volgt een AcI: Iuliam (onderwerp in de accusatief), laetam esse (persoonsvorm als infinitief)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm hoort niet bij de derde verbuiging?",
+          "opties": [
+            "rosam",
+            "ducem",
+            "corpore",
+            "militibus"
+          ],
+          "antwoord": 0,
+          "uitleg": "Rosam is de accusatief van rosa, de eerste verbuiging. Ducem, corpore en militibus horen bij de derde."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe zeg je: de slavinnen worden door de meesteres geprezen?",
+          "opties": [
+            "Ancillae a domina laudantur.",
+            "Ancillae dominam laudant.",
+            "Ancillas domina laudat.",
+            "Ancillae a domina laudant."
+          ],
+          "antwoord": 0,
+          "uitleg": "Passief: laudantur. De handelende persoon: a domina. Ancillas domina laudat is actief: de meesteres prijst de slavinnen."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel de vorm van ire aan de betekenis.",
+          "paren": [
+            [
+              "eo",
+              "ik ga"
+            ],
+            [
+              "eunt",
+              "zij gaan"
+            ],
+            [
+              "ibat",
+              "hij ging"
+            ],
+            [
+              "ibunt",
+              "zij zullen gaan"
+            ],
+            [
+              "ite!",
+              "ga! (meer personen)"
+            ]
+          ],
+          "extra": [
+            "hij wil"
+          ],
+          "uitleg": "Hij wil is vult, van velle."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin is juist?",
+          "opties": [
+            "Puellae bonae sunt.",
+            "Puellae boni sunt.",
+            "Puella bonae est.",
+            "Puellas bonas sunt."
+          ],
+          "antwoord": 0,
+          "uitleg": "Onderwerp in de nominatief, het gezegde congrueert: puellae bonae sunt."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul in: Heri Marcus in thermis [[fuit]]. Cras ad Circum [[ibit]].",
+          "extra": [
+            "erit",
+            "iit"
+          ],
+          "uitleg": "Gisteren: perfectum van esse, fuit. Morgen: futurum van ire, ibit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent Hic gladiator fortissime omnium pugnavit?",
+          "opties": [
+            "Deze gladiator vocht het dapperst van allen.",
+            "Die gladiator vocht dapper met allen.",
+            "Deze sterke gladiator vocht tegen allen.",
+            "Alle gladiatoren vochten heel dapper."
+          ],
+          "antwoord": 0,
+          "uitleg": "Hic is deze, fortissime het bijwoord in de overtreffende trap, omnium van allen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de Romeinse wereld?",
+          "rijen": [
+            "De graven lagen langs de wegen buiten de stad.",
+            "Een aquaduct bracht water naar de stad.",
+            "In het Circus Maximus waren wagenrennen.",
+            "Vrouwen stemden in de volksvergadering.",
+            "Gladiatoren waren meestal rijke burgers.",
+            "Een libertus was een vrij geboren Romein."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Vrouwen konden niet stemmen. Gladiatoren waren meestal slaven of krijgsgevangenen. Een libertus was een vrijgelaten slaaf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In Marcus amicum suum vocat, sed ille eum non audit verwijst eum naar:",
+          "opties": [
+            "Marcus",
+            "de vriend",
+            "een derde persoon",
+            "niemand"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ille is de vriend (die hoort niet), eum is Marcus, die eerder genoemd werd. Suum verwijst naar het onderwerp Marcus: zijn eigen vriend."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm van res past in: Multae ... in foro venduntur (veel dingen worden verkocht)?",
+          "opties": [
+            "res",
+            "rem",
+            "rerum",
+            "rebus"
+          ],
+          "antwoord": 0,
+          "uitleg": "Onderwerp, meervoud: nominatief res. Venduntur is passief meervoud."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de stappen bij een ongeziene tekst in een goede volgorde.",
+          "opties": [
+            "titel en inleiding lezen",
+            "persoonsvorm en onderwerp zoeken",
+            "signaal- en verwijswoorden volgen",
+            "de tekst samenvatten"
+          ],
+          "uitleg": "Eerst het geheel, dan de zinnen, dan opnieuw het geheel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk Nederlands woord komt van een ander Latijns woord dan de rest?",
+          "opties": [
+            "portemonnee",
+            "deporteren",
+            "transport",
+            "portaal"
+          ],
+          "antwoord": 3,
+          "uitleg": "Portaal komt van porta (deur). Portemonnee, deporteren en transport komen van portare (dragen)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe spreek je Caesar en Cicero uit, zoals de Romeinen zelf?",
+          "opties": [
+            "Kaisar en Kikero",
+            "Sesar en Sisero",
+            "Tsjezar en Tsjitsjero",
+            "Kaisar en Sisero"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ae klinkt als ai en de c altijd als k."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin heeft een deponens?",
+          "opties": [
+            "Mercator diu loquitur.",
+            "Mercator diu laudatur.",
+            "Mercator diu clamat.",
+            "Mercator diu vocatur."
+          ],
+          "antwoord": 0,
+          "uitleg": "Loquitur ziet er passief uit, maar betekent hij spreekt. Laudatur en vocatur zijn gewoon passief: hij wordt geprezen, geroepen."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Leo maior est equo: equo staat in de [[*ablatief|datief|genitief]], en maior is de [[*vergrotende trap van magnus|overtreffende trap van magnus|vergrotende trap van multus]].",
+          "uitleg": "Na een vergrotende trap zonder quam staat de ablatief. Magnus, maior, maximus."
+        },
+        {
+          "type": "open",
+          "vraag": "Welk hoofdstuk van Latijn in Spark vond je het boeiendst, en wat leerde je erin over de Romeinen?",
+          "antwoord": "Bijvoorbeeld: het hoofdstuk over de thermen en het circus. Ik leerde dat Romeinen bijna elke dag naar de thermen gingen om te sporten, te baden en vrienden te zien, en dat ze voor een kleur supporterden in de wagenrennen.",
+          "uitleg": "Er is geen enkel juist antwoord."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de beste vertaling van Androclus, leonem videns, timebat?",
+          "opties": [
+            "Toen Androclus de leeuw zag, was hij bang.",
+            "Androclus, door de leeuw gezien, was bang.",
+            "De leeuw zag Androclus en was bang.",
+            "Androclus zag de bange leeuw."
+          ],
+          "antwoord": 0,
+          "uitleg": "Videns is participium praesens bij Androclus: terwijl hij de leeuw zag. Leonem is het lijdend voorwerp."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "De derde verbuiging (dux, corpus, fortis): het Romeinse leger",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Bij de derde verbuiging ken je de stam pas uit de genitief: dux, ducis (stam duc-), corpus, corporis (stam corpor-). Daarom leer je de genitief er altijd bij."
+    },
+    {
+     "soort": "tekst",
+     "html": "dux (mannelijk of vrouwelijk): nominatief dux, genitief ducis, datief duci, accusatief ducem, ablatief duce. Meervoud: duces, ducum, ducibus, duces, ducibus.<br>corpus (onzijdig): corpus, corporis, corpori, corpus, corpore. Meervoud: corpora, corporum, corporibus, corpora, corporibus.<br>fortis: mannelijk en vrouwelijk fortis, onzijdig forte. Genitief fortis, datief en ablatief forti, accusatief fortem (onzijdig forte). Meervoud fortes (onzijdig fortia), genitief fortium, datief en ablatief fortibus."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let op: bij een onzijdig woord zijn nominatief en accusatief altijd gelijk, en het meervoud eindigt op -a: corpora, fortia. En een bijvoeglijk naamwoord van de derde verbuiging kan bij een woord van een andere verbuiging horen: servus fortis, puella fortis."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Veel Latijnse woorden gaan niet zoals rosa, avus of donum. Ze horen bij de derde verbuiging: dux (de leider), corpus (het lichaam) en het bijvoeglijk naamwoord fortis (dapper, sterk). Het tekstje speelt in een Romeins legerkamp."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Legio Romana in castris est. Dux legionis est Gaius. Gaius dux fortis est. Milites ducem amant. Mane milites arma capiunt et in campum ambulant. Ibi corpora exercent: currunt, saliunt, pila iaciunt. Centurio milites monet: 'Milites, fortes estis! Sed etiam hostes fortes sunt.' Subito nuntius in castra venit. Nuntius duci litteras dat: 'Hostes prope flumen sunt!' Dux milites vocat. Milites arma capiunt.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over het Romeinse leger: A. Goldsworthy, The Complete Roman Army (Londen, 2003).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Legio</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het legioen, een legerafdeling van ongeveer 5000 soldaten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>castris</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het legerkamp (castra, altijd meervoud)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>legionis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van het legioen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Milites</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de soldaten (miles, militis)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Mane</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">'s morgens</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>arma</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de wapens</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>campum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van campus, het veld</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>exercent</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">oefenen, trainen (exercere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>currunt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lopen (currere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>saliunt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">springen (salire)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>pila</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de werpsperen (pilum)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>iaciunt</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">werpen (iacere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Centurio</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de centurio, een officier over honderd man</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>etiam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ook</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>hostes</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de vijanden (hostis, hostis)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Subito</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">plots</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>nuntius</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de bode</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>litteras</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de brief</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>flumen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de rivier (flumen, fluminis)</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Bij de derde verbuiging verandert de stam: dux, duc-is. Alle andere vormen bouw je op die stam.</li><li>Milites ducem amant: de soldaten houden van hun leider. Ducem is lijdend voorwerp.</li><li>Corpus is onzijdig: de accusatief is ook corpus. De genitief meervoud van dux is ducum. Fortis kan ook genitief enkelvoud zijn.</li><li>Hostes en milites kunnen nominatief en accusatief meervoud zijn. Kijk naar het werkwoord: sunt heeft een onderwerp nodig, vocat een lijdend voorwerp.</li><li>Bij onzijdige woorden eindigt het meervoud van nominatief en accusatief altijd op -a: dona, corpora, flumina.</li><li>Fortis is mannelijk en vrouwelijk. Puella is vrouwelijk nominatief: puella fortis est.</li><li>Corpus is onzijdig. Het onzijdige van fortis is forte.</li><li>Dux legionis est Gaius: Gaius is de leider van het legioen. Legionis is genitief van legio.</li><li>Ibi corpora exercent: ze oefenen hun lichaam. Ze lopen, springen en werpen speren.</li><li>De vijanden zijn prope flumen, bij de rivier. De soldaten werpen pila, speren. Gaius is dux fortis.</li><li>Hostes prope flumen sunt: de vijanden zijn dicht bij de rivier. Flumen is de rivier.</li><li>Nuntius is onderwerp, duci datief (aan de leider), litteras lijdend voorwerp.</li><li>Ducem is lijdend voorwerp in de accusatief. Fortis congrueert met dux, mannelijk nominatief.</li><li>Corpus, corporis, corpori, corpus, corpore. Corpori is de datief.</li><li>Campus gaat zoals avus. Miles, militis, flumen, fluminis en hostis, hostis horen bij de derde verbuiging.</li><li>Centurio komt van centum, honderd. Een centurie had ongeveer tachtig tot honderd soldaten.</li><li>Vuist is een Germaans woord. Leuk weetje: van castra komen plaatsnamen op -chester, zoals Manchester, en kamp komt van campus.</li><li>Van de leiders: genitief meervoud, ducum. Ducis is genitief enkelvoud.</li><li>Subito (plots) is het keerpunt in de tekst: dan komt de bode.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Bij de derde verbuiging verandert de stam: dux, duc-is.",
+  "Milites ducem amant: de soldaten houden van hun leider.",
+  "Corpus is onzijdig: de accusatief is ook corpus.",
+  "Hostes en milites kunnen nominatief en accusatief meervoud zijn.",
+  "Bij onzijdige woorden eindigt het meervoud van nominatief en accusatief altijd op -a: dona, corpora, flumina."
+ ]
+}

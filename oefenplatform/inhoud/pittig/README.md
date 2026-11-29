@@ -87,6 +87,7 @@ met het label **Moeilijker**. Geen kolom in de databank, dus **geen SQL**.
 | `spark-wiskunde-pittig.json` | Wiskunde | ✨ Spark | **aan** |
 | `spark-nederlands-pittig.json` | Nederlands | ✨ Spark | **aan** |
 | `spark-frans-pittig.json` | Frans | ✨ Spark | **aan** |
+| `spark-latijn-pittig.json` | Latijn | ✨ Spark | **aan** |
 | `spark-engels-pittig.json` | Engels | ✨ Spark | **aan** |
 | `spark-natuurwetenschappen-pittig.json` | Natuurwetenschappen | ✨ Spark | **aan** |
 | `spark-geschiedenis-pittig.json` | Geschiedenis | ✨ Spark | **aan** |

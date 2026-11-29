@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "De lijdende vorm en de handelende persoon: geboorte, huwelijk en dood",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Bedrijvend: Mater filiam curat = de moeder verzorgt de dochter. Lijdend: Filia a matre curatur = de dochter wordt door de moeder verzorgd."
+    },
+    {
+     "soort": "tekst",
+     "html": "Uitgangen van het passief: -or (ik word), -ris (jij wordt), -tur (hij wordt), -mur (wij worden), -mini (jullie worden), -ntur (zij worden).<br>praesens: amor, amaris, amatur, amamur, amamini, amantur.<br>imperfectum: amabar, amabaris, amabatur ... (ik werd ...).<br>futurum: amabor, amaberis, amabitur ... ; regar, regeris, regetur ... (ik zal ... worden).<br>perfectum: participium perfectum met esse: amatus sum (ik ben bemind geweest), amata est (zij is bemind geweest).<br>infinitief: amari, moneri, regi, capi, audiri (bemind worden, ...)."
+    },
+    {
+     "soort": "tekst",
+     "html": "De handelende persoon (door wie?) staat in de ablatief met a of ab: a patre = door de vader. Gaat het om een ding, dan staat de ablatief zonder voorzetsel: dat is het middel. Manibus tollitur = hij wordt met de handen opgetild."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert de lijdende vorm (het passief): niet het onderwerp doet iets, maar er wordt iets met het onderwerp gedaan. Het tekstje volgt het leven van Claudia, van haar geboorte tot haar huwelijk, en vertelt hoe Romeinen hun doden begroeven."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>In familia Claudiorum filia nata est. Infans a patre manibus tollitur. Sic pater dicit: 'Haec filia mea est.' Octavo die infanti nomen datur: Claudia vocatur. Lunula ei a matre donatur. Claudia a matre et ab ancillis curatur. Post multos annos Claudia a iuvene Marco amatur. Claudia Marco in matrimonium datur. Nuptiae in villa celebrantur. Multi amici invitantur. Eodem anno avus Claudiae mortuus est. Corpus eius a familia ad viam Appiam portatum est. Ibi sepulcrum avi a viatoribus spectatur.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Over de levensfasen in Rome: B. Rawson, Children and Childhood in Roman Italy (Oxford, 2003).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>nata est</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">is geboren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Infans</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het kind, de baby</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>tollitur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wordt opgetild (tollere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Sic</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zo</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>dicit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zegt (dicere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Octavo die</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">op de achtste dag (bij jongens was het de negende)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>infanti</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aan het kind</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>vocatur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wordt genoemd (vocare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Lunula</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een maanvormig hangertje dat meisjes droegen als bescherming</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>donatur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wordt geschonken (donare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>iuvene</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de jongeman (iuvenis)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>in matrimonium datur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wordt ten huwelijk gegeven</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Nuptiae</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het huwelijksfeest</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>celebrantur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wordt gevierd (celebrare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>invitantur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">worden uitgenodigd (invitare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Eodem anno</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in hetzelfde jaar</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mortuus est</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">is gestorven</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>sepulcrum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het graf</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>viatoribus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de reizigers (viator)</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>-tur is de uitgang van het passief bij hij of zij: hij wordt bemind.</li><li>De vijfde uitgang, -mini, betekent jullie worden. Ik heb is geen passieve vorm.</li><li>De passieve vormen hebben een r in de uitgang: -tur, -ntur.</li><li>Regi is passieve infinitief: bestuurd worden. Vocatur: hij wordt genoemd. Portatum est: het is gedragen.</li><li>Infans is onderwerp, a patre de handelende persoon en manibus het middel.</li><li>Door wie? A of ab met de ablatief: a patre, ab ancillis.</li><li>Bij een ding gebruik je de ablatief zonder voorzetsel: waarmee? Bij een persoon zet je a of ab: door wie?</li><li>Sic pater dicit: Haec filia mea est. Met dat gebaar aanvaardde de vader het kind in de familie.</li><li>Octavo die infanti nomen datur. Meisjes kregen hun naam op de achtste dag, jongens op de negende.</li><li>Iuvenis is een jongeman. Nuptiae in villa celebrantur. Het graf ligt aan de Via Appia, buiten de stad.</li><li>Begraven binnen de stad was verboden. Daarom lagen de graven langs de grote wegen, zoals de Via Appia.</li><li>Datur is passief: wordt gegeven. Marco is datief: aan Marcus. Romeinse meisjes trouwden vaak jong, en de familie besliste mee.</li><li>Claudia ondergaat het (wordt verzorgd): passief curatur. Amici worden uitgenodigd: invitantur.</li><li>Het lijdend voorwerp (filiam) wordt onderwerp (filia), het onderwerp (pater) wordt handelende persoon (a patre).</li><li>Het perfectum passief is participium perfectum + esse: portatum est, het is gedragen.</li><li>Audire is horen, audiri gehoord worden. Bij regere is het regi.</li><li>-bi- toont het futurum, -mini is jullie in het passief.</li><li>Kist is via het Germaans uit een ander Latijns woord gekomen, cista. Infanterie was eerst het voetvolk van jonge soldaten.</li><li>De tekst volgt de tijd: nata est, octavo die, post multos annos.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "-tur is de uitgang van het passief bij hij of zij: hij wordt bemind.",
+  "De vijfde uitgang, -mini, betekent jullie worden.",
+  "De passieve vormen hebben een r in de uitgang: -tur, -ntur.",
+  "Regi is passieve infinitief: bestuurd worden.",
+  "Infans is onderwerp, a patre de handelende persoon en manibus het middel."
+ ]
+}

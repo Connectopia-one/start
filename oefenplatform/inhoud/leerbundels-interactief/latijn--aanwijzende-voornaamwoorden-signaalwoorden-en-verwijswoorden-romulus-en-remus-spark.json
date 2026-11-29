@@ -1,0 +1,70 @@
+{
+ "vak": "Latijn",
+ "titel": "Aanwijzende voornaamwoorden, signaalwoorden en verwijswoorden: Romulus en Remus",
+ "onder": "De uitleg, een Latijns tekstje met de woorden erbij, en alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "Zo werkt het",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<p>Latijn in Spark is iets extra van Connectopia. Het hoort niet bij de examens van de Examencommissie. De leerstof volgt het leerplan Klassieke talen van de 1ste graad (Katholiek Onderwijs Vlaanderen, oktober 2024).</p>"
+    },
+    {
+     "soort": "tekst",
+     "html": "is, ea, id (hij, zij, het; die): genitief eius (zijn, haar), datief ei, accusatief eum, eam, id. Meervoud ei, eae, ea; genitief eorum, earum (hun); accusatief eos, eas, ea.<br>hic, haec, hoc: deze, dit (dichtbij). ille, illa, illud: die, dat (verder weg). iste, ista, istud: die daar (bij jou).<br>idem, eadem, idem: dezelfde. ipse, ipsa, ipsum: zelf."
+    },
+    {
+     "soort": "tekst",
+     "html": "Verwijswoorden verwijzen naar iets wat al gezegd is: is, hic, ille, maar ook ibi (daar) en tunc (toen). Zoek telkens naar wie of wat ze verwijzen.<br>Signaalwoorden tonen hoe zinnen samenhangen: et (en), sed (maar), etiam (ook), deinde (daarna), primum (eerst), praeterea (bovendien), nam (want), itaque (daarom)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Let op: eius en eorum vertaal je als zijn, haar, hun, maar van iemand anders dan het onderwerp. Voor het onderwerp zelf gebruik je suus."
+    }
+   ]
+  },
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Je leert de aanwijzende voornaamwoorden: is (hij, die), hic (deze), ille (die daar), iste (die van jou), idem (dezelfde) en ipse (zelf). Je leert ook hoe signaalwoorden en verwijswoorden je helpen om een tekst te begrijpen. Het tekstje vertelt de sage van Romulus en Remus, de stichters van Rome."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>Olim in Italia erant duo fratres, Romulus et Remus. Mater eorum erat Rhea Silvia. Rex Amulius pueros timebat. Itaque eos in cista ad Tiberim posuit. Sed lupa eos invenit et ipsa pueros aluit. Deinde pastor Faustulus eos in casam suam portavit. Ibi pueri cum eo habitabant. Postea fratres urbem novam aedificare volebant. Tunc fratres pugnabant, et Romulus Remum necavit. Is urbem novam aedificavit. Haec urbs est Roma: ea nomen Romuli habet. Idem Romulus primus rex Romae erat.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Eigen Latijnse tekst van Connectopia, geschreven bij het leerplan Basisoptie Klassieke talen, 1ste graad A-stroom, Katholiek Onderwijs Vlaanderen (oktober 2024). Het verhaal van Romulus en Remus staat onder meer bij Livius, Ab urbe condita I, 3-7.</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Olim</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eens, lang geleden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>duo</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">twee</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>timebat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vreesde (timere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Itaque</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">daarom</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cista</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de mand</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Tiberim</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de Tiber, de rivier van Rome</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>lupa</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de wolvin</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>invenit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vond (invenire)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>aluit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">voedde (alere)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>pastor</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de herder</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>casam</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van casa, de hut</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>volebant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wilden (velle)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>pugnabant</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vochten (pugnare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>necavit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">doodde (necare)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>nomen</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de naam</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>primus</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de eerste</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Eos is accusatief meervoud mannelijk: hen. In de zin ervoor gaat het over pueros, de jongens.</li><li>Eorum is genitief meervoud van is: van hen, hun.</li><li>Ipse, ipsa, ipsum betekent zelf: de wolvin zelf voedde de jongens.</li><li>Wie? is een vragend voornaamwoord: quis. Dat staat niet bij de aanwijzende voornaamwoorden.</li><li>Eadem is vrouwelijk, eum is mannelijk (vrouwelijk is eam) en ipsum is onzijdig enkelvoud.</li><li>Signaalwoorden tonen het verband tussen zinnen (daarom, daarna, maar). Verwijswoorden staan voor iets wat al genoemd is (hen, daar, toen).</li><li>De koning vreesde de jongens, daarom zette hij hen in een mand. Itaque geeft het gevolg.</li><li>In de zin ervoor brengt Faustulus de jongens in casam suam, zijn hut. Ibi: daar, in die hut.</li><li>Romulus doodde Remus; dus is is Romulus. Ea is vrouwelijk, zoals urbs: de stad draagt de naam van Romulus.</li><li>Amulius vreesde hen (timebat). Romulus doodde Remus en werd de eerste koning; de stad draagt zijn naam.</li><li>Rex Amulius pueros timebat. Itaque ...: hij was bang dat ze later koning zouden worden.</li><li>Idem betekent dezelfde: dezelfde Romulus die de stad stichtte, werd ook de eerste koning.</li><li>Eos: hen (de jongens, mannelijk meervoud). Cum + ablatief: cum eo, met hem.</li><li>Sed geeft een tegenstelling: de koning wilde de jongens kwijt, maar een wolvin vond hen.</li><li>De signaalwoorden sed, deinde, postea en tunc helpen je de volgorde te volgen.</li><li>Een sage vertelt over een echt bestaande plaats, zoals Rome, maar de gebeurtenissen zijn grotendeels verzonnen. De Romeinen vertelden ze om hun afkomst te verklaren.</li><li>Urbs is vrouwelijk, nominatief: haec urbs. Hanc is de accusatief.</li><li>Wolf is een Germaans woord. Een pastoor is letterlijk een herder van zijn gelovigen.</li><li>Voor je begint te lezen, maak je een verwachting met de titel, de inleiding, prenten en de namen in de tekst.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Eos is accusatief meervoud mannelijk: hen.",
+  "Eorum is genitief meervoud van is: van hen, hun.",
+  "Ipse, ipsa, ipsum betekent zelf: de wolvin zelf voedde de jongens.",
+  "Wie? is een vragend voornaamwoord: quis.",
+  "Eadem is vrouwelijk, eum is mannelijk (vrouwelijk is eam) en ipsum is onzijdig enkelvoud."
+ ]
+}
