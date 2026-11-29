@@ -1,0 +1,520 @@
+{
+ "hoofdstukken": [
+  {
+   "titel": "À table et ma journée: aan tafel en mijn dag — deel 1",
+   "niveau": "ready",
+   "korte_uitleg": "Mes, vork, lepel en bord. Lekker, vies of geweldig?",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is dit?",
+     "opties": [
+      "la cuillère",
+      "la fourchette",
+      "le couteau",
+      "le verre"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een mes is le couteau.",
+     "afbeelding_pad": "/examenvormen/launchpad/klank-mes.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je dit in het Frans?",
+     "opties": [
+      "le couteau",
+      "la casserole",
+      "la cuillère",
+      "la fourchette"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een vork is la fourchette.",
+     "afbeelding_pad": "/examenvormen/ready/fr-vork.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk Frans woord past bij de prent?",
+     "opties": [
+      "la cuillère",
+      "la fourchette",
+      "le verre",
+      "le couteau"
+     ],
+     "antwoord": 0,
+     "uitleg": "Een lepel is la cuillère.",
+     "afbeelding_pad": "/examenvormen/ready/fr-lepel.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies het Franse woord voor wat je ziet.",
+     "opties": [
+      "le verre",
+      "la table",
+      "l'assiette",
+      "la fourchette"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een bord om van te eten is l'assiette.",
+     "afbeelding_pad": "/examenvormen/ready/fr-bord.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe noem je dit in het Frans?",
+     "opties": [
+      "le verre",
+      "le vélo",
+      "l'assiette",
+      "la colle"
+     ],
+     "antwoord": 0,
+     "uitleg": "Een glas is le verre.",
+     "afbeelding_pad": "/examenvormen/launchpad/vormen-glas.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind vindt het eten heel lekker. Wat zegt het?",
+     "opties": [
+      "C'est bon !",
+      "Beurk !",
+      "Au revoir !",
+      "Bonne nuit !"
+     ],
+     "antwoord": 0,
+     "uitleg": "C'est bon betekent het is lekker.",
+     "afbeelding_pad": "/examenvormen/ready/fr-lekker.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind vindt de spruitjes vies. Wat zegt het?",
+     "opties": [
+      "Merci !",
+      "Beurk !",
+      "Super !",
+      "C'est bon !"
+     ],
+     "antwoord": 1,
+     "uitleg": "Beurk is bah of vies!",
+     "afbeelding_pad": "/examenvormen/ready/fr-vies.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind vindt iets geweldig. Wat roept het?",
+     "opties": [
+      "Bonne nuit !",
+      "Beurk !",
+      "Super !",
+      "Pardon !"
+     ],
+     "antwoord": 2,
+     "uitleg": "Super of génial betekent geweldig.",
+     "afbeelding_pad": "/examenvormen/ready/fr-juichen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wanneer eet je dit?",
+     "opties": [
+      "le petit-déjeuner",
+      "le goûter",
+      "le dîner",
+      "le déjeuner"
+     ],
+     "antwoord": 0,
+     "uitleg": "Le petit-déjeuner is het ontbijt. Le déjeuner is het middageten en le dîner het avondeten.",
+     "afbeelding_pad": "/examenvormen/ready/fr-ontbijt.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le couteau' is een mes.",
+     "antwoord": true,
+     "uitleg": "Le couteau is een mes."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La cuillère' is een vork.",
+     "antwoord": false,
+     "uitleg": "La cuillère is een lepel. Een vork is la fourchette."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Beurk !' zeg je als je iets vies vindt.",
+     "antwoord": true,
+     "uitleg": "Beurk is bah!"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'C'est bon' betekent: het is vies.",
+     "antwoord": false,
+     "uitleg": "C'est bon betekent het is lekker."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul het ontbrekende woord in: C'est ___ ! (het is lekker)",
+     "antwoord": "bon",
+     "uitleg": "C'est bon: het is lekker."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ een Frans woord dat je roept als iets geweldig is.",
+     "antwoord": [
+      "super",
+      "génial",
+      "genial"
+     ],
+     "uitleg": "Super en génial betekenen allebei geweldig."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarmee eet je soep?",
+     "opties": [
+      "le couteau",
+      "la fourchette",
+      "la cuillère",
+      "l'assiette"
+     ],
+     "antwoord": 2,
+     "uitleg": "Soep eet je met la cuillère, een lepel."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarmee snij je je boterham?",
+     "opties": [
+      "le verre",
+      "le couteau",
+      "l'assiette",
+      "la cuillère"
+     ],
+     "antwoord": 1,
+     "uitleg": "Met le couteau, het mes, snij je."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waaruit drink je?",
+     "opties": [
+      "le couteau",
+      "le verre",
+      "la fourchette",
+      "l'assiette"
+     ],
+     "antwoord": 1,
+     "uitleg": "Je drinkt uit le verre, het glas."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'J'ai faim' ?",
+     "opties": [
+      "Ik ben moe.",
+      "Ik heb honger.",
+      "Ik heb dorst.",
+      "Ik ben blij."
+     ],
+     "antwoord": 1,
+     "uitleg": "J'ai faim: ik heb honger."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'Bon appétit !' ?",
+     "opties": [
+      "Tot ziens!",
+      "Gezondheid!",
+      "Slaapwel!",
+      "Smakelijk!"
+     ],
+     "antwoord": 3,
+     "uitleg": "Bon appétit zeg je voor het eten: smakelijk!"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Je vindt de spruitjes niet lekker. Wat zeg je?",
+     "opties": [
+      "Super, merci !",
+      "Beurk, je n'aime pas ça.",
+      "Bonjour !",
+      "C'est délicieux, merci beaucoup !"
+     ],
+     "antwoord": 1,
+     "uitleg": "Je n'aime pas ça: dat vind ik niet lekker."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zet je op tafel om van te eten?",
+     "opties": [
+      "l'assiette",
+      "la chaise",
+      "le lit",
+      "la lampe"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je eet van l'assiette, het bord."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Génial' en 'super' betekenen allebei geweldig.",
+     "antwoord": true,
+     "uitleg": "Génial en super: geweldig!"
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor glas.",
+     "antwoord": [
+      "verre",
+      "le verre"
+     ],
+     "uitleg": "Een glas is le verre."
+    }
+   ]
+  },
+  {
+   "titel": "À table et ma journée: aan tafel en mijn dag — deel 2",
+   "niveau": "ready",
+   "korte_uitleg": "Opstaan, tanden poetsen, eten en slapen.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat doet het kind? Kies de goede zin.",
+     "opties": [
+      "Je vais à l'école.",
+      "Je mange.",
+      "Je me lève.",
+      "Je dors."
+     ],
+     "antwoord": 2,
+     "uitleg": "Je me lève: ik sta op.",
+     "afbeelding_pad": "/examenvormen/ready/fr-opstaan.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zie je op de prent? Kies in het Frans.",
+     "opties": [
+      "Je me brosse les dents.",
+      "Je mange.",
+      "Je me lave les mains.",
+      "Je dors."
+     ],
+     "antwoord": 0,
+     "uitleg": "Je me brosse les dents: ik poets mijn tanden.",
+     "afbeelding_pad": "/examenvormen/launchpad/lichaam-tanden.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat doet het kind?",
+     "opties": [
+      "Je joue.",
+      "Je dors.",
+      "Je lis.",
+      "Je mange."
+     ],
+     "antwoord": 1,
+     "uitleg": "Je dors: ik slaap.",
+     "afbeelding_pad": "/examenvormen/launchpad/lichaam-slapen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord hoort bij de prent?",
+     "opties": [
+      "Je me lève.",
+      "Je joue.",
+      "Je mange.",
+      "Je dors."
+     ],
+     "antwoord": 2,
+     "uitleg": "Je mange: ik eet.",
+     "afbeelding_pad": "/examenvormen/ready/fr-lekker.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar gaat het kind naartoe?",
+     "opties": [
+      "Je mange.",
+      "Je vais au lit.",
+      "Je vais à la bibliothèque.",
+      "Je vais à l'école."
+     ],
+     "antwoord": 3,
+     "uitleg": "Je vais à l'école: ik ga naar school.",
+     "afbeelding_pad": "/examenvormen/launchpad/verkeer-school.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'je joue' ?",
+     "opties": [
+      "ik eet",
+      "ik lees",
+      "ik speel",
+      "ik slaap"
+     ],
+     "antwoord": 2,
+     "uitleg": "Je joue: ik speel."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'dormir' ?",
+     "opties": [
+      "spelen",
+      "opstaan",
+      "eten",
+      "slapen"
+     ],
+     "antwoord": 3,
+     "uitleg": "Dormir is slapen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'manger' ?",
+     "opties": [
+      "lopen",
+      "drinken",
+      "eten",
+      "slapen"
+     ],
+     "antwoord": 2,
+     "uitleg": "Manger is eten."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'se lever' ?",
+     "opties": [
+      "tanden poetsen",
+      "eten",
+      "opstaan",
+      "gaan slapen"
+     ],
+     "antwoord": 2,
+     "uitleg": "Se lever is opstaan."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Je dors' betekent: ik slaap.",
+     "antwoord": true,
+     "uitleg": "Je dors: ik slaap."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Je mange' betekent: ik speel.",
+     "antwoord": false,
+     "uitleg": "Je mange betekent ik eet. Ik speel is je joue."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Se brosser les dents' is tanden poetsen.",
+     "antwoord": true,
+     "uitleg": "Les dents zijn de tanden."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Je me lève' zeg je 's avonds als je in bed kruipt.",
+     "antwoord": false,
+     "uitleg": "Je me lève is ik sta op. Dat doe je 's morgens."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat doe je eerst 's morgens?",
+     "opties": [
+      "Je dors.",
+      "Je me lève.",
+      "Je dis bonne nuit.",
+      "Je vais au lit."
+     ],
+     "antwoord": 1,
+     "uitleg": "'s Morgens sta je eerst op: je me lève."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zeg je 's avonds tegen mama?",
+     "opties": [
+      "Bonjour, maman !",
+      "Bonne nuit, maman !",
+      "Bon appétit, maman !",
+      "Au revoir, maman !"
+     ],
+     "antwoord": 1,
+     "uitleg": "Bonne nuit is slaapwel."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'le matin' ?",
+     "opties": [
+      "de middag",
+      "de nacht",
+      "de ochtend",
+      "de avond"
+     ],
+     "antwoord": 2,
+     "uitleg": "Le matin is de ochtend."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'le soir' ?",
+     "opties": [
+      "de ochtend",
+      "de avond",
+      "de middag",
+      "de nacht"
+     ],
+     "antwoord": 1,
+     "uitleg": "Le soir is de avond. Bonsoir is goedenavond."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul het ontbrekende woord in: Je ___ à l'école. (ik ga naar school)",
+     "antwoord": "vais",
+     "uitleg": "Je vais: ik ga."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor slapen.",
+     "antwoord": "dormir",
+     "uitleg": "Slapen is dormir."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor eten (iets opeten).",
+     "antwoord": "manger",
+     "uitleg": "Eten is manger."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kijk naar de prent. Wat is het in het Frans?",
+     "opties": [
+      "la nuit",
+      "le soir",
+      "l'après-midi",
+      "le matin"
+     ],
+     "antwoord": 3,
+     "uitleg": "Het ontbijt eet je le matin, 's morgens.",
+     "afbeelding_pad": "/examenvormen/ready/fr-ontbijt.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'ik ben moe'?",
+     "opties": [
+      "Je suis content.",
+      "Je me lève.",
+      "Je suis fatigué.",
+      "J'ai faim."
+     ],
+     "antwoord": 2,
+     "uitleg": "Je suis fatigué: ik ben moe. Een meisje schrijft fatiguée."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le soir' is de avond.",
+     "antwoord": true,
+     "uitleg": "Le soir is de avond."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'Je suis content' ?",
+     "opties": [
+      "Ik heb honger.",
+      "Ik ben moe.",
+      "Ik ben boos.",
+      "Ik ben blij."
+     ],
+     "antwoord": 3,
+     "uitleg": "Content betekent blij."
+    }
+   ]
+  }
+ ]
+}

@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Nieuw in Ready: een eerste kennismaking met Frans",
+    tekst:
+      "In het 3de en 4de leerjaar staat er normaal nog geen Frans op het programma. Voor kinderen die er toch al zin in hebben, is er nu een kleine, speelse kennismaking in Ready. In vijf korte hoofdstukken leer je goeiedag zeggen en jezelf voorstellen, tellen tot twintig en de eerste woordjes van school, thuis, aan tafel en van je dag: de juf, de boekentas, het bed, de vork, lekker, vies en geweldig. Er staan veel prenten bij om te kijken en te tellen. Bij elk hoofdstuk horen een leerbundel, die eigenlijk een prentenwoordenboek is, en een oefenbundel om af te drukken. Niets moet, alles mag.",
+    link: { tekst: "Naar Frans in Ready", href: "/niveaus/ready/frans" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Nieuw vak in Beyond doorstroom: bedrijfseconomie",
     tekst:
       "Voor wie economie-wiskunde volgt, staat bedrijfseconomie er nu als apart vak bij. De leerstof is dezelfde als in een groot stuk van bedrijfswetenschappen en recht: belastingen en boekhouden, kerncijfers, financiering en investeringen, het Business Model Canvas, de BCG-matrix en marketing. Je vindt daarom dezelfde vragen, pittige vragen en bundels, zonder de stukken die niet bij jouw examen horen. Er is ook een nieuw hoofdstuk over waarom een onderneming een strategie nodig heeft en hoe wat er in de wereld gebeurt haar beslissingen verandert, met een leerbundel en een oefenbundel.",

@@ -1,0 +1,513 @@
+{
+ "hoofdstukken": [
+  {
+   "titel": "À la maison: woorden thuis — deel 1",
+   "niveau": "ready",
+   "korte_uitleg": "Het huis, de deur, het raam, het bed en de keuken.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zie je hier?",
+     "opties": [
+      "la porte",
+      "la lampe",
+      "la maison",
+      "la classe"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een huis is la maison.",
+     "afbeelding_pad": "/examenvormen/launchpad/lezen-huis.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is dit?",
+     "opties": [
+      "la porte",
+      "la table",
+      "la fenêtre",
+      "la maison"
+     ],
+     "antwoord": 0,
+     "uitleg": "Een deur is la porte.",
+     "afbeelding_pad": "/examenvormen/launchpad/vormen-deur.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je dit in het Frans?",
+     "opties": [
+      "la bibliothèque",
+      "la lampe",
+      "la porte",
+      "la fenêtre"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een raam is la fenêtre.",
+     "afbeelding_pad": "/examenvormen/ready/fr-raam.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk Frans woord past bij de prent?",
+     "opties": [
+      "la lampe",
+      "le livre",
+      "le lit",
+      "la table"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een bed is le lit.",
+     "afbeelding_pad": "/examenvormen/ready/fr-bed.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies het Franse woord voor wat je ziet.",
+     "opties": [
+      "la porte",
+      "le lit",
+      "la chaise",
+      "la table"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een tafel is la table.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tafel.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe noem je dit in het Frans?",
+     "opties": [
+      "la porte",
+      "la balle",
+      "la table",
+      "la lampe"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een lamp is la lampe.",
+     "afbeelding_pad": "/examenvormen/ready/fr-lamp.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Mama kookt. In welke kamer is ze?",
+     "opties": [
+      "la classe",
+      "la chambre",
+      "la cuisine",
+      "la salle de bain"
+     ],
+     "antwoord": 2,
+     "uitleg": "Koken doe je in la cuisine, de keuken.",
+     "afbeelding_pad": "/examenvormen/launchpad/verhaal-koken.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La maison' is het huis.",
+     "antwoord": true,
+     "uitleg": "La maison is het huis."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La porte' is het raam.",
+     "antwoord": false,
+     "uitleg": "La porte is de deur. Het raam is la fenêtre."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le lit' is het bed.",
+     "antwoord": true,
+     "uitleg": "Le lit is het bed."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La lampe' is de tafel.",
+     "antwoord": false,
+     "uitleg": "La lampe is de lamp. De tafel is la table."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor huis.",
+     "antwoord": [
+      "maison",
+      "la maison"
+     ],
+     "uitleg": "Een huis is la maison."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor bed.",
+     "antwoord": [
+      "lit",
+      "le lit"
+     ],
+     "uitleg": "Een bed is le lit. De t hoor je niet."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor tafel.",
+     "antwoord": [
+      "table",
+      "la table"
+     ],
+     "uitleg": "Een tafel is la table."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'la chambre'?",
+     "opties": [
+      "de keuken",
+      "de badkamer",
+      "de slaapkamer",
+      "de woonkamer"
+     ],
+     "antwoord": 2,
+     "uitleg": "La chambre is de slaapkamer: daar staat je bed."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'la cuisine'?",
+     "opties": [
+      "de keuken",
+      "de zolder",
+      "de kast",
+      "de kelder"
+     ],
+     "antwoord": 0,
+     "uitleg": "La cuisine is de keuken."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar slaap je?",
+     "opties": [
+      "sur la table",
+      "dans la lampe",
+      "sous la porte",
+      "dans le lit"
+     ],
+     "antwoord": 3,
+     "uitleg": "Je slaapt dans le lit: in het bed."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het is donker. Wat doe je aan?",
+     "opties": [
+      "le lit",
+      "la lampe",
+      "la porte",
+      "la table"
+     ],
+     "antwoord": 1,
+     "uitleg": "Als het donker is, doe je la lampe aan."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'la fenêtre'?",
+     "opties": [
+      "het dak",
+      "de muur",
+      "het raam",
+      "de deur"
+     ],
+     "antwoord": 2,
+     "uitleg": "La fenêtre is het raam."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "In het Frans staat er 'le' of 'la' voor een woord, zoals 'de' of 'het' in het Nederlands.",
+     "antwoord": true,
+     "uitleg": "Le en la betekenen de of het: le lit, la table."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies het goede woordje: ___ maison",
+     "opties": [
+      "la",
+      "le",
+      "du",
+      "les"
+     ],
+     "antwoord": 0,
+     "uitleg": "Het is la maison."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies het goede woordje: ___ lit",
+     "opties": [
+      "la",
+      "le",
+      "une",
+      "les"
+     ],
+     "antwoord": 1,
+     "uitleg": "Het is le lit."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La table' en het Nederlandse woord 'tafel' lijken op elkaar.",
+     "antwoord": true,
+     "uitleg": "Table en tafel lijken op elkaar. Zo kan je veel Franse woorden raden."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord hoort NIET in huis?",
+     "opties": [
+      "la porte",
+      "la chambre",
+      "la cuisine",
+      "l'école"
+     ],
+     "antwoord": 3,
+     "uitleg": "L'école is de school. Die is niet in je huis."
+    }
+   ]
+  },
+  {
+   "titel": "À la maison: woorden thuis — deel 2",
+   "niveau": "ready",
+   "korte_uitleg": "De kat, de hond, de fiets en je familie.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk dier is dit?",
+     "opties": [
+      "le lit",
+      "le chat",
+      "le chien",
+      "la chaise"
+     ],
+     "antwoord": 1,
+     "uitleg": "Een kat is le chat. De t hoor je niet.",
+     "afbeelding_pad": "/examenvormen/launchpad/klank-kat.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zie je op de prent? Kies in het Frans.",
+     "opties": [
+      "le chien",
+      "le chat",
+      "la chaise",
+      "le cheval"
+     ],
+     "antwoord": 0,
+     "uitleg": "Een hond is le chien.",
+     "afbeelding_pad": "/examenvormen/launchpad/lezen-hond-slaapt.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarop rijdt het kind?",
+     "opties": [
+      "la voiture",
+      "le vélo",
+      "le bus",
+      "le train"
+     ],
+     "antwoord": 1,
+     "uitleg": "Een fiets is le vélo.",
+     "afbeelding_pad": "/examenvormen/launchpad/verkeer-fietser.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord hoort bij de prent?",
+     "opties": [
+      "la table",
+      "la lampe",
+      "la colle",
+      "la balle"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een bal is la balle. Een grote bal is le ballon.",
+     "afbeelding_pad": "/examenvormen/launchpad/lezen-bal.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Dit is een gezin. Hoe zeg je gezin in het Frans?",
+     "opties": [
+      "la classe",
+      "la famille",
+      "la maison",
+      "la cuisine"
+     ],
+     "antwoord": 1,
+     "uitleg": "Een gezin is la famille.",
+     "afbeelding_pad": "/examenvormen/launchpad/samen-gezin.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'maman'?",
+     "opties": [
+      "papa",
+      "oma",
+      "zus",
+      "mama"
+     ],
+     "antwoord": 3,
+     "uitleg": "Maman is mama."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'papa'?",
+     "opties": [
+      "opa",
+      "papa",
+      "mama",
+      "broer"
+     ],
+     "antwoord": 1,
+     "uitleg": "Papa is in het Frans ook papa."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'le frère'?",
+     "opties": [
+      "de zus",
+      "de vader",
+      "de baby",
+      "de broer"
+     ],
+     "antwoord": 3,
+     "uitleg": "Le frère is de broer."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'la sœur'?",
+     "opties": [
+      "de zus",
+      "de moeder",
+      "de oma",
+      "de broer"
+     ],
+     "antwoord": 0,
+     "uitleg": "La sœur is de zus."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le chat' is de kat.",
+     "antwoord": true,
+     "uitleg": "Le chat is de kat."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le chien' is de kip.",
+     "antwoord": false,
+     "uitleg": "Le chien is de hond."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le vélo' is de fiets.",
+     "antwoord": true,
+     "uitleg": "Le vélo is de fiets."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La sœur' is de broer.",
+     "antwoord": false,
+     "uitleg": "La sœur is de zus. De broer is le frère."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor kat.",
+     "antwoord": [
+      "chat",
+      "le chat"
+     ],
+     "uitleg": "Een kat is le chat."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor hond.",
+     "antwoord": [
+      "chien",
+      "le chien"
+     ],
+     "uitleg": "Een hond is le chien."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor mama.",
+     "antwoord": "maman",
+     "uitleg": "Mama is maman."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'J'ai un chat' ?",
+     "opties": [
+      "Ik heb een fiets.",
+      "Ik zie een hond.",
+      "Ik ben een kat.",
+      "Ik heb een kat."
+     ],
+     "antwoord": 3,
+     "uitleg": "J'ai is ik heb: ik heb een kat."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'J'ai un frère' ?",
+     "opties": [
+      "Ik heb een fiets.",
+      "Ik ben een broer.",
+      "Ik heb een zus.",
+      "Ik heb een broer."
+     ],
+     "antwoord": 3,
+     "uitleg": "Un frère is een broer."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'mijn hond'?",
+     "opties": [
+      "ma maison",
+      "mon chien",
+      "mon chat",
+      "mon vélo"
+     ],
+     "antwoord": 1,
+     "uitleg": "Mon is mijn: mon chien."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'mijn mama'?",
+     "opties": [
+      "ma sœur",
+      "ma maman",
+      "mon chat",
+      "mon frère"
+     ],
+     "antwoord": 1,
+     "uitleg": "Ma maman is mijn mama."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Met welk ding speel je buiten?",
+     "opties": [
+      "la table",
+      "le lit",
+      "la lampe",
+      "la balle"
+     ],
+     "antwoord": 3,
+     "uitleg": "Met la balle, de bal, speel je buiten."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Een jong katje is in het Frans 'un chaton'.",
+     "antwoord": true,
+     "uitleg": "Un chaton is een kitten, een klein katje."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le vélo' is een auto.",
+     "antwoord": false,
+     "uitleg": "Le vélo is een fiets. Een auto is la voiture."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'ik heb een hond'?",
+     "opties": [
+      "J'ai un chien.",
+      "Je suis un chien.",
+      "J'ai un chat.",
+      "Je m'appelle chien."
+     ],
+     "antwoord": 0,
+     "uitleg": "J'ai un chien: ik heb een hond."
+    }
+   ]
+  }
+ ]
+}

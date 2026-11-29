@@ -1,0 +1,524 @@
+{
+ "hoofdstukken": [
+  {
+   "titel": "À l'école: woorden op school — deel 1",
+   "niveau": "ready",
+   "korte_uitleg": "De school, de klas, de juf, de meester en de leerling.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind gaat naar school. Hoe zeg je school in het Frans?",
+     "opties": [
+      "l'école",
+      "la maison",
+      "le parc",
+      "la classe"
+     ],
+     "antwoord": 0,
+     "uitleg": "L'école is de school.",
+     "afbeelding_pad": "/examenvormen/launchpad/verkeer-school.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zie je hier?",
+     "opties": [
+      "la cuisine",
+      "le jardin",
+      "la classe",
+      "la bibliothèque"
+     ],
+     "antwoord": 2,
+     "uitleg": "Dit is een klas: la classe.",
+     "afbeelding_pad": "/examenvormen/ready/fr-klas.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar ben je hier?",
+     "opties": [
+      "la classe",
+      "la boulangerie",
+      "la cuisine",
+      "la bibliothèque"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een plek met veel boeken is la bibliothèque, de bibliotheek.",
+     "afbeelding_pad": "/examenvormen/ready/fr-bibliotheek.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wie is dit?",
+     "opties": [
+      "la directrice",
+      "l'élève",
+      "le maître",
+      "la maîtresse"
+     ],
+     "antwoord": 3,
+     "uitleg": "De juf is la maîtresse.",
+     "afbeelding_pad": "/examenvormen/ready/fr-juf.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je dit in het Frans?",
+     "opties": [
+      "la maîtresse",
+      "l'élève",
+      "le maître",
+      "le papa"
+     ],
+     "antwoord": 2,
+     "uitleg": "De meester is le maître.",
+     "afbeelding_pad": "/examenvormen/ready/fr-meester.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'l'élève'?",
+     "opties": [
+      "de school",
+      "de leerling",
+      "de leerkracht",
+      "de klas"
+     ],
+     "antwoord": 1,
+     "uitleg": "L'élève is de leerling: het kind dat leert."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La maîtresse' is de juf.",
+     "antwoord": true,
+     "uitleg": "La maîtresse is de juf. Le maître is de meester."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le maître' is de directeur.",
+     "antwoord": false,
+     "uitleg": "Le maître is de meester."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk Frans woord past bij de prent?",
+     "opties": [
+      "la fenêtre",
+      "la table",
+      "le livre",
+      "le tableau"
+     ],
+     "antwoord": 3,
+     "uitleg": "Het bord in de klas is le tableau.",
+     "afbeelding_pad": "/examenvormen/ready/fr-schoolbord.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat is dit?",
+     "opties": [
+      "la porte",
+      "la chaise",
+      "le lit",
+      "la table"
+     ],
+     "antwoord": 1,
+     "uitleg": "Een stoel is la chaise.",
+     "afbeelding_pad": "/examenvormen/ready/fr-stoel.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies het Franse woord voor wat je ziet.",
+     "opties": [
+      "la lampe",
+      "le cahier",
+      "le livre",
+      "le lit"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een boek is le livre.",
+     "afbeelding_pad": "/examenvormen/launchpad/vormen-boek.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La bibliothèque' is de plek met veel boeken.",
+     "antwoord": true,
+     "uitleg": "In la bibliothèque leen je boeken."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor boek.",
+     "antwoord": [
+      "livre",
+      "le livre"
+     ],
+     "uitleg": "Een boek is le livre."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor stoel.",
+     "antwoord": [
+      "chaise",
+      "la chaise"
+     ],
+     "uitleg": "Een stoel is la chaise."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'la classe'?",
+     "opties": [
+      "de tas",
+      "de keuken",
+      "de kast",
+      "de klas"
+     ],
+     "antwoord": 3,
+     "uitleg": "La classe is de klas."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'l'école'?",
+     "opties": [
+      "de klas",
+      "de bibliotheek",
+      "de school",
+      "de juf"
+     ],
+     "antwoord": 2,
+     "uitleg": "L'école is de school."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le tableau' is het bord in de klas.",
+     "antwoord": true,
+     "uitleg": "Op le tableau schrijft de juf."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La chaise' is een tafel.",
+     "antwoord": false,
+     "uitleg": "La chaise is een stoel. Een tafel is la table."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "De juf zegt: 'Ouvrez vos livres !' Wat moet je doen?",
+     "opties": [
+      "Je stoel pakken.",
+      "Je boek openen.",
+      "Naar buiten gaan.",
+      "Je jas aandoen."
+     ],
+     "antwoord": 1,
+     "uitleg": "Ouvrez betekent doe open, vos livres is jullie boeken."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "De juf zegt: 'Silence, s'il vous plaît !' Wat bedoelt ze?",
+     "opties": [
+      "Hard roepen, alsjeblieft.",
+      "Eten, alsjeblieft.",
+      "Zingen, alsjeblieft.",
+      "Stil zijn, alsjeblieft."
+     ],
+     "antwoord": 3,
+     "uitleg": "Silence betekent stilte."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord hoort NIET bij school?",
+     "opties": [
+      "la classe",
+      "le tableau",
+      "le lit",
+      "l'élève"
+     ],
+     "antwoord": 2,
+     "uitleg": "Le lit is een bed. Dat staat thuis, niet op school."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Een jongen die leert is 'un élève'. Een meisje dat leert is 'une élève'.",
+     "antwoord": true,
+     "uitleg": "Élève is voor jongens en meisjes hetzelfde woord."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor klas.",
+     "antwoord": [
+      "classe",
+      "la classe"
+     ],
+     "uitleg": "De klas is la classe."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waar leen je boeken op school?",
+     "opties": [
+      "la bibliothèque",
+      "la cour de récréation",
+      "le tableau",
+      "la chaise"
+     ],
+     "antwoord": 0,
+     "uitleg": "Boeken leen je in la bibliothèque. La cour de récréation is de speelplaats."
+    }
+   ]
+  },
+  {
+   "titel": "À l'école: woorden op school — deel 2",
+   "niveau": "ready",
+   "korte_uitleg": "Wat zit er in je boekentas en je pennenzak?",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe noem je dit in het Frans?",
+     "opties": [
+      "la gomme",
+      "la règle",
+      "le stylo",
+      "le crayon"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een potlood is le crayon.",
+     "afbeelding_pad": "/examenvormen/ready/fr-potlood.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zie je op de prent? Kies in het Frans.",
+     "opties": [
+      "la trousse",
+      "le cahier",
+      "la gomme",
+      "la colle"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een gom is la gomme.",
+     "afbeelding_pad": "/examenvormen/ready/fr-gom.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord hoort bij de prent?",
+     "opties": [
+      "le cartable",
+      "la trousse",
+      "le livre",
+      "le cahier"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een schrift is le cahier.",
+     "afbeelding_pad": "/examenvormen/ready/fr-schrift.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kijk naar de prent. Wat is het in het Frans?",
+     "opties": [
+      "le cartable",
+      "la colle",
+      "la gomme",
+      "la trousse"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een pennenzak is la trousse.",
+     "afbeelding_pad": "/examenvormen/ready/fr-pennenzak.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe heet dit in het Frans?",
+     "opties": [
+      "la bibliothèque",
+      "la chaise",
+      "le cartable",
+      "la trousse"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een boekentas is le cartable.",
+     "afbeelding_pad": "/examenvormen/ready/fr-boekentas.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat staat er op de prent?",
+     "opties": [
+      "le crayon",
+      "le stylo",
+      "la règle",
+      "la colle"
+     ],
+     "antwoord": 2,
+     "uitleg": "Een lat is la règle.",
+     "afbeelding_pad": "/examenvormen/ready/fr-lat.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Zoek het juiste Franse woord bij de prent.",
+     "opties": [
+      "les ciseaux",
+      "les crayons",
+      "la colle",
+      "le cartable"
+     ],
+     "antwoord": 0,
+     "uitleg": "Een schaar is les ciseaux. In het Frans zeg je het altijd als meervoud.",
+     "afbeelding_pad": "/examenvormen/ready/fr-schaar.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welke naam past bij de prent?",
+     "opties": [
+      "le crayon",
+      "la trousse",
+      "la règle",
+      "le stylo"
+     ],
+     "antwoord": 3,
+     "uitleg": "Een balpen is le stylo.",
+     "afbeelding_pad": "/examenvormen/ready/fr-balpen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies de juiste Franse naam.",
+     "opties": [
+      "la gomme",
+      "la colle",
+      "le stylo",
+      "la règle"
+     ],
+     "antwoord": 1,
+     "uitleg": "Een lijmstift is la colle (of le bâton de colle).",
+     "afbeelding_pad": "/examenvormen/ready/fr-lijmstift.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le crayon' is een potlood.",
+     "antwoord": true,
+     "uitleg": "Le crayon is een potlood."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'La gomme' is een lijmstift.",
+     "antwoord": false,
+     "uitleg": "La gomme is een gom. Lijm is la colle."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le cartable' is je boekentas.",
+     "antwoord": true,
+     "uitleg": "Le cartable is de boekentas."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Les ciseaux' is een lat.",
+     "antwoord": false,
+     "uitleg": "Les ciseaux is een schaar. Een lat is la règle."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor gom.",
+     "antwoord": [
+      "gomme",
+      "la gomme"
+     ],
+     "uitleg": "Een gom is la gomme."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor schrift.",
+     "antwoord": [
+      "cahier",
+      "le cahier"
+     ],
+     "uitleg": "Een schrift is le cahier."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor balpen.",
+     "antwoord": [
+      "stylo",
+      "le stylo"
+     ],
+     "uitleg": "Een balpen is le stylo."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat stop je in 'la trousse'?",
+     "opties": [
+      "je jas",
+      "je potloden",
+      "je boterhammen",
+      "je fiets"
+     ],
+     "antwoord": 1,
+     "uitleg": "La trousse is de pennenzak: daar zitten je potloden in."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarmee trek je een rechte lijn?",
+     "opties": [
+      "la colle",
+      "la gomme",
+      "le cahier",
+      "la règle"
+     ],
+     "antwoord": 3,
+     "uitleg": "Met la règle, de lat, trek je een rechte lijn."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarmee plak je papier vast?",
+     "opties": [
+      "le stylo",
+      "la colle",
+      "la règle",
+      "les ciseaux"
+     ],
+     "antwoord": 1,
+     "uitleg": "Met la colle, de lijm, plak je."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarmee knip je?",
+     "opties": [
+      "le cartable",
+      "les ciseaux",
+      "la gomme",
+      "le crayon"
+     ],
+     "antwoord": 1,
+     "uitleg": "Met les ciseaux, de schaar, knip je."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Waarmee gom je een foutje uit?",
+     "opties": [
+      "la règle",
+      "la gomme",
+      "le stylo",
+      "la colle"
+     ],
+     "antwoord": 1,
+     "uitleg": "Met la gomme gom je uit."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord hoort NIET in de pennenzak?",
+     "opties": [
+      "la gomme",
+      "la chaise",
+      "le crayon",
+      "le stylo"
+     ],
+     "antwoord": 1,
+     "uitleg": "La chaise is een stoel. Die past niet in je pennenzak!"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Le stylo' is een balpen.",
+     "antwoord": true,
+     "uitleg": "Le stylo is een balpen."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor potlood.",
+     "antwoord": [
+      "crayon",
+      "le crayon"
+     ],
+     "uitleg": "Een potlood is le crayon."
+    }
+   ]
+  }
+ ]
+}

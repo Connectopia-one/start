@@ -31,6 +31,19 @@ const fransVolgorde =
   "en kom later terug naar de teksten.";
 
 export const vaknoten: Record<string, string> = {
+  /*
+    Kim op 29 november 2026: een heel kleine kennismaking met Frans voor het
+    3de en 4de leerjaar, voor kinderen die er zin in hebben. Daar staat
+    normaal nog geen Frans op het programma.
+  */
+  "ready/frans":
+    "Dit is een vroege, speelse kennismaking met Frans, voor kinderen die het " +
+    "graag willen. In het 3de en 4de leerjaar staat er normaal nog geen Frans " +
+    "op het programma: dat begint pas in het 5de leerjaar. Hier leer je je " +
+    "voorstellen, tellen tot 20 en de eerste woordjes van school, thuis en aan " +
+    "tafel, met veel prenten. Niets moet, alles mag. Zeg de Franse woorden " +
+    "gerust hardop, samen met een volwassene: zo onthoud je ze het best.",
+
   "start/engels":
     "Engels hoort niet bij de minimumdoelen van het lager onderwijs. Wij zetten " +
     "het er zelf bij, omdat we het graag aanbieden: kinderen komen vandaag veel " +

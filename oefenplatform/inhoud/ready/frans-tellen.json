@@ -1,0 +1,519 @@
+{
+ "hoofdstukken": [
+  {
+   "titel": "Un, deux, trois! Tellen tot 20 — deel 1",
+   "niveau": "ready",
+   "korte_uitleg": "Tellen van 1 tot 10 in het Frans.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel potloden zie je? Kies het Franse woord.",
+     "opties": [
+      "trois",
+      "cinq",
+      "deux",
+      "quatre"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je ziet 3 potloden: trois.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-potloden-3.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal is 'un'?",
+     "opties": [
+      "2",
+      "7",
+      "1",
+      "3"
+     ],
+     "antwoord": 2,
+     "uitleg": "Un is 1. Je zegt het als 'un' met je neus."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 2 in het Frans?",
+     "opties": [
+      "deux",
+      "trois",
+      "dix",
+      "douze"
+     ],
+     "antwoord": 0,
+     "uitleg": "Deux is 2. Douze is 12 en dix is 10."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel appels zie je? Kies het Franse woord.",
+     "opties": [
+      "quatre",
+      "trois",
+      "cinq",
+      "quatorze"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je ziet 4 appels: quatre. Quatorze is 14.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-appels-4.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Cinq' is 5.",
+     "antwoord": true,
+     "uitleg": "Cinq is 5. Je hebt cinq vingers aan één hand."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel gommen zie je? Kies het Franse woord.",
+     "opties": [
+      "sept",
+      "six",
+      "quatre",
+      "cinq"
+     ],
+     "antwoord": 3,
+     "uitleg": "Je ziet 5 gommen: cinq.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-gommen-5.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal is 'six'?",
+     "opties": [
+      "7",
+      "6",
+      "9",
+      "5"
+     ],
+     "antwoord": 1,
+     "uitleg": "Six is 6. Je zegt het als 'sies'."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel beertjes zie je? Kies het Franse woord.",
+     "opties": [
+      "six",
+      "dix",
+      "seize",
+      "sept"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je ziet 6 beertjes: six. Seize is 16.",
+     "afbeelding_pad": "/examenvormen/launchpad/tot20-beertjes-6.webp"
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor 1.",
+     "antwoord": [
+      "un",
+      "une"
+     ],
+     "uitleg": "Un is 1. Bij een meisjeswoord zeg je une."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel ballonnen zie je? Kies het Franse woord.",
+     "opties": [
+      "neuf",
+      "sept",
+      "six",
+      "huit"
+     ],
+     "antwoord": 1,
+     "uitleg": "Je ziet 7 ballonnen: sept. Je zegt het als 'set'.",
+     "afbeelding_pad": "/examenvormen/launchpad/tot20-ballonnen-7.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Huit' is 8.",
+     "antwoord": true,
+     "uitleg": "Huit is 8. Je zegt het als 'wiet'."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel eendjes zie je? Kies het Franse woord.",
+     "opties": [
+      "huit",
+      "six",
+      "sept",
+      "neuf"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je ziet 8 eendjes: huit.",
+     "afbeelding_pad": "/examenvormen/launchpad/tafels-eendjes-8.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel sterren zie je? Kies het Franse woord.",
+     "opties": [
+      "onze",
+      "dix",
+      "cinq",
+      "neuf"
+     ],
+     "antwoord": 3,
+     "uitleg": "Je ziet 9 sterren: neuf.",
+     "afbeelding_pad": "/examenvormen/launchpad/tot20-sterren-9.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Dix' is 6.",
+     "antwoord": false,
+     "uitleg": "Dix is 10. Six is 6."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Tel de beertjes. Hoeveel zijn het in het Frans?",
+     "opties": [
+      "six",
+      "douze",
+      "dix",
+      "deux"
+     ],
+     "antwoord": 2,
+     "uitleg": "Je ziet 10 beertjes: dix. Je zegt het als 'dies'.",
+     "afbeelding_pad": "/examenvormen/launchpad/plus20-beertjes-10.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal komt na 'trois'?",
+     "opties": [
+      "cinq",
+      "deux",
+      "quatorze",
+      "quatre"
+     ],
+     "antwoord": 3,
+     "uitleg": "Un, deux, trois, quatre: na 3 komt 4."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal komt vóór 'sept'?",
+     "opties": [
+      "six",
+      "huit",
+      "neuf",
+      "cinq"
+     ],
+     "antwoord": 0,
+     "uitleg": "Cinq, six, sept: vóór 7 komt 6."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ in het Frans: 3",
+     "antwoord": "trois",
+     "uitleg": "Trois is 3."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Je telt zo: un, trois, deux, quatre.",
+     "antwoord": false,
+     "uitleg": "De goede volgorde is un, deux, trois, quatre."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Quatre' is 5.",
+     "antwoord": false,
+     "uitleg": "Quatre is 4. Cinq is 5."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Un + deux = ?",
+     "opties": [
+      "cinq",
+      "deux",
+      "trois",
+      "quatre"
+     ],
+     "antwoord": 2,
+     "uitleg": "1 + 2 = 3, dus trois."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel vingers heb je aan één hand? Kies het Franse woord.",
+     "opties": [
+      "six",
+      "quatre",
+      "cinq",
+      "dix"
+     ],
+     "antwoord": 2,
+     "uitleg": "Aan één hand heb je 5 vingers: cinq. Aan twee handen dix."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Sept' is 7 en je zegt het als 'set'.",
+     "antwoord": true,
+     "uitleg": "De p spreek je niet uit: sept klinkt als 'set'."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ in het Frans: 10",
+     "antwoord": "dix",
+     "uitleg": "Dix is 10."
+    }
+   ]
+  },
+  {
+   "titel": "Un, deux, trois! Tellen tot 20 — deel 2",
+   "niveau": "ready",
+   "korte_uitleg": "Tellen van 11 tot 20 in het Frans.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel schriften zie je? Kies het Franse woord.",
+     "opties": [
+      "onze",
+      "douze",
+      "un",
+      "dix"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je ziet 11 schriften: onze.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-schriften-11.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 12 in het Frans?",
+     "opties": [
+      "onze",
+      "douze",
+      "treize",
+      "deux"
+     ],
+     "antwoord": 1,
+     "uitleg": "Douze is 12. Deux is 2."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je dit in het Frans?",
+     "opties": [
+      "treize",
+      "douze",
+      "seize",
+      "deux"
+     ],
+     "antwoord": 1,
+     "uitleg": "Je ziet 12 eendjes: douze.",
+     "afbeelding_pad": "/examenvormen/launchpad/tot20-eendjes-12.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel blokjes zie je? Kies het Franse woord.",
+     "opties": [
+      "trois",
+      "quinze",
+      "quatorze",
+      "treize"
+     ],
+     "antwoord": 3,
+     "uitleg": "Je ziet 13 blokjes: treize.",
+     "afbeelding_pad": "/examenvormen/launchpad/tot20-blokjes-13.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Quatorze' is 14.",
+     "antwoord": true,
+     "uitleg": "Quatorze is 14. Het begint zoals quatre, 4."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel knikkers zie je? Kies het Franse woord.",
+     "opties": [
+      "quatre",
+      "quinze",
+      "quatorze",
+      "dix-quatre"
+     ],
+     "antwoord": 2,
+     "uitleg": "Je ziet 14 knikkers: quatorze. Dix-quatre bestaat niet.",
+     "afbeelding_pad": "/examenvormen/launchpad/plus20-knikkers-14.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel knikkers zie je nu? Kies het Franse woord.",
+     "opties": [
+      "seize",
+      "quatorze",
+      "quinze",
+      "cinq"
+     ],
+     "antwoord": 2,
+     "uitleg": "Je ziet 15 knikkers: quinze.",
+     "afbeelding_pad": "/examenvormen/launchpad/tot20-knikkers-15.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal is 'seize'?",
+     "opties": [
+      "16",
+      "15",
+      "17",
+      "6"
+     ],
+     "antwoord": 0,
+     "uitleg": "Seize is 16. Six is 6."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk Frans woord past bij de prent?",
+     "opties": [
+      "seize",
+      "quinze",
+      "six",
+      "dix-sept"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je ziet 16 sterren: seize.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-sterren-16.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 17 in het Frans?",
+     "opties": [
+      "dix-sept",
+      "dix-huit",
+      "sept-dix",
+      "seize"
+     ],
+     "antwoord": 0,
+     "uitleg": "Dix-sept is 10 en 7: 17."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies het Franse woord voor wat je ziet.",
+     "opties": [
+      "dix-sept",
+      "dix-huit",
+      "sept",
+      "seize"
+     ],
+     "antwoord": 0,
+     "uitleg": "Je ziet 17 ballonnen: dix-sept.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-ballonnen-17.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Dix-sept is 10 + 7.",
+     "antwoord": true,
+     "uitleg": "Vanaf 17 plak je de getallen aan elkaar: dix-sept is 10 en 7."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel snoepjes zie je? Kies het Franse woord.",
+     "opties": [
+      "huit",
+      "dix-huit",
+      "dix-neuf",
+      "dix-sept"
+     ],
+     "antwoord": 1,
+     "uitleg": "Je ziet 18 snoepjes: dix-huit.",
+     "afbeelding_pad": "/examenvormen/launchpad/tot20-snoepjes-18.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Dix-huit is 10 + 9.",
+     "antwoord": false,
+     "uitleg": "Dix-huit is 10 + 8 = 18. Dix-neuf is 10 + 9 = 19."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoeveel bloemen zie je? Kies het Franse woord.",
+     "opties": [
+      "dix-huit",
+      "vingt",
+      "neuf",
+      "dix-neuf"
+     ],
+     "antwoord": 3,
+     "uitleg": "Je ziet 19 bloemen: dix-neuf.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-bloemen-19.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 20 in het Frans?",
+     "opties": [
+      "douze",
+      "dix",
+      "vingt",
+      "deux"
+     ],
+     "antwoord": 2,
+     "uitleg": "Vingt is 20. Je zegt het als 'vin' met je neus."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe noem je dit in het Frans?",
+     "opties": [
+      "douze",
+      "dix-neuf",
+      "dix",
+      "vingt"
+     ],
+     "antwoord": 3,
+     "uitleg": "Je ziet 20 potloden: vingt.",
+     "afbeelding_pad": "/examenvormen/ready/fr-tel-potloden-20.webp"
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ in het Frans: 20",
+     "antwoord": "vingt",
+     "uitleg": "Vingt is 20. De g en de t hoor je niet."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ in het Frans: 11",
+     "antwoord": "onze",
+     "uitleg": "Onze is 11."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk getal komt na 'quinze'?",
+     "opties": [
+      "dix-six",
+      "quatorze",
+      "seize",
+      "six"
+     ],
+     "antwoord": 2,
+     "uitleg": "Quinze, seize: na 15 komt 16. Dix-six bestaat niet."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Na dix-neuf komt vingt.",
+     "antwoord": true,
+     "uitleg": "Dix-huit, dix-neuf, vingt: 18, 19, 20."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Douze' is 2.",
+     "antwoord": false,
+     "uitleg": "Douze is 12. Deux is 2."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Dix + dix = ?",
+     "opties": [
+      "douze",
+      "deux",
+      "dix-dix",
+      "vingt"
+     ],
+     "antwoord": 3,
+     "uitleg": "10 + 10 = 20, dus vingt."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Tel verder: onze, douze, treize, …",
+     "opties": [
+      "quatorze",
+      "dix-sept",
+      "seize",
+      "quinze"
+     ],
+     "antwoord": 0,
+     "uitleg": "Na treize (13) komt quatorze (14)."
+    }
+   ]
+  }
+ ]
+}

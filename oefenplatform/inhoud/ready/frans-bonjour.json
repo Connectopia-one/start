@@ -1,0 +1,488 @@
+{
+ "hoofdstukken": [
+  {
+   "titel": "Bonjour! Groeten en jezelf voorstellen — deel 1",
+   "niveau": "ready",
+   "korte_uitleg": "Goeiedag en tot ziens zeggen in het Frans.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Twee kinderen zien elkaar 's morgens. Wat zeggen ze in het Frans?",
+     "opties": [
+      "Merci !",
+      "Au revoir !",
+      "Bonjour !",
+      "Bonne nuit !"
+     ],
+     "antwoord": 2,
+     "uitleg": "Bonjour betekent goeiedag. Je zegt het als je iemand ziet.",
+     "afbeelding_pad": "/examenvormen/ready/fr-hallo.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'bonjour'?",
+     "opties": [
+      "slaapwel",
+      "dankjewel",
+      "tot ziens",
+      "goeiedag"
+     ],
+     "antwoord": 3,
+     "uitleg": "Bon is goed, jour is dag: bonjour is goeiedag."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind gaat naar huis en wuift. Wat zegt het?",
+     "opties": [
+      "S'il te plaît !",
+      "Bonjour !",
+      "Au revoir !",
+      "Pardon !"
+     ],
+     "antwoord": 2,
+     "uitleg": "Au revoir betekent tot ziens. Je zegt het als je weggaat.",
+     "afbeelding_pad": "/examenvormen/ready/fr-dag-zwaaien.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Salut' is een vriendelijk woordje om hallo te zeggen tegen een vriend.",
+     "antwoord": true,
+     "uitleg": "Salut is hallo, of ook dag. Tegen een vriend of vriendin mag dat."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'merci'?",
+     "opties": [
+      "sorry",
+      "goeiedag",
+      "alsjeblieft",
+      "dankjewel"
+     ],
+     "antwoord": 3,
+     "uitleg": "Merci is dankjewel. Merci beaucoup is heel erg bedankt."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor dankjewel.",
+     "antwoord": "merci",
+     "uitleg": "Merci betekent dankjewel."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'alsjeblieft' als je iets vraagt aan een vriend?",
+     "opties": [
+      "bonsoir",
+      "merci",
+      "s'il te plaît",
+      "au revoir"
+     ],
+     "antwoord": 2,
+     "uitleg": "S'il te plaît is alsjeblieft. Aan een volwassene zeg je s'il vous plaît."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Bonne nuit' zeg je 's morgens als je wakker wordt.",
+     "antwoord": false,
+     "uitleg": "Bonne nuit betekent slaapwel. Dat zeg je 's avonds als je gaat slapen."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het is avond en je gaat slapen. Wat zeg je?",
+     "opties": [
+      "Salut !",
+      "Merci !",
+      "Bonjour !",
+      "Bonne nuit !"
+     ],
+     "antwoord": 3,
+     "uitleg": "Bonne nuit is slaapwel. Nuit betekent nacht.",
+     "afbeelding_pad": "/examenvormen/launchpad/lichaam-slapen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'oui'?",
+     "opties": [
+      "ja",
+      "dank je",
+      "misschien",
+      "nee"
+     ],
+     "antwoord": 0,
+     "uitleg": "Oui is ja. Non is nee."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'non'?",
+     "opties": [
+      "goed",
+      "nee",
+      "ja",
+      "dag"
+     ],
+     "antwoord": 1,
+     "uitleg": "Non is nee. Het lijkt op het Engelse no."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ in het Frans: tot ziens. (twee woorden)",
+     "antwoord": "au revoir",
+     "uitleg": "Au revoir betekent tot ziens."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Tegen de juf zeg je 'Bonjour Madame'.",
+     "antwoord": true,
+     "uitleg": "Tegen een vrouw die je met u aanspreekt, zeg je Madame. Tegen een man zeg je Monsieur."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je goeiedag tegen de meester?",
+     "opties": [
+      "Salut mon ami !",
+      "Bonjour Madame !",
+      "Bonjour Monsieur !",
+      "Bonne nuit Monsieur !"
+     ],
+     "antwoord": 2,
+     "uitleg": "Monsieur is meneer. Madame is mevrouw."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Je botst per ongeluk tegen iemand. Wat zeg je?",
+     "opties": [
+      "Merci !",
+      "Bonjour !",
+      "Oui !",
+      "Pardon !"
+     ],
+     "antwoord": 3,
+     "uitleg": "Pardon betekent sorry of excuseer."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Bonsoir' zeg je 's avonds als je iemand ziet.",
+     "antwoord": true,
+     "uitleg": "Bonsoir is goedenavond. Soir betekent avond."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Welk woord betekent 'hallo' tegen een vriend?",
+     "opties": [
+      "merci",
+      "non",
+      "pardon",
+      "salut"
+     ],
+     "antwoord": 3,
+     "uitleg": "Salut gebruik je tegen vrienden en familie."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor ja.",
+     "antwoord": "oui",
+     "uitleg": "Oui betekent ja. Je zegt het als 'wie'."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat zeg je als je iets krijgt?",
+     "opties": [
+      "Pardon !",
+      "Bonne nuit !",
+      "Au revoir !",
+      "Merci !"
+     ],
+     "antwoord": 3,
+     "uitleg": "Als je iets krijgt, zeg je merci: dankjewel."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Au revoir' betekent goeiedag.",
+     "antwoord": false,
+     "uitleg": "Au revoir betekent tot ziens. Goeiedag is bonjour."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "De kinderen komen 's morgens in de klas. Wat zegt de juf?",
+     "opties": [
+      "Bonjour les enfants !",
+      "Pardon les enfants !",
+      "Au revoir les enfants !",
+      "Bonne nuit les enfants !"
+     ],
+     "antwoord": 0,
+     "uitleg": "Les enfants betekent de kinderen. 's Morgens zeg je bonjour.",
+     "afbeelding_pad": "/examenvormen/ready/fr-juf.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'Madame'?",
+     "opties": [
+      "mevrouw",
+      "meneer",
+      "mama",
+      "meisje"
+     ],
+     "antwoord": 0,
+     "uitleg": "Madame is mevrouw. Monsieur is meneer."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Typ het Franse woord voor goeiedag.",
+     "antwoord": "bonjour",
+     "uitleg": "Bonjour: bon is goed, jour is dag."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "Je zegt 'merci' als iemand je helpt.",
+     "antwoord": true,
+     "uitleg": "Merci is dankjewel."
+    }
+   ]
+  },
+  {
+   "titel": "Bonjour! Groeten en jezelf voorstellen — deel 2",
+   "niveau": "ready",
+   "korte_uitleg": "Zeggen hoe je heet, hoe oud je bent en hoe het gaat.",
+   "vragen": [
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind stelt zich voor. Hoe zegt het 'ik heet Lisa'?",
+     "opties": [
+      "Au revoir Lisa.",
+      "Je m'appelle Lisa.",
+      "Merci Lisa.",
+      "J'ai Lisa ans."
+     ],
+     "antwoord": 1,
+     "uitleg": "Je m'appelle betekent ik heet.",
+     "afbeelding_pad": "/examenvormen/ready/fr-voorstellen.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'Je m'appelle Tom'?",
+     "opties": [
+      "Ik ben moe.",
+      "Ik heet Tom.",
+      "Dag Tom.",
+      "Ik heb een hond."
+     ],
+     "antwoord": 1,
+     "uitleg": "Je m'appelle is ik heet. Daarna volgt je naam."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe vraag je 'hoe heet jij?'",
+     "opties": [
+      "Où es-tu ?",
+      "Tu as quel âge ?",
+      "Ça va ?",
+      "Comment tu t'appelles ?"
+     ],
+     "antwoord": 3,
+     "uitleg": "Comment betekent hoe. Comment tu t'appelles? is hoe heet jij?"
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul het ontbrekende woord in: Je m'___ Sara. (ik heet Sara)",
+     "antwoord": "appelle",
+     "uitleg": "Je m'appelle Sara: ik heet Sara."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het is je verjaardag en je wordt 9. Wat zeg je?",
+     "opties": [
+      "J'ai neuf ans.",
+      "Je m'appelle neuf.",
+      "Je suis neuf.",
+      "J'ai neuf chats."
+     ],
+     "antwoord": 0,
+     "uitleg": "In het Frans heb je je leeftijd: j'ai neuf ans, ik heb negen jaar.",
+     "afbeelding_pad": "/examenvormen/launchpad/samen-verjaardag.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'Tu as quel âge ?'",
+     "opties": [
+      "Hoe heet jij?",
+      "Hoe gaat het?",
+      "Waar woon jij?",
+      "Hoe oud ben jij?"
+     ],
+     "antwoord": 3,
+     "uitleg": "Âge is leeftijd. Tu as quel âge? vraagt hoe oud je bent."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "In het Frans zeg je 'ik heb acht jaar': j'ai huit ans.",
+     "antwoord": true,
+     "uitleg": "Het Frans gebruikt hebben voor je leeftijd: j'ai huit ans."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'Ça va ?'",
+     "opties": [
+      "Hoe heet je?",
+      "Hoe laat is het?",
+      "Hoe gaat het?",
+      "Waar ga je naartoe?"
+     ],
+     "antwoord": 2,
+     "uitleg": "Ça va? betekent hoe gaat het?"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind lacht en steekt de duim op. Wat zegt het?",
+     "opties": [
+      "Ça va bien !",
+      "Ça ne va pas.",
+      "Pardon.",
+      "Au revoir."
+     ],
+     "antwoord": 0,
+     "uitleg": "Ça va bien: het gaat goed.",
+     "afbeelding_pad": "/examenvormen/ready/fr-blij.webp"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Het kind is verdrietig. Wat zegt het?",
+     "opties": [
+      "Bonjour !",
+      "Ça ne va pas.",
+      "Merci beaucoup !",
+      "Ça va très bien !"
+     ],
+     "antwoord": 1,
+     "uitleg": "Ça ne va pas: het gaat niet goed. Ne … pas maakt iets ontkennend.",
+     "afbeelding_pad": "/examenvormen/ready/fr-verdrietig.webp"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Ça va bien' betekent 'het gaat goed'.",
+     "antwoord": true,
+     "uitleg": "Bien is goed. Ça va bien: het gaat goed."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul het ontbrekende woord in: Ça ___ ? (hoe gaat het?)",
+     "antwoord": "va",
+     "uitleg": "Ça va? betekent hoe gaat het?"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'Et toi ?'",
+     "opties": [
+      "En jij?",
+      "Dag jij!",
+      "Ben jij moe?",
+      "Waar ben jij?"
+     ],
+     "antwoord": 0,
+     "uitleg": "Et is en, toi is jij. Na je antwoord vraag je: et toi?"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Je m'appelle' betekent 'ik ben moe'.",
+     "antwoord": false,
+     "uitleg": "Je m'appelle betekent ik heet."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Kies het juiste gesprekje.",
+     "opties": [
+      "— Ça va ? — Je m'appelle neuf.",
+      "— Ça va ? — J'ai un chat ans.",
+      "— Ça va ? — Au revoir les enfants.",
+      "— Ça va ? — Oui, ça va bien, merci !"
+     ],
+     "antwoord": 3,
+     "uitleg": "Op ça va? antwoord je bijvoorbeeld oui, ça va bien, merci!"
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'ik ben een jongen'?",
+     "opties": [
+      "J'ai un garçon.",
+      "Je m'appelle garçon.",
+      "Je suis un garçon.",
+      "Je suis une fille."
+     ],
+     "antwoord": 2,
+     "uitleg": "Un garçon is een jongen, une fille is een meisje."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat betekent 'une fille'?",
+     "opties": [
+      "een vriend",
+      "een meisje",
+      "een juf",
+      "een jongen"
+     ],
+     "antwoord": 1,
+     "uitleg": "Une fille is een meisje. Un garçon is een jongen."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul het ontbrekende woord in: J'ai dix ___. (ik ben tien jaar)",
+     "antwoord": "ans",
+     "uitleg": "Ans betekent jaar: j'ai dix ans."
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Un garçon' is een meisje.",
+     "antwoord": false,
+     "uitleg": "Un garçon is een jongen. Une fille is een meisje."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'ik woon in Hasselt'?",
+     "opties": [
+      "J'habite à Hasselt.",
+      "Ça va Hasselt.",
+      "Je m'appelle Hasselt.",
+      "J'ai Hasselt ans."
+     ],
+     "antwoord": 0,
+     "uitleg": "J'habite betekent ik woon."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Hoe zeg je 'mijn vriend' over een jongen?",
+     "opties": [
+      "mon chat",
+      "ma maison",
+      "mon livre",
+      "mon ami"
+     ],
+     "antwoord": 3,
+     "uitleg": "Un ami is een vriend. Une amie is een vriendin."
+    },
+    {
+     "type": "invultekst",
+     "vraag": "Vul het ontbrekende woord in: Et ___ ? (en jij?)",
+     "antwoord": "toi",
+     "uitleg": "Et toi? betekent en jij?"
+    },
+    {
+     "type": "waarofniet",
+     "vraag": "'Ça ne va pas' zeg je als je je niet zo goed voelt.",
+     "antwoord": true,
+     "uitleg": "Ça ne va pas: het gaat niet goed."
+    },
+    {
+     "type": "meerkeuze",
+     "vraag": "Wat past bij 'Enchanté' als je iemand voor het eerst ziet?",
+     "opties": [
+      "Ik ben heel moe vandaag.",
+      "Ik ga nu naar huis.",
+      "Aangenaam, leuk je te leren kennen.",
+      "Ik heb honger."
+     ],
+     "antwoord": 2,
+     "uitleg": "Enchanté zeg je als je iemand voor het eerst ontmoet: aangenaam."
+    }
+   ]
+  }
+ ]
+}
