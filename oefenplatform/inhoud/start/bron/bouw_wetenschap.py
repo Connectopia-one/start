@@ -130,6 +130,11 @@ def main() -> int:
             print("FOUT:", f)
         return 1
 
+    # Beelden bij een paar vragen (inhoud/beeldvragen/).
+    sys.path.insert(0, str(HIER.parent.parent))
+    from beeldvragen.koppeling import voeg_beelden_toe
+    print(f"{voeg_beelden_toe('start/wetenschap-en-techniek.json', hoofdstukken)} vragen met een beeld")
+
     DOEL.write_text(
         json.dumps({"hoofdstukken": hoofdstukken}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8")

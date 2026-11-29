@@ -41,6 +41,10 @@ def main():
     if len(bron.VRAGEN) != 40: fouten.append("niet 40")
     if fouten: print("\n".join(fouten)); sys.exit(1)
     vr = [{k: x for k, x in v.items() if k != "reken"} for v in bron.VRAGEN]
+    # Beelden bij een paar vragen (inhoud/beeldvragen/).
+    sys.path.insert(0, str(HIER.parent.parent))
+    from beeldvragen.koppeling import voeg_beelden_toe
+    voeg_beelden_toe("start/" + UIT, [{"titel": TITEL, "vragen": vr}])
     DOEL.write_text(json.dumps({"hoofdstukken": [{"titel": TITEL, "niveau": "start", "vragen": vr}]}, ensure_ascii=False, indent=1), encoding="utf-8")
     print("geschreven", DOEL)
 

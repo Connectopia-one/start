@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="360" width="800" height="140" rx="0" fill="#e6e2d6" stroke="#e6e2d6" stroke-width="0" />
+<line x1="60" y1="380" x2="60" y2="480" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<line x1="330" y1="380" x2="330" y2="480" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<line x1="600" y1="380" x2="600" y2="480" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/>
+<path d="M90,420 L90,380 L120,380 L145,345 L225,345 L255,380 L290,380 L290,420 Z" fill="#3b6fa0" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<circle cx="135" cy="420" r="22" fill="#333333" stroke="#24331b" stroke-width="2" />
+<circle cx="245" cy="420" r="22" fill="#333333" stroke="#24331b" stroke-width="2" />
+<circle cx="410" cy="420" r="26" fill="#ffffff" stroke="#24331b" stroke-width="7" />
+<circle cx="530" cy="420" r="26" fill="#ffffff" stroke="#24331b" stroke-width="7" />
+<path d="M410,420 L450,375 L500,375 L530,420 M450,375 L440,345 M460,370 L505,360" fill="none" stroke="#b03a2e" stroke-width="6" stroke-linejoin="round" />
+<text x="400" y="80" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">samen 20 voertuigen en 70 wielen</text>
+<text x="400" y="130" font-size="30" text-anchor="middle" fill="#b03a2e" font-weight="bold">Hoeveel motors?</text>
+</svg>

@@ -85,6 +85,10 @@ def main():
         return 1
 
     schoon = [{k: x for k, x in v.items() if k != "reken"} for v in vragen]
+    # Beelden bij een paar vragen (inhoud/beeldvragen/).
+    sys.path.insert(0, str(HIER.parent.parent))
+    from beeldvragen.koppeling import voeg_beelden_toe
+    voeg_beelden_toe("start/wiskunde-rekenen-en-breuken.json", [{"titel": TITEL, "vragen": schoon}])
     DOEL.write_text(json.dumps(
         {"hoofdstukken": [{"titel": TITEL, "niveau": "start", "gratis": True, "vragen": schoon}]},
         ensure_ascii=False, indent=2) + "\n")

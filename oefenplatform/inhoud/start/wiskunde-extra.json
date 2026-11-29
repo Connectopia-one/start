@@ -242,7 +242,8 @@
           "type": "invultekst",
           "vraag": "Bereken: \\(\\tfrac{2}{3}\\) van \\(90\\)",
           "antwoord": "60",
-          "uitleg": "\\(90 : 3 = 30\\), en twee van die drie stukken is \\(60\\)."
+          "uitleg": "\\(90 : 3 = 30\\), en twee van die drie stukken is \\(60\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-start/strook-2-3-van-90.svg"
         },
         {
           "type": "meerkeuze",
@@ -416,7 +417,8 @@
             "13.70 u"
           ],
           "antwoord": 1,
-          "uitleg": "Van 13.20 u nog \\(40\\) minuten tot 14.00 u, en dan nog \\(10\\) minuten: 14.10 u."
+          "uitleg": "Van 13.20 u nog \\(40\\) minuten tot 14.00 u, en dan nog \\(10\\) minuten: 14.10 u.",
+          "afbeelding_url": "/beeldvragen/wiskunde-start/klok-13-20.svg"
         },
         {
           "type": "invultekst",
@@ -446,7 +448,8 @@
           "type": "invultekst",
           "vraag": "Wat is de inhoud van een balk van \\(4\\) cm bij \\(3\\) cm bij \\(2\\) cm? Antwoord in \\(\\text{cm}^{3}\\).",
           "antwoord": "24",
-          "uitleg": "Inhoud is lengte maal breedte maal hoogte: \\(4 \\cdot 3 \\cdot 2 = 24\\,\\text{cm}^{3}\\)."
+          "uitleg": "Inhoud is lengte maal breedte maal hoogte: \\(4 \\cdot 3 \\cdot 2 = 24\\,\\text{cm}^{3}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-start/balk-4-3-2.svg"
         },
         {
           "type": "meerkeuze",
@@ -812,7 +815,8 @@
             "\\(\\tfrac{1}{12}\\)"
           ],
           "antwoord": 1,
-          "uitleg": "Er zijn \\(12\\) kaarten, waarvan \\(3\\) gele: \\(\\tfrac{3}{12}\\), en dat is \\(\\tfrac{1}{4}\\)."
+          "uitleg": "Er zijn \\(12\\) kaarten, waarvan \\(3\\) gele: \\(\\tfrac{3}{12}\\), en dat is \\(\\tfrac{1}{4}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-start/zak-kaarten-geel-groen.svg"
         },
         {
           "type": "waarofniet",
@@ -968,7 +972,8 @@
           "type": "invultekst",
           "vraag": "Een rechthoekig terras is \\(9\\) m lang en \\(5\\) m breed. Hoeveel vierkante meter tegels heb je nodig?",
           "antwoord": "45",
-          "uitleg": "Oppervlakte is lengte maal breedte: \\(9 \\cdot 5 = 45\\) vierkante meter."
+          "uitleg": "Oppervlakte is lengte maal breedte: \\(9 \\cdot 5 = 45\\) vierkante meter.",
+          "afbeelding_url": "/beeldvragen/wiskunde-start/terras-9-5.svg"
         },
         {
           "type": "meerkeuze",
@@ -1022,7 +1027,8 @@
             "\\(\\tfrac{3}{4}\\)"
           ],
           "antwoord": 2,
-          "uitleg": "Er blijven \\(3\\) van de \\(12\\) stukken over, en \\(\\tfrac{3}{12}\\) is \\(\\tfrac{1}{4}\\)."
+          "uitleg": "Er blijven \\(3\\) van de \\(12\\) stukken over, en \\(\\tfrac{3}{12}\\) is \\(\\tfrac{1}{4}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-start/taart-12.svg"
         },
         {
           "type": "invultekst",

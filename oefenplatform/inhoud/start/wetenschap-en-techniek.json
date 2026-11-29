@@ -68,7 +68,8 @@
           "type": "waarofniet",
           "vraag": "Bijen helpen bij de bestuiving van bloemen.",
           "antwoord": true,
-          "uitleg": "Ze dragen stuifmeel van de ene bloem naar de andere."
+          "uitleg": "Ze dragen stuifmeel van de ene bloem naar de andere.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/foto-honingbij.webp"
         },
         {
           "type": "meerkeuze",
@@ -131,7 +132,8 @@
             "ze geven licht aan de wortels in het donker"
           ],
           "antwoord": 0,
-          "uitleg": "Door hun gangen komt er lucht en water bij de wortels."
+          "uitleg": "Door hun gangen komt er lucht en water bij de wortels.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/foto-regenworm.webp"
         },
         {
           "type": "waarofniet",
@@ -333,7 +335,8 @@
             "planten verspreiden hun zaden niet"
           ],
           "antwoord": 0,
-          "uitleg": "Een paardenbloem gebruikt de wind, een klit haakt vast in een vacht, en een vogel eet een bes en poept de pit verderop uit."
+          "uitleg": "Een paardenbloem gebruikt de wind, een klit haakt vast in een vacht, en een vogel eet een bes en poept de pit verderop uit.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/foto-paardenbloem.webp"
         },
         {
           "type": "invultekst",
@@ -645,7 +648,8 @@
             "omdat ze anders niet passen"
           ],
           "antwoord": 0,
-          "uitleg": "De ene trekt je arm op, de andere strekt hem weer. Daarom heb je er altijd twee nodig."
+          "uitleg": "De ene trekt je arm op, de andere strekt hem weer. Daarom heb je er altijd twee nodig.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-arm-spierpaar.webp"
         },
         {
           "type": "invultekst",
@@ -699,7 +703,8 @@
             "hij blijft altijd gelijk"
           ],
           "antwoord": 0,
-          "uitleg": "De pupil is het gaatje waar het licht binnenkomt. Bij fel licht knijpt hij dicht, in het donker gaat hij wijd open."
+          "uitleg": "De pupil is het gaatje waar het licht binnenkomt. Bij fel licht knijpt hij dicht, in het donker gaat hij wijd open.",
+          "afbeelding_url": "/beeldvragen/biologie-boost/foto-oog-vooraanzicht.webp"
         },
         {
           "type": "meerkeuze",
@@ -1104,7 +1109,8 @@
             "de kaars wordt nat"
           ],
           "antwoord": 0,
-          "uitleg": "Zonder zuurstof geen verbranding. Datzelfde doe je met een deksel op een brandende pan."
+          "uitleg": "Zonder zuurstof geen verbranding. Datzelfde doe je met een deksel op een brandende pan.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/kaars-onder-glas.svg"
         },
         {
           "type": "waarofniet",
@@ -1152,7 +1158,8 @@
             "er gebeurt niets"
           ],
           "antwoord": 0,
-          "uitleg": "Zwarte stift blijkt vaak uit blauw, rood en geel te bestaan. Zo scheid je kleurstoffen van elkaar."
+          "uitleg": "Zwarte stift blijkt vaak uit blauw, rood en geel te bestaan. Zo scheid je kleurstoffen van elkaar.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/filterpapier-viltstift.svg"
         },
         {
           "type": "meerkeuze",
@@ -1164,7 +1171,8 @@
             "omdat water olie wegduwt"
           ],
           "antwoord": 0,
-          "uitleg": "Een halve liter olie weegt minder dan een halve liter water. Wat lichter is voor hetzelfde volume, komt bovenaan."
+          "uitleg": "Een halve liter olie weegt minder dan een halve liter water. Wat lichter is voor hetzelfde volume, komt bovenaan.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/olie-op-water.svg"
         },
         {
           "type": "meerkeuze",
@@ -1200,7 +1208,8 @@
             "het is schimmel"
           ],
           "antwoord": 0,
-          "uitleg": "Hetzelfde principe als zout uit zeewater halen: het water gaat weg, de opgeloste stof blijft."
+          "uitleg": "Hetzelfde principe als zout uit zeewater halen: het water gaat weg, de opgeloste stof blijft.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/foto-waterkoker-kalk.webp"
         },
         {
           "type": "waarofniet",
@@ -1284,7 +1293,8 @@
             "de verf op de romp houdt het water tegen en draagt zo de boot"
           ],
           "antwoord": 0,
-          "uitleg": "Een spijker is massief staal en weegt meer dan evenveel water. Een boot is grotendeels lucht: die holle vorm samen met de lucht erin weegt minder dan het water dat hij wegduwt, en dus drijft hij."
+          "uitleg": "Een spijker is massief staal en weegt meer dan evenveel water. Een boot is grotendeels lucht: die holle vorm samen met de lucht erin weegt minder dan het water dat hij wegduwt, en dus drijft hij.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/schip-en-bout.svg"
         },
         {
           "type": "invultekst",
@@ -1389,7 +1399,8 @@
             "het touw breekt altijd"
           ],
           "antwoord": 0,
-          "uitleg": "Twee even grote krachten in tegengestelde richting heffen elkaar op. Zodra één ploeg harder trekt, komt er beweging."
+          "uitleg": "Twee even grote krachten in tegengestelde richting heffen elkaar op. Zodra één ploeg harder trekt, komt er beweging.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/touwtrekken.svg"
         },
         {
           "type": "invultekst",
@@ -1398,7 +1409,8 @@
             "steunpunt",
             "draaipunt"
           ],
-          "uitleg": "Bij een wip is dat de as in het midden, bij een kruiwagen is het het wiel."
+          "uitleg": "Bij een wip is dat de as in het midden, bij een kruiwagen is het het wiel.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/hefboom-wip.svg"
         },
         {
           "type": "meerkeuze",
@@ -1422,7 +1434,8 @@
             "de kist wordt twee keer zo zwaar"
           ],
           "antwoord": 0,
-          "uitleg": "Eén vaste katrol verandert alleen de richting, en daar kan je je eigen gewicht bij inzetten. Pas met meerdere katrollen na elkaar heb je ook echt minder kracht nodig."
+          "uitleg": "Eén vaste katrol verandert alleen de richting, en daar kan je je eigen gewicht bij inzetten. Pas met meerdere katrollen na elkaar heb je ook echt minder kracht nodig.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/katrol.svg"
         },
         {
           "type": "meerkeuze",
@@ -1494,7 +1507,8 @@
             "ze zijn warmer"
           ],
           "antwoord": 0,
-          "uitleg": "Hetzelfde gewicht op meer oppervlak geeft minder druk. Een naald doet net het omgekeerde: alle kracht op één piepklein puntje."
+          "uitleg": "Hetzelfde gewicht op meer oppervlak geeft minder druk. Een naald doet net het omgekeerde: alle kracht op één piepklein puntje.",
+          "afbeelding_url": "/beeldvragen/fysica-boost/sneeuwschoenen.svg"
         },
         {
           "type": "meerkeuze",
@@ -1764,7 +1778,8 @@
             "je ogen zien even onscherp"
           ],
           "antwoord": 0,
-          "uitleg": "Dat heet breking. Daarom lijkt een zwembad ook ondieper dan het is."
+          "uitleg": "Dat heet breking. Daarom lijkt een zwembad ook ondieper dan het is.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/rietje-in-glas.svg"
         },
         {
           "type": "meerkeuze",
@@ -1812,7 +1827,8 @@
             "er verandert niets"
           ],
           "antwoord": 0,
-          "uitleg": "Je hand houdt dan een breder deel van de lichtbundel tegen. Verder van de lamp wordt de schaduw weer kleiner en scherper."
+          "uitleg": "Je hand houdt dan een breder deel van de lichtbundel tegen. Verder van de lamp wordt de schaduw weer kleiner en scherper.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/schaduw-zaklamp.svg"
         },
         {
           "type": "meerkeuze",
@@ -1965,7 +1981,8 @@
             "de batterij ontploft"
           ],
           "antwoord": 0,
-          "uitleg": "Dat is een serieschakeling. In een parallelschakeling heeft elk lampje zijn eigen weg, en blijven de andere wel branden."
+          "uitleg": "Dat is een serieschakeling. In een parallelschakeling heeft elk lampje zijn eigen weg, en blijven de andere wel branden.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/serie-twee-lampjes.svg"
         },
         {
           "type": "meerkeuze",
@@ -2199,7 +2216,8 @@
             "het gewicht meten"
           ],
           "antwoord": 0,
-          "uitleg": "Het luchtbelletje staat in het midden als iets waterpas ligt."
+          "uitleg": "Het luchtbelletje staat in het midden als iets waterpas ligt.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/foto-waterpas.webp"
         },
         {
           "type": "invultekst",
@@ -2220,7 +2238,8 @@
             "het gaat sneller"
           ],
           "antwoord": 0,
-          "uitleg": "Een driehoek kan niet vervormen zonder dat een zijde breekt of buigt."
+          "uitleg": "Een driehoek kan niet vervormen zonder dat een zijde breekt of buigt.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/foto-bouwkraan.webp"
         },
         {
           "type": "waarofniet",
@@ -2367,7 +2386,8 @@
             "het draait achteruit en even snel"
           ],
           "antwoord": 0,
-          "uitleg": "Zo werkt de versnelling van een fiets: op een lichte versnelling trap je sneller rond, maar heb je minder kracht nodig."
+          "uitleg": "Zo werkt de versnelling van een fiets: op een lichte versnelling trap je sneller rond, maar heb je minder kracht nodig.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/tandwielen-klein-groot.svg"
         },
         {
           "type": "meerkeuze",
@@ -2625,7 +2645,8 @@
             "er schuiven wolken voor"
           ],
           "antwoord": 0,
-          "uitleg": "De zon verlicht altijd de helft van de maan. Alleen: vanaf de aarde kijk je er elke avond onder een andere hoek naar."
+          "uitleg": "De zon verlicht altijd de helft van de maan. Alleen: vanaf de aarde kijk je er elke avond onder een andere hoek naar.",
+          "afbeelding_url": "/beeldvragen/aardrijkskunde-start/maanfasen.svg"
         },
         {
           "type": "meerkeuze",
@@ -2697,7 +2718,8 @@
             "Mars"
           ],
           "antwoord": 0,
-          "uitleg": "De volgorde is Mercurius, Venus, aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus."
+          "uitleg": "De volgorde is Mercurius, Venus, aarde, Mars, Jupiter, Saturnus, Uranus en Neptunus.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/zonnestelsel.svg"
         },
         {
           "type": "meerkeuze",
@@ -2853,7 +2875,8 @@
             "om de zon veilig te bekijken"
           ],
           "antwoord": 0,
-          "uitleg": "Hoe groter de spiegel of de lens, hoe meer licht erop valt. Daarom staan de grootste telescopen op hoge bergen, boven de meeste lucht."
+          "uitleg": "Hoe groter de spiegel of de lens, hoe meer licht erop valt. Daarom staan de grootste telescopen op hoge bergen, boven de meeste lucht.",
+          "afbeelding_url": "/beeldvragen/wetenschap-start/foto-telescoop.webp"
         },
         {
           "type": "meerkeuze",

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="40" y1="330" x2="755.6" y2="330.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="770,330 753.8,337.8 753.8,322.2" fill="#24331b"/>
+<line x1="60.0" y1="318" x2="60.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="60.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-8</text>
+<line x1="128.0" y1="318" x2="128.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="128.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-7</text>
+<line x1="196.0" y1="318" x2="196.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="196.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-6</text>
+<line x1="264.0" y1="318" x2="264.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="264.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-5</text>
+<line x1="332.0" y1="318" x2="332.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="332.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-4</text>
+<line x1="400.0" y1="318" x2="400.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="400.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-3</text>
+<line x1="468.0" y1="318" x2="468.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="468.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-2</text>
+<line x1="536.0" y1="318" x2="536.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="536.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">-1</text>
+<line x1="604.0" y1="318" x2="604.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="604.0" y="376" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">0</text>
+<line x1="672.0" y1="318" x2="672.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="672.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">1</text>
+<line x1="740.0" y1="318" x2="740.0" y2="342" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="740.0" y="376" font-size="26" text-anchor="middle" fill="#24331b">2</text>
+<circle cx="128.0" cy="330" r="11" fill="#b03a2e" stroke="#24331b" stroke-width="2" />
+<circle cx="604.0" cy="330" r="11" fill="#2f4a22" stroke="#24331b" stroke-width="2" />
+<path d="M128.0,310 Q366.0,150 604.0,310" fill="none" stroke="#b03a2e" stroke-width="4" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<text x="366.0" y="200" font-size="48" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+<text x="400" y="90" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">afstand tot 0</text>
+</svg>

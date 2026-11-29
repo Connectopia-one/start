@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M250,140 Q190,420 400,430 Q610,420 550,140 Z" fill="#d9c4a0" stroke="#7a5230" stroke-width="4" stroke-linejoin="round" />
+<g transform="rotate(-10 305 235)">
+<rect x="280" y="200" width="50" height="70" rx="6" fill="#e8c547" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(-3 367 235)">
+<rect x="342" y="200" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(4 429 235)">
+<rect x="404" y="200" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(-10 491 235)">
+<rect x="466" y="200" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(-3 305 305)">
+<rect x="280" y="270" width="50" height="70" rx="6" fill="#e8c547" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(4 367 305)">
+<rect x="342" y="270" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(-10 429 305)">
+<rect x="404" y="270" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(-3 491 305)">
+<rect x="466" y="270" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(4 305 375)">
+<rect x="280" y="340" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(-10 367 375)">
+<rect x="342" y="340" width="50" height="70" rx="6" fill="#e8c547" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(-3 429 375)">
+<rect x="404" y="340" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+<g transform="rotate(4 491 375)">
+<rect x="466" y="340" width="50" height="70" rx="6" fill="#5aa05a" stroke="#24331b" stroke-width="3" />
+</g>
+</svg>

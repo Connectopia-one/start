@@ -28,13 +28,18 @@ VAKKEN = [  # module, importbestand (vanaf inhoud/)
     ("nw_spark", "spark/natuurwetenschappen.json"),
     ("gs_spark", "spark/geschiedenis.json"),
     ("tk_spark", "spark/techniek.json"),
+    ("wi_spark", "spark/wiskunde.json"),
+    ("wi_start", "start/wiskunde.json"),
+    ("ak_start", "start/aardrijkskunde.json"),
+    ("gs_start", "start/geschiedenis.json"),
+    ("wt_start", "start/wetenschap-en-techniek.json"),
 ]
 
 
 def main():
     import importlib
     koppeling, lijst = {}, ["# Beelden bij gewone vragen", "",
-                            "Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (publiek domein, CC0 of CC BY, met naam van de maker) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.", ""]
+                            "Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (publiek domein, CC0, CC BY of CC BY-SA, met naam van de maker) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.", ""]
     for modnaam, bestand in VAKKEN:
         if not (HIER / f"{modnaam}.py").exists():
             continue
@@ -47,11 +52,14 @@ def main():
         bronnen = {b["naam"]: b for b in json.loads(bronpad.read_text(encoding="utf-8"))} if bronpad.exists() else {}
         for p in mod.PRENTEN:
             (doel / f"{p.naam}.svg").write_text(p.tekening(), encoding="utf-8")
-        data = json.loads((PLATFORM / "inhoud" / bestand).read_text(encoding="utf-8"))
-        titels = {h["titel"]: h for h in data["hoofdstukken"]}
-        vak = koppeling.setdefault(bestand, {})
         lijst += [f"## {bestand}", ""]
-        for titel, nr, naam in mod.KOPPELING:
+        # Een koppeling met een vierde element hoort bij een ander importbestand
+        # van hetzelfde vak, bv. ("Meetkunde", 2, "kubus", "start/wiskunde-meetkunde.json").
+        for titel, nr, naam, *ander in mod.KOPPELING:
+            best = ander[0] if ander else bestand
+            data = json.loads((PLATFORM / "inhoud" / best).read_text(encoding="utf-8"))
+            titels = {h["titel"]: h for h in data["hoofdstukken"]}
+            vak = koppeling.setdefault(best, {})
             if titel not in titels:
                 raise SystemExit(f"Hoofdstuk bestaat niet: {titel}")
             vraag = titels[titel]["vragen"][nr]
@@ -75,7 +83,7 @@ def main():
                 vak.setdefault(titel, {})[str(nr)] = f"/beeldvragen/{mod.MAP}/{naam}.svg"
                 lijst.append(f"- {titel}, vraag {nr + 1}: `{naam}.svg` — {namen[naam].wat}")
             lijst.append(f"  - vraag: {vraag['vraag']}")
-        ongebruikt = (set(namen) | set(fotos)) - {n for _, _, n in mod.KOPPELING}
+        ongebruikt = (set(namen) | set(fotos)) - {k[2] for k in mod.KOPPELING}
         if ongebruikt:
             raise SystemExit(f"Beelden zonder vraag: {sorted(ongebruikt)}")
         lijst.append("")

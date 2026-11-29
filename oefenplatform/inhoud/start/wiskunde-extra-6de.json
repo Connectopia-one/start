@@ -164,7 +164,8 @@
       "\\(450\\) g"
      ],
      "antwoord": 1,
-     "uitleg": "Netto is wat je echt koopt, zonder verpakking: \\(450 - 50 = 400\\) g. De \\(450\\) g is het brutogewicht en de \\(50\\) g van de doos heet de tarra."
+     "uitleg": "Netto is wat je echt koopt, zonder verpakking: \\(450 - 50 = 400\\) g. De \\(450\\) g is het brutogewicht en de \\(50\\) g van de doos heet de tarra.",
+     "afbeelding_url": "/beeldvragen/wiskunde-start/weegschaal-koekjes.svg"
     },
     {
      "type": "meerkeuze",
@@ -206,7 +207,8 @@
      "type": "invultekst",
      "vraag": "Een weide is \\(200\\) m lang en \\(150\\) m breed. Hoeveel hectare is dat?",
      "antwoord": "3",
-     "uitleg": "De oppervlakte is \\(200 \\times 150 = 30\\,000\\) m². Een hectare is \\(10\\,000\\) m², dus dat is \\(3\\) hectare."
+     "uitleg": "De oppervlakte is \\(200 \\times 150 = 30\\,000\\) m². Een hectare is \\(10\\,000\\) m², dus dat is \\(3\\) hectare.",
+     "afbeelding_url": "/beeldvragen/wiskunde-start/weide-200-150.svg"
     },
     {
      "type": "meerkeuze",
@@ -272,7 +274,8 @@
      "type": "waarofniet",
      "vraag": "Een kruis van zes vierkantjes (vier op een rij, met links en rechts van het tweede vierkantje er nog één) kan je dichtvouwen tot een kubus.",
      "antwoord": true,
-     "uitleg": "De vier op een rij vouwen rond tot de zijkanten, en de twee losse vierkantjes worden de boven- en onderkant. Zes vierkantjes op één lange rij lukt niet: dan overlappen er twee en blijven boven en onder open."
+     "uitleg": "De vier op een rij vouwen rond tot de zijkanten, en de twee losse vierkantjes worden de boven- en onderkant. Zes vierkantjes op één lange rij lukt niet: dan overlappen er twee en blijven boven en onder open.",
+     "afbeelding_url": "/beeldvragen/wiskunde-start/bouwplaat-kruis.svg"
     },
     {
      "type": "meerkeuze",
@@ -296,7 +299,8 @@
       "twee rechthoeken"
      ],
      "antwoord": 0,
-     "uitleg": "De boven- en onderkant zijn cirkels. De mantel rol je open tot een rechthoek."
+     "uitleg": "De boven- en onderkant zijn cirkels. De mantel rol je open tot een rechthoek.",
+     "afbeelding_url": "/beeldvragen/wiskunde-start/cilinder.svg"
     },
     {
      "type": "meerkeuze",

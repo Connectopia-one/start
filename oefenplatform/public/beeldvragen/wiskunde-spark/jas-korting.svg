@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M200,120 L260,90 L300,110 L340,90 L400,120 L440,240 L390,250 L385,440 L215,440 L210,250 L160,240 Z" fill="#6c8fb3" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="300" y1="110" x2="300" y2="440" stroke="#24331b" stroke-width="2" stroke-linecap="round"/>
+<circle cx="315" cy="180" r="6" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<circle cx="315" cy="250" r="6" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<circle cx="315" cy="320" r="6" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<polygon points="500,200 690,200 730,250 690,300 500,300" fill="#fff6d8" stroke="#24331b" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="690" cy="250" r="9" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<text x="520" y="262" font-size="40" text-anchor="start" fill="#24331b" font-weight="bold">€ 60</text>
+<circle cx="720" cy="190" r="46" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" />
+<text x="720" y="202" font-size="24" text-anchor="middle" fill="#ffffff" font-weight="bold">−20 %</text>
+<text x="600" y="400" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">Wat betaal je?</text>
+</svg>

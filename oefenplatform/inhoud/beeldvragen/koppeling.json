@@ -687,5 +687,211 @@
     "Biotechnische systemen — deel 2": {
       "7": "/beeldvragen/techniek-spark/foto-twee-flessen.webp"
     }
+  },
+  "spark/wiskunde.json": {
+    "Negatieve getallen en procenten — deel 1": {
+      "0": "/beeldvragen/wiskunde-spark/thermometer-min3.svg",
+      "10": "/beeldvragen/wiskunde-spark/duiker.svg",
+      "15": "/beeldvragen/wiskunde-spark/jas-korting.svg",
+      "16": "/beeldvragen/wiskunde-spark/klas-brillen.svg"
+    },
+    "Negatieve getallen en procenten — deel 2": {
+      "7": "/beeldvragen/wiskunde-spark/twee-thermometers.svg",
+      "19": "/beeldvragen/wiskunde-spark/twee-winkels.svg"
+    },
+    "Getallenleer — deel 1": {
+      "3": "/beeldvragen/wiskunde-spark/breuk-3-4.svg",
+      "10": "/beeldvragen/wiskunde-spark/as-min7.svg"
+    },
+    "Getallenleer — deel 2": {
+      "14": "/beeldvragen/wiskunde-spark/plan-muur.svg",
+      "15": "/beeldvragen/wiskunde-spark/broden.svg"
+    },
+    "Probleemoplossend denken — deel 1": {
+      "3": "/beeldvragen/wiskunde-spark/tuin-hek.svg",
+      "11": "/beeldvragen/wiskunde-spark/zwembad-25m.svg",
+      "13": "/beeldvragen/wiskunde-spark/doos-chocolaatjes.svg",
+      "18": "/beeldvragen/wiskunde-spark/truien-broeken.svg"
+    },
+    "Probleemoplossend denken — deel 2": {
+      "2": "/beeldvragen/wiskunde-spark/auto-motor.svg",
+      "5": "/beeldvragen/wiskunde-spark/drie-vrienden.svg",
+      "9": "/beeldvragen/wiskunde-spark/palen-tuin.svg",
+      "15": "/beeldvragen/wiskunde-spark/kubus-3x3x3.svg"
+    },
+    "Wiskundige redeneringen en uitspraken — deel 1": {
+      "7": "/beeldvragen/wiskunde-spark/vierkant-rechte-hoeken.svg",
+      "12": "/beeldvragen/wiskunde-spark/regen-straat.svg"
+    },
+    "Relaties en verandering — deel 1": {
+      "0": "/beeldvragen/wiskunde-spark/assenstelsel-3-5.svg",
+      "16": "/beeldvragen/wiskunde-spark/tabel-x-y.svg"
+    },
+    "Relaties en verandering — deel 2": {
+      "11": "/beeldvragen/wiskunde-spark/taxi.svg",
+      "15": "/beeldvragen/wiskunde-spark/lucifers-vierkantjes.svg"
+    },
+    "Data en onzekerheid — deel 1": {
+      "11": "/beeldvragen/wiskunde-spark/klas-fiets.svg",
+      "17": "/beeldvragen/wiskunde-spark/staafdiagram-vervoer.svg"
+    },
+    "Data en onzekerheid — deel 2": {
+      "7": "/beeldvragen/wiskunde-spark/staafdiagram-vanaf-90.svg",
+      "19": "/beeldvragen/wiskunde-spark/lijndiagram-temperatuur.svg"
+    },
+    "Verzamelingen — deel 1": {
+      "18": "/beeldvragen/wiskunde-spark/venn-punt-midden.svg",
+      "19": "/beeldvragen/wiskunde-spark/venn-voetbal-zwemmen.svg"
+    },
+    "Verzamelingen — deel 2": {
+      "14": "/beeldvragen/wiskunde-spark/venn-a-zonder-b.svg",
+      "15": "/beeldvragen/wiskunde-spark/venn-frans-duits.svg"
+    }
+  },
+  "start/wiskunde.json": {
+    "Getallenkennis": {
+      "1": "/beeldvragen/wiskunde-start/plaatswaarde-2645130.svg",
+      "8": "/beeldvragen/wiskunde-start/getallenas-4-2-4-4.svg"
+    },
+    "Bewerkingen": {
+      "6": "/beeldvragen/wiskunde-start/strook-3-4-van-60.svg",
+      "14": "/beeldvragen/wiskunde-start/half-en-kwart.svg"
+    },
+    "Meten en metend rekenen": {
+      "5": "/beeldvragen/wiskunde-start/klok-19-45.svg",
+      "9": "/beeldvragen/wiskunde-start/kubus-3cm.svg"
+    },
+    "Kansrekenen en statistiek": {
+      "0": "/beeldvragen/wiskunde-start/dobbelsteen.svg",
+      "19": "/beeldvragen/wiskunde-start/zak-2-wit-8-zwart.svg"
+    },
+    "Vraagstukken en problemen oplossen": {
+      "6": "/beeldvragen/wiskunde-start/fles-1-5l-glazen.svg",
+      "11": "/beeldvragen/wiskunde-start/pizza-8.svg"
+    }
+  },
+  "start/wiskunde-extra.json": {
+    "Bewerkingen": {
+      "6": "/beeldvragen/wiskunde-start/strook-2-3-van-90.svg"
+    },
+    "Meten en metend rekenen": {
+      "5": "/beeldvragen/wiskunde-start/klok-13-20.svg",
+      "9": "/beeldvragen/wiskunde-start/balk-4-3-2.svg"
+    },
+    "Kansrekenen en statistiek": {
+      "7": "/beeldvragen/wiskunde-start/zak-kaarten-geel-groen.svg"
+    },
+    "Vraagstukken en problemen oplossen": {
+      "5": "/beeldvragen/wiskunde-start/terras-9-5.svg",
+      "11": "/beeldvragen/wiskunde-start/taart-12.svg"
+    }
+  },
+  "start/wiskunde-meetkunde.json": {
+    "Meetkunde": {
+      "2": "/beeldvragen/wiskunde-start/kubus-ribben.svg",
+      "12": "/beeldvragen/wiskunde-start/cirkel-straal.svg",
+      "17": "/beeldvragen/wiskunde-start/piramide.svg",
+      "32": "/beeldvragen/wiskunde-start/cirkel-diameter.svg"
+    }
+  },
+  "start/wiskunde-rekenen-en-breuken.json": {
+    "Rekenen en breuken": {
+      "15": "/beeldvragen/wiskunde-start/pizza-8.svg"
+    }
+  },
+  "start/wiskunde-extra-6de.json": {
+    "Nog meer voor het 6de leerjaar": {
+      "16": "/beeldvragen/wiskunde-start/weegschaal-koekjes.svg",
+      "21": "/beeldvragen/wiskunde-start/weide-200-150.svg",
+      "28": "/beeldvragen/wiskunde-start/bouwplaat-kruis.svg",
+      "30": "/beeldvragen/wiskunde-start/cilinder.svg"
+    }
+  },
+  "start/aardrijkskunde.json": {
+    "Kaartlezen en oriëntatie": {
+      "12": "/beeldvragen/aardrijkskunde-start/windroos.svg",
+      "0": "/beeldvragen/aardrijkskunde-start/foto-kompas-hand.webp"
+    },
+    "België": {
+      "7": "/beeldvragen/aardrijkskunde-start/foto-hoge-venen.webp"
+    },
+    "Europa en de wereld": {
+      "4": "/beeldvragen/aardrijkskunde-start/foto-everest.webp",
+      "16": "/beeldvragen/aardrijkskunde-start/foto-woestijn-kameel.webp"
+    }
+  },
+  "start/aardrijkskunde-extra-6de.json": {
+    "Nog meer voor het 6de leerjaar": {
+      "24": "/beeldvragen/aardrijkskunde-start/maanfasen.svg",
+      "28": "/beeldvragen/aardrijkskunde-start/foto-eb-vloed.webp",
+      "7": "/beeldvragen/aardrijkskunde-start/foto-mijntoren.webp"
+    }
+  },
+  "start/geschiedenis.json": {
+    "Tijd en tijdlijn": {
+      "3": "/beeldvragen/geschiedenis-start/tijdlijn-1789.svg",
+      "11": "/beeldvragen/geschiedenis-start/tijdlijn-50-voor-na.svg",
+      "7": "/beeldvragen/geschiedenis-start/foto-archeoloog.webp"
+    },
+    "Van de prehistorie tot de Romeinen": {
+      "13": "/beeldvragen/geschiedenis-start/foto-nijl.webp",
+      "4": "/beeldvragen/geschiedenis-start/foto-aquaduct.webp",
+      "18": "/beeldvragen/geschiedenis-start/foto-parthenon.webp"
+    },
+    "Van de middeleeuwen tot nu": {
+      "26": "/beeldvragen/geschiedenis-start/foto-lakenmarkt.webp",
+      "1": "/beeldvragen/geschiedenis-start/foto-monnik.webp",
+      "22": "/beeldvragen/geschiedenis-start/foto-burcht.webp"
+    }
+  },
+  "start/geschiedenis-extra-6de.json": {
+    "Nog meer voor het 6de leerjaar": {
+      "38": "/beeldvragen/geschiedenis-start/foto-carnavalsstoet.webp"
+    }
+  },
+  "start/wetenschap-en-techniek.json": {
+    "Chemie: stoffen en mengsels": {
+      "28": "/beeldvragen/wetenschap-start/kaars-onder-glas.svg",
+      "33": "/beeldvragen/wetenschap-start/filterpapier-viltstift.svg",
+      "34": "/beeldvragen/wetenschap-start/olie-op-water.svg",
+      "37": "/beeldvragen/wetenschap-start/foto-waterkoker-kalk.webp"
+    },
+    "Natuurkunde: energie en krachten": {
+      "5": "/beeldvragen/fysica-boost/schip-en-bout.svg",
+      "16": "/beeldvragen/wetenschap-start/touwtrekken.svg",
+      "17": "/beeldvragen/wetenschap-start/hefboom-wip.svg",
+      "19": "/beeldvragen/wetenschap-start/katrol.svg",
+      "26": "/beeldvragen/fysica-boost/sneeuwschoenen.svg"
+    },
+    "Natuurkunde: licht, geluid en elektriciteit": {
+      "11": "/beeldvragen/wetenschap-start/rietje-in-glas.svg",
+      "15": "/beeldvragen/wetenschap-start/schaduw-zaklamp.svg",
+      "30": "/beeldvragen/wetenschap-start/serie-twee-lampjes.svg"
+    },
+    "Techniek: ontwerpen en maken": {
+      "28": "/beeldvragen/wetenschap-start/tandwielen-klein-groot.svg",
+      "12": "/beeldvragen/wetenschap-start/foto-waterpas.webp",
+      "14": "/beeldvragen/wetenschap-start/foto-bouwkraan.webp"
+    },
+    "De aarde en de ruimte": {
+      "12": "/beeldvragen/aardrijkskunde-start/maanfasen.svg",
+      "19": "/beeldvragen/wetenschap-start/zonnestelsel.svg",
+      "34": "/beeldvragen/wetenschap-start/foto-telescoop.webp"
+    },
+    "Biologie: het menselijk lichaam": {
+      "23": "/beeldvragen/biologie-boost/foto-arm-spierpaar.webp",
+      "29": "/beeldvragen/biologie-boost/foto-oog-vooraanzicht.webp"
+    },
+    "Biologie: leven en ecologie": {
+      "6": "/beeldvragen/wetenschap-start/foto-honingbij.webp",
+      "12": "/beeldvragen/wetenschap-start/foto-regenworm.webp",
+      "33": "/beeldvragen/wetenschap-start/foto-paardenbloem.webp"
+    }
+  },
+  "start/wetenschap-extra-6de.json": {
+    "Nog meer voor het 6de leerjaar": {
+      "6": "/beeldvragen/wetenschap-start/foto-aardbeiplant.webp",
+      "8": "/beeldvragen/wetenschap-start/foto-stek-in-water.webp"
+    }
   }
 }

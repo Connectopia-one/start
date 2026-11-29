@@ -44,7 +44,8 @@
             "de 20ste"
           ],
           "antwoord": 1,
-          "uitleg": "De 18de eeuw loopt van 1701 tot en met 1800."
+          "uitleg": "De 18de eeuw loopt van 1701 tot en met 1800.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/tijdlijn-1789.svg"
         },
         {
           "type": "meerkeuze",
@@ -80,7 +81,8 @@
             "planten en bloemen in de tuin van een kasteel"
           ],
           "antwoord": 1,
-          "uitleg": "Archeologen graven voorwerpen op en leiden daaruit af hoe mensen leefden."
+          "uitleg": "Archeologen graven voorwerpen op en leiden daaruit af hoe mensen leefden.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/foto-archeoloog.webp"
         },
         {
           "type": "waarofniet",
@@ -116,7 +118,8 @@
           "type": "invultekst",
           "vraag": "Hoeveel jaar later is 50 na Chr. dan 50 v.Chr.?",
           "antwoord": "99",
-          "uitleg": "Je zou 50 + 50 = 100 zeggen, maar er bestaat geen jaar 0: na 1 v.Chr. komt meteen 1 na Chr. Daardoor is het er één minder, dus 99."
+          "uitleg": "Je zou 50 + 50 = 100 zeggen, maar er bestaat geen jaar 0: na 1 v.Chr. komt meteen 1 na Chr. Daardoor is het er één minder, dus 99.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/tijdlijn-50-voor-na.svg"
         },
         {
           "type": "waarofniet",
@@ -422,7 +425,8 @@
           "type": "waarofniet",
           "vraag": "De Romeinen bouwden wegen en aquaducten.",
           "antwoord": true,
-          "uitleg": "Met aquaducten brachten ze water naar hun steden."
+          "uitleg": "Met aquaducten brachten ze water naar hun steden.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/foto-aquaduct.webp"
         },
         {
           "type": "meerkeuze",
@@ -506,7 +510,8 @@
           "type": "invultekst",
           "vraag": "Welke rivier was van levensbelang voor het oude Egypte?",
           "antwoord": "Nijl",
-          "uitleg": "De jaarlijkse overstroming van de Nijl maakte de grond vruchtbaar."
+          "uitleg": "De jaarlijkse overstroming van de Nijl maakte de grond vruchtbaar.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/foto-nijl.webp"
         },
         {
           "type": "meerkeuze",
@@ -554,7 +559,8 @@
           "type": "waarofniet",
           "vraag": "De Grieken bouwden tempels met zuilen, zoals het Parthenon.",
           "antwoord": true,
-          "uitleg": "Die bouwstijl inspireert tot vandaag gebouwen overal ter wereld."
+          "uitleg": "Die bouwstijl inspireert tot vandaag gebouwen overal ter wereld.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/foto-parthenon.webp"
         },
         {
           "type": "meerkeuze",
@@ -770,7 +776,8 @@
           "type": "waarofniet",
           "vraag": "In de middeleeuwen schreven monniken boeken met de hand over.",
           "antwoord": true,
-          "uitleg": "Dat deden ze in het scriptorium van hun klooster."
+          "uitleg": "Dat deden ze in het scriptorium van hun klooster.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/foto-monnik.webp"
         },
         {
           "type": "meerkeuze",
@@ -877,7 +884,12 @@
         {
           "type": "invultekst",
           "vraag": "In welke eeuw vond de industriële revolutie vooral plaats in onze streken? Antwoord met een getal.",
-          "antwoord": ["19", "19de", "19e", "negentiende"],
+          "antwoord": [
+            "19",
+            "19de",
+            "19e",
+            "negentiende"
+          ],
           "uitleg": "Vanaf het begin van de 19de eeuw kwamen fabrieken en stoommachines op."
         },
         {
@@ -962,7 +974,8 @@
             "omdat het er droger was"
           ],
           "antwoord": 1,
-          "uitleg": "Van boven zag je de vijand aankomen, en water of een steile helling hield hem tegen."
+          "uitleg": "Van boven zag je de vijand aankomen, en water of een steile helling hield hem tegen.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/foto-burcht.webp"
         },
         {
           "type": "invultekst",
@@ -998,7 +1011,8 @@
             "door de suiker en de koffie uit Amerika en Afrika"
           ],
           "antwoord": 1,
-          "uitleg": "Brugge, Gent en Ieper leefden van laken. De wol kwam uit Engeland, het weefwerk gebeurde hier."
+          "uitleg": "Brugge, Gent en Ieper leefden van laken. De wol kwam uit Engeland, het weefwerk gebeurde hier.",
+          "afbeelding_url": "/beeldvragen/geschiedenis-start/foto-lakenmarkt.webp"
         },
         {
           "type": "invultekst",

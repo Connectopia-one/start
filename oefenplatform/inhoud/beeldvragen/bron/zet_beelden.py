@@ -15,7 +15,12 @@ from beeldvragen.koppeling import voeg_beelden_toe  # noqa: E402
 
 for bestand in sys.argv[1:]:
     pad = INHOUD / bestand
-    data = json.loads(pad.read_text(encoding="utf-8"))
+    tekst = pad.read_text(encoding="utf-8")
+    data = json.loads(tekst)
+    # Zelfde opmaak houden als het bestand al had (inspringen, slotregel).
+    tweede = tekst.split("\n")[1] if "\n" in tekst else "  "
+    inspring = len(tweede) - len(tweede.lstrip(" ")) or 2
     n = voeg_beelden_toe(bestand, data["hoofdstukken"])
-    pad.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    slot = "\n" if tekst.endswith("\n") else ""
+    pad.write_text(json.dumps(data, ensure_ascii=False, indent=inspring) + slot, encoding="utf-8")
     print(f"{bestand}: {n} vragen met een beeld")

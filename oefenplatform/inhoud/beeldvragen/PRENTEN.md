@@ -1,6 +1,6 @@
 # Beelden bij gewone vragen
 
-Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (publiek domein, CC0 of CC BY, met naam van de maker) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.
+Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (publiek domein, CC0, CC BY of CC BY-SA, met naam van de maker) of zijn eigen beelden van Connectopia, gemaakt met AI; de bron staat onder elke foto en hieronder.
 
 ## boost-doorstroom/aardrijkskunde.json
 
@@ -759,4 +759,242 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Biotechnische systemen — deel 2, vraag 8: `foto-twee-flessen.webp` (foto) — Een donkergroene wijnfles naast een doorzichtige fles op een vensterbank in de zon
   - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/spark
   - vraag: Waarom zit rode wijn in een donkere fles?
+
+## spark/wiskunde.json
+
+- Negatieve getallen en procenten — deel 1, vraag 1: `thermometer-min3.svg` — Een thermometer die −3 °C aanwijst
+  - vraag: Het is 's ochtends \(-3^{\circ}\text{C}\). Tegen de middag is het \(7\) graden warmer. Hoe warm is het dan?
+- Negatieve getallen en procenten — deel 1, vraag 11: `duiker.svg` — Een duiker op 12 meter onder het wateroppervlak, met een dieptemeter
+  - vraag: Een duiker zit op \(-12\) meter en stijgt \(5\) meter. Waar zit hij nu?
+- Negatieve getallen en procenten — deel 1, vraag 16: `jas-korting.svg` — Een prijskaartje van € 60 met 20 % korting
+  - vraag: Een jas van € \(60\) krijgt \(20\,\%\) korting. Wat betaal je?
+- Negatieve getallen en procenten — deel 1, vraag 17: `klas-brillen.svg` — 25 gezichtjes van leerlingen, waarvan er 5 een bril dragen
+  - vraag: In een klas van \(25\) leerlingen dragen er \(5\) een bril. Hoeveel procent is dat?
+- Negatieve getallen en procenten — deel 2, vraag 8: `twee-thermometers.svg` — Twee thermometers: −5 °C en 3 °C
+  - vraag: De temperatuur gaat van \(-5^{\circ}\text{C}\) naar \(3^{\circ}\text{C}\). Hoeveel graden is het gestegen?
+- Negatieve getallen en procenten — deel 2, vraag 20: `twee-winkels.svg` — Twee winkels met een jas van € 80: de ene −30 %, de andere € 25 korting
+  - vraag: Twee winkels: de ene geeft \(30\,\%\) korting op € \(80\), de andere € \(25\) korting op € \(80\). Waar betaal je het minst?
+- Getallenleer — deel 1, vraag 4: `breuk-3-4.svg` — Een rond taartje in 4 gelijke stukken, waarvan er 3 gekleurd zijn, met de breuk 3/4
+  - vraag: In de breuk \(\tfrac{3}{4}\), hoe heet het getal \(4\)? (één woord)
+- Getallenleer — deel 1, vraag 11: `as-min7.svg` — Een getallenas van −8 tot 2 met een bolletje op −7 en een boog tot 0
+  - vraag: Hoeveel is de absolute waarde van \(-7\)?
+- Getallenleer — deel 2, vraag 15: `plan-muur.svg` — Een plan op schaal 1 : 100 met een muur van 3 cm
+  - vraag: Op een plan met schaal \(1 : 100\) meet een muur \(3\) cm. Hoe lang is die muur echt?
+- Getallenleer — deel 2, vraag 16: `broden.svg` — Vier broden met een kassabon van € 6
+  - vraag: Vier broden kosten € \(6\). Wat kosten tien broden aan dezelfde prijs?
+- Probleemoplossend denken — deel 1, vraag 4: `tuin-hek.svg` — Een rechthoekige tuin van 12 m bij 8 m met een hek errond
+  - vraag: Een rechthoekige tuin is \(12\) m lang en \(8\) m breed. Hoeveel meter draad heb je nodig om er een hek rond te zetten?
+- Probleemoplossend denken — deel 1, vraag 12: `zwembad-25m.svg` — Een zwembad met banen van 25 meter
+  - vraag: Een zwembad van \(25\) meter lang: hoeveel volledige lengtes zwem je als je \(1\) kilometer zwemt?
+- Probleemoplossend denken — deel 1, vraag 14: `doos-chocolaatjes.svg` — Een doos chocolaatjes met 6 rijen van 8
+  - vraag: In een doos zitten \(6\) rijen van \(8\) chocolaatjes. Er zijn er al \(12\) op. Hoeveel blijven er over?
+- Probleemoplossend denken — deel 1, vraag 19: `truien-broeken.svg` — Drie truien en twee broeken op een rek
+  - vraag: Je hebt drie truien en twee broeken. Hoeveel verschillende combinaties kan je aantrekken?
+- Probleemoplossend denken — deel 2, vraag 3: `auto-motor.svg` — Een auto en een motor op een parking
+  - vraag: Op een parking staan auto's en motors: samen \(20\) voertuigen en \(70\) wielen. Hoeveel motors staan er?
+- Probleemoplossend denken — deel 2, vraag 6: `drie-vrienden.svg` — Drie vrienden aan een ronde tafel
+  - vraag: Drie vrienden zitten aan een tafel. Ieder geeft ieder ander een hand. Hoeveel handdrukken zijn er?
+- Probleemoplossend denken — deel 2, vraag 10: `palen-tuin.svg` — Een tuin van 20 m met palen om de 4 meter
+  - vraag: Een tuin van \(20\) m lang krijgt om de \(4\) meter een paal, ook aan het begin en aan het einde. Hoeveel palen zijn er?
+- Probleemoplossend denken — deel 2, vraag 16: `kubus-3x3x3.svg` — Een grote kubus van 3 bij 3 bij 3 kleine kubusjes
+  - vraag: Hoeveel kleine kubusjes zitten er in een kubus van \(3\) bij \(3\) bij \(3\)?
+- Wiskundige redeneringen en uitspraken — deel 1, vraag 8: `vierkant-rechte-hoeken.svg` — Een vierkant met in elke hoek het teken van een rechte hoek
+  - vraag: Een vierkant is altijd een rechthoek.
+- Wiskundige redeneringen en uitspraken — deel 1, vraag 13: `regen-straat.svg` — Een wolk met regen boven een straat
+  - vraag: „Als het regent, is de straat nat.” Het regent niet. Wat weet je over de straat?
+- Relaties en verandering — deel 1, vraag 1: `assenstelsel-3-5.svg` — Een assenstelsel met het punt (3, 5)
+  - vraag: In een assenstelsel geeft een punt \((3, 5)\) aan. Wat betekent de \(3\)?
+- Relaties en verandering — deel 1, vraag 17: `tabel-x-y.svg` — Een tabel met x = 2, 4, 5 en y = 6, 12, 15
+  - vraag: In de tabel hoort bij \(2\) het getal \(6\), bij \(4\) het getal \(12\) en bij \(5\) het getal \(15\). Welke formule past?
+- Relaties en verandering — deel 2, vraag 12: `taxi.svg` — Een taxi met een bordje: € 3 instappen, € 2 per km
+  - vraag: Een taxi vraagt € \(3\) opstapgeld en € \(2\) per kilometer. Je betaalt € \(19\). Hoeveel kilometer reed je?
+- Relaties en verandering — deel 2, vraag 16: `lucifers-vierkantjes.svg` — Lucifers in vierkantjes: 1, 2 en 3 vierkantjes op een rij
+  - vraag: Met lucifers leg je vierkantjes op een rij: \(1\) vierkant kost \(4\) lucifers, \(2\) kosten er \(7\), \(3\) kosten er \(10\). Hoeveel voor \(n\) vierkantjes?
+- Data en onzekerheid — deel 1, vraag 12: `klas-fiets.svg` — 25 leerlingen, 10 komen met de fiets
+  - vraag: In een klas van \(25\) komen er \(10\) met de fiets. Hoeveel procent is dat?
+- Data en onzekerheid — deel 1, vraag 18: `staafdiagram-vervoer.svg` — Een staafdiagram: hoe komen de leerlingen naar school
+  - vraag: Bij een staafdiagram: waar lees je af hoe groot een groep is?
+- Data en onzekerheid — deel 2, vraag 8: `staafdiagram-vanaf-90.svg` — Een staafdiagram waarvan de verticale as begint bij 90
+  - vraag: Een staafdiagram begint zijn verticale as niet bij \(0\) maar bij \(90\). Wat is daar het gevaar van?
+- Data en onzekerheid — deel 2, vraag 20: `lijndiagram-temperatuur.svg` — Een lijndiagram van de temperatuur per uur
+  - vraag: Een lijndiagram toont de temperatuur elk uur. Tussen \(14\) u en \(15\) u loopt de lijn steil omhoog. Wat betekent dat?
+- Verzamelingen — deel 1, vraag 19: `venn-punt-midden.svg` — Een venndiagram met een stip in het overlappende deel
+  - vraag: In een venndiagram staat een element in het overlappende deel. Wat weet je?
+- Verzamelingen — deel 1, vraag 20: `venn-voetbal-zwemmen.svg` — Een venndiagram met voetbal en zwemmen, 3 leerlingen doen allebei
+  - vraag: Van \(20\) leerlingen doen er \(12\) aan voetbal en \(8\) aan zwemmen, en \(3\) doen allebei. Hoeveel doen er minstens één van de twee?
+- Verzamelingen — deel 2, vraag 15: `venn-a-zonder-b.svg` — Een venndiagram waarin de linkercirkel gekleurd is, behalve het overlappende deel
+  - vraag: In een venndiagram is de linkercirkel volledig ingekleurd behalve het overlappende deel. Welke bewerking is dat?
+- Verzamelingen — deel 2, vraag 16: `venn-frans-duits.svg` — Een venndiagram in een kader van 30 leerlingen: Frans en Duits
+  - vraag: Van \(30\) leerlingen volgen er \(18\) Frans, \(14\) Duits en \(5\) allebei. Hoeveel volgen er geen van beide?
+
+## start/wiskunde.json
+
+- Getallenkennis, vraag 2: `plaatswaarde-2645130.svg` — Een tabel met de plaatswaarden M, HD, TD, D, H, T, E en het getal 2 645 130
+  - vraag: Welke waarde heeft het cijfer \(6\) in het getal \(2\,645\,130\)?
+- Getallenkennis, vraag 9: `getallenas-4-2-4-4.svg` — Een stuk getallenas van 4,2 tot 4,4 met een vraagteken in het midden
+  - vraag: Welk getal ligt precies tussen \(4{,}2\) en \(4{,}4\)?
+- Bewerkingen, vraag 7: `strook-3-4-van-60.svg` — Een strook van 60 in 4 gelijke stukken, waarvan 3 gekleurd
+  - vraag: Bereken: \(\tfrac{3}{4}\) van \(60\)
+- Bewerkingen, vraag 15: `half-en-kwart.svg` — Een cirkel met de helft gekleurd en een cirkel met een kwart gekleurd
+  - vraag: Bereken: \(\tfrac{1}{2} + \tfrac{1}{4}\)
+- Meten en metend rekenen, vraag 6: `klok-19-45.svg` — Een klok die kwart voor acht aanwijst: de film begint om 19.45 u
+  - vraag: Een film begint om 19.45 u en duurt \(1\) uur en \(35\) minuten. Hoe laat is hij gedaan?
+- Meten en metend rekenen, vraag 10: `kubus-3cm.svg` — Een kubus met een ribbe van 3 cm
+  - vraag: Wat is de inhoud van een kubus met een ribbe van \(3\) cm? Antwoord in \(\text{cm}^{3}\).
+- Kansrekenen en statistiek, vraag 1: `dobbelsteen.svg` — Een gewone dobbelsteen: de zes kanten naast elkaar
+  - vraag: Je gooit met een gewone dobbelsteen. Hoe groot is de kans op een \(4\)?
+- Kansrekenen en statistiek, vraag 20: `zak-2-wit-8-zwart.svg` — Een zak met 2 witte en 8 zwarte ballen
+  - vraag: In een zak zitten \(2\) witte en \(8\) zwarte ballen. Welke kleur trek je het waarschijnlijkst?
+- Vraagstukken en problemen oplossen, vraag 7: `fles-1-5l-glazen.svg` — Een fles van 1,5 liter en een glas van 250 ml
+  - vraag: Een fles van \(1{,}5\) liter wordt verdeeld over glazen van \(250\) ml. Hoeveel glazen kan je vullen?
+- Vraagstukken en problemen oplossen, vraag 12: `pizza-8.svg` — Een pizza in 8 gelijke stukken
+  - vraag: Een pizza wordt in \(8\) stukken gesneden. Je eet er \(3\). Welk deel blijft er over?
+- Bewerkingen, vraag 7: `strook-2-3-van-90.svg` — Een strook van 90 in 3 gelijke stukken, waarvan 2 gekleurd
+  - vraag: Bereken: \(\tfrac{2}{3}\) van \(90\)
+- Meten en metend rekenen, vraag 6: `klok-13-20.svg` — Een klok die twintig over één aanwijst: de les begint om 13.20 u
+  - vraag: Een les begint om 13.20 u en duurt \(50\) minuten. Hoe laat is ze gedaan?
+- Meten en metend rekenen, vraag 10: `balk-4-3-2.svg` — Een balk van 4 cm bij 3 cm bij 2 cm
+  - vraag: Wat is de inhoud van een balk van \(4\) cm bij \(3\) cm bij \(2\) cm? Antwoord in \(\text{cm}^{3}\).
+- Kansrekenen en statistiek, vraag 8: `zak-kaarten-geel-groen.svg` — Een zak met 3 gele en 9 groene kaarten
+  - vraag: In een zak zitten \(3\) gele en \(9\) groene kaarten. Hoe groot is de kans op geel?
+- Vraagstukken en problemen oplossen, vraag 6: `terras-9-5.svg` — Een rechthoekig terras van 9 m bij 5 m
+  - vraag: Een rechthoekig terras is \(9\) m lang en \(5\) m breed. Hoeveel vierkante meter tegels heb je nodig?
+- Vraagstukken en problemen oplossen, vraag 12: `taart-12.svg` — Een taart in 12 gelijke stukken
+  - vraag: Een taart wordt in \(12\) stukken gesneden. Er worden er \(9\) opgegeten. Welk deel blijft er over?
+- Meetkunde, vraag 3: `kubus-ribben.svg` — Een kubus waarvan je ook de achterste ribben ziet (stippellijnen)
+  - vraag: Hoeveel ribben heeft een kubus?
+- Meetkunde, vraag 13: `cirkel-straal.svg` — Een cirkel met een lijn van het midden tot de rand en een vraagteken
+  - vraag: Hoe noem je de afstand van het midden van een cirkel tot de rand?
+- Meetkunde, vraag 18: `piramide.svg` — Een piramide met een vierkant grondvlak
+  - vraag: Hoeveel vlakken heeft een piramide met een vierkant grondvlak?
+- Meetkunde, vraag 33: `cirkel-diameter.svg` — Een cirkel met een lijn dwars door het midden van rand tot rand en een vraagteken
+  - vraag: Hoe noem je de lijn die dwars door het midden van een cirkel loopt, van rand tot rand?
+- Rekenen en breuken, vraag 16: `pizza-8.svg` — Een pizza in 8 gelijke stukken
+  - vraag: Een pizza is in \(8\) stukken gesneden en je eet er \(3\) op. Welk deel blijft er over? Schrijf het als breuk.
+- Nog meer voor het 6de leerjaar, vraag 17: `weegschaal-koekjes.svg` — Een doos koekjes op een weegschaal die 450 g aanwijst
+  - vraag: Een doos koekjes weegt in totaal \(450\) g. De doos zelf weegt \(50\) g. Hoeveel is het nettogewicht?
+- Nog meer voor het 6de leerjaar, vraag 22: `weide-200-150.svg` — Een rechthoekige weide van 200 m bij 150 m met koeien
+  - vraag: Een weide is \(200\) m lang en \(150\) m breed. Hoeveel hectare is dat?
+- Nog meer voor het 6de leerjaar, vraag 29: `bouwplaat-kruis.svg` — Een kruis van zes vierkantjes: vier op een rij, met boven en onder het tweede vierkantje er nog één
+  - vraag: Een kruis van zes vierkantjes (vier op een rij, met links en rechts van het tweede vierkantje er nog één) kan je dichtvouwen tot een kubus.
+- Nog meer voor het 6de leerjaar, vraag 31: `cilinder.svg` — Een cilinder
+  - vraag: Uit welke vormen bestaat de bouwplaat van een cilinder?
+
+## start/aardrijkskunde.json
+
+- Kaartlezen en oriëntatie, vraag 13: `windroos.svg` — Een windroos met enkel N, O, Z en W, en een vraagteken tussen het noorden en het oosten
+  - vraag: Welke windstreek ligt tussen het noorden en het oosten?
+- Nog meer voor het 6de leerjaar, vraag 25: `maanfasen.svg` — De maan in vier verschillende vormen, naast elkaar boven een donkere lucht
+  - vraag: Waarom zie je de maan elke nacht in een andere vorm?
+- Kaartlezen en oriëntatie, vraag 1: `foto-kompas-hand.webp` (foto) — Een kompas in een hand boven een groen heuvellandschap (de windrichtingen op de wijzerplaat weggehaald)
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Waar wijst de naald van een kompas naar?
+- België, vraag 8: `foto-hoge-venen.webp` (foto) — Een heidelandschap met venen, mist en een houten vlonderpad
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Hoe heet het hoogste punt van België?
+- Nog meer voor het 6de leerjaar, vraag 29: `foto-eb-vloed.webp` (foto) — Hetzelfde stukje strand twee keer: links bij vloed, rechts bij eb
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Wat zorgt voor eb en vloed aan zee?
+- Europa en de wereld, vraag 5: `foto-everest.webp` (foto) — De Mount Everest, een besneeuwde bergtop (Commons)
+  - bron: Ocrambo, publiek domein, https://commons.wikimedia.org/wiki/File:Mount_Everest_from_Rongbuk_may_2005.JPG
+  - vraag: Welke berg is de hoogste ter wereld?
+- Europa en de wereld, vraag 17: `foto-woestijn-kameel.webp` (foto) — Getekende kameel in een zandwoestijn met duinen (eigen beeld)
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel op de stick E:\Afbeeldingen lesmateriaal\Algemeen\Ready-prenten
+  - vraag: De Sahara ligt in Azië.
+- Nog meer voor het 6de leerjaar, vraag 8: `foto-mijntoren.webp` (foto) — Twee schachtbokken van de vroegere mijn in Genk (Commons)
+  - bron: Mieke Lorrez, CC BY 4.0, verkleind, https://commons.wikimedia.org/wiki/File:Mijngebouw,_ingang_mijn_-_357889_-_onroerenderfgoed.jpg
+  - vraag: In Limburg haalde men vroeger steenkool uit mijnen.
+
+## start/geschiedenis.json
+
+- Tijd en tijdlijn, vraag 4: `tijdlijn-1789.svg` — Een tijdlijn van 1600 tot 1900 met het jaar 1789 aangeduid
+  - vraag: In welke eeuw ligt het jaar 1789?
+- Tijd en tijdlijn, vraag 12: `tijdlijn-50-voor-na.svg` — Een tijdlijn rond het begin van onze jaartelling met 50 v.Chr. en 50 n.Chr.
+  - vraag: Hoeveel jaar later is 50 na Chr. dan 50 v.Chr.?
+- Van de prehistorie tot de Romeinen, vraag 14: `foto-nijl.webp` (foto) — Een brede rivier door de woestijn met groene oevers, palmbomen en zeilbootjes
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Welke rivier was van levensbelang voor het oude Egypte?
+- Van de middeleeuwen tot nu, vraag 27: `foto-lakenmarkt.webp` (foto) — Een middeleeuwse markt op een stadsplein met kooplui die rollen gekleurde stof verkopen
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Waarom waren de Vlaamse steden in de middeleeuwen zo rijk?
+- Nog meer voor het 6de leerjaar, vraag 39: `foto-carnavalsstoet.webp` (foto) — Een kleurrijke carnavalsstoet met praalwagen en muzikanten in een oude stad
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Een carnavalsstoet of een oud volksfeest kan ook erfgoed zijn.
+- Tijd en tijdlijn, vraag 8: `foto-archeoloog.webp` (foto) — Een archeoloog aan het werk in een opgraving (Commons)
+  - bron: Sue Hutton, CC BY-SA 2.0, verkleind, https://commons.wikimedia.org/wiki/File:Archaeologist_working_in_Trench.jpg
+  - vraag: Wat onderzoekt een archeoloog?
+- Van de prehistorie tot de Romeinen, vraag 5: `foto-aquaduct.webp` (foto) — Het Romeinse aquaduct Pont du Gard (Commons)
+  - bron: Benh LIEU SONG, CC BY-SA 3.0, verkleind, https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg
+  - vraag: De Romeinen bouwden wegen en aquaducten.
+- Van de prehistorie tot de Romeinen, vraag 19: `foto-parthenon.webp` (foto) — Het Parthenon in Athene (Commons)
+  - bron: Steve Swayne, CC BY 2.0, verkleind, https://commons.wikimedia.org/wiki/File:The_Parthenon_in_Athens.jpg
+  - vraag: De Grieken bouwden tempels met zuilen, zoals het Parthenon.
+- Van de middeleeuwen tot nu, vraag 2: `foto-monnik.webp` (foto) — Middeleeuwse miniatuur van een kopiist die een boek overschrijft (Commons)
+  - bron: onbekende miniaturist, KBR Brussel, publiek domein, https://commons.wikimedia.org/wiki/File:Jean_Miélot,_Brussels.jpg
+  - vraag: In de middeleeuwen schreven monniken boeken met de hand over.
+- Van de middeleeuwen tot nu, vraag 23: `foto-burcht.webp` (foto) — Getekende burcht met torens, slotgracht en ophaalbrug (eigen beeld)
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel op de stick E:\Afbeeldingen lesmateriaal\Algemeen\Ready-prenten
+  - vraag: Waarom bouwde men een kasteel graag op een heuvel of aan een rivier?
+
+## start/wetenschap-en-techniek.json
+
+- Chemie: stoffen en mengsels, vraag 29: `kaars-onder-glas.svg` — Een brandende kaars en een omgekeerd glas dat erover gezet wordt
+  - vraag: Waarom dooft een kaars onder een omgekeerd glas?
+- Chemie: stoffen en mengsels, vraag 34: `filterpapier-viltstift.svg` — Een strook filterpapier met een zwart streepje viltstift, met het puntje in een glas water
+  - vraag: Je zet een streepje viltstift op een strook filterpapier en hangt het puntje in water. Wat gebeurt er?
+- Chemie: stoffen en mengsels, vraag 35: `olie-op-water.svg` — Een glas met water onderaan en een laag olie erbovenop
+  - vraag: Waarom drijft olie op water?
+- Natuurkunde: energie en krachten, vraag 6: `fysica-boost/schip-en-bout.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom drijft een boot van staal, terwijl een spijker van staal zinkt?
+- Natuurkunde: energie en krachten, vraag 17: `touwtrekken.svg` — Twee ploegen trekken even hard aan hetzelfde touw, in tegengestelde richting
+  - vraag: Twee ploegen trekken even hard aan hetzelfde touw, maar in tegengestelde richting. Wat gebeurt er?
+- Natuurkunde: energie en krachten, vraag 18: `hefboom-wip.svg` — Een plank op een steunpunt met een zware steen aan de ene kant, en een vraagteken bij het steunpunt
+  - vraag: Hoe noem je het punt waarrond een hefboom draait?
+- Natuurkunde: energie en krachten, vraag 20: `katrol.svg` — Een katrol aan een balk; een kist hangt aan het touw en iemand trekt aan het andere eind
+  - vraag: Je hangt één katrol aan een balk en hijst er een kist mee op. Wat verandert er?
+- Natuurkunde: energie en krachten, vraag 27: `fysica-boost/sneeuwschoenen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom zak je met sneeuwschoenen minder diep weg in de sneeuw?
+- Natuurkunde: licht, geluid en elektriciteit, vraag 12: `rietje-in-glas.svg` — Een rietje schuin in een glas water: onder water lijkt het geknikt
+  - vraag: Je zet een rietje schuin in een glas water. Waarom lijkt het geknikt?
+- Natuurkunde: licht, geluid en elektriciteit, vraag 16: `schaduw-zaklamp.svg` — Een zaklamp schijnt op een hand voor een muur; op de muur staat de schaduw
+  - vraag: Je staat met je hand voor een zaklamp. Wat gebeurt er met de schaduw als je je hand dichter bij de lamp brengt?
+- Natuurkunde: licht, geluid en elektriciteit, vraag 31: `serie-twee-lampjes.svg` — Een stroomkring met een batterij en twee lampjes na elkaar; één lampje is stuk
+  - vraag: Twee lampjes staan na elkaar in dezelfde kring. Eén lampje gaat stuk. Wat gebeurt er?
+- Techniek: ontwerpen en maken, vraag 29: `tandwielen-klein-groot.svg` — Een klein tandwiel dat een groot tandwiel aandrijft
+  - vraag: Een klein tandwiel drijft een groot tandwiel aan. Wat doet dat grote wiel?
+- De aarde en de ruimte, vraag 13: `aardrijkskunde-start/maanfasen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom lijkt de maan de ene week een sikkel en de andere week rond?
+- De aarde en de ruimte, vraag 20: `zonnestelsel.svg` — De zon met de acht planeten op een rij, zonder namen; bij de eerste planeet staat een vraagteken
+  - vraag: Welke planeet staat het dichtst bij de zon?
+- Biologie: het menselijk lichaam, vraag 24: `biologie-boost/foto-arm-spierpaar.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom zitten spieren meestal in paren, zoals de biceps en de triceps?
+- Biologie: het menselijk lichaam, vraag 30: `biologie-boost/foto-oog-vooraanzicht.webp` (hergebruikt uit een ander vak)
+  - vraag: Wat doet de pupil van je oog bij fel licht?
+- Chemie: stoffen en mengsels, vraag 38: `foto-waterkoker-kalk.webp` (foto) — Een open waterkoker met een witte, ruwe laag op de bodem
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Waarom zit er na een tijd een witte laag in je waterkoker?
+- Techniek: ontwerpen en maken, vraag 13: `foto-waterpas.webp` (foto) — Een gele waterpas op een houten balk op een werf
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Waarvoor dient een waterpas?
+- Techniek: ontwerpen en maken, vraag 15: `foto-bouwkraan.webp` (foto) — Een gele bouwkraan met vakwerk naast een gebouw in aanbouw
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Waarom staan er driehoeken in een bouwkraan of een brug?
+- De aarde en de ruimte, vraag 35: `foto-telescoop.webp` (foto) — Een telescoop op een driepoot bij valavond, met een sterrenwacht in de verte
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Waarvoor dient een telescoop?
+- Nog meer voor het 6de leerjaar, vraag 7: `foto-aardbeiplant.webp` (foto) — Een aardbeiplant met bloemen en rijpe aardbeien in een moestuin
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Een aardbeiplant maakt lange uitlopers waaraan nieuwe plantjes groeien. Hoe noem je dat?
+- Nog meer voor het 6de leerjaar, vraag 9: `foto-stek-in-water.webp` (foto) — Een afgeknipt takje in een glas water op de vensterbank, met wortels
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden/start
+  - vraag: Je knipt een stukje van een geranium af en zet het in water tot er wortels aan komen. Hoe heet zo'n stukje?
+- Biologie: leven en ecologie, vraag 7: `foto-honingbij.webp` (foto) — Een honingbij op een paarse bloem (Commons)
+  - bron: John Severns, publiek domein, https://commons.wikimedia.org/wiki/File:European_honey_bee_extracts_nectar.jpg
+  - vraag: Bijen helpen bij de bestuiving van bloemen.
+- Biologie: leven en ecologie, vraag 13: `foto-regenworm.webp` (foto) — Een regenworm op een hand met aarde (Commons)
+  - bron: USDA NRCS Texas, publiek domein, https://commons.wikimedia.org/wiki/File:Earthworms_are_vital_to_soil_health_because_they_transport_nutrients_and_minerals_from_below_to_the_surface_via_their_waste,_and_their_tunnels_aerate_the_ground._(25111546355).jpg
+  - vraag: Waarom zijn regenwormen goed voor de grond?
+- Biologie: leven en ecologie, vraag 34: `foto-paardenbloem.webp` (foto) — Pluisjes van een paardenbloem (Commons)
+  - bron: Thomas Heins, CC BY 4.0, verkleind, https://commons.wikimedia.org/wiki/File:Dandelion_seeds_on_a_black.jpg
+  - vraag: Hoe verspreiden planten hun zaden?
 

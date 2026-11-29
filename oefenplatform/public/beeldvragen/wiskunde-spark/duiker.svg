@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="90" width="800" height="410" rx="0" fill="#bcd6ee" stroke="#bcd6ee" stroke-width="0" />
+<line x1="0" y1="90" x2="800" y2="90" stroke="#3b6fa0" stroke-width="4" stroke-linecap="round"/>
+<line x1="90" y1="90" x2="120" y2="90" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="99" font-size="24" text-anchor="end" fill="#24331b" font-weight="bold">0</text>
+<line x1="90" y1="138" x2="120" y2="138" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="147" font-size="24" text-anchor="end" fill="#24331b">-2</text>
+<line x1="90" y1="186" x2="120" y2="186" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="195" font-size="24" text-anchor="end" fill="#24331b">-4</text>
+<line x1="90" y1="234" x2="120" y2="234" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="243" font-size="24" text-anchor="end" fill="#24331b">-6</text>
+<line x1="90" y1="282" x2="120" y2="282" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="291" font-size="24" text-anchor="end" fill="#24331b">-8</text>
+<line x1="90" y1="330" x2="120" y2="330" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="339" font-size="24" text-anchor="end" fill="#24331b">-10</text>
+<line x1="90" y1="378" x2="120" y2="378" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="387" font-size="24" text-anchor="end" fill="#24331b">-12</text>
+<line x1="90" y1="426" x2="120" y2="426" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="435" font-size="24" text-anchor="end" fill="#24331b">-14</text>
+<line x1="90" y1="474" x2="120" y2="474" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="80" y="483" font-size="24" text-anchor="end" fill="#24331b">-16</text>
+<line x1="105" y1="90" x2="105" y2="474" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="140" y="75" font-size="24" text-anchor="start" fill="#3b6fa0">wateroppervlak</text>
+<ellipse cx="420" cy="378" rx="70" ry="22" fill="#2b2b2b" stroke="#24331b" stroke-width="2" />
+<circle cx="500" cy="372" r="22" fill="#f2c9a5" stroke="#24331b" stroke-width="2" />
+<rect x="495" y="360" width="24" height="16" rx="4" fill="#bcd6ee" stroke="#24331b" stroke-width="2" />
+<polygon points="350,368 300,348 310,388" fill="#e8c547" stroke="#24331b" stroke-width="2" stroke-linejoin="round"/>
+<line x1="130" y1="378" x2="340" y2="378" stroke="#24331b" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="600" y1="378" x2="600.0" y2="277.2" stroke="#b03a2e" stroke-width="6" stroke-linecap="round"/>
+<polygon points="600,258 610.4,279.6 589.6,279.6" fill="#b03a2e"/>
+<text x="625" y="328" font-size="28" text-anchor="start" fill="#b03a2e" font-weight="bold">5 m omhoog</text>
+</svg>

@@ -67,6 +67,11 @@ def main():
         bestaand[plaats:plaats] = nieuw
         print(f"  {thema}: {sum(len(h['vragen']) for h in nieuw)} vragen")
 
+    # Beelden bij een paar vragen (inhoud/beeldvragen/).
+    sys.path.insert(0, str(HIER.parent.parent))
+    from beeldvragen.koppeling import voeg_beelden_toe
+    print(f"{voeg_beelden_toe('spark/wiskunde.json', bestaand)} vragen met een beeld")
+
     data["hoofdstukken"] = bestaand
     DOEL.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     totaal = sum(len(h["vragen"]) for h in bestaand)

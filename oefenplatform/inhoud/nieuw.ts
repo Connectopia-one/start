@@ -41,6 +41,14 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Tekeningen en foto's bij wiskunde in Spark en bij de vakken van Start",
+    tekst:
+      "Ook wiskunde in Spark en de vakken van Start (wiskunde, wetenschap en techniek, aardrijkskunde en geschiedenis) krijgen nu bij een paar vragen een tekening of een foto. Je ziet bijvoorbeeld een thermometer, een venndiagram, een klok, een strook met breuken, een dobbelsteen, een tijdlijn, een kompas, de Nijl, een middeleeuwse markt, een bouwkraan of een kaars onder een glas. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",
+    opVraag: true,
+    link: { tekst: "Naar Start", href: "/niveaus/start" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Nieuw in Ready: een eerste kennismaking met Frans",
     tekst:
       "In het 3de en 4de leerjaar staat er normaal nog geen Frans op het programma. Voor kinderen die er toch al zin in hebben, is er nu een kleine, speelse kennismaking in Ready. In vijf korte hoofdstukken leer je goeiedag zeggen en jezelf voorstellen, tellen tot twintig en de eerste woordjes van school, thuis, aan tafel en van je dag: de juf, de boekentas, het bed, de vork, lekker, vies en geweldig. Er staan veel prenten bij om te kijken en te tellen. Bij elk hoofdstuk horen een leerbundel, die eigenlijk een prentenwoordenboek is, en een oefenbundel om af te drukken. Niets moet, alles mag.",
