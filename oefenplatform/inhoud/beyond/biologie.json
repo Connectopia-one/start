@@ -166,7 +166,8 @@
             "ze heeft geen kern"
           ],
           "antwoord": 0,
-          "uitleg": "Mitochondria leveren ATP. Een spiercel of een zenuwcel heeft er veel, want die verbruiken onafgebroken energie."
+          "uitleg": "Mitochondria leveren ATP. Een spiercel of een zenuwcel heeft er veel, want die verbruiken onafgebroken energie.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/cel-veel-mitochondria.svg"
         },
         {
           "type": "waarofniet",
@@ -821,7 +822,8 @@
             "om zuurstof te vervoeren"
           ],
           "antwoord": 0,
-          "uitleg": "Die microvilli vergroten het oppervlak enorm. Meer oppervlak betekent meer transporteiwitten en dus meer opname per cel."
+          "uitleg": "Die microvilli vergroten het oppervlak enorm. Meer oppervlak betekent meer transporteiwitten en dus meer opname per cel.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/darmcel-uitsteeksels.svg"
         },
         {
           "type": "waarofniet",
@@ -979,7 +981,8 @@
             1,
             4
           ],
-          "uitleg": "Boven het temperatuursoptimum verliest het eiwit zijn vorm. De curve stijgt dus eerst, bereikt een top en valt daarna steil terug."
+          "uitleg": "Boven het temperatuursoptimum verliest het eiwit zijn vorm. De curve stijgt dus eerst, bereikt een top en valt daarna steil terug.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/enzym-37-70.svg"
         },
         {
           "type": "invultekst",
@@ -1073,7 +1076,8 @@
             "koken maakt het enzym specifieker"
           ],
           "antwoord": 0,
-          "uitleg": "Rauwe lever doet waterstofperoxide schuimen door catalase. Na koken is het eiwit open gevouwen en werkt het niet meer."
+          "uitleg": "Rauwe lever doet waterstofperoxide schuimen door catalase. Na koken is het eiwit open gevouwen en werkt het niet meer.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/gekookte-lever.svg"
         },
         {
           "type": "invultekst",
@@ -1192,7 +1196,8 @@
             1,
             4
           ],
-          "uitleg": "Zuiver water is hypotoon. Het water stroomt naar binnen en zonder celwand om de druk op te vangen, treedt cellyse op."
+          "uitleg": "Zuiver water is hypotoon. Het water stroomt naar binnen en zonder celwand om de druk op te vangen, treedt cellyse op.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/cel-in-zuiver-water.svg"
         },
         {
           "type": "invultekst",
@@ -1213,7 +1218,8 @@
             "de celwand lost op"
           ],
           "antwoord": 0,
-          "uitleg": "Het water verlaat de vacuole en het cytoplasma krimpt los van de celwand. Dat is plasmolyse; in water komt het weer bij, deplasmolyse."
+          "uitleg": "Het water verlaat de vacuole en het cytoplasma krimpt los van de celwand. Dat is plasmolyse; in water komt het weer bij, deplasmolyse.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/plantencel-zout.svg"
         },
         {
           "type": "waarofniet",
@@ -1468,7 +1474,8 @@
             "ze blijft altijd gelijk"
           ],
           "antwoord": 0,
-          "uitleg": "Eerst is licht de beperkende factor. Daarna wordt iets anders beperkend, zoals de hoeveelheid koolstofdioxide of de temperatuur, en vlakt de curve af."
+          "uitleg": "Eerst is licht de beperkende factor. Daarna wordt iets anders beperkend, zoals de hoeveelheid koolstofdioxide of de temperatuur, en vlakt de curve af.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/waterplant-lamp.svg"
         },
         {
           "type": "waarofniet",
@@ -1538,7 +1545,8 @@
             "de opname van licht door chlorofyl"
           ],
           "antwoord": 0,
-          "uitleg": "Zonder licht vallen de lichtreacties stil, en daarmee na een tijd ook de donkerreacties. De celademhaling blijft gewoon doorgaan."
+          "uitleg": "Zonder licht vallen de lichtreacties stil, en daarmee na een tijd ook de donkerreacties. De celademhaling blijft gewoon doorgaan.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/plant-in-donker.svg"
         }
       ]
     },
@@ -2311,7 +2319,8 @@
             "natuurlijke actieve immunisatie"
           ],
           "antwoord": 0,
-          "uitleg": "Dat is serumtherapie: kant-en-klare antilichamen van buitenaf. Het werkt meteen, wat nodig is als er geen tijd is om zelf antilichamen te maken."
+          "uitleg": "Dat is serumtherapie: kant-en-klare antilichamen van buitenaf. Het werkt meteen, wat nodig is als er geen tijd is om zelf antilichamen te maken.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/hondenbeet-spuit.svg"
         },
         {
           "type": "waarofniet",
@@ -2426,7 +2435,8 @@
             "de gegeven cellen hebben geen enkel antigeen"
           ],
           "antwoord": 0,
-          "uitleg": "Bloedgroep B heeft anti-A in het plasma. Komen er cellen met A-antigeen binnen, dan klitten die samen."
+          "uitleg": "Bloedgroep B heeft anti-A in het plasma. Komen er cellen met A-antigeen binnen, dan klitten die samen.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/bloedzak-a-naar-b.svg"
         },
         {
           "type": "waarofniet",
@@ -5237,7 +5247,8 @@
             "A, B, AB of O"
           ],
           "antwoord": 0,
-          "uitleg": "De gameten zijn A of B tegenover O en O. Elk kind krijgt dus AO of BO, en dat geeft bloedgroep A of B."
+          "uitleg": "De gameten zijn A of B tegenover O en O. Elk kind krijgt dus AO of BO, en dat geeft bloedgroep A of B.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/ouders-ab-o.svg"
         },
         {
           "type": "meerkeuze",
@@ -5361,7 +5372,8 @@
             "het kind heeft een nieuw chromosoom erbij"
           ],
           "antwoord": 0,
-          "uitleg": "Een dominant allel zou je bij minstens één ouder zien. Twee gezonde ouders met een ziek kind wijzen dus op een recessief allel bij twee dragers."
+          "uitleg": "Een dominant allel zou je bij minstens één ouder zien. Twee gezonde ouders met een ziek kind wijzen dus op een recessief allel bij twee dragers.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/stamboom-gezonde-ouders.svg"
         },
         {
           "type": "meerkeuze",
@@ -5394,7 +5406,8 @@
             "een allel op het Y-chromosoom"
           ],
           "antwoord": 0,
-          "uitleg": "Een dominant allel hoeft maar van één ouder te komen en slaat dus geen generatie over. Een recessief kenmerk duikt juist op na een of meer generaties zonder."
+          "uitleg": "Een dominant allel hoeft maar van één ouder te komen en slaat dus geen generatie over. Een recessief kenmerk duikt juist op na een of meer generaties zonder.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/stamboom-elke-generatie.svg"
         },
         {
           "type": "waarofniet",
@@ -6210,7 +6223,8 @@
             "hun bloedgroep"
           ],
           "antwoord": 0,
-          "uitleg": "Eeneiige tweelingen hebben hetzelfde DNA. Elk verschil tussen hen moet dus van buitenaf komen, zoals voeding of ziekte."
+          "uitleg": "Eeneiige tweelingen hebben hetzelfde DNA. Elk verschil tussen hen moet dus van buitenaf komen, zoals voeding of ziekte.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/tweeling-apart.svg"
         },
         {
           "type": "meerkeuze",
@@ -6255,7 +6269,8 @@
             "een verandering van de genetische code"
           ],
           "antwoord": 0,
-          "uitleg": "Het genotype is gelijk gebleven; alleen het fenotype verschilt. Licht, water en grond sturen mee hoe een plant uitgroeit."
+          "uitleg": "Het genotype is gelijk gebleven; alleen het fenotype verschilt. Licht, water en grond sturen mee hoe een plant uitgroeit.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/plant-zon-schaduw.svg"
         },
         {
           "type": "invultekst",
@@ -6408,7 +6423,8 @@
             "alle aminozuren erna veranderen"
           ],
           "antwoord": 0,
-          "uitleg": "GCU en GCC geven hetzelfde aminozuur, want de code is gedegenereerd. Zo'n mutatie heet een stille mutatie."
+          "uitleg": "GCU en GCC geven hetzelfde aminozuur, want de code is gedegenereerd. Zo'n mutatie heet een stille mutatie.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/codons-substitutie.svg"
         },
         {
           "type": "invultekst",
@@ -7409,7 +7425,8 @@
             "het bewijst dat vissen en vogels verwant zijn"
           ],
           "antwoord": 0,
-          "uitleg": "Zo'n vondst draagt kenmerken van vissen én van landdieren. Dat is net wat je verwacht als de ene groep uit de andere voortkomt."
+          "uitleg": "Zo'n vondst draagt kenmerken van vissen én van landdieren. Dat is net wat je verwacht als de ene groep uit de andere voortkomt.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/fossiel-pootvinnen.svg"
         }
       ]
     },
@@ -7786,7 +7803,8 @@
             "een mutatie in het DNA"
           ],
           "antwoord": 0,
-          "uitleg": "De overlevenden zijn niet de best aangepaste, maar de toevallig gespaarde. Hun allelen bepalen voortaan de hele populatie."
+          "uitleg": "De overlevenden zijn niet de best aangepaste, maar de toevallig gespaarde. Hun allelen bepalen voortaan de hele populatie.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/eiland-storm-hagedissen.svg"
         },
         {
           "type": "meerkeuze",
@@ -7924,7 +7942,8 @@
             "gametische isolatie"
           ],
           "antwoord": 0,
-          "uitleg": "Het gaat om balts- en lokgedrag: ze herkennen elkaar niet als partner. De dieren zitten letterlijk naast elkaar."
+          "uitleg": "Het gaat om balts- en lokgedrag: ze herkennen elkaar niet als partner. De dieren zitten letterlijk naast elkaar.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/twee-kikkers-kwaken.svg"
         },
         {
           "type": "meerkeuze",
@@ -8746,7 +8765,8 @@
             "de kolf weegt daarna niet meer juist"
           ],
           "antwoord": 0,
-          "uitleg": "Glas zet uit en krimpt bij temperatuurverschillen. Een snelle afkoeling geeft spanningen en dus barsten."
+          "uitleg": "Glas zet uit en krimpt bij temperatuurverschillen. Een snelle afkoeling geeft spanningen en dus barsten.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/warme-kolf-koude-tafel.svg"
         },
         {
           "type": "meerkeuze",
@@ -9106,7 +9126,8 @@
             "de proef duurt niet lang genoeg"
           ],
           "antwoord": 0,
-          "uitleg": "Groeien de bemeste planten beter, dan weet je niet of dat door de meststof of door de zon komt. Alle andere factoren moeten gelijk blijven."
+          "uitleg": "Groeien de bemeste planten beter, dan weet je niet of dat door de meststof of door de zon komt. Alle andere factoren moeten gelijk blijven.",
+          "afbeelding_url": "/beeldvragen/biologie-beyond/meststof-zon-schaduw.svg"
         },
         {
           "type": "meerkeuze",

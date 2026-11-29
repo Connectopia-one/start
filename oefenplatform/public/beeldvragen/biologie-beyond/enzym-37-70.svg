@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M120,180 L120,400 L320,400 L320,180" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="123" y="235.0" width="194" height="162.0" rx="0" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<path d="M180,300 a40,40 0 1,1 60,30 l-30,-10 z" fill="#a8c98a" stroke="#2f4a22" stroke-width="3" stroke-linejoin="round" />
+<rect x="280" y="120" width="18" height="200" rx="9" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<circle cx="289" cy="330" r="18" fill="#b5651d" stroke="#24331b" stroke-width="3" />
+<text x="220" y="460" font-size="30" text-anchor="middle" fill="#b5651d" font-weight="bold">37 °C</text>
+<path d="M480,180 L480,400 L680,400 L680,180" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="483" y="235.0" width="194" height="162.0" rx="0" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<path d="M540,300 a40,40 0 1,1 60,30 l-30,-10 z" fill="#a8c98a" stroke="#2f4a22" stroke-width="3" stroke-linejoin="round" />
+<rect x="640" y="120" width="18" height="200" rx="9" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<circle cx="649" cy="330" r="18" fill="#b03a2e" stroke="#24331b" stroke-width="3" />
+<text x="580" y="460" font-size="30" text-anchor="middle" fill="#b03a2e" font-weight="bold">70 °C</text>
+<text x="600" y="230" font-size="48" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

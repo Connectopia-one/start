@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="470" y="90" width="120" height="330" rx="10" fill="#e8f3fb" stroke="#24331b" stroke-width="4" />
+<path d="M530,400 q20,-80 -10,-170" fill="none" stroke="#2f4a22" stroke-width="6" stroke-linejoin="round" />
+<path d="M530,395 q8,-80 -4,-170" fill="none" stroke="#2f4a22" stroke-width="6" stroke-linejoin="round" />
+<path d="M530,390 q-4,-80 2,-170" fill="none" stroke="#2f4a22" stroke-width="6" stroke-linejoin="round" />
+<path d="M530,385 q-16,-80 8,-170" fill="none" stroke="#2f4a22" stroke-width="6" stroke-linejoin="round" />
+<circle cx="547" cy="170" r="6" fill="#ffffff" stroke="#3b6fa0" stroke-width="2" />
+<circle cx="547" cy="140" r="6" fill="#ffffff" stroke="#3b6fa0" stroke-width="2" />
+<circle cx="541" cy="115" r="6" fill="#ffffff" stroke="#3b6fa0" stroke-width="2" />
+<circle cx="541" cy="160" r="6" fill="#ffffff" stroke="#3b6fa0" stroke-width="2" />
+<circle cx="541" cy="130" r="6" fill="#ffffff" stroke="#3b6fa0" stroke-width="2" />
+<path d="M90,200 L150,200 L135,260 L105,260 Z" fill="#f7e9a6" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="120" y1="260" x2="120" y2="430" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<path d="M220,200 L280,200 L265,260 L235,260 Z" fill="#f2dc6b" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="250" y1="260" x2="250" y2="430" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<path d="M330,200 L390,200 L375,260 L345,260 Z" fill="#e8c547" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="360" y1="260" x2="360" y2="430" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<line x1="110" y1="460" x2="365.6" y2="460.0" stroke="#8a8470" stroke-width="4" stroke-linecap="round"/>
+<polygon points="380,460 363.8,467.8 363.8,452.2" fill="#8a8470"/>
+<text x="245" y="120" font-size="26" text-anchor="middle" fill="#8a8470" font-weight="bold">meer licht</text>
+</svg>

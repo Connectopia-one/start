@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="#2c3445" stroke="none" stroke-width="0" />
+<circle cx="680" cy="90" r="40" fill="#f3f0d0" stroke="none" stroke-width="0" />
+<circle cx="700" cy="80" r="36" fill="#2c3445" stroke="none" stroke-width="0" />
+<rect x="230" y="140" width="340" height="300" rx="6" fill="#1a1f29" stroke="#8a8470" stroke-width="4" />
+<path d="M340,400 L460,400 L445,440 L355,440 Z" fill="#7a5230" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<path d="M400,400 L400,260" fill="none" stroke="#4f7a3a" stroke-width="6" stroke-linejoin="round" />
+<ellipse cx="360" cy="300" rx="38" ry="16" fill="#4f7a3a" stroke="none" stroke-width="0" transform="rotate(25 360 300)"/>
+<ellipse cx="440" cy="300" rx="38" ry="16" fill="#4f7a3a" stroke="none" stroke-width="0" transform="rotate(-25 440 300)"/>
+</svg>

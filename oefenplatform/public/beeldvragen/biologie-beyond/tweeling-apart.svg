@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="100" y1="440" x2="700" y2="440" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="320" cy="182.40000000000003" r="50.4" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<line x1="320" y1="232.8" x2="320" y2="350.4" stroke="#3b6fa0" stroke-width="22.4" stroke-linecap="round"/>
+<line x1="320" y1="350.4" x2="275.2" y2="440" stroke="#3b6fa0" stroke-width="22.4" stroke-linecap="round"/>
+<line x1="320" y1="350.4" x2="364.8" y2="440" stroke="#3b6fa0" stroke-width="22.4" stroke-linecap="round"/>
+<line x1="258.4" y1="272.0" x2="381.6" y2="272.0" stroke="#3b6fa0" stroke-width="22.4" stroke-linecap="round"/>
+<circle cx="480" cy="214.6" r="44.1" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<line x1="480" y1="258.7" x2="480" y2="361.6" stroke="#3b6fa0" stroke-width="19.6" stroke-linecap="round"/>
+<line x1="480" y1="361.6" x2="440.8" y2="440" stroke="#3b6fa0" stroke-width="19.6" stroke-linecap="round"/>
+<line x1="480" y1="361.6" x2="519.2" y2="440" stroke="#3b6fa0" stroke-width="19.6" stroke-linecap="round"/>
+<line x1="426.1" y1="293.0" x2="533.9" y2="293.0" stroke="#3b6fa0" stroke-width="19.6" stroke-linecap="round"/>
+<line x1="250" y1="180" x2="400" y2="180" stroke="#8a8470" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="420" y1="215" x2="560" y2="215" stroke="#8a8470" stroke-width="2" stroke-linecap="round" stroke-dasharray="10 8"/>
+</svg>

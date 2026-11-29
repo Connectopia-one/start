@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="40" y="360" width="720" height="90" rx="0" fill="#c9ccd1" stroke="#24331b" stroke-width="3" />
+<line x1="80" y1="360" x2="120" y2="450" stroke="#b0b4ba" stroke-width="2" stroke-linecap="round"/>
+<line x1="200" y1="360" x2="240" y2="450" stroke="#b0b4ba" stroke-width="2" stroke-linecap="round"/>
+<line x1="320" y1="360" x2="360" y2="450" stroke="#b0b4ba" stroke-width="2" stroke-linecap="round"/>
+<line x1="440" y1="360" x2="480" y2="450" stroke="#b0b4ba" stroke-width="2" stroke-linecap="round"/>
+<line x1="560" y1="360" x2="600" y2="450" stroke="#b0b4ba" stroke-width="2" stroke-linecap="round"/>
+<line x1="680" y1="360" x2="720" y2="450" stroke="#b0b4ba" stroke-width="2" stroke-linecap="round"/>
+<path d="M370,140 L370,220 L290,350 L510,350 L430,220 L430,140 Z" fill="#fde7c6" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="270" y="290" width="260" height="60" rx="0" fill="#f7c98a" stroke="none" stroke-width="0" />
+<path d="M370,140 L370,220 L290,350 L510,350 L430,220 L430,140 Z" fill="none" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<path d="M360,120 q-10,-18 0,-36 q10,-18 0,-36" fill="none" stroke="#b5651d" stroke-width="3" stroke-linejoin="round" />
+<path d="M400,120 q-10,-18 0,-36 q10,-18 0,-36" fill="none" stroke="#b5651d" stroke-width="3" stroke-linejoin="round" />
+<path d="M440,120 q-10,-18 0,-36 q10,-18 0,-36" fill="none" stroke="#b5651d" stroke-width="3" stroke-linejoin="round" />
+<text x="640" y="330" font-size="26" text-anchor="middle" fill="#3b6fa0" font-weight="bold">koud</text>
+<text x="160" y="120" font-size="26" text-anchor="middle" fill="#b03a2e" font-weight="bold">heet</text>
+</svg>

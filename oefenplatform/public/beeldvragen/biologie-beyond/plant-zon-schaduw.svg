@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="40" y1="440" x2="760" y2="440" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="110" cy="90" r="45" fill="#e8c547" stroke="#b5651d" stroke-width="3" />
+<rect x="470" y="60" width="300" height="380" rx="0" fill="#d9dde3" stroke="none" stroke-width="0" />
+<rect x="634.0" y="360.0" width="32.0" height="80.0" rx="0" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<circle cx="650" cy="305.6" r="70.4" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<path d="M220,440 L300,440 L290,400 L230,400 Z" fill="#7a5230" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="260" y1="400" x2="260" y2="140" stroke="#4f7a3a" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="235" cy="335.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="285" cy="325.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="235" cy="270.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="285" cy="260.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="235" cy="205.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="285" cy="195.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<path d="M500,440 L580,440 L570,400 L510,400 Z" fill="#7a5230" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="540" y1="400" x2="540" y2="290" stroke="#4f7a3a" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="515" cy="372.5" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="565" cy="362.5" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="515" cy="345.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="565" cy="335.0" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="515" cy="317.5" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+<ellipse cx="565" cy="307.5" rx="26" ry="11" fill="#6e9a4c" stroke="#2f4a22" stroke-width="2" />
+</svg>

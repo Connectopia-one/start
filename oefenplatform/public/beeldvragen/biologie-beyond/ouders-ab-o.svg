@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<circle cx="280" cy="100.39999999999999" r="23.400000000000002" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="280" y1="123.8" x2="280" y2="178.4" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<line x1="280" y1="178.4" x2="259.2" y2="220" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<line x1="280" y1="178.4" x2="300.8" y2="220" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<line x1="251.4" y1="142.0" x2="308.6" y2="142.0" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<rect x="242" y="30" width="76" height="40" rx="8" fill="#ffffff" stroke="#b03a2e" stroke-width="3" />
+<text x="280" y="60" font-size="26" text-anchor="middle" fill="#b03a2e" font-weight="bold">AB</text>
+<circle cx="520" cy="100.39999999999999" r="23.400000000000002" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="520" y1="123.8" x2="520" y2="178.4" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<line x1="520" y1="178.4" x2="499.2" y2="220" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<line x1="520" y1="178.4" x2="540.8" y2="220" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<line x1="491.4" y1="142.0" x2="548.6" y2="142.0" stroke="#24331b" stroke-width="10.4" stroke-linecap="round"/>
+<rect x="482" y="30" width="76" height="40" rx="8" fill="#ffffff" stroke="#b03a2e" stroke-width="3" />
+<text x="520" y="60" font-size="26" text-anchor="middle" fill="#b03a2e" font-weight="bold">O</text>
+<line x1="300" y1="160" x2="500" y2="160" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="400" y1="160" x2="400" y2="270" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="220" y1="270" x2="580" y2="270" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="220" y1="270" x2="220" y2="300" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="220" cy="348.0" r="18.0" fill="#8a8470" stroke="#8a8470" stroke-width="1" />
+<line x1="220" y1="366.0" x2="220" y2="408.0" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="220" y1="408.0" x2="204.0" y2="440" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="220" y1="408.0" x2="236.0" y2="440" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="198.0" y1="380.0" x2="242.0" y2="380.0" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<text x="265" y="360" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+<line x1="400" y1="270" x2="400" y2="300" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="400" cy="348.0" r="18.0" fill="#8a8470" stroke="#8a8470" stroke-width="1" />
+<line x1="400" y1="366.0" x2="400" y2="408.0" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="400" y1="408.0" x2="384.0" y2="440" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="400" y1="408.0" x2="416.0" y2="440" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="378.0" y1="380.0" x2="422.0" y2="380.0" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<text x="445" y="360" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+<line x1="580" y1="270" x2="580" y2="300" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="580" cy="348.0" r="18.0" fill="#8a8470" stroke="#8a8470" stroke-width="1" />
+<line x1="580" y1="366.0" x2="580" y2="408.0" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="580" y1="408.0" x2="564.0" y2="440" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="580" y1="408.0" x2="596.0" y2="440" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="558.0" y1="380.0" x2="602.0" y2="380.0" stroke="#8a8470" stroke-width="8.0" stroke-linecap="round"/>
+<text x="625" y="360" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

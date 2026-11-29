@@ -1431,3 +1431,48 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - De volwassene en de oudere — deel 2, vraag 12: `woonzorgcentrum.svg` — Een oudere dame met een koffer en een wandelstok voor de deur van een woonzorgcentrum
   - vraag: Wat helpt een oudere bij een verhuis naar een woonzorgcentrum?
 
+## beyond/biologie.json
+
+- De cel, de organellen en de biologische membranen — deel 1, vraag 15: `cel-veel-mitochondria.svg` — Een cel met een kern en heel veel mitochondriën
+  - vraag: Een cel is bijzonder rijk aan mitochondria. Wat zegt dat over die cel?
+- Celdifferentiatie, weefsels en celtypes — deel 2, vraag 15: `darmcel-uitsteeksels.svg` — Een darmcel met aan de kant van de darmholte heel veel kleine vingertjes
+  - vraag: Een darmcel heeft aan haar binnenkant duizenden kleine uitsteeksels. Waarom?
+- Enzymen, transport door membranen en osmose — deel 1, vraag 9: `enzym-37-70.svg` — Twee bekers met een enzym: één bij 37 °C en één bij 70 °C, met een vraagteken bij de tweede
+  - vraag: Een enzym werkt het best bij 37 °C. Wat gebeurt er bij 70 °C? Kruis alles aan wat juist is.
+- Enzymen, transport door membranen en osmose — deel 1, vraag 18: `gekookte-lever.svg` — Een proefbuis met waterstofperoxide en een stukje gekookte lever; ernaast een pannetje met kokend water
+  - vraag: Een onderzoeker kookt een stukje lever en legt het dan in waterstofperoxide. Er gebeurt niets. Waarom?
+- Enzymen, transport door membranen en osmose — deel 2, vraag 8: `cel-in-zuiver-water.svg` — Een rode bloedcel in een beker met zuiver water, met een vraagteken
+  - vraag: Je legt een dierlijke cel in zuiver water. Wat gebeurt er? Kruis alles aan wat juist is.
+- Enzymen, transport door membranen en osmose — deel 2, vraag 10: `plantencel-zout.svg` — Een plantencel in een beker met een sterke zoutoplossing, met een vraagteken
+  - vraag: Je legt een plantencel in een sterke zoutoplossing. Wat gebeurt er?
+- Fotosynthese, celademhaling en gisting — deel 1, vraag 13: `waterplant-lamp.svg` — Een lamp die steeds dichter bij een buis met een waterplant komt; de plant geeft gasbelletjes af
+  - vraag: Je zet een waterplant in steeds meer licht en meet de zuurstofproductie. Wat zie je?
+- Fotosynthese, celademhaling en gisting — deel 1, vraag 20: `plant-in-donker.svg` — Een plant in een pot onder een donkere doos, buiten is het nacht
+  - vraag: Een plant staat in het donker. Welke processen lopen er dan nog?
+- Immunisatie, bloedgroepen en falende afweer — deel 1, vraag 7: `hondenbeet-spuit.svg` — Iemand met een beet in de arm krijgt meteen een spuit; ernaast een hond
+  - vraag: Iemand wordt gebeten door een dier en krijgt onmiddellijk antilichamen ingespoten. Welke immunisatie is dat?
+- Immunisatie, bloedgroepen en falende afweer — deel 1, vraag 18: `bloedzak-a-naar-b.svg` — Een bloedzak met groep A hangt aan een baxterpaal en loopt naar iemand met bloedgroep B
+  - vraag: Iemand met bloedgroep B krijgt bloed van groep A. Waarom loopt dat fout?
+- Overerving en de wetten van Mendel — deel 2, vraag 5: `ouders-ab-o.svg` — Twee ouders met bloedgroep AB en O, en drie kinderen met een vraagteken
+  - vraag: Twee ouders hebben bloedgroep AB en O. Welke bloedgroepen kunnen hun kinderen hebben?
+- Overerving en de wetten van Mendel — deel 2, vraag 16: `stamboom-gezonde-ouders.svg` — Een kleine stamboom: twee gezonde ouders (open symbolen) en een kind met de aandoening (gekleurd)
+  - vraag: Twee gezonde ouders hebben een kind met een aandoening. Wat weet je dan?
+- Overerving en de wetten van Mendel — deel 2, vraag 19: `stamboom-elke-generatie.svg` — Een stamboom van drie generaties: in elke generatie heeft iemand de aandoening, zowel mannen als vrouwen
+  - vraag: Een aandoening komt in elke generatie voor en zowel bij mannen als bij vrouwen. Wat is het meest waarschijnlijk?
+- Mutaties, mutagenen en kanker — deel 1, vraag 9: `codons-substitutie.svg` — Twee rijen codons: AUG GCU UCA en AUG GCC UCA; de veranderde letter is omcirkeld
+  - vraag: Een gen leest AUG GCU UCA. Door een substitutie wordt het AUG GCC UCA. Wat verandert er?
+- Genregulatie, epigenetica en nature of nurture — deel 2, vraag 16: `plant-zon-schaduw.svg` — Twee planten uit hetzelfde zaad: links in de zon groot, rechts in de schaduw klein
+  - vraag: Een plant uit hetzelfde zaad groeit in de schaduw veel kleiner. Hoe noem je dat?
+- Genregulatie, epigenetica en nature of nurture — deel 2, vraag 12: `tweeling-apart.svg` — Een eeneiige tweeling, apart opgegroeid, staat naast elkaar en is niet even groot
+  - vraag: Twee eeneiige tweelingen worden apart opgevoed en verschillen in lengte. Wat verklaart dat?
+- Argumenten voor evolutie en de evolutietheorieën — deel 1, vraag 20: `fossiel-pootvinnen.svg` — Gesteentelagen met in een oude, diepe laag een fossiele vis met vinnen die op pootjes lijken
+  - vraag: Een onderzoeker vindt in een oude laag een vis met pootachtige vinnen. Waarom is dat een argument voor evolutie?
+- Selectie, soortvorming en de menswording — deel 1, vraag 14: `eiland-storm-hagedissen.svg` — Een eilandje na een storm met omgewaaide bomen; er zijn nog vijf hagedissen over
+  - vraag: Op een eiland blijven na een storm nog vijf hagedissen over. Welk mechanisme is dat?
+- Selectie, soortvorming en de menswording — deel 2, vraag 5: `twee-kikkers-kwaken.svg` — Twee kikkers in hetzelfde moeras met een ander kwaakgeluid
+  - vraag: Twee kikkersoorten in hetzelfde moeras kwaken verschillend en paren daardoor niet. Welke isolatie is dat?
+- Veilig en duurzaam werken in het labo — deel 1, vraag 19: `warme-kolf-koude-tafel.svg` — Een kolf die net van de brander komt, wordt op een koude stenen tafel gezet
+  - vraag: Een leerling zet een warme kolf meteen op de koude stenen tafel. Wat is daar fout aan?
+- Wetenschappelijk onderzoek, ontwerpen en STEM — deel 1, vraag 10: `meststof-zon-schaduw.svg` — Proef: tien planten met meststof in de zon en tien planten zonder meststof in de schaduw
+  - vraag: Je test een meststof op tien planten in de zon en tien zonder meststof in de schaduw. Wat is er fout?
+
