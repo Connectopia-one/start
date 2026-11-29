@@ -1,0 +1,359 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Examentraining analyse en statistiek — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Het debiet van een beek (in liter per seconde) wordt geschat met \\(Q = 0{,}4 \\cdot h^{2{,}5}\\), met \\(h\\) de waterhoogte in cm. Met welke formule is dat gelijk?",
+          "opties": [
+            "\\(Q = 0{,}4\\sqrt[5]{h^{2}}\\)",
+            "\\(Q = 0{,}4\\sqrt{h^{5}}\\)",
+            "\\(Q = \\sqrt{0{,}4\\,h^{5}}\\)",
+            "\\(Q = 0{,}4\\,h^{5} : 2\\)"
+          ],
+          "antwoord": 1,
+          "uitleg": "\\(h^{2{,}5} = h^{\\frac{5}{2}} = \\sqrt{h^{5}}\\). De factor \\(0{,}4\\) blijft buiten de wortel staan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Gegeven: \\(a\\), \\(b\\) en \\(c\\) zijn strikt positieve getallen. Waaraan is \\(2\\log a - \\log b + \\frac{1}{2}\\log c\\) gelijk?",
+          "opties": [
+            "\\(\\log\\dfrac{a^{2}}{b\\sqrt{c}}\\)",
+            "\\(\\log\\dfrac{2ac}{2b}\\)",
+            "\\(\\log\\dfrac{a^{2}\\sqrt{c}}{b}\\)",
+            "\\(\\log\\left(a^{2} - b + \\sqrt{c}\\right)\\)"
+          ],
+          "antwoord": 2,
+          "uitleg": "Een getal voor de log wordt een exponent: \\(\\log a^{2} - \\log b + \\log\\sqrt{c}\\). Plus wordt maal, min wordt gedeeld door."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Los grafisch op met de rekenapp: \\(2x^{2} - x + 3 = x^{3} + x\\). Geef de oplossing op drie cijfers na de komma.",
+          "antwoord": [
+            "1,811"
+          ],
+          "uitleg": "Teken \\(y = 2x^{2} - x + 3\\) en \\(y = x^{3} + x\\) en zoek het snijpunt: \\(x \\approx 1{,}81054\\). Er is maar één snijpunt. Afgerond op drie decimalen: \\(1{,}811\\)."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Van de functie \\(f(x) = ax^{2} + bx + c\\) weet je: \\(a < 0\\) en de discriminant \\(D = 0\\). Juist of fout?",
+          "rijen": [
+            "De grafiek raakt de \\(x\\)-as in precies één punt.",
+            "\\(f(x) \\leq 0\\) voor elke reële \\(x\\).",
+            "De functie bereikt een minimum.",
+            "De top van de grafiek ligt boven de \\(x\\)-as."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "\\(a < 0\\): een bergparabool met een maximum in de top. \\(D = 0\\): één nulpunt, dus de top ligt op de \\(x\\)-as en de rest van de grafiek eronder."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Je vertrekt van \\(f(x) = 2^{x}\\). Je rekt de grafiek verticaal uit met factor 3 en verschuift ze daarna 5 eenheden naar onder. Je krijgt \\(g(x) = b \\cdot a^{x} + c\\) met \\(a =\\) [[*2|3|5]], \\(b =\\) [[*3|2|-5]] en \\(c =\\) [[*-5|5|3]].",
+          "uitleg": "Het grondtal blijft 2. Een verticale uitrekking vermenigvuldigt de functiewaarden met 3: \\(3 \\cdot 2^{x}\\). Naar onder verschuiven trekt 5 af: \\(g(x) = 3 \\cdot 2^{x} - 5\\)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "De hoeveelheid van een geneesmiddel in het bloed halveert elke 6 uur. Met hoeveel procent neemt de hoeveelheid per uur af? Rond af op één decimaal.",
+          "antwoord": [
+            "10,9"
+          ],
+          "uitleg": "Groeifactor per uur: \\(0{,}5^{\\frac{1}{6}} \\approx 0{,}8909\\). Dat is een afname van \\(1 - 0{,}8909 = 0{,}1091\\), ongeveer \\(10{,}9\\) % per uur."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een kapitaal staat uit tegen samengestelde intrest en neemt in 12 jaar met \\(100\\) % toe. Met hoeveel procent per jaar groeit het? Rond af op twee decimalen.",
+          "antwoord": [
+            "5,95"
+          ],
+          "uitleg": "\\(100\\) % erbij betekent: het kapitaal verdubbelt. Groeifactor per jaar: \\(2^{\\frac{1}{12}} \\approx 1{,}05946\\), dus ongeveer \\(5{,}95\\) % per jaar."
+        },
+        {
+          "casus": "Een pretpark is open van 9 tot 22 uur. Het aantal bezoekers in het park is \\(N(t) = -2{,}5t^{3} + 121t^{2} - 1850t + 10\\,000\\), met \\(t\\) het uur van de dag en \\(9 \\leq t \\leq 22\\).",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel bezoekers zijn er op het drukste moment in het park? Rond af op een geheel getal.",
+              "antwoord": [
+                "1401"
+              ],
+              "uitleg": "Teken \\(N\\) op \\([9, 22]\\) en zoek het maximum: bij \\(t \\approx 19{,}82\\) is \\(N \\approx 1400{,}9\\). Kijk ook naar de randen: \\(N(9) = 1328{,}5\\) en \\(N(22) = 1244\\) zijn kleiner."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Rond welk uur is het park op zijn drukst?",
+              "opties": [
+                "Rond 12.26 uur",
+                "Rond 19.49 uur",
+                "Rond 19.82 uur",
+                "Rond 22 uur"
+              ],
+              "antwoord": 1,
+              "uitleg": "Het maximum ligt bij \\(t \\approx 19{,}82\\). Dat is 19 uur en \\(0{,}82 \\cdot 60 \\approx 49\\) minuten. Bij \\(t \\approx 12{,}44\\) ligt een minimum, geen maximum."
+            }
+          ]
+        },
+        {
+          "type": "hotspot",
+          "vraag": "De grafiek toont de hoogte van een drone tijdens een vlucht. Klik op het stuk van de grafiek waar de drone het snelst daalt.",
+          "afbeelding_url": "/examenvormen/wiskunde-basis-beyond/examen-drone.svg",
+          "zones": [
+            [
+              63.6,
+              29.6,
+              6.8,
+              10.6
+            ]
+          ],
+          "uitleg": "Van minuut 12 tot 14 zakt de drone 40 m in 2 minuten: \\(-20\\) m/min. Van minuut 14 tot 18 zakt hij 60 m in 4 minuten: \\(-15\\) m/min."
+        },
+        {
+          "casus": "Tijdens een fietstocht noteer je de afgelegde afstand.\nTijd (min): 0 | 15 | 30 | 50 | 70\nAfstand (km): 0 | 4,5 | 9 | 14 | 20",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Wat is de gemiddelde snelheid tussen minuut 30 en minuut 50, in km per minuut?",
+              "antwoord": [
+                "0,25"
+              ],
+              "uitleg": "Gemiddelde verandering: \\(\\dfrac{14 - 9}{50 - 30} = \\dfrac{5}{20} = 0{,}25\\) km per minuut."
+            }
+          ]
+        },
+        {
+          "casus": "Voor f(x) = x³ − 2x bereken je het differentiequotiënt over [x, 2].\nx = 1,9: 9,41\nx = 1,99: 9,9401\nx = 1,999: 9,994001\nx = 1,9999: 9,99940001",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Welk getal benaderen die differentiequotiënten? Dat is \\(f'(2)\\).",
+              "antwoord": [
+                "10"
+              ],
+              "uitleg": "Hoe dichter \\(x\\) bij 2 komt, hoe dichter het differentiequotiënt bij 10 ligt. Controle: \\(f'(x) = 3x^{2} - 2\\), dus \\(f'(2) = 12 - 2 = 10\\)."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke grafiek onderaan is de afgeleide van functie 1, 2 en 3?",
+          "rijen": [
+            "Afgeleide van functie 1",
+            "Afgeleide van functie 2",
+            "Afgeleide van functie 3"
+          ],
+          "antwoord": [
+            1,
+            2,
+            0
+          ],
+          "uitleg": "Functie 1 is een parabool met top bij x = 0: de helling gaat van negatief naar positief en is 0 in x = 0, dus een stijgende rechte door de oorsprong (Q). Functie 2 is een dalende rechte: de helling is overal even groot en negatief (R). Functie 3 daalt tussen x = −1 en x = 1 en stijgt daarbuiten: de afgeleide is negatief tussen −1 en 1 (P). S is de afgeleide van geen enkele.",
+          "kolommen": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "afbeelding_url": "/examenvormen/wiskunde-basis-beyond/examen-functie-en-afgeleide.svg"
+        },
+        {
+          "type": "hotspot",
+          "vraag": "Je ziet de grafiek van de afgeleide \\(f'\\). Klik op de plaats op de \\(x\\)-as waar \\(f\\) een minimum bereikt.",
+          "afbeelding_url": "/examenvormen/wiskunde-basis-beyond/examen-afgeleide-parabool.svg",
+          "zones": [
+            [
+              64.0,
+              56.6,
+              6.0,
+              9.4
+            ]
+          ],
+          "uitleg": "Een minimum van \\(f\\) ligt waar \\(f'\\) van negatief naar positief gaat: in \\(x = 3\\). In \\(x = -1\\) gaat \\(f'\\) van positief naar negatief: daar ligt een maximum."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een vergelijking van de raaklijn aan de grafiek van \\(g(x) = x^{2} - 3x + 1\\) in het punt met \\(x = 4\\)?",
+          "opties": [
+            "\\(y = 5x + 5\\)",
+            "\\(y = 4x - 11\\)",
+            "\\(y = 5x - 20\\)",
+            "\\(y = 5x - 15\\)"
+          ],
+          "antwoord": 3,
+          "uitleg": "Richtingscoëfficiënt: \\(g'(x) = 2x - 3\\), dus \\(g'(4) = 5\\). Raakpunt: \\(g(4) = 16 - 12 + 1 = 5\\). Dan \\(y - 5 = 5(x - 4)\\), of \\(y = 5x - 15\\)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Gegeven de rij met \\(u_{n+1} = 2u_{n}\\) en \\(u_{1} = \\frac{1}{16}\\). Bereken de som van de eerste 10 termen. Schrijf het antwoord als breuk.",
+          "antwoord": [
+            "1023/16"
+          ],
+          "uitleg": "Een meetkundige rij met reden 2. \\(S_{10} = u_{1} \\cdot \\dfrac{2^{10} - 1}{2 - 1} = \\dfrac{1}{16} \\cdot 1023 = \\dfrac{1023}{16}\\)."
+        },
+        {
+          "casus": "De grafiek hoort bij \\(f(x) = a \\sin\\big(b(x - c)\\big) + d\\), met \\(a\\) en \\(b\\) strikt positief.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel is \\(b\\)? Rond af op twee decimalen.",
+              "antwoord": [
+                "0,79"
+              ],
+              "uitleg": "Van top tot top is het 8 eenheden: de periode is 8. Dan \\(b = \\dfrac{2\\pi}{8} = \\dfrac{\\pi}{4} \\approx 0{,}79\\).",
+              "afbeelding_url": "/examenvormen/wiskunde-basis-beyond/examen-sinus-aflezen.svg"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke waarde van \\(c\\) past bij de grafiek?",
+              "opties": [
+                "\\(c = 3\\)",
+                "\\(c = -1\\)",
+                "\\(c = 1\\)",
+                "\\(c = 5\\)"
+              ],
+              "antwoord": 2,
+              "uitleg": "De evenwichtslijn is \\(y = 1\\). In \\(x = 1\\) gaat de grafiek stijgend door die lijn: daar begint een periode. In \\(x = -1\\) ligt een minimum, in \\(x = 3\\) een top en in \\(x = 5\\) gaat ze dalend door de evenwichtslijn.",
+              "afbeelding_url": "/examenvormen/wiskunde-basis-beyond/examen-sinus-aflezen.svg"
+            }
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een punt \\(P\\) op de goniometrische cirkel heeft coördinaat \\((-0{,}8;\\ 0{,}6)\\). Hoe groot is de hoek \\(t\\) (tussen \\(0\\) en \\(2\\pi\\)) die bij \\(P\\) hoort, in radialen? Rond af op twee decimalen.",
+          "antwoord": [
+            "2,50",
+            "2,5"
+          ],
+          "uitleg": "\\(\\sin t = 0{,}6\\) en \\(P\\) ligt in het tweede kwadrant. \\(t = \\pi - \\sin^{-1}(0{,}6) \\approx 3{,}1416 - 0{,}6435 \\approx 2{,}50\\) rad. Let op: zet je toestel in radialen."
+        },
+        {
+          "casus": "Een verzekeraar bekijkt 400 fietsongevallen.\nMet helm: 18 met hoofdletsel, 182 zonder hoofdletsel (200 samen).\nZonder helm: 54 met hoofdletsel, 146 zonder hoofdletsel (200 samen).\nSamen: 72 met hoofdletsel, 328 zonder.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Met welke breuk komt \\(P(\\text{helm} \\mid \\text{hoofdletsel})\\) overeen?",
+              "opties": [
+                "\\(\\dfrac{18}{200}\\)",
+                "\\(\\dfrac{18}{72}\\)",
+                "\\(\\dfrac{18}{400}\\)",
+                "\\(\\dfrac{72}{400}\\)"
+              ],
+              "antwoord": 1,
+              "uitleg": "Na de streep staat de voorwaarde: je kijkt enkel naar de 72 ongevallen met hoofdletsel. Daarvan droegen er 18 een helm."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoe groot is de kans op hoofdletsel bij een fietser zonder helm? Geef het antwoord in procent.",
+              "antwoord": [
+                "27"
+              ],
+              "uitleg": "Enkel de 200 fietsers zonder helm tellen: \\(\\dfrac{54}{200} = 0{,}27\\), dus \\(27\\) %."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoe groot is de kans dat een ongeval geen hoofdletsel gaf én de fietser een helm droeg? Geef het antwoord in procent.",
+              "antwoord": [
+                "45,5"
+              ],
+              "uitleg": "Hier is er geen voorwaarde: je deelt door alle 400 ongevallen. \\(\\dfrac{182}{400} = 0{,}455\\), dus \\(45{,}5\\) %."
+            }
+          ]
+        },
+        {
+          "casus": "In een zakje zitten 6 rode en 4 gele snoepjes. Je neemt er blind twee, zonder het eerste terug te leggen. Je tekent een kansboom met eerst R1 of G1 en dan R2 of G2.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke kans zet je op de tak van R1 naar G2?",
+              "opties": [
+                "\\(\\dfrac{4}{10}\\)",
+                "\\(\\dfrac{3}{9}\\)",
+                "\\(\\dfrac{6}{9}\\)",
+                "\\(\\dfrac{4}{9}\\)"
+              ],
+              "antwoord": 3,
+              "uitleg": "Na een rood snoepje zitten er nog 9 in het zakje, waarvan 4 geel. Omdat je niet teruglegt, veranderen de kansen op de tweede tak."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoe groot is de kans op twee snoepjes van een verschillende kleur? Schrijf het antwoord als vereenvoudigde breuk.",
+              "antwoord": [
+                "8/15"
+              ],
+              "uitleg": "Twee paden: \\(\\dfrac{6}{10} \\cdot \\dfrac{4}{9} + \\dfrac{4}{10} \\cdot \\dfrac{6}{9} = \\dfrac{24}{90} + \\dfrac{24}{90} = \\dfrac{48}{90} = \\dfrac{8}{15}\\)."
+            }
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "De levensduur van een ledlamp is normaal verdeeld met \\(\\mu = 8000\\) uur en \\(\\sigma = 600\\) uur. Vanaf hoeveel branduren hoort een lamp bij de \\(5\\) % lampen die het langst meegaan? Rond af op een geheel getal.",
+          "antwoord": [
+            "8987"
+          ],
+          "uitleg": "Je zoekt de grens met rechts \\(5\\) %, dus links \\(95\\) %. Met de kansrekenmachine (normaal, \\(P(X \\leq k) = 0{,}95\\)) vind je \\(k \\approx 8986{,}9\\). Of met de z-waarde: \\(8000 + 1{,}645 \\cdot 600 \\approx 8987\\)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Het gewicht van eieren is normaal verdeeld met \\(\\mu = 62\\) g en \\(\\sigma = 4\\) g. Een kweker heeft 480 eieren. Hoeveel eieren verwacht je die zwaarder zijn dan 68 g? Rond af op een geheel getal.",
+          "antwoord": [
+            "32"
+          ],
+          "uitleg": "\\(P(X > 68) \\approx 0{,}0668\\) (68 ligt \\(1{,}5\\sigma\\) boven het gemiddelde). Verwacht aantal: \\(480 \\cdot 0{,}0668 \\approx 32\\) eieren."
+        },
+        {
+          "type": "hotspot",
+          "vraag": "Je ziet drie histogrammen. Klik op het histogram waarvan de variabele ongeveer normaal verdeeld is.",
+          "afbeelding_url": "/examenvormen/wiskunde-basis-beyond/examen-drie-histogrammen.svg",
+          "zones": [
+            [
+              67.5,
+              10.9,
+              30.0,
+              81.2
+            ]
+          ],
+          "uitleg": "Een normale verdeling geeft een symmetrische klokvorm met één top in het midden. A is scheef met een lange staart naar rechts, B heeft twee toppen."
+        },
+        {
+          "casus": "Een tankstation noteert bij 20 tankbeurten hoeveel liter er getankt wordt. Typ de getallen in het rekenblad van de rekenmachine (knop S).\n35,7; 42,6; 36,0; 35,2; 29,6; 36,1; 48,0; 41,8; 47,3; 40,2; 41,6; 39,7; 23,0; 45,7; 42,6; 42,5; 22,8; 22,3; 30,0; 33,8",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Welke waarde vind je als schatter van het gemiddelde \\(\\mu\\)? Geef het exacte gemiddelde.",
+              "antwoord": [
+                "36,825"
+              ],
+              "uitleg": "Tel de 20 getallen op en deel door 20: \\(\\bar{x} = \\dfrac{736{,}5}{20} = 36{,}825\\) liter. Het rekenblad geeft dat met =gemiddelde(…) of met de statistiek van één variabele."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welke waarde vind je als schatter van de standaardafwijking \\(\\sigma\\)? Rond af op vijf decimalen.",
+              "antwoord": [
+                "7,91846"
+              ],
+              "uitleg": "Als schatter van \\(\\sigma\\) gebruik je de standaardafwijking van de steekproef \\(s\\) (met \\(n - 1\\) in de noemer): \\(s \\approx 7{,}91846\\). De versie met \\(n\\) in de noemer geeft \\(7{,}71799\\): die hoort hier niet."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een milieudienst wil weten hoeveel nitraat er in het grondwater van de Kempen zit. Ze nemen een staal uit 60 putten, verspreid over de streek. Wat is de populatie?",
+          "opties": [
+            "De 60 putten waaruit een staal komt",
+            "Het grondwater van de Kempen",
+            "De nitraatwaarde in de 60 stalen",
+            "Alle putten in Vlaanderen samen"
+          ],
+          "antwoord": 1,
+          "uitleg": "De populatie is alles waarover je iets wil besluiten: het grondwater van de Kempen. De 60 putten vormen de steekproef, de nitraatwaarde is de variabele."
+        }
+      ]
+    }
+  ]
+}

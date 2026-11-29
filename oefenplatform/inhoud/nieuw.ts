@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "30 november 2026",
+    titel: "Wiskunde basis Beyond: examentraining analyse en statistiek",
+    tekst:
+      "Bij wiskunde basis in Beyond doorstroom staat een nieuw pittig hoofdstuk: Examentraining analyse en statistiek. Je oefent er dertig vragen in de vormen die op het examen terugkomen: een vergelijking grafisch oplossen en afronden op het gevraagde aantal cijfers na de komma, het drukste moment zoeken met de rekenapp, een functie koppelen aan de grafiek van haar afgeleide, de getallen van een sinus aflezen, een kruistabel en een kansboom, de normale verdeling omgekeerd gebruiken, kiezen welk histogram normaal verdeeld is en een reeks getallen doorrekenen in het rekenblad. Alle grafieken zijn nieuw getekend.",
+    link: { tekst: "Naar Beyond doorstroom", href: "/niveaus/beyond-doorstroom" },
+  },
+  {
     datum: "29 november 2026",
     titel: "Tekeningen en schilderijen bij Boost en bij de wetenschapsvakken van Beyond",
     tekst:
