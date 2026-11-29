@@ -41,9 +41,9 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
-    titel: "Tekeningen en schilderijen bij Boost doorstroom en dubbele finaliteit",
+    titel: "Tekeningen en schilderijen bij Boost en bij de wetenschapsvakken van Beyond",
     tekst:
-      "Ook economie, wiskunde, wiskunde basis, kunstbeschouwing en filosofie, en sociale en gedragswetenschappen in Boost doorstroom krijgen nu bij een paar vragen een tekening of een schilderij. In Boost dubbele finaliteit krijgen alle vakken behalve de talen er ook een paar: dezelfde vragen als in doorstroom krijgen hetzelfde beeld, en toegepaste economie, economie en bedrijfswetenschappen, gezondheid, zorg en welzijn, en ontwikkeling en pedagogisch handelen kregen eigen tekeningen. Je ziet bijvoorbeeld een factuur, een balans, een T-rekening, een grafiek met vraag en aanbod, een ladder tegen een muur, een venndiagram, een kerk met luchtbogen, een kleurcirkel of een schilderij van Rubens. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",
+      "Ook economie, wiskunde, wiskunde basis, kunstbeschouwing en filosofie, en sociale en gedragswetenschappen in Boost doorstroom krijgen nu bij een paar vragen een tekening of een schilderij. In Boost dubbele finaliteit krijgen alle vakken behalve de talen er ook een paar: dezelfde vragen als in doorstroom krijgen hetzelfde beeld, en toegepaste economie, economie en bedrijfswetenschappen, gezondheid, zorg en welzijn, en ontwikkeling en pedagogisch handelen kregen eigen tekeningen. In Beyond doorstroom zijn biologie, chemie, fysica, aardrijkskunde en wiskunde aan de beurt. Je ziet bijvoorbeeld een factuur, een balans, een stamboom, een titratie, een wip, een klimatogram, een T-rekening, een grafiek met vraag en aanbod, een ladder tegen een muur, een venndiagram, een kerk met luchtbogen, een kleurcirkel of een schilderij van Rubens. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",
     opVraag: true,
     link: { tekst: "Naar Boost doorstroom", href: "/niveaus/boost-doorstroom" },
   },
