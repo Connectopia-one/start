@@ -474,6 +474,13 @@ export const spelKaarten: SpelKaart[] = [
   {
     spel: "begrippenarena",
     school: "middelbaar",
+    niveau: "🌍 Beyond · Latijn",
+    niveauInSpel: "latijn_beyond",
+    tekst: `Bijna vijftig begrippen bij de opgelegde teksten: helden, verboden liefde, terra incognita en leven en dood, met de grammatica en de stijlfiguren die je erin tegenkomt. ${zesSpellen}`,
+  },
+  {
+    spel: "begrippenarena",
+    school: "middelbaar",
     niveau: "🌍 Beyond · ook dubbele finaliteit",
     niveauInSpel: "beyond",
     tekst: `Honderdzestig begrippen, van het referentiekader tot China, Israël-Palestina en de kunststromingen. Ook bruikbaar voor Beyond dubbele finaliteit, dat grotendeels dezelfde hoofdstukken heeft. ${zesSpellen}`,

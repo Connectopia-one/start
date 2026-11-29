@@ -1,0 +1,113 @@
+{
+ "vak": "Latijn",
+ "titel": "Terra incognita: Vergilius, eindelijk Italië, Charybdis en de Etna (Aeneis III, 506-587)",
+ "onder": "De Latijnse tekst met de woorden erbij, en de uitleg bij alles wat je erover moet kunnen.",
+ "secties": [
+  {
+   "kop": "De tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "In boek III vertelt Aeneas aan Dido over zijn lange zwerftocht na de val van Troje. De ziener Helenus heeft hem gezegd hoe hij Italië moet bereiken en welke gevaren hij moet vermijden. In dit fragment zien de Trojanen voor het eerst de kust van Italië. Ze varen langs het zuiden, ontsnappen aan de draaikolk Charybdis en komen 's nachts aan bij de vulkaan Etna op Sicilië, het land van de Cyclopen. Lees eerst de tekst. De moeilijke woorden staan in de tabel na de tekst."
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(506) “Provehimur pelago vicina Ceraunia iuxta, / unde iter Italiam cursusque brevissimus undis. / sol ruit interea et montes umbrantur opaci. / sternimur optatae gremio telluris ad undam, / sortiti remos, passimque in litore sicco</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(511) corpora curamus; fessos sopor inrigat artus. / necdum orbem medium Nox Horis acta subibat: / haud segnis strato surgit Palinurus et omnis / explorat ventos atque auribus aëra captat; / sidera cuncta notat tacito labentia caelo,</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(516) Arcturum pluviasque Hyadas geminosque Triones, / armatumque auro circumspicit Oriona. / postquam cuncta videt caelo constare sereno, / dat clarum e puppi signum; nos castra movemus / temptamusque viam et velorum pandimus alas.</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(521) iamque rubescebat stellis Aurora fugatis, / cum procul obscuros colles humilemque videmus / Italiam. Italiam primus conclamat Achates, / Italiam laeto socii clamore salutant. / tum pater Anchises magnum cratera corona</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(526) induit implevitque mero divosque vocavit / stans celsa in puppi . . . / ‘di maris et terrae tempestatumque potentes, / ferte viam vento facilem et spirate secundi!’ / crebrescunt optatae aurae, portusque patescit</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(531) iam propior, templumque apparet in Arce Minervae. / vela legunt socii et proras ad litora torquent. / portus ab Euroo fluctu curvatus in arcum; / obiectae salsa spumant aspargine cautes, / ipse latet; gemino demittunt bracchia muro</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(536) turriti scopuli, refugitque ab litore templum. / quattuor hic, primum omen, equos in gramine vidi, / tondentis campum late, candore nivali. / et pater Anchises: ‘bellum, o terra hospita, portas; / bello armantur equi, bellum haec armenta minantur.</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(541) sed tamen idem olim curru succedere sueti / quadrupedes et frena iugo concordia ferre: / spes et pacis,’ ait. Tum numina sancta precamur / Palladis armisonae, quae prima accepit ovantis, / et capita ante aras Phrygio velamur amictu,</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(546) praeceptisque Heleni, dederat quae maxima, rite / Iunoni Argivae iussos adolemus honores. / “Haud mora, continuo perfectis ordine votis / cornua velatarum obvertimus antemnarum / Graiugenumque domos suspectaque linquimus arva.</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(551) hinc sinus Herculei, si vera est fama, Tarenti / cernitur; attollit se diva Lacinia contra / Caulonisque arces et navifragum Scylaceum. / tum procul e fluctu Trinacria cernitur Aetna, / et gemitum ingentem pelagi pulsataque saxa</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(556) audimus longe fractasque ad litora voces, / exsultantque vada atque aestu miscentur harenae. / et pater Anchises: ‘nimirum hic illa Charybdis; / hos Helenus scopulos, haec saxa horrenda canebat. / eripite, o socii, pariterque insurgite remis.’</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(561) haud minus ac iussi faciunt, primusque rudentem / contorsit laevas proram Palinurus ad undas; / laevam cuncta cohors remis ventisque petivit. / tollimur in caelum curvato gurgite et idem / subducta ad Manis imos desedimus unda;</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(566) ter scopuli clamorem inter cava saxa dedere, / ter spumam elisam et rorantia vidimus astra. / interea fessos ventus cum sole reliquit, / ignarique viae Cyclopum adlabimur oris. / “Portus ab accessu ventorum immotus et ingens</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(571) ipse, sed horrificis iuxta tonat Aetna ruinis, / interdumque atram prorumpit ad aethera nubem, / turbine fumantem piceo et candente favilla, / attollitque globos flammarum et sidera lambit; / interdum scopulos avulsaque viscera montis</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(576) erigit eructans, liquefactaque saxa sub auras / cum gemitu glomerat, fundoque exaestuat imo. / fama est Enceladi semustum fulmine corpus / urgeri mole hac ingentemque insuper Aetnam / impositam ruptis flammam exspirare caminis,</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(581) et fessum quotiens mutet latus, intremere omnem / murmure Trinacriam et caelum subtexere fumo. / noctem illam tecti silvis immania monstra / perferimus nec, quae sonitum det causa, videmus. / nam neque erant astrorum ignes nec lucidus aethra</em></span>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<span lang=\"la\"><em>(586) siderea polus, obscuro sed nubila caelo, / et lunam in nimbo nox intempesta tenebat.</em></span>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Bron.</strong> Vergilius, Aeneis III, 506-587. Latijnse tekst zoals in de bijlage bij de leerstof Latijn derde graad doorstroom van de Examencommissie secundair onderwijs (2027). Vers 527 is in de bijlage onvolledig (stans celsa in puppi . . .).</p>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden bij de tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Woord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Provehimur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van provehi, verder varen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Ceraunia</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de Ceraunische bergen, aan de kust van Epirus</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>umbrantur</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van umbrare, in de schaduw zetten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>sopor</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de diepe slaap</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>inrigat</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van inrigare, doorstromen, overspoelen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Hyadas</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van Hyades, de Hyaden, een sterrengroep die regen brengt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Triones</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de Ossen: de Grote en de Kleine Beer</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>puppi</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van puppis, de achtersteven</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>cratera</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van crater, de mengkom voor wijn</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>mero</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van merum, onvermengde wijn</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>patescit</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van patescere, zich openen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>aspargine</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">= aspergine, van aspergo, het opspattende water</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>tondentis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">= tondentes, van tondere, afgrazen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>armenta</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van armentum, de kudde</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>antemnarum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van antemna, de ra, de dwarsbalk van de mast</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Graiugenumque</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van Graiugena, de Griek, en que</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Scylaceum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Scylaceum, een stad in Zuid-Italië</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Trinacria</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Sicilië, het eiland met drie kapen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>rudentem</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van rudens, het touw</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>gurgite</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van gurges, de draaikolk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>favilla</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de gloeiende as</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>eructans</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van eructare, uitbraken</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Enceladi</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van Enceladus, een reus</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>semustum</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">= semiustum, half verbrand</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>caminis</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van caminus, de oven, de schoorsteen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>intempesta</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">van intempestus, diep, donker (van de nacht)</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Wat moet je over deze tekst weten?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ul><li>Boek II en III van de Aeneis zijn een groot verhaal in de ik-vorm: Aeneas vertelt aan Dido en haar hof over de val van Troje en zijn reis. Je ziet het aan de eerste persoon (provehimur, sternimur, vidi).</li><li>Omnis explorat ventos atque auribus aëra captat; sidera cuncta notat. Palinurus is de stuurman: hij vaart op de sterren.</li><li>Arcturum pluviasque Hyadas geminosque Triones, armatumque auro circumspicit Oriona: een opsomming van sterren die zeelieden kenden.</li><li>Drie keer Italiam na elkaar (vers 523-524): het land waar ze al jaren naar zoeken, ligt eindelijk voor hen.</li><li>Magnum cratera corona induit implevitque mero divosque vocavit: hij bekranst een mengkom, vult hem met wijn en roept de goden aan.</li><li>Quattuor hic, primum omen, equos in gramine vidi, tondentis campum late, candore nivali: vier sneeuwwitte paarden in het gras.</li><li>Bellum, o terra hospita, portas ... sed tamen ... spes et pacis. In Italië wacht eerst oorlog, maar ook vrede.</li><li>Bellum, bello, bellum: hetzelfde woord in een andere naamval. Het woord oorlog dreunt na.</li><li>Praeceptisque Heleni ... Iunoni Argivae iussos adolemus honores. Helenus had hen aangeraden de vijandige Juno gunstig te stemmen.</li><li>Graiugenumque domos: in Zuid-Italië woonden Griekse kolonisten. Voor Trojanen waren dat vijanden.</li><li>Gemitum ingentem pelagi pulsataque saxa audimus longe ... exsultantque vada atque aestu miscentur harenae.</li><li>Primusque rudentem contorsit laevas proram Palinurus ad undas; laevam cuncta cohors remis ventisque petivit.</li><li>Ter scopuli clamorem dedere, ter spumam elisam et rorantia vidimus astra: zelfs de sterren worden nat. Een overdrijving om het gevaar te tonen.</li><li>Ignarique viae Cyclopum adlabimur oris: zonder de weg te kennen, komen ze aan bij de kust van de Cyclopen, op Sicilië.</li><li>Fama est Enceladi semustum fulmine corpus urgeri mole hac: als Enceladus zich omdraait, beeft heel Sicilië. Zo verklaarde men aardbevingen.</li><li>Nam neque erant astrorum ignes ... et lunam in nimbo nox intempesta tenebat: geen sterren, geen maan. Ze horen het geweld maar zien niets.</li><li>Ook de lange woorden (liquefactaque, exaestuat) en de vele s- en r-klanken maken het gerommel hoorbaar.</li><li>Italië is voor de Trojanen het beloofde, maar onbekende land. Onderweg ontdekken ze gevaren: draaikolken, vulkanen en monsters.</li><li>Achates roept als eerste Italië, de makkers begroeten Italië met blij geroep.</li></ul>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Boek II en III van de Aeneis zijn een groot verhaal in de ik-vorm: Aeneas vertelt aan Dido en haar hof over de val van Troje en zijn reis.",
+  "Omnis explorat ventos atque auribus aëra captat; sidera cuncta notat.",
+  "Arcturum pluviasque Hyadas geminosque Triones, armatumque auro circumspicit Oriona: een opsomming van sterren die zeelieden kenden.",
+  "Drie keer Italiam na elkaar (vers 523-524): het land waar ze al jaren naar zoeken, ligt eindelijk voor hen.",
+  "Magnum cratera corona induit implevitque mero divosque vocavit: hij bekranst een mengkom, vult hem met wijn en roept de goden aan."
+ ]
+}

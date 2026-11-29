@@ -98,6 +98,7 @@ met het label **Moeilijker**. Geen kolom in de databank, dus **geen SQL**.
 | `beyond-economie-pittig.json` | Economie | 🌍 Beyond doorstroom | **aan** |
 | `boost-do-latijn-pittig.json` | Latijn | 🚀 Boost doorstroom | **aan** |
 | `boost-do-duits-pittig.json` | Duits | 🚀 Boost doorstroom | **aan** |
+| `beyond-do-latijn-pittig.json` | Latijn | 🌍 Beyond doorstroom | **aan** |
 
 Telkens via **Beheer → Vakken → het vak → vragen importeren**, met het vinkje
 **"Bestaande vragen vervangen" aan**. Een bestand raakt alleen zijn eigen nieuwe

@@ -84,6 +84,9 @@ def bestaande_vragen():
             data = json.loads(pad.read_text(encoding="utf-8"))
         except json.JSONDecodeError:
             continue
+        if not isinstance(data, dict):
+            # bv. beeldvragen/fotobronnen-*.json: een lijst, geen vragen.
+            continue
         for h in data.get("hoofdstukken", []):
             niveau = h.get("niveau") or pad.parent.name
             for v in h.get("vragen", []):

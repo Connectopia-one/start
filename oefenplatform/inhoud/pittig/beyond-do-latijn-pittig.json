@@ -1,0 +1,2814 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Helden: Vergilius, Augustus, Horatius en hun navolgers — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees opnieuw: Arma virumque cano, Troiae qui primus ab oris / Italiam fato profugus Lavinaque venit / litora (Vergilius, Aeneis I, 1-3).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe hangt Italiam samen met de rest van de zin?",
+              "opties": [
+                "Een accusativus van richting: naar Italië.",
+                "Het is net als arma een lijdend voorwerp bij het werkwoord cano.",
+                "Het is een bijstelling bij Troiae oris, de kust van Troje.",
+                "Het is een ablativus van plaats: in Italië aangekomen."
+              ],
+              "antwoord": 0,
+              "uitleg": "Bij dichters staat de richting vaak zonder ad of in: Italiam venit, hij kwam naar Italië. Lavina litora is een tweede richting."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Fato hoort bij [[*profugus|cano|Troiae]] en betekent [[*door het lot|voor het lot|over het lot]].",
+              "uitleg": "Fato profugus: door het lot verdreven, als vluchteling. Het lot drijft Aeneas, niet zijn eigen keuze."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de woordschikking van vers 1?",
+              "rijen": [
+                "Qui staat na Troiae, hoewel het naar virum verwijst.",
+                "Primus betekent hier: als eerste.",
+                "Arma en virum zijn samen het onderwerp van cano.",
+                "Cano staat in de derde persoon: Aeneas spreekt."
+              ],
+              "antwoord": [
+                true,
+                true,
+                false,
+                false
+              ],
+              "uitleg": "Arma virumque is lijdend voorwerp: ik bezing de wapens en de man. Cano is de eerste persoon: de dichter spreekt zelf. Het betrekkelijk voornaamwoord qui staat later dan zijn antecedent virum."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In Aeneis I spreekt de dichter de Muze aan (Musa, mihi causas memora), in VII wordt het Erato. Wat zegt die tweede aanroeping over de opbouw van het epos?",
+          "opties": [
+            "Er begint een nieuw deel: de oorlog in Italië.",
+            "Vergilius was in boek I vergeten om de Muze bij haar naam te noemen.",
+            "Boek VII staat helemaal los van de rest en werd ook apart uitgegeven.",
+            "Erato is de Muze van het epos en hoort dus elk boek opnieuw te openen."
+          ],
+          "antwoord": 0,
+          "uitleg": "De tweede aanhef (maius opus moveo) opent de Iliadische helft. Erato past bij de strijd om Lavinia."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Tantaene animis caelestibus irae? Het werkwoord dat ontbreekt is [[*sunt|est|erant]]. Animis caelestibus is een [[*dativus van bezit|ablativus van middel|genitivus bij irae]].",
+          "uitleg": "Is er zoveel woede in hemelse harten? Een dativus bij esse geeft aan wie iets heeft. In de vraag valt sunt weg, zoals vaak bij uitroepen."
+        },
+        {
+          "casus": "Lees opnieuw: miseri te si qua parentis / tangere cura potest, oro (fuit et tibi talis / Anchises genitor) Dauni miserere senectae (Aeneis XII, 932-934).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is si qua cura in deze zin?",
+              "opties": [
+                "als enige zorg",
+                "omdat welke zorg",
+                "zodat geen zorg",
+                "hoewel elke zorg"
+              ],
+              "antwoord": 0,
+              "uitleg": "Na si valt ali- weg: si qua = si aliqua. Als enige zorg om een ongelukkige vader je kan raken."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Miseri parentis is een [[*genitivus bij cura|dativus bij tangere|vocativus]]. Fuit et tibi talis Anchises genitor staat [[*tussen haakjes als bijzin|als hoofdzin vooraan|als laatste woord]] en werkt als een snelle herinnering.",
+              "uitleg": "Cura parentis: zorg om een vader. De tussenzin wijst Aeneas erop dat ook hij zo een vader had."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Augustus schrijft dat hij burgers spaarde die om genade vroegen (veniam petentibus civibus peperci). Wat geldt voor Aeneas op het einde van de Aeneis?",
+          "rijen": [
+            "Turnus is een smekeling (supplex) die zijn nederlaag erkent.",
+            "Aeneas toont eerst aarzeling (dextramque repressit).",
+            "Aeneas spaart hem uiteindelijk, zoals Augustus het voorschrijft.",
+            "De schouderriem van Pallas geeft de doorslag.",
+            "Turnus vraagt uitdrukkelijk om de hand van Lavinia."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Tua est Lavinia coniunx: Turnus staat haar af. Aeneas doodt hem toch, uit woede om Pallas. Zo staan clementia en pietas tegenover furor."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vertaling van Externas gentes, quibus tuto ignosci potuit, conservare quam excidere malui (Res gestae 3) is het best?",
+          "opties": [
+            "Vreemde volken die veilig vergeven konden worden, spaarde ik liever dan ze uit te roeien.",
+            "Vreemde volken die mij veilig konden vergeven, heb ik liever niet uitgeroeid maar bewaard.",
+            "Vreemde volken wilden zelf liever bewaard worden dan veilig vergeven door de Romeinen.",
+            "Ik heb vreemde volken die ik niet veilig kon vergeven, liever uitgeroeid dan bewaard."
+          ],
+          "antwoord": 0,
+          "uitleg": "Quibus ignosci potuit: aan wie vergeven kon worden. Malle ... quam: liever ... dan. Augustus is onderwerp van malui."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Annos undeviginti natus exercitum ... comparavi: annos staat in de [[*accusativus van tijdsduur|ablativus van tijdstip|genitivus van hoedanigheid]]. Comparavi betekent hier [[*ik bracht op de been|ik vergeleek|ik kocht af]].",
+          "uitleg": "Natus met een accusativus geeft de leeftijd. Exercitum comparare: een leger samenbrengen."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Wie spreekt hier: de dichter zelf, of een personage?",
+          "kolommen": [
+            "de dichter (verteller)",
+            "een personage"
+          ],
+          "items": [
+            [
+              "Musa, mihi causas memora",
+              "de dichter (verteller)"
+            ],
+            [
+              "equidem merui nec deprecor",
+              "een personage"
+            ],
+            [
+              "maior rerum mihi nascitur ordo",
+              "de dichter (verteller)"
+            ],
+            [
+              "Pallas te hoc vulnere, Pallas immolat",
+              "een personage"
+            ],
+            [
+              "Divis orte bonis, optume Romulae custos",
+              "de dichter (verteller)"
+            ],
+            [
+              "vana superstitio",
+              "een personage"
+            ]
+          ],
+          "uitleg": "Turnus, Aeneas en de slang bij Proba spreken zelf. In de aanroepingen en in de ode van Horatius spreekt de dichter."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Horatius schrijft: Ut mater iuvenem ... vocat, ... sic ... quaerit patria Caesarem. Wat is het onderwerp van vocat?",
+          "opties": [
+            "mater",
+            "iuvenem",
+            "Notus",
+            "patria"
+          ],
+          "antwoord": 0,
+          "uitleg": "Mater is onderwerp van vocat, iuvenem het lijdend voorwerp. Quem Notus ... distinet is een bijzin bij iuvenem: Notus is daar het onderwerp."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Horatius, Carmina IV, 5. Klopt dit?",
+          "rijen": [
+            "Strofe 5 en 6 sommen op wat de vrede van Augustus heeft opgeleverd.",
+            "Quis Parthum paveat? is een indicativus.",
+            "Paveat is een conjunctivus van twijfel of mogelijkheid.",
+            "Het gedicht eindigt met een gebed om oorlog tegen de Parthen."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Wie zou de Parth vrezen? Een vraag met conjunctivus: niemand. Het slot is een wens om lange feestdagen (longas ferias)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom kan Proba het vers odit et ipse pater, dat bij Vergilius over de Furie Allecto gaat, voor de slang gebruiken?",
+          "opties": [
+            "De lezer hoort de Furie mee: de slang wordt een helse figuur.",
+            "Bij Vergilius gaat dat vers eigenlijk ook al over een gevaarlijke slang.",
+            "Proba kende de inhoud van de Aeneis niet goed en koos de verzen enkel op hun klank.",
+            "Een cento mag nooit een vers overnemen dat dezelfde betekenis houdt als bij Vergilius."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een cento werkt door die dubbele laag: de nieuwe context en de herinnering aan het oorspronkelijke personage."
+        },
+        {
+          "casus": "Lees opnieuw: quid prohibet causas penitus temptare latentes? / vana superstitio. rerum pars altera adempta est (Proba, Cento 189-190).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent causas temptare latentes?",
+              "opties": [
+                "de verborgen oorzaken onderzoeken",
+                "de verloren rechtszaken proberen",
+                "de latere gevolgen vermijden",
+                "de oorzaken voor anderen verbergen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Latentes, van latere: verborgen. Temptare: proberen, onderzoeken. De slang wekt de nieuwsgierigheid naar kennis."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vana superstitio is het [[*antwoord op de vraag ervoor|onderwerp van adempta est|lijdend voorwerp van prohibet]]. Adempta est is een [[*perfectum passief|plusquamperfectum actief|praesens deponens]].",
+              "uitleg": "Wat houdt je tegen? Leeg bijgeloof. De slang stelt zelf een vraag en beantwoordt ze: een retorisch middel."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Quid tamen ageret? (Vita Martini III, 2). Hoe zou de vraag luiden als het verhaal in het heden verteld werd?",
+          "opties": [
+            "Quid tamen agat?",
+            "Quid tamen agit?",
+            "Quid tamen egit?",
+            "Quid tamen agebat?"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een twijfelvraag staat in de conjunctivus: in het heden praesens (agat), in het verleden imperfectum (ageret)."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Vita Martini III. Is het een ablativus absolutus?",
+          "rijen": [
+            "arrepto ferro",
+            "aliis misericordiam non praestantibus",
+            "media hieme",
+            "clara voce",
+            "nocte insecuta"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "uitleg": "Media hieme is een ablativus van tijd, clara voce van wijze. Een ablativus absolutus heeft een naamwoord met een participium dat los van de zin staat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Multi ... altius gemere, quod nihil simile fecissent. Waarom staat fecissent in de conjunctivus?",
+          "opties": [
+            "Het is de reden volgens de omstanders zelf.",
+            "Quod met een conjunctivus drukt in het Latijn altijd een doel uit.",
+            "Het is een irreële voorwaarde die in het verleden niet gebeurd is.",
+            "Het werkwoord facere heeft geen eigen indicativus plusquamperfectum."
+          ],
+          "antwoord": 0,
+          "uitleg": "Quod met conjunctivus geeft een aangehaalde reden: ze zuchtten omdat ze, zo vonden ze zelf, niets dergelijks gedaan hadden."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke held hoort bij welke deugd, zoals de tekst hem toont?",
+          "paren": [
+            [
+              "Aeneas bij Vergilius",
+              "pietas"
+            ],
+            [
+              "Augustus in de Res gestae",
+              "clementia tegenover burgers"
+            ],
+            [
+              "Martinus",
+              "misericordia"
+            ],
+            [
+              "Scipio bij Petrarca",
+              "een gebiedende en toch minzame blik"
+            ]
+          ],
+          "extra": [
+            "de list van een bedrieger"
+          ],
+          "uitleg": "Insignem pietate virum; veniam petentibus civibus peperci; misericordiam praestare; imperiosa frons ... blandum."
+        },
+        {
+          "casus": "Lees opnieuw: Tu, si quid in ipso / mortale est, adime, atque astris ingentibus adde (Maffeo Vegio, Aeneis XIII, 615-616).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wie is tu?",
+              "opties": [
+                "Venus",
+                "Juno",
+                "Aeneas",
+                "Latinus"
+              ],
+              "antwoord": 0,
+              "uitleg": "Jupiter spreekt zijn dochter Venus (Cytherea) aan. Zij wast later aan de Numicius het sterfelijke weg."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Adime en adde zijn [[*imperativi|infinitivi|conjunctivi]]. Ipso verwijst naar [[*Aeneas|Jupiter|Iulus]].",
+              "uitleg": "Neem weg wat sterfelijk in hem is en voeg hem bij de sterren. Si quid = si aliquid."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Vergelijk het einde van Vergilius (XII) met dat van Vegio (XIII). Klopt dit?",
+          "rijen": [
+            "Bij Vergilius sterft Turnus en eindigt het boek met zijn ziel die naar de schimmen vlucht.",
+            "Bij Vegio is Juno nog altijd vijandig.",
+            "Bij Vegio stijgt Aeneas met zijn lichaam en al naar de hemel.",
+            "Vegio schrijft in proza, Vergilius in verzen.",
+            "Allebei gebruiken ze het epitheton pius voor Aeneas."
+          ],
+          "antwoord": [
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "uitleg": "Vitaque cum gemitu fugit indignata sub umbras. Vegio schrijft ook in hexameters; nec regia Iuno abnuit. Venus wast het sterfelijke weg: enkel de ziel gaat naar de sterren, en Aeneas wordt vereerd als Indiges."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Olli hominum pater atque deum dedit oscula. Welke klassieke vorm van het aanwijzend voornaamwoord staat er eigenlijk voor olli?",
+          "antwoord": [
+            "illi"
+          ],
+          "uitleg": "Olli is een oude vorm van illi, dativus: aan haar. Vegio neemt die epische vorm over van Vergilius."
+        },
+        {
+          "casus": "Lees opnieuw: Coma densa per armos / protinus ad solem ventis ferientibus aurum / explicat impexum (Petrarca, Africa IV, 50-52).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het onderwerp van explicat?",
+              "opties": [
+                "coma",
+                "aurum",
+                "solem",
+                "ventis"
+              ],
+              "antwoord": 0,
+              "uitleg": "Coma densa: het dichte haar spreidt ongekamd goud uit. Aurum is een metafoor voor de blonde lokken."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Ventis ferientibus is een [[*ablativus absolutus|dativus|ablativus van middel zonder deelwoord]]: terwijl [[*de winden erop slaan|hij de winden slaat|de zon schijnt]].",
+              "uitleg": "Een naamwoord met een participium praesens in de ablativus: een ablativus absolutus van gelijktijdigheid."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Petrarca schrijft vix illum fulgidus equat Iuppiter. Wat is equat?",
+          "opties": [
+            "Het is de middeleeuwse spelling van aequat: e voor ae.",
+            "Equat komt van equus en betekent: hij berijdt.",
+            "Het is een futurum van een werkwoord op -are.",
+            "Petrarca bedacht een nieuw werkwoord dat niet in het Latijn bestond."
+          ],
+          "antwoord": 0,
+          "uitleg": "Prelia, prestat, Phebus, equat: e voor ae of oe, zoals in de handschriften van zijn tijd. Vix illum aequat: nauwelijks evenaart hij hem."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de teksten in de volgorde waarin ze geschreven werden.",
+          "opties": [
+            "Vergilius, Aeneis",
+            "Augustus, Res gestae",
+            "Proba, Cento",
+            "Sulpicius Severus, Vita Martini",
+            "Petrarca, Africa",
+            "Maffeo Vegio, Aeneis XIII"
+          ],
+          "uitleg": "Vergilius stierf in 19 voor Christus, Augustus in 14 na Christus. Proba schreef in de vierde eeuw, Sulpicius rond 400. Petrarca werkte aan de Africa vanaf 1338, Vegio schreef in 1428."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul aan met de juiste vorm: Cunctanti telum Aeneas fatale [[coruscat]], sortitus fortunam [[oculis]].",
+          "extra": [
+            "coruscavit",
+            "oculos"
+          ],
+          "uitleg": "Het praesens historicum (coruscat) maakt het slotduel levendig. Sortitus oculis: met zijn ogen de kans afwegend."
+        },
+        {
+          "type": "open",
+          "vraag": "Vier teksten uit dit thema werken met een vergelijking of beeld om de held groter te maken. Kies er twee en leg uit welk beeld de schrijver gebruikt en wat het zegt over de held.",
+          "antwoord": "Horatius vergelijkt Rome met een moeder die haar zoon op zee terugroept: Augustus is zo geliefd en zo nodig als een kind voor zijn moeder. Petrarca zegt dat de ogen van Scipio samen één bliksem flitsen en dat zelfs Jupiter en Apollo hem nauwelijks evenaren: hij is bijna een god. Ook de speer van Aeneas wordt vergeleken met een steen uit een belegeringswerktuig en met de bliksem.",
+          "uitleg": "Denk aan de moeder bij Horatius, de bliksem bij Petrarca en de speer van Aeneas."
+        }
+      ]
+    },
+    {
+      "titel": "Verboden liefde: Dido, Nisus en Euryalus, Plautus en Catullus — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees opnieuw: Praecipue infelix, pesti devota futurae, / expleri mentem nequit ardescitque tuendo / Phoenissa, et pariter puero donisque movetur (Aeneis I, 712-714).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het onderwerp van nequit, ardescit en movetur?",
+              "opties": [
+                "Phoenissa",
+                "puero, de vermomde Cupido",
+                "mentem, haar eigen hart",
+                "pesti, het komende verderf"
+              ],
+              "antwoord": 0,
+              "uitleg": "Het onderwerp komt pas in vers 714: Phoenissa, Dido. De lange uitstel maakt haar des te nadrukkelijker."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Expleri mentem nequit: mentem is een [[*accusativus van betrekking|lijdend voorwerp van nequit|onderwerp van expleri]]. Vertaal: ze kan [[*haar hart niet verzadigen|de geest niet vullen met spijs|niet meer denken]].",
+              "uitleg": "Een Griekse constructie die dichters graag gebruiken: verzadigd worden wat haar geest betreft."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over Aeneis I, 712-714?",
+              "rijen": [
+                "Pesti devota futurae is een vooruitwijzing naar Dido's dood.",
+                "Tuendo is een participium praesens.",
+                "Puero en donis staan in de dativus bij movetur.",
+                "Phoenissa betekent: de Fenicische.",
+                "Infelix zegt Dido hier zelf over zichzelf."
+              ],
+              "antwoord": [
+                true,
+                false,
+                false,
+                true,
+                false
+              ],
+              "uitleg": "Tuendo is een gerundium in de ablativus: door te kijken. Puero donisque is een ablativus van oorzaak: ze wordt geraakt door de jongen en de geschenken. Infelix is het oordeel van de verteller, niet van Dido."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Cupido nestelt zich in Dido (insidat quantus miserae deus). In boek IV noemt Dido haar gevoel adgnosco veteris vestigia flammae. Wat verbindt die twee plaatsen?",
+          "opties": [
+            "Het nieuwe vuur vervangt dat voor Sychaeus.",
+            "Dido herkent Cupido nu eindelijk als de god die hij werkelijk is.",
+            "Venus spreekt Dido in beide verzen rechtstreeks aan als haar dochter.",
+            "In beide verzen staat Dido aan het graf van haar vermoorde man."
+          ],
+          "antwoord": 0,
+          "uitleg": "In I begint Cupido Sychaeum abolere en het hart te doen ontwaken met vivo amore. In IV voelt Dido dat vuur: het gevolg van de list van Venus."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Volnus alit venis, et caeco carpitur igni: alit en carpitur staan in een [[*chiasme met tegengestelde diathese|anafoor|polysyndeton]]: zij voedt de wonde (actief) en [[*wordt verteerd|verteert|heeft verteerd]] (passief).",
+          "uitleg": "Ze doet zelf iets en ze ondergaat iets: de liefde is haar eigen schuld en tegelijk een kracht die haar overkomt."
+        },
+        {
+          "casus": "Lees opnieuw: Si mihi non animo fixum immotumque sederet, / ne cui me vinclo vellem sociare iugali, / ... / si non pertaesum thalami taedaeque fuisset, / huic uni forsan potui succumbere culpae (Aeneis IV, 15-19).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom staat er potui en niet potuissem?",
+              "opties": [
+                "Posse staat daar vaak in de indicativus.",
+                "Potui is hier een vergissing van een kopiist in de middeleeuwen.",
+                "De hele zin is een reële voorwaarde die in het verleden echt gebeurde.",
+                "Potuissem bestaat niet als vorm van het onregelmatige werkwoord posse."
+              ],
+              "antwoord": 0,
+              "uitleg": "Een gewone Latijnse eigenaardigheid: posse, debere en dergelijke staan in de indicativus, want het kunnen zelf is echt. Vertaal toch: had ik kunnen bezwijken."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Ne cui me vinclo vellem sociare iugali hangt af van [[*fixum sederet|potui|culpae]]. Cui staat voor [[*alicui|cuique|cuius]].",
+              "uitleg": "Het stond vast in mijn hart dat ik me met niemand zou willen verbinden. Na ne valt ali- weg."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Pertaesum fuisset hangt af van een onpersoonlijk werkwoord. Wat is de constructie?",
+              "opties": [
+                "Mihi pertaesum est thalami: ik ben het huwelijk beu.",
+                "Pertaesum is een participium bij culpae.",
+                "Het is een passief met thalamus als onderwerp.",
+                "Het is een gerundivum: het huwelijk moest beu worden."
+              ],
+              "antwoord": 0,
+              "uitleg": "Pertaedet (me) alicuius rei: ik ben iets beu. Thalami en taedae staan in de genitivus. Let op het woordspel taedae, de bruiloftsfakkel, en pertaesum."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is de verteller hier aan het woord (en niet Dido)?",
+          "rijen": [
+            "infelix, pesti devota futurae",
+            "adgnosco veteris vestigia flammae",
+            "male sana",
+            "ante, Pudor, quam te violo",
+            "hoc praetexit nomine culpam",
+            "Ille meos, primus qui me sibi iunxit, amores abstulit"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "De verteller oordeelt over Dido (infelix, male sana, praetexit culpam). In het gesprek met Anna spreekt Dido zelf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Speluncam Dido dux et Troianus eandem deveniunt. Waarom staat deveniunt in het meervoud, terwijl dux enkelvoud is?",
+          "opties": [
+            "Dido en de Trojaan zijn samen onderwerp.",
+            "Dux slaat zowel op Dido als op haar zus Anna, die meegaat.",
+            "Deveniunt heeft de Tyrische gezellen van Dido als onderwerp.",
+            "Het werkwoord sluit aan bij speluncam, het dichtstbijzijnde woord."
+          ],
+          "antwoord": 0,
+          "uitleg": "Dux hoort bij beide: Dido als leidster en de Trojaan (Aeneas) als leider. Twee onderwerpen, dus een meervoud."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort dit element bij een echte Romeinse bruiloft, of is het de natuur die in de grot de rol overneemt?",
+          "kolommen": [
+            "Romeinse bruiloft",
+            "natuur in de grot"
+          ],
+          "items": [
+            [
+              "de pronuba die de bruid begeleidt",
+              "Romeinse bruiloft"
+            ],
+            [
+              "ignes die flitsen",
+              "natuur in de grot"
+            ],
+            [
+              "de taeda, de bruiloftsfakkel",
+              "Romeinse bruiloft"
+            ],
+            [
+              "de aether als getuige",
+              "natuur in de grot"
+            ],
+            [
+              "het huwelijkslied van de gasten",
+              "Romeinse bruiloft"
+            ],
+            [
+              "nimfen die op de bergtop ululant",
+              "natuur in de grot"
+            ]
+          ],
+          "uitleg": "Juno is de pronuba, het bliksemvuur vervangt de fakkels, de hemel de getuigen, het gejammer van de nimfen het bruiloftslied."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Fulsere ignes et conscius aether conubiis: conubiis is een [[*dativus bij conscius|ablativus van tijd|genitivus meervoud]]. Conscius betekent [[*medeweter, getuige|geweten|bewust van zichzelf]].",
+          "uitleg": "Conscius alicui rei: medeweter van iets. De hemel is getuige van het huwelijk, en meer getuigen zijn er niet."
+        },
+        {
+          "casus": "Lees opnieuw: Dine hunc ardorem mentibus addunt, / Euryale, an sua cuique deus fit dira cupido? (Aeneis IX, 184-185).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe is deze vraag opgebouwd?",
+              "opties": [
+                "een dubbele vraag: -ne ... an",
+                "een vraag die nee verwacht: num",
+                "een vraag die ja verwacht: nonne",
+                "een indirecte vraag met conjunctivus"
+              ],
+              "antwoord": 0,
+              "uitleg": "Di-ne ... an: geven de goden dit vuur, of wordt ieders verlangen zijn eigen god? -ne staat achter het eerste woord."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Sua cuique deus fit dira cupido: het onderwerp is [[*dira cupido|deus|cuique]], het naamwoordelijk deel [[*deus|cupido|sua]].",
+              "uitleg": "Ieders eigen hevige verlangen wordt (voor hem) een god. Fit: wordt, met een naamwoordelijk deel."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord uit IX, 182 toont dat Vergilius de band tussen Nisus en Euryalus als liefde voorstelt?",
+          "opties": [
+            "amor",
+            "comes, de gezel aan zijn zijde",
+            "statio, de wachtpost die ze delen",
+            "custos, de bewaker van de poort"
+          ],
+          "antwoord": 0,
+          "uitleg": "His amor unus erat. Vergilius gebruikt hetzelfde woord als voor de liefde tussen man en vrouw; de Grieken kenden zulke paren van een oudere en een jongere krijger."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Nec placida contenta quietest: welke twee woorden zijn in quietest samengesmolten? Schrijf ze met een spatie.",
+          "antwoord": [
+            "quiete est"
+          ],
+          "uitleg": "Bij prodelisie valt de e van est weg: quiete est wordt quietest. Placida quiete is een ablativus bij contenta."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de antwoorden van Nisus aan Euryalus (IX, 207-218)?",
+          "rijen": [
+            "Nisus twijfelt aan de moed van Euryalus.",
+            "Nisus wil dat Euryalus overleeft, omdat hij jonger is.",
+            "Nisus denkt aan de moeder van Euryalus.",
+            "Nisus belooft dat Aeneas hen allebei zal belonen."
+          ],
+          "antwoord": [
+            false,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Equidem de te nil tale verebar. Te superesse velim; tua vita dignior aetas. Neu matri miserae tanti sim causa doloris."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Neu matri miserae tanti sim causa doloris. Waarom staat sim in de conjunctivus?",
+          "opties": [
+            "Het hangt nog af van velim: een wens.",
+            "Het is een indirecte vraag die afhangt van het woord causa.",
+            "Het is een conjunctivus van twijfel in een vraag van Nisus.",
+            "Na een dativus als matri volgt in het Latijn altijd een conjunctivus."
+          ],
+          "antwoord": 0,
+          "uitleg": "Neu (= et ne) zet de wens voort: ik wil dat jij overleeft, en dat ik niet de oorzaak word van zo veel verdriet voor je moeder."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Plautus, proloog: Ne quis miretur qui sim, paucis eloquar. Qui sim is een [[*indirecte vraag|betrekkelijke bijzin|finale bijzin]]. Paucis betekent [[*in weinig woorden|met enkele mensen|voor weinig geld]].",
+          "uitleg": "Opdat niemand zich zou afvragen wie ik ben, zal ik het kort zeggen. Na mirari volgt een indirecte vraag met conjunctivus."
+        },
+        {
+          "casus": "Lees opnieuw: is quoniam moritur (ita avido ingenio fuit), / numquam indicare id filio voluit suo, / inopemque optavit potius eum relinquere, / quam eum thensaurum commonstraret filio (Aulularia, proloog 9-12).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke vertaling van optavit potius ... quam ... commonstraret is het best?",
+              "opties": [
+                "hij verkoos eerder ... dan te tonen",
+                "hij wenste vurig dat hij ... aan zijn zoon zou tonen",
+                "hij koos het zo dat hij de schat toch toonde",
+                "hij wenste niet ... maar wel de schat te tonen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Potius quam met een conjunctivus: eerder dan dat. De grootvader liet zijn zoon liever arm achter dan hem de schat te tonen."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Ita avido ingenio fuit is een [[*ablativus van hoedanigheid|ablativus absolutus|ablativus van oorzaak]]: zo [[*hebzuchtig van aard|hebzuchtig door het goud|hebzuchtig geworden]] was hij.",
+              "uitleg": "Een naamwoord met een bijvoeglijk naamwoord in de ablativus beschrijft iemands aard: hij was van zo een hebzuchtig karakter."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de spelling en de vormen bij Plautus?",
+          "rijen": [
+            "Siet is een oude vorm van sit.",
+            "Avonculus is een oude spelling van avunculus.",
+            "Siet en volt zijn tikfouten in de handschriften.",
+            "Volt is een oude vorm van vult.",
+            "Proxumo is een tikfout voor proximo."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Siet, volt en proxumo zijn geen fouten: Plautus schreef u waar later i kwam, zoals in optumus bij Horatius. Het is archaïsch Latijn."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom vertelt de Lar het publiek op voorhand wie de dochter onteerde, terwijl Euclio het niet weet?",
+          "opties": [
+            "Zo geniet het publiek van de verwarring van de personages.",
+            "Plautus wist niet hoe hij de ontknoping anders moest maken.",
+            "Het publiek moest de jongeman bij naam kunnen aanklagen.",
+            "Een proloog vertelt altijd het hele einde van het stuk."
+          ],
+          "antwoord": 0,
+          "uitleg": "Is scit adulescens ... illa illum nescit, neque compressam autem pater. Het publiek weet meer: dat is dramatische ironie, net als bij inscia Dido."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Catullus gebruikt bij de liefde woorden uit andere domeinen. Koppel het woord aan het domein waar het vandaan komt.",
+          "paren": [
+            [
+              "foedus",
+              "politiek en verdragen"
+            ],
+            [
+              "fides",
+              "trouw tussen vrienden en bondgenoten"
+            ],
+            [
+              "unius assis",
+              "geld"
+            ],
+            [
+              "excrucior",
+              "foltering"
+            ]
+          ],
+          "extra": [
+            "de godsdienst van Vesta"
+          ],
+          "uitleg": "Foedus en fides geven de liefde de ernst van een verbond. Unius assis aestimare: geen cent waard vinden. Excruciare komt van crux."
+        },
+        {
+          "casus": "Lees opnieuw: soles occidere et redire possunt: / nobis cum semel occidit brevis lux, / nox est perpetua una dormienda (Catullus 5, 4-6).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Dormienda est is een [[*gerundivum met esse|futurum passief|participium perfectum]]: één eeuwige nacht [[*moet geslapen worden|werd geslapen|zal slapen]].",
+              "uitleg": "Het gerundivum drukt een noodzaak uit. Nobis is de handelende persoon in de dativus: wij moeten slapen."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over deze verzen?",
+              "rijen": [
+                "Lux en nox vormen een tegenstelling.",
+                "Brevis lux is een beeld voor de liefde die kort duurt.",
+                "Occidere betekent hier: doden.",
+                "Brevis staat bij lux, perpetua bij nox."
+              ],
+              "antwoord": [
+                true,
+                false,
+                false,
+                true
+              ],
+              "uitleg": "Lux staat voor het leven, niet voor de liefde. Occidere (met korte i) is ondergaan; occīdere (met lange i) is doden. Hier gaat het om de zon die ondergaat."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Gedicht 51 vertaalt Sappho, maar de laatste strofe (otium, Catulle, tibi molestumst) is van Catullus zelf. Wat doet hij met die toevoeging?",
+          "opties": [
+            "Hij roept zichzelf tot de orde.",
+            "Hij prijst het otium als het hoogste geluk voor een Romein.",
+            "Hij bedankt Sappho uitvoerig voor haar mooie Griekse gedicht.",
+            "Hij zegt dat Lesbia altijd trouw zal blijven aan haar eigen man."
+          ],
+          "antwoord": 0,
+          "uitleg": "Otium et reges prius et beatas perdidit urbes. Na de symptomen van verliefdheid volgt een Romeinse vermaning."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Catullus 72: Iniuria talis cogit amare magis, sed bene velle minus. Hoe hangt dit samen met odi et amo in gedicht 85?",
+          "opties": [
+            "Beide tonen een liefde vol tegenspraak.",
+            "Beide zeggen dat de liefde voor Lesbia helemaal voorbij is.",
+            "Beide prijzen de grote trouw van Lesbia tegenover Catullus.",
+            "Beide zijn vrije vertalingen van een gedicht van Sappho."
+          ],
+          "antwoord": 0,
+          "uitleg": "Amare (verlangen) groeit, bene velle (genegenheid) krimpt. In 85 wordt die spanning een paradox: haten en liefhebben tegelijk."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de gedichten in de volgorde van de evolutie van de liefde zoals die in de les gelezen wordt: van verliefdheid naar bitterheid.",
+          "opties": [
+            "Carmen 5: vivamus atque amemus",
+            "Carmen 8: miser Catulle, desinas ineptire",
+            "Carmen 72: nunc te cognovi",
+            "Carmen 58: Lesbia illa ... glubit"
+          ],
+          "uitleg": "Van de euforie van 5 via de poging tot loslaten (8) en het nieuwe inzicht (72) naar de bittere woede van 58."
+        },
+        {
+          "type": "open",
+          "vraag": "Vergelijk de verboden liefde van Dido met die van Catullus voor Lesbia. Noem één gelijkenis en één verschil, met een Latijns woord uit elk van beide teksten.",
+          "antwoord": "Allebei weten dat hun liefde tegen de regels ingaat: Dido spreekt van culpa en Pudor, omdat ze trouw beloofde aan Sychaeus; Catullus bemint een getrouwde vrouw en lacht met de rumores senum severiorum. Verschil: Dido wordt door goden gestuurd (Cupido, Juno) en verbergt haar fout achter het woord coniugium, terwijl Catullus zelf spreekt en zijn tegenstrijdige gevoel open toont (odi et amo).",
+          "uitleg": "Denk aan culpa, Pudor en coniugium bij Dido, en aan rumores, foedus en odi et amo bij Catullus."
+        }
+      ]
+    },
+    {
+      "titel": "Verboden liefde: van Tacitus tot Janus Secundus — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees opnieuw: diu meditatum scelus non ultra Nero distulit, vetustate imperii coalita audacia et flagrantior in dies amore Poppaeae (Tacitus, Annales XIV, 1).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Coalita audacia is een [[*ablativus absolutus|ablativus van middel|nominativus bij Nero]]: [[*nu zijn durf gegroeid was|met een gezamenlijke durf|door zijn oude durf]] door de lange duur van zijn macht.",
+              "uitleg": "Coalescere: samengroeien, sterk worden. Vetustate imperii: door de ouderdom van zijn heerschappij."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waar hoort flagrantior bij?",
+              "opties": [
+                "bij Nero",
+                "bij scelus, de lang beraamde misdaad",
+                "bij audacia, de durf van de keizer",
+                "bij amore, de liefde voor Poppaea"
+              ],
+              "antwoord": 0,
+              "uitleg": "Flagrantior in dies amore Poppaeae: Nero, met de dag heviger brandend van liefde voor Poppaea. Een tweede reden naast de gegroeide durf."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de eerste zin van Annales XIV?",
+              "rijen": [
+                "De consuls worden genoemd om het jaar aan te geven.",
+                "Diu meditatum toont dat Tacitus de moord als lang gepland voorstelt.",
+                "Distulit is een praesens van differre.",
+                "Tacitus geeft twee redenen waarom Nero nu toeslaat.",
+                "Poppaea is hier de moeder van Nero."
+              ],
+              "antwoord": [
+                true,
+                true,
+                false,
+                true,
+                false
+              ],
+              "uitleg": "Distulit is een perfectum (differo, distuli, dilatum). Gaio Vipstano C. Fonteio consulibus: in het jaar 59. Poppaea is Nero's minnares; Agrippina is zijn moeder."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Timeri ne uxor saltem iniurias patrum ... aperiat. Waarom staat er ne en niet ut na timeri?",
+          "opties": [
+            "Na vrezen betekent ne: dat.",
+            "Ne betekent hier: opdat niet, een doel van Poppaea.",
+            "Ne leidt hier een verbod in dat Nero aan Agrippina geeft.",
+            "Ne is een vraagpartikel zoals -ne achter een woord."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij werkwoorden van vrezen: timeo ne = ik vrees dat; timeo ut = ik vrees dat niet. Men vreest (zegt Poppaea) dat zij als echtgenote de waarheid zou onthullen."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoe behandelt Tacitus deze bewering: als zeker, of als een versie of gerucht?",
+          "kolommen": [
+            "als zeker (consensu)",
+            "als versie of gerucht"
+          ],
+          "items": [
+            [
+              "Agrippina zei: Ventrem feri.",
+              "als zeker (consensu)"
+            ],
+            [
+              "Agrippina bood zich aan haar dronken zoon aan.",
+              "als versie of gerucht"
+            ],
+            [
+              "Nero bekeek het lijk van zijn moeder en prees haar lichaam.",
+              "als versie of gerucht"
+            ],
+            [
+              "Agrippina werd dezelfde nacht verbrand.",
+              "als zeker (consensu)"
+            ],
+            [
+              "Nero zelf wilde de incest.",
+              "als versie of gerucht"
+            ]
+          ],
+          "uitleg": "Haec consensu produntur: over de moord zijn alle bronnen het eens. Cluvius en Fabius Rusticus verschillen; sunt qui tradiderint, sunt qui abnuant."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Aspexeritne matrem exanimem Nero ... sunt qui tradiderint: aspexerit staat in de conjunctivus omdat het een [[*indirecte vraag|irreële voorwaarde|finale bijzin]] is. Tradiderint staat in de conjunctivus omdat sunt qui een [[*soort aanduidt: er zijn mensen die|doel aangeeft|tijd aangeeft]].",
+          "uitleg": "Of Nero zijn dode moeder bekeek: er zijn er die het vertellen, er zijn er die het ontkennen. Sunt qui + conjunctivus is een gewone wending."
+        },
+        {
+          "casus": "Lees opnieuw: Quod si nurum Agrippina non nisi filio infestam ferre posset, redderetur ipsa Othonis coniugio (Annales XIV, 1).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent non nisi filio infestam?",
+              "opties": [
+                "enkel als ze vijandig was voor haar zoon",
+                "niet vijandig, behalve tegen haar eigen zoon Nero",
+                "vijandig zonder dat ze het aan haar zoon zei",
+                "helemaal niet vijandig tegenover de zoon van Otho"
+              ],
+              "antwoord": 0,
+              "uitleg": "Non nisi: alleen, enkel. Als Agrippina een schoondochter alleen kon verdragen wanneer die haar zoon vijandig gezind was."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Redderetur is een [[*conjunctivus in de indirecte rede|indicativus imperfectum|infinitivus]] en geeft weer wat [[*Poppaea|Seneca|Otho]] zegt: dan moest ze maar teruggegeven worden aan Otho.",
+              "uitleg": "Een bevel of wens in de indirecte rede staat in de conjunctivus. Ituram quoquo terrarum: ze zou overal heen gaan."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Corpus Iuris Civilis. Klopt dit over de grammatica?",
+          "rijen": [
+            "In dum tamen ... consensum habeant parentum drukt dum met conjunctivus een voorwaarde uit.",
+            "In factum lex, non sententiam notaverit is notaverit een indicativus.",
+            "In de crimine adulterii pacisci non licet is pacisci een deponens.",
+            "Retenta uxore is een accusativus met infinitivus."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Notaverit is een conjunctivus perfectum. Retenta in matrimonio uxore is een ablativus absolutus."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Codex 9.9.1 ontzegt de vrouw het recht om haar man publiek aan te klagen. Wat zegt dat over het begrip overspel in het Romeinse recht?",
+          "opties": [
+            "Het beschermt vooral de man.",
+            "Overspel was voor man en vrouw precies even zwaar strafbaar.",
+            "Enkel vrouwen konden volgens de wet overspel plegen, nooit mannen.",
+            "De keizer besliste in elk geval zelf, zonder enige wet."
+          ],
+          "antwoord": 0,
+          "uitleg": "Non idem feminis privilegium detulit. De lex Iulia ging uit van de eer van de echtgenoot en de familie; de vrouw kon een ontrouwe man niet zo vervolgen."
+        },
+        {
+          "casus": "Lees opnieuw: Decet, ut talis appareat corpore, qualis a diabolo possidetur in mente (Hrotsvita, Dulcitius IV).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Decet ut is [[*een onpersoonlijke uitdrukking: het past dat|een vergelijking: zoals het past|een tijdsbepaling: toen het paste]]. Appareat staat daarom in de [[*conjunctivus|indicativus|imperativus]].",
+              "uitleg": "Decet: het past, het betaamt. Ut met conjunctivus vult de uitdrukking aan."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wie is het onderwerp van appareat en possidetur?",
+              "opties": [
+                "Dulcitius",
+                "de duivel, die hem bezit",
+                "Agapes, die over hem spreekt",
+                "de soldaten die hem zien"
+              ],
+              "antwoord": 0,
+              "uitleg": "Hij moet er lichamelijk zo uitzien als hij innerlijk door de duivel bezeten wordt. A diabolo is de handelende persoon bij het passief possidetur."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hrotsvita nam de vorm van Terentius over. Wat is dan het verrassende aan Dulcitius?",
+          "opties": [
+            "De komedie dient om kuisheid te prijzen.",
+            "Het stuk is in het Grieks geschreven, net als de modellen van Terentius.",
+            "Er komen geen enkele vrouwen in voor, alleen soldaten en portiers.",
+            "Het eindigt met een huwelijk tussen Dulcitius en een van de zussen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Terentius toont verliefde jongens en slavinnen; Hrotsvita gebruikt de komische vorm om christelijke maagden te tonen die de lust van een machtige man belachelijk maken."
+        },
+        {
+          "casus": "Lees opnieuw uit de Carmina Burana: Eneas, hospes Phrygius, / Iarbas, hostis Tyrius, / multo me temptant crimine, / sed vario discrimine.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over deze strofe?",
+              "rijen": [
+                "Hospes en hostis vormen een woordspel.",
+                "Iarbas is de Trojaanse gezel van Aeneas.",
+                "Het rijm valt op het einde van elk vers.",
+                "Het metrum is de dactylische hexameter van Vergilius."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true,
+                false
+              ],
+              "uitleg": "Hospes (gast) en hostis (vijand) lijken op elkaar. Iarbas is een Afrikaanse koning die Dido wil. Middeleeuwse liederen tellen lettergrepen en rijmen: Phrygius, Tyrius; crimine, discrimine."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke spelling in het lied toont dat het middeleeuws Latijn is?",
+              "opties": [
+                "equore voor aequore",
+                "Didonis voor de genitivus van de naam Dido",
+                "Carthaginis voor de genitivus van Carthago",
+                "amoris voor de genitivus van amor"
+              ],
+              "antwoord": 0,
+              "uitleg": "E voor ae: equore, emulis, predonis, que. Zo schreef men in de middeleeuwen, net als bij Petrarca."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Insultant hoc proverbio: Dido se fecit Helenam. Waarom is die vergelijking zo grievend voor Dido?",
+          "opties": [
+            "Helena liet haar man voor een Trojaan.",
+            "Helena was de zus van Dido en had haar het rijk afgenomen.",
+            "Helena stichtte Carthago en werd er later uit verjaagd.",
+            "Helena was een godin die nooit met een sterfelijke man trouwde."
+          ],
+          "antwoord": 0,
+          "uitleg": "Regina nostra gremio Troianum fovit advenam. Net zoals Helena met de Trojaan Paris meeging, gaf Dido haar eer op voor een Trojaanse vreemdeling."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Beccadelli, Hermaphroditus I, 13: Solus habes nummos ... unum si demas, omnia solus habes. Het slot is een [[*pointe|proloog|invocatio]]: neem één ding weg (solus) en je hebt alles, dus Lentulus heeft [[*niemand om het mee te delen|alles alleen gestolen|niets dan geld]].",
+          "uitleg": "Het herhaalde solus bouwt op naar een verrassend einde: een epigram in de stijl van Martialis. Hij heeft alles, maar alleen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hermaphroditus II, 2: Vos iterum moneo: castae nolite puellae discere ... Wat doet de dichter hier?",
+          "opties": [
+            "Hij waarschuwt kuise meisjes zijn boek niet te lezen.",
+            "Hij vraagt kuise meisjes om zijn verzen in de kerk te zingen.",
+            "Hij nodigt de strenge dichters uit om met hem samen te schrijven.",
+            "Hij verbiedt Thais om zijn verzen ooit nog voor te lezen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Nolite discere: leer niet. Vates celebrate severos: lees de ernstige dichters. Thais mag hem wel lezen. Het spel met de waarschuwing maakt het boek net aantrekkelijker."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Hermaphroditus II, 30. Klopt dit?",
+          "rijen": [
+            "De dode vrouw spreekt zelf in haar grafschrift.",
+            "Ze kwam volgens de tekst uit Vlaanderen.",
+            "Ze werd in Rome begraven.",
+            "Gnosces is een vorm van noscere.",
+            "Het gedicht prijst haar als een heilige vrouw."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Flandria me genuit ... tandem me placidae continuere Senae: ze stierf in Siena. Een parodie op het klassieke grafschrift, over een prostituee (meretrix)."
+        },
+        {
+          "casus": "Lees opnieuw: Dum spiritus hos reget artus, praeter te nemo Lucretiae potens erit, ne maritus quidem, si rite maritum appello qui mihi invitae datus est (Piccolomini, Historia de duobus amantibus).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe vertaal je dum spiritus hos reget artus?",
+              "opties": [
+                "zolang de adem dit lichaam leidt",
+                "terwijl de geest deze leden zal leiden naar de hemel",
+                "totdat de adem deze ledematen niet meer zal leiden",
+                "op voorwaarde dat de geest dit lichaam regeert"
+              ],
+              "antwoord": 0,
+              "uitleg": "Dum met indicativus: zolang. Bijna een vers van Vergilius: dum spiritus hos regit artus zegt Aeneas tegen Dido (Aeneis IV, 336). Piccolomini legt het in de mond van Lucretia, met het futurum reget."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Mihi invitae datus est: invitae staat bij [[*mihi|maritum|qui]] en betekent [[*tegen mijn zin|uitgenodigd|ongezien]].",
+              "uitleg": "Lucretia werd tegen haar wil uitgehuwelijkt. Daarom twijfelt ze of ze haar echtgenoot wel rite, volgens de regels, man kan noemen."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Piccolomini noemt de echtgenoot van Lucretia Menelaus. Welk effect heeft die naam?",
+          "opties": [
+            "Hij wordt de bedrogen man, zoals bij Helena.",
+            "Hij wordt een held die Troje verovert en eer krijgt.",
+            "Hij wordt een god die alles ziet wat er in huis gebeurt.",
+            "Hij krijgt de naam van een Romeinse keizer uit Tacitus."
+          ],
+          "antwoord": 0,
+          "uitleg": "Menelaus was de man van Helena, die met Paris vertrok. Zo kondigt de naam al aan dat Lucretia hem zal bedriegen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Piccolomini noemt zijn minnaar Euryalus. Aan wie moest een humanistische lezer bij die naam denken?",
+          "opties": [
+            "aan de jonge vriend van Nisus",
+            "aan de vader van Aeneas, die uit Troje werd gedragen",
+            "aan de Trojaanse gast van Dido in Carthago",
+            "aan de Romeinse keizer die Poppaea liefhad"
+          ],
+          "antwoord": 0,
+          "uitleg": "In Aeneis IX is Euryalus de mooie jonge Trojaan die met Nisus op tocht gaat en sterft. De naam roept een jonge, vurige en roekeloze minnaar op."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Tune hic es, paupercule? Tune bestaat uit tu en het vraagpartikel [[*-ne|-que|-ve]]. Paupercule is een [[*vocativus van een verkleinwoord|nominativus meervoud|ablativus van pauper]]: arme jongen.",
+          "uitleg": "Pauper wordt pauperculus, een verkleinwoord dat medelijden en tederheid uitdrukt. Lucretia schrikt en is ontroerd tegelijk."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Vide audaciam mulieris! I nunc et feminis credito. Wie spreekt hier en tegen wie?",
+          "opties": [
+            "de verteller, tegen de lezer",
+            "Lucretia, tegen haar man Menelaus",
+            "Euryalus, tegen de knecht Sosias",
+            "Menelaus, tegen zijn vriend Bertus"
+          ],
+          "antwoord": 0,
+          "uitleg": "Credito is een imperativus futurum. De verteller onderbreekt zijn verhaal en spreekt de lezer ironisch aan: ga nu nog vrouwen vertrouwen."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk beeld uit Basia VII betekent wat?",
+          "paren": [
+            [
+              "Quot guttae Siculo mari",
+              "ontelbaar veel"
+            ],
+            [
+              "Conchatim",
+              "vastgezogen als een schelp"
+            ],
+            [
+              "Ocellis loquaculis",
+              "ogen die lijken te praten"
+            ],
+            [
+              "velut nigra discutit coelo nubila Cynthius",
+              "zoals de zon de wolken verjaagt"
+            ]
+          ],
+          "extra": [
+            "zoals de maan in de nacht verdwijnt"
+          ],
+          "uitleg": "Janus Secundus speelt met de duizenden kussen van Catullus en voegt zijn eigen beelden toe."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Rivales oculi mei non ferunt mea labra. Wat is de grap op het einde van Basia VII?",
+          "opties": [
+            "Zijn ogen zijn jaloers op zijn lippen.",
+            "Jupiter zelf wil Neaera van hem afnemen en hij laat het toe.",
+            "Neaera kust liever een andere man dan Janus zelf.",
+            "Zijn lippen kunnen niet meer kussen omdat ze zeer doen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Als hij kust, kan hij niet kijken, en als hij kijkt, niet kussen. Ogen en lippen worden elkaars rivalen: een speelse paradox."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Centum basia centies, mille basia millies verwijst naar gedicht [[*5 van Catullus|85 van Catullus|51 van Catullus]]. Zo'n bewuste verwijzing heet [[*intertekstualiteit|een anachronisme|een eufemisme]].",
+          "uitleg": "Da mi basia mille, deinde centum: Catullus telde de kussen. Janus Secundus overtreft hem met nog grotere getallen."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Welke tekst over verboden liefde is het oudst? Rangschik van oud naar jong.",
+          "opties": [
+            "Tacitus, Annales",
+            "Corpus Iuris Civilis",
+            "Hrotsvita, Dulcitius",
+            "Carmina Burana",
+            "Beccadelli, Hermaphroditus",
+            "Janus Secundus, Basia"
+          ],
+          "uitleg": "Tacitus rond 115, Justinianus in de zesde eeuw, Hrotsvita in de tiende eeuw, de Carmina Burana in de dertiende eeuw, Beccadelli in 1425 en Janus Secundus kort voor zijn dood in 1536."
+        },
+        {
+          "type": "open",
+          "vraag": "Bij Tacitus, Hrotsvita en Piccolomini is een vrouw slimmer of sterker dan de man tegenover haar. Kies er twee en leg met een voorbeeld uit de tekst uit hoe dat blijkt.",
+          "antwoord": "Bij Piccolomini laat Lucretia het kistje uit het raam vallen, zodat haar man en Bertus naar beneden lopen en Euryalus kan wegsluipen; de verteller roept zelf uit: vide audaciam mulieris. Bij Hrotsvita blijven de drie zussen kalm en lachen ze met Dulcitius, die potten en pannen omhelst. Bij Tacitus zet Poppaea Nero onder druk door hem een pupillus te noemen, en Agrippina zegt tot het einde fier: Ventrem feri.",
+          "uitleg": "Denk aan het kistje van Lucretia, de zussen bij Hrotsvita en Poppaea of Agrippina bij Tacitus."
+        }
+      ]
+    },
+    {
+      "titel": "Terra incognita: reizen en verre volken in de oudheid — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees opnieuw: necdum orbem medium Nox Horis acta subibat: / haud segnis strato surgit Palinurus et omnis / explorat ventos atque auribus aëra captat (Aeneis III, 512-514).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe laat is het als Palinurus opstaat?",
+              "opties": [
+                "nog voor middernacht",
+                "net na zonsopgang, bij het eerste licht van Aurora",
+                "midden op de dag, op het heetste uur",
+                "na middernacht, tegen de ochtend aan"
+              ],
+              "antwoord": 0,
+              "uitleg": "Necdum orbem medium ... subibat: de Nacht, voortgedreven door de Uren, bereikte nog niet het midden van haar baan. Het is dus nog geen middernacht."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Haud segnis is een [[*litotes|hyperbool|eufemisme]]: Palinurus is [[*heel ijverig|een beetje traag|vermoeid]].",
+              "uitleg": "Niet traag betekent: heel actief. Een ontkenning van het tegendeel maakt de uitspraak sterker."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over Aeneis III, 512-514?",
+              "rijen": [
+                "Nox en Horis zijn gepersonifieerd.",
+                "Strato is de ablativus van stratum: het bed, de slaapplaats.",
+                "Auribus aëra captat betekent: hij vangt de lucht op met zijn oren.",
+                "Explorat heeft Nox als onderwerp.",
+                "Surgit is een perfectum."
+              ],
+              "antwoord": [
+                true,
+                true,
+                true,
+                false,
+                false
+              ],
+              "uitleg": "Palinurus is het onderwerp van surgit, explorat en captat. Surgit is een praesens historicum."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Iamque rubescebat stellis Aurora fugatis. Welke vorm heeft rubescebat en wat drukt de uitgang -sc- uit?",
+          "opties": [
+            "Imperfectum; -sc- toont dat iets begint.",
+            "Perfectum; -sc- toont dat iets helemaal voorbij en afgerond is.",
+            "Praesens; -sc- toont dat iets elke dag opnieuw gebeurt.",
+            "Futurum; -sc- toont dat iets in de toekomst zal gebeuren."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een inchoatief werkwoord: rubescere is rood worden. Het imperfectum schetst de achtergrond waartegen Italië opduikt (cum ... videmus)."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bellum, o terra hospita, portas: o terra hospita is een [[*apostrofe|retorische vraag|metafoor zonder aanspreking]]. Hospita betekent hier [[*gastvrij, ontvangend|vijandig|onbewoond]], wat botst met bellum.",
+          "uitleg": "Anchises spreekt het land rechtstreeks aan. Een gastvrij land dat oorlog brengt: een spanning die het omen samenvat."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een hyperbool (een bewuste overdrijving)?",
+          "rijen": [
+            "tollimur in caelum curvato gurgite",
+            "rorantia vidimus astra",
+            "quattuor hic, primum omen, equos in gramine vidi",
+            "sidera lambit (van de vlammen van de Etna)",
+            "dat clarum e puppi signum",
+            "portus ab Euroo fluctu curvatus in arcum"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Golven tot in de hemel, natte sterren, vlammen die de sterren likken: overdrijvingen. De paarden, het signaal en de haven zijn gewone beschrijvingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Fama est Enceladi semustum fulmine corpus urgeri mole hac. Waarom begint Vergilius met fama est?",
+          "opties": [
+            "Hij geeft een volksverhaal.",
+            "Hij zegt dat Enceladus de beroemdste van alle reuzen was.",
+            "Hij citeert letterlijk wat Anchises aan zijn zoon vertelde.",
+            "Hij bewijst met een getuige dat Enceladus echt bestond."
+          ],
+          "antwoord": 0,
+          "uitleg": "Er gaat een verhaal dat ...: Vergilius neemt afstand van de mythe die de bevingen van de Etna verklaart, net zoals Tacitus dat later doet met persuasio adicit."
+        },
+        {
+          "casus": "Lees opnieuw: Nos eo die coenati solvimus; inde austro lenissimo, caelo sereno nocte illa et die postero in Italiam ad Hydruntem ludibundi pervenimus (Cicero, Ad familiares XVI, 9).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Austro lenissimo en caelo sereno zijn [[*ablativi absoluti zonder participium|ablativi van middel|dativi]]: [[*terwijl de zuidenwind heel zacht was|met behulp van de zachte zuidenwind voor de zeilen|voor de zachte zuidenwind]] en de hemel helder.",
+              "uitleg": "Twee naamwoorden met een bijvoeglijk naamwoord in de ablativus, los van de zin: een ablativus absolutus zonder deelwoord, zoals Cicerone consule."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Nocte illa et die postero: welke naamval staat er en wat drukt hij uit?",
+              "opties": [
+                "ablativus van tijd",
+                "accusativus van tijdsduur, die het hele verloop van de reis aangeeft",
+                "dativus van belang, voor wie de nacht en de dag goed waren",
+                "genitivus van hoedanigheid bij Italiam"
+              ],
+              "antwoord": 0,
+              "uitleg": "Een ablativus zonder voorzetsel zegt wanneer iets gebeurt: in die nacht en op de dag erna. Cicero geeft de reis heel nauwkeurig."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "A. d. V K. Dec. ... litteras reddidit datas Idibus Nov. Hoeveel dagen was de brief van Tiro onderweg?",
+          "opties": [
+            "ongeveer twee weken",
+            "één dag, want de brief kwam met de snelle keizerlijke post",
+            "drie maanden, want het was winter op zee",
+            "ongeveer twee jaar"
+          ],
+          "antwoord": 0,
+          "uitleg": "De Idus van november is de 13de. Ante diem V Kalendas Decembres valt in de kalender van toen, waarin november 29 dagen had, op 26 november. Een brief deed er dus bijna twee weken over."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Sed tamen ita velim, ut ne quid properes: velim is een [[*voorzichtige wens|bevel|vraag]]. Ut ne staat voor [[*ne, dat niet|ut, opdat|nisi, tenzij]].",
+          "uitleg": "Ik zou willen dat je je helemaal niet haast. Velim (conjunctivus) klinkt zachter dan volo. Ut ne is een oudere, nadrukkelijke vorm van ne."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Symphoniam Lysonis vellem vitasses. Wat voor wens is dit?",
+          "opties": [
+            "Een wens die niet meer vervuld kan worden.",
+            "Een wens voor de toekomst: Tiro moet het volgende concert vermijden.",
+            "Een bevel dat Tiro onmiddellijk moet uitvoeren.",
+            "Een vraag of Tiro wel echt naar het concert van Lyso ging."
+          ],
+          "antwoord": 0,
+          "uitleg": "Vellem met een conjunctivus plusquamperfectum: ik had gewild dat je het concert had vermeden. Het is al gebeurd."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Horatius, Saturae I, 5. Klopt dit?",
+          "rijen": [
+            "Forum Appi is volgens Horatius propvol schippers en herbergiers.",
+            "Hoc iter ignavi divisimus betekent: deze reis legden we in twee etappes af.",
+            "Horatius eet in Forum Appi met smaak.",
+            "Maecenas reist van in Rome mee met Horatius."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Ventri indico bellum: hij eet niet, omdat het water zo slecht is. Maecenas komt pas in Anxur bij hen (huc venturus erat)."
+        },
+        {
+          "casus": "Lees opnieuw: tum pueri nautis, pueris convicia nautae / ingerere (Horatius, Saturae I, 5, 11-12).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Pueri nautis, pueris ... nautae is een [[*chiasme|anafoor|polysyndeton]]. Ingerere is een [[*infinitivus historicus|imperativus passief|infinitivus van doel]].",
+              "uitleg": "Slaven tegen schippers, schippers tegen slaven: de woordorde kruist zoals het gescheld over en weer vliegt."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welk effect heeft de korte directe rede die daarop volgt (Huc adpelle; trecentos inseris; ohe, iam satis est)?",
+              "opties": [
+                "De lezer hoort het lawaai.",
+                "De lezer leert de plechtige taal van het epos van Vergilius kennen.",
+                "De lezer krijgt een brief van Maecenas aan Antonius te lezen.",
+                "De lezer ziet dat Horatius zelf de boot bestuurt."
+              ],
+              "antwoord": 0,
+              "uitleg": "Korte uitroepen in gewone spreektaal: de satire is een sermo, een gesprek, en geeft het echte leven weer."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Animae, qualis neque candidiores terra tulit neque quis me sit devinctior alter. Waarom staat sit in de conjunctivus?",
+          "opties": [
+            "Het is een betrekkelijke bijzin van gevolg.",
+            "Het is een finale bijzin die het doel van de reis geeft.",
+            "Het is een irreële voorwaarde die Horatius niet gelooft.",
+            "Na neque volgt in het Latijn altijd een conjunctivus."
+          ],
+          "antwoord": 0,
+          "uitleg": "Neque quis (= aliquis) sit: en (zo dat) er niemand is die meer aan hen gehecht is dan ik. Een betrekkelijke bijzin met een gevolg of een soort staat in de conjunctivus."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul de juiste vorm in: eripite, o [[socii]], pariterque [[insurgite]] remis.",
+          "extra": [
+            "socius",
+            "insurgunt"
+          ],
+          "uitleg": "Anchises roept de makkers aan (vocativus meervoud) en geeft twee bevelen in de imperativus: rukt (de schepen) weg en werpt je samen op de riemen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hinc muli Capuae clitellas tempore ponunt. Wat betekent dat voor de reizigers?",
+          "opties": [
+            "Ze komen vroeg aan in Capua.",
+            "Hun muildieren zijn onderweg in Capua gestorven van uitputting.",
+            "Ze verkopen in Capua hun muildieren en reizen te voet verder.",
+            "Ze moeten de hele nacht in Capua op hun bagage wachten."
+          ],
+          "antwoord": 0,
+          "uitleg": "Tempore: op tijd, vroeg. De muildieren leggen hun pakzadel af: de dagtocht is voorbij. Daarom heeft Maecenas nog tijd om te gaan sporten."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het reisdoel of de reden van de reis aan de tekst.",
+          "paren": [
+            [
+              "Aeneis III",
+              "een nieuw vaderland zoeken"
+            ],
+            [
+              "Cicero aan Tiro",
+              "van Griekenland terug naar Italië"
+            ],
+            [
+              "Horatius, Saturae I, 5",
+              "met Maecenas mee naar een politieke ontmoeting"
+            ],
+            [
+              "Ausonius, Ordo urbium",
+              "een rangorde van beroemde steden"
+            ]
+          ],
+          "extra": [
+            "handel in barnsteen langs de Oostzee"
+          ],
+          "uitleg": "Tacitus reist niet zelf: hij beschrijft de verre volken uit wat anderen vertelden, zoals de handel in barnsteen."
+        },
+        {
+          "casus": "Lees opnieuw: nec quae natura quaeve ratio gignat, ut barbaris, quaesitum compertumve (Tacitus, Germania 45).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Ut barbaris betekent [[*zoals je van barbaren kan verwachten|opdat de barbaren|toen de barbaren]]. Quaesitum compertumve: bij die perfecta passief ontbreekt [[*est|esse|erat]].",
+              "uitleg": "Ut + dativus als beperking: voor barbaren, dus zoals bij barbaren gewoon is. Tacitus schrijft kort en laat het hulpwerkwoord weg (brevitas)."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom staat gignat in de conjunctivus?",
+              "opties": [
+                "Het is een indirecte vraag.",
+                "Het is een finale bijzin die een doel uitdrukt.",
+                "Het is een irreële voorwaarde in het heden.",
+                "Het is een wens van Tacitus zelf voor de toekomst."
+              ],
+              "antwoord": 0,
+              "uitleg": "Quae natura quaeve ratio gignat: welke natuur of welk proces het voortbrengt. Een indirecte vraag na quaesitum compertumve."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Hoe zeker is Tacitus? Gebruikt hij hier een woord of wending die afstand neemt van wat hij vertelt?",
+          "rijen": [
+            "persuasio adicit",
+            "illuc usque, et fama vera, tantum natura",
+            "crediderim",
+            "quod ego ut incompertum in medio relinquam",
+            "rarus ferri, frequens fustium usus",
+            "Hic Suebiae finis"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Persuasio, crediderim (ik zou geloven) en incompertum tonen twijfel. Bij et fama vera zegt Tacitus net dat het gerucht klopt; de andere zinnen zijn gewone vaststellingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Securi adversus homines, securi adversus deos rem difficillimam adsecuti sunt. Waarom kan een Romeinse lezer dit lezen als kritiek op Rome?",
+          "opties": [
+            "Rome lijkt vol zorgen en angst.",
+            "Rome had zelf geen goden meer en vereerde enkel de keizer.",
+            "Rome had de Fenni al lang onderworpen en hun land ingepalmd.",
+            "Rome kende helemaal geen jacht en at enkel graan uit Egypte."
+          ],
+          "antwoord": 0,
+          "uitleg": "Ingemere agris, inlaborare domibus, suas alienasque fortunas spe metuque versare: precies het leven van de Romeinen. De arme Fenni zijn vrij van wat Romeinen kwelt."
+        },
+        {
+          "casus": "Lees opnieuw: Constantinopoli adsurgit Carthago priori, / non toto cessura gradu (Ausonius, Ordo urbium nobilium).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Constantinopoli priori staat in de [[*dativus bij adsurgit|ablativus van vergelijking|genitivus]]. Cessura is een [[*participium futurum|gerundivum|participium perfectum]].",
+              "uitleg": "Adsurgere alicui: opstaan voor iemand, wijken. Carthago wijkt voor Constantinopel, dat haar voorgaat, maar zal niet een volle trede zakken."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat wil Ausonius zeggen met non toto cessura gradu?",
+              "opties": [
+                "Carthago blijft er vlak achter.",
+                "Carthago zakt naar de laatste plaats van de lijst.",
+                "Carthago weigert te wijken en neemt de eerste plaats.",
+                "Carthago verdwijnt helemaal van de lijst."
+              ],
+              "antwoord": 0,
+              "uitleg": "Een trede (gradus) is een plaats in de rangorde. Carthago geeft de tweede plaats op, maar wil niet helemaal een plaats lager heten: tertia dici fastidit."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Fecundiora igitur nemora lucosque ... Occidentis insulis terrisque inesse crediderim. Wat drukt crediderim uit?",
+          "opties": [
+            "een voorzichtige mening: ik zou denken",
+            "een bevel aan de lezer om dit te geloven",
+            "een zekerheid die Tacitus met eigen ogen zag",
+            "een wens die niet meer kan uitkomen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een conjunctivus perfectum als potentialis: ik zou geloven, ik denk wel. Tacitus redeneert naar analogie met de wierook- en balsembomen van het Oosten."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ausonius tegen Constantinopel en Carthago: ite pares, tandem memores. Ite is een [[*imperativus meervoud|infinitivus|indicativus]]. Memores staat bij de [[*twee steden die aangesproken worden|goden|oude namen Lygos en Byrsa]].",
+          "uitleg": "Gaat als gelijken, eindelijk indachtig dat jullie door de wil van de goden van kleine bezittingen en namen veranderd zijn."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Waar komt het woord of de naam voor: in de Germania van Tacitus of in de lofzang op Burdigala van Ausonius?",
+          "kolommen": [
+            "Tacitus, Germania",
+            "Ausonius, Burdigala"
+          ],
+          "items": [
+            [
+              "sucinum",
+              "Tacitus, Germania"
+            ],
+            [
+              "Baccho",
+              "Ausonius, Burdigala"
+            ],
+            [
+              "Fenni",
+              "Tacitus, Germania"
+            ],
+            [
+              "aestifluique amnes",
+              "Ausonius, Burdigala"
+            ],
+            [
+              "matrem deum venerantur",
+              "Tacitus, Germania"
+            ],
+            [
+              "sella curulis",
+              "Ausonius, Burdigala"
+            ]
+          ],
+          "uitleg": "Tacitus beschrijft barnsteen, de Aestii en de Fenni. Ausonius prijst de wijn, de getijdenrivier en zijn consulaat in Rome."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Rangschik de reizen in de tijd van het verhaal, van de vroegste naar de laatste.",
+          "opties": [
+            "Aeneas vaart naar Italië",
+            "Cicero vaart van Corcyra naar Brundisium",
+            "Horatius reist met Maecenas naar Brundisium",
+            "Ausonius schrijft over Constantinopel"
+          ],
+          "uitleg": "Aeneas speelt in de mythische tijd na Troje. Cicero schreef in november 50 voor Christus, Horatius reisde in 37 voor Christus, Ausonius schreef in de vierde eeuw na Christus."
+        },
+        {
+          "type": "open",
+          "vraag": "Twee teksten in dit deel beschrijven een zeereis: Vergilius (Aeneis III) en Cicero (aan Tiro). Vergelijk hoe ze de zee voorstellen en leg uit waar dat verschil vandaan komt.",
+          "antwoord": "Bij Vergilius is de zee een plaats van wonderen en gevaren: Charybdis gooit de schepen tot in de hemel en tot in de onderwereld, de Etna braakt vuur, er zijn monsters. Hij overdrijft bewust, want het is een epos over een held die door het lot gedreven wordt. Cicero schrijft een echte brief: hij noemt data, havens en winden, en waarschuwt Tiro voor stormen en haastige schippers. Voor hem is de zee een praktisch en reëel gevaar.",
+          "uitleg": "Denk aan het genre: epos tegenover brief, en aan overdrijving tegenover nauwkeurige data."
+        }
+      ]
+    },
+    {
+      "titel": "Terra incognita: van Merlijn tot Cleynaerts — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees opnieuw: Cumque alter alteri appropinquasset, diram commiserunt pugnam, et ignem anhelitu suo procreabat (Geoffrey van Monmouth, Historia regum Britanniae VII, 3).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Alter alteri betekent [[*de ene ... de andere|een tweede ... een derde|allebei ... samen]]. Appropinquasset is een verkorte vorm van [[*appropinquavisset|appropinquaverat|appropinquasse]].",
+              "uitleg": "Toen de ene draak de andere genaderd was. Cum met conjunctivus plusquamperfectum: toen ... (eerder)."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat valt op aan het werkwoord procreabat?",
+              "opties": [
+                "Het staat in het enkelvoud.",
+                "Het is een passieve vorm met een actieve betekenis, een deponens.",
+                "Het is een futurum, zoals alle werkwoorden van de profetie.",
+                "Het is een conjunctivus die van cum afhangt."
+              ],
+              "antwoord": 0,
+              "uitleg": "Na het meervoud commiserunt springt Geoffrey naar het enkelvoud: elk van beide (of: de ene telkens) spuwde vuur. Middeleeuws Latijn is in zulke dingen losser."
+            }
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Mox ille in fletum erumpens, spiritum hausit prophetiae. Van welk werkwoord is hausit een vorm? Geef de infinitivus praesens.",
+          "antwoord": [
+            "haurire"
+          ],
+          "uitleg": "Haurio, hausi, haustum, haurire: scheppen, opdrinken. Merlijn ademt de geest van de voorspelling in, zoals Aeneas de aanblik van de buit opdrinkt (hausit) in Aeneis XII."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Staat dit werkwoord uit de profetie van Merlijn in het futurum actief of in het futurum passief?",
+          "kolommen": [
+            "futurum actief",
+            "futurum passief"
+          ],
+          "items": [
+            [
+              "manabunt",
+              "futurum actief"
+            ],
+            [
+              "aequabuntur",
+              "futurum passief"
+            ],
+            [
+              "praevalebit",
+              "futurum actief"
+            ],
+            [
+              "delebitur",
+              "futurum passief"
+            ],
+            [
+              "resistet",
+              "futurum actief"
+            ],
+            [
+              "subdentur",
+              "futurum passief"
+            ]
+          ],
+          "uitleg": "Futurum passief op -bitur, -buntur (eerste en tweede vervoeging) of -etur, -entur (derde). Praevalebit, manabunt en resistet zijn actief."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Qui Saxones quos invitasti significat. Op wie slaat invitasti, en waarom is dat een verwijt?",
+          "opties": [
+            "Op Vortigern: hij haalde zelf de Saksen binnen.",
+            "Op Merlijn: hij heeft als ziener de draken uitgenodigd om te vechten.",
+            "Op het everzwijn van Cornwall, dat de Saksen naar het eiland lokte.",
+            "Op de witte draak, die zijn eigen volk naar Brittannië riep."
+          ],
+          "antwoord": 0,
+          "uitleg": "Invitasti = invitavisti, tweede persoon: jij, koning, hebt de Saksen uitgenodigd. Merlijn spreekt de koning recht in zijn gezicht aan."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de beelden in de profetie?",
+          "rijen": [
+            "Aper Cornubiae wordt vaak uitgelegd als koning Arthur.",
+            "Germanicus vermis staat voor een Germaanse vijand.",
+            "Romulea domus betekent: het huis van Romulus, dus Rome.",
+            "Pluet sanguineus imber is letterlijk bedoeld als weerbericht.",
+            "Merlijn noemt alle personen bij hun echte naam."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Een profetie spreekt in raadselachtige beelden: een everzwijn, een worm, een wolf uit de zee. Lezers moesten ze zelf duiden."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Qui faciet haec, aeneum virum induet: induet betekent hier [[*hij zal aantrekken, de gedaante aannemen van|hij zal binnenleiden|hij zal vertrouwen]]. Aeneum virum is [[*een bronzen man: een standbeeld|een man uit de familie van Aeneas|een man van ijzer]].",
+          "uitleg": "Wie dit doet, zal een bronzen man aantrekken: hij wordt een standbeeld op een bronzen paard dat de poorten van Londen bewaakt."
+        },
+        {
+          "casus": "Lees opnieuw: Rhacusa multis gens Epidauria, / Sicana pubes pluribus, at mihi, / ut nomen incertum genusque, / grande soli decus urbiumque (Marullus, De laudibus Rhacusae).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welk werkwoord moet je in deze strofe aanvullen?",
+              "opties": [
+                "est",
+                "fuit, omdat Ragusa al lang verdwenen is",
+                "dicitur, en dat staat er al letterlijk",
+                "videtur, aan het einde van het vers"
+              ],
+              "antwoord": 0,
+              "uitleg": "Ragusa is voor velen een volk uit Epidaurus, voor nog meer mensen Siciliaanse jeugd, maar voor mij ... de grote trots van het land. Est wordt weggelaten, zoals vaak in poëzie."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Multis ... pluribus ... mihi zijn [[*dativi van het oordeel: volgens velen, volgens mij|ablativi van middel|nominativi]]. Pluribus is de [[*comparativus van multi|superlativus van multi|positivus van plures]].",
+              "uitleg": "Multi, plures, plurimi: veel, meer, het meest. Een opbouw die eindigt bij de dichter zelf (at mihi)."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Marullus. Klopt dit over de taal en de vorm?",
+          "rijen": [
+            "Uiretis en uite zijn spellingen met u voor v.",
+            "Venetum is een verkorte genitivus meervoud.",
+            "Het gedicht is in elegische disticha geschreven.",
+            "Quota pars betekent: hoeveelste deel, dus een klein deel.",
+            "Mole Cyclopea betekent: met een oog als van een Cycloop."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Het gedicht staat in Alcaeïsche strofen, zoals bij Horatius. Moles Cyclopea is een dam zo groot dat Cyclopen hem gebouwd lijken te hebben."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Heu quae suetum nec patitur iugum / nec si carendum sit, ferat otium. Over wie gaat dit?",
+          "opties": [
+            "Over het volk van Zuid-Italië.",
+            "Over de inwoners van Ragusa, die de vrijheid niet aankunnen.",
+            "Over de Turken, die Ragusa elk jaar belegeren.",
+            "Over de Venetianen, die Ragusa al hadden veroverd."
+          ],
+          "antwoord": 0,
+          "uitleg": "Na Ragusa, dat vrij blijft tussen Turken, Venetianen en Napels, kijkt Marullus naar een volk dat geen juk verdraagt en geen rust kan houden: het zuiden van Italië (Appuli, Calabri)."
+        },
+        {
+          "casus": "Lees opnieuw: pauperes forrant vestes de tela de wambasio et delicatori lana quam possunt extrahere de grossiori (Rubroek, Itinerarium V, 6).",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over het Latijn van deze zin?",
+              "rijen": [
+                "De met de ablativus vervangt hier vaak een klassieke genitivus of ablativus van stof.",
+                "Forrant is een woord uit de volkstaal.",
+                "Delicatori en grossiori zijn comparativi.",
+                "Quam is hier een vergelijking: dan."
+              ],
+              "antwoord": [
+                true,
+                true,
+                true,
+                false
+              ],
+              "uitleg": "Quam is hier het betrekkelijk voornaamwoord bij lana: de fijnere wol die ze uit de grovere kunnen halen. Forrare komt van het Oudfranse forrer (voeren)."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe zou een klassieke schrijver de tela de wambasio wellicht schrijven?",
+              "opties": [
+                "tela wambasii",
+                "tela de wambasium, met een accusativus",
+                "telam wambasio, met het voorzetsel weg",
+                "tela wambasio tela, met een herhaling"
+              ],
+              "antwoord": 0,
+              "uitleg": "In klassiek Latijn staat de stof meestal in een genitivus of in een ablativus met ex. Rubroek schrijft de + ablativus, zoals de in het Frans."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Viri faciunt arcus et sagittas, fabricant strepas et frena et faciunt sellas, carpentant domos et bigas. Welk effect heeft die opbouw?",
+          "opties": [
+            "Een lange, nuchtere opsomming.",
+            "Een spannende climax die eindigt bij de strijd tegen de vijand.",
+            "Een plechtig gebed aan de goden van de steppe.",
+            "Een spottende vergelijking met de luie Europese mannen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Werkwoord, voorwerpen, werkwoord, voorwerpen: als een verslaggever noteert Rubroek wat hij ziet, zonder oordeel."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Rubroek: Habitum virorum vidistis. Vidistis is [[*tweede persoon meervoud|eerste persoon meervoud|derde persoon meervoud]]. Rubroek schrijft zijn verslag voor [[*de koning van Frankrijk en zijn hof|de paus alleen|de Mongoolse khan]].",
+          "uitleg": "Jullie hebben de kledij van de mannen gezien: hij spreekt de lezers van zijn verslag aan, koning Lodewijk IX en zijn omgeving."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "De lacte ovium accetoso, inspissato et salso parant pelles: inspissato en salso zijn [[*participia perfectum passief|participia praesens|gerundia]]. Accetoso is een spelling van [[*acetoso|accepto|acuto]], zuur.",
+          "uitleg": "Van zure, ingedikte en gezouten schapenmelk bereiden ze ... Rubroek beschrijft de bereiding van een soort harde kaas of gedroogde wrongel."
+        },
+        {
+          "casus": "Lees opnieuw: Ab regibus noua spe allectis sententia Columbi, quam quidem totum septennium reiecerant, ad extremum comprobata (Bembo, Rerum Venetarum historiae VI, 3).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe is deze zin opgebouwd?",
+              "opties": [
+                "Twee ablativi absoluti na elkaar.",
+                "Een hoofdzin met reiecerant als persoonsvorm van de hele zin.",
+                "Een accusativus met infinitivus na comprobata.",
+                "Een indirecte vraag die van allectis afhangt."
+              ],
+              "antwoord": 0,
+              "uitleg": "Ab regibus ... allectis: toen de koningen door een nieuwe hoop overtuigd waren. Sententia ... comprobata: toen het plan eindelijk goedgekeurd was. De hoofdzin komt pas later (Columbus ... reperit)."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Totum septennium is een [[*accusativus van tijdsduur|ablativus van tijdstip|nominativus]]. Ad extremum betekent [[*ten slotte|tot het uiterste|aan de rand]].",
+              "uitleg": "Zeven volle jaren hadden ze het plan afgewezen; ten slotte keurden ze het goed."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Bembo over de eilandbewoners. Staat het werkwoord in de conjunctivus?",
+          "rijen": [
+            "lusciniae Nouembri mense canerent",
+            "lintribus ... uterentur",
+            "Frumentum hi habent",
+            "canes pusillos qui muti etiam sint",
+            "ferrum non habent"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Canerent en uterentur hangen af van quibus in insulis (de eilanden waar ...): een betrekkelijke bijzin van soort, of Bembo geeft weer wat Columbus vertelde. Habent staat gewoon in de indicativus."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom geeft Bembo de namen Posidonius en Avicenna in een verslag over Columbus?",
+          "opties": [
+            "Een nieuw idee krijgt gezag.",
+            "Ze reisden allebei met Columbus mee als raadgevers.",
+            "Ze waren de koningen van Spanje voor Ferdinand en Isabella.",
+            "Ze hadden de eilanden zelf al ontdekt en in kaart gebracht."
+          ],
+          "antwoord": 0,
+          "uitleg": "Humanisten zochten voor alles een voorganger bij de Ouden of de grote geleerden. Zo lijkt de westelijke route minder vreemd: een Griekse filosoof en een Perzische arts dachten het al."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bembo zegt over sommige vogeltjes: quae singulae suo cum nido vigesimam quartam unciae partem non exuperent. Hoeveel wegen ze dus met nest en al hoogstens?",
+          "opties": [
+            "ongeveer één gram",
+            "ongeveer een ons, zoals een mus met haar nest",
+            "vierentwintig gram, zoals een kleine zilveren munt",
+            "vierentwintig ons, zoals een flinke kip"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een uncia is ongeveer 27 gram; een vierentwintigste daarvan is iets meer dan één gram. Singulae: elk afzonderlijk."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Beschrijft Bembo dit door het te vergelijken met wat de Europese lezer kent, of zonder vergelijking?",
+          "kolommen": [
+            "met een vergelijking",
+            "zonder vergelijking"
+          ],
+          "items": [
+            [
+              "maïs: multo quam nos spica et culmo grandioribus",
+              "met een vergelijking"
+            ],
+            [
+              "vogels: nostris tum grandiora, tum etiam minora",
+              "met een vergelijking"
+            ],
+            [
+              "katoen: vellera sponte nascentia, wol die vanzelf groeit",
+              "met een vergelijking"
+            ],
+            [
+              "lintribus ex uno ligno factis",
+              "zonder vergelijking"
+            ],
+            [
+              "aurum quod in fluminum arenis legunt",
+              "zonder vergelijking"
+            ]
+          ],
+          "uitleg": "Voor wat nieuw is, zoekt Bembo een vergelijking: graan, onze vogels, wol. Kano's en goud kon hij gewoon beschrijven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Duodequadraginta ex suis apud illum relictis, qui mores et sermonem gentis addiscerent. Waarom staat addiscerent in de conjunctivus?",
+          "opties": [
+            "Het is een betrekkelijke bijzin van doel.",
+            "Het is een irreële voorwaarde: ze leerden het nooit.",
+            "Het is een indirecte vraag na relictis.",
+            "Het is een conjunctivus van wens van de koning."
+          ],
+          "antwoord": 0,
+          "uitleg": "Qui met conjunctivus kan een doel uitdrukken: hij liet 38 mannen achter om de zeden en de taal te leren (ut ii addiscerent)."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de reis van Cleynaerts naar Fez?",
+          "rijen": [
+            "Hij vertrok op 29 april uit Tetouan.",
+            "Hij reisde per schip langs de kust naar Fez.",
+            "De regen hield hen een dag en een nacht in de tenten.",
+            "Hij sprak met de koning in het Latijn, via een tolk.",
+            "Hij schreef de brief in Leuven, na zijn terugkeer."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Ze trokken over land door de bergen. Salutavi Regem Arabice. Fesae, VIII. Maii: de brief is geschreven in Fez."
+        },
+        {
+          "casus": "Lees opnieuw: Volunt mihi reddere quanti eum emerim, et praeterea eius quotidie facere copiam meo arbitratu, quamdiu hic fuero (Cleynaerts aan Latomus, 1540).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Quanti eum emerim: quanti is een [[*genitivus van prijs|nominativus meervoud|dativus]]. Emerim staat in de conjunctivus omdat het een [[*indirecte vraag|finale bijzin|irreële voorwaarde]] is.",
+              "uitleg": "Ze willen me teruggeven voor hoeveel ik hem gekocht heb. Bij kopen en waarderen staat de prijs vaak in de genitivus: quanti, tanti, magni."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is fuero in quamdiu hic fuero?",
+              "opties": [
+                "futurum exactum",
+                "conjunctivus perfectum van een indirecte vraag",
+                "infinitivus futurum zonder esse",
+                "imperativus futurum van esse"
+              ],
+              "antwoord": 0,
+              "uitleg": "Zolang ik hier zal geweest zijn: het Latijn gebruikt het futurum exactum waar wij gewoon zeggen: zolang ik hier ben."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Rex ipse etiam fidem suam dat, permissurum se ut hinc mecum discedat in Flandriam. Id quod non video qui fieri possit. Wat verraadt die laatste zin?",
+          "opties": [
+            "Cleynaerts gelooft het niet.",
+            "Cleynaerts heeft de koning nooit gezien en verzint het gesprek.",
+            "Cleynaerts wil zelf niet meer terug naar Leuven en Vlaanderen.",
+            "Cleynaerts vraagt Latomus om de koning een brief te schrijven."
+          ],
+          "antwoord": 0,
+          "uitleg": "Qui is hier een oud bijwoord: hoe. Ik zie niet hoe dat zou kunnen. Hij blijft voorzichtig: de leraar was een slaaf, en de koning had alle belang om hem in Fez te houden."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke schrijver past bij welke houding tegenover het vreemde?",
+          "paren": [
+            [
+              "Geoffrey van Monmouth",
+              "een mythisch verleden voor het eigen land"
+            ],
+            [
+              "Rubroek",
+              "nuchter waarnemen en noteren"
+            ],
+            [
+              "Bembo",
+              "een nieuwe wereld vergelijken met de bekende"
+            ],
+            [
+              "Cleynaerts",
+              "de taal van binnenuit leren"
+            ]
+          ],
+          "extra": [
+            "het vreemde bespotten om de eigen stad te prijzen"
+          ],
+          "uitleg": "Elke tekst kijkt anders naar wat onbekend is: als legende, als verslag, als geschiedenis of als studieterrein."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Rangschik deze teksten van oud naar jong.",
+          "opties": [
+            "Geoffrey van Monmouth, Historia regum Britanniae",
+            "Willem van Rubroek, Itinerarium",
+            "Marullus, De laudibus Rhacusae",
+            "Bembo, Rerum Venetarum historiae",
+            "Cleynaerts, brief uit Fez"
+          ],
+          "uitleg": "Geoffrey schreef rond 1136, Rubroek kwam in 1255 terug, Marullus dichtte in de late vijftiende eeuw, Bembo schreef zijn geschiedenis van Venetië in de zestiende eeuw, Cleynaerts schreef in 1540."
+        },
+        {
+          "type": "open",
+          "vraag": "Rubroek en Bembo beschrijven allebei een volk dat de Europeanen nog niet kenden. Vergelijk hun aanpak: hoe kwamen ze aan hun kennis en hoe beschrijven ze het vreemde?",
+          "antwoord": "Rubroek reisde zelf naar de Mongolen en schrijft als ooggetuige: hij noteert nuchter wat de mannen maken, hoe ze vilt gebruiken en wat hij niet weet (non intellexi). Bembo was niet in Amerika: hij geeft door wat Columbus vertelde en vergelijkt het nieuwe met wat de lezer kent (maïs is als graan maar groter, katoen is wol die vanzelf groeit). Bembo zoekt ook steun bij de Ouden (Posidonius), Rubroek niet.",
+          "uitleg": "Denk aan ooggetuige tegenover verslag uit de tweede hand, en aan vergelijkingen."
+        }
+      ]
+    },
+    {
+      "titel": "Leven en dood: Vergilius, Cicero, Seneca en Martialis — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees opnieuw: 'Annam, cara mihi nutrix, huc siste sororem: / dic corpus properet fluviali spargere lympha, / et pecudes secum et monstrata piacula ducat. / sic veniat, tuque ipsa pia tege tempora vitta' (Aeneis IV, 634-637).",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Is het een vorm die een bevel of opdracht uitdrukt?",
+              "rijen": [
+                "siste",
+                "properet",
+                "ducat",
+                "veniat",
+                "spargere",
+                "monstrata"
+              ],
+              "antwoord": [
+                true,
+                true,
+                true,
+                true,
+                false,
+                false
+              ],
+              "uitleg": "Siste, dic en tege zijn imperativi; properet, ducat en veniat zijn conjunctivi in een opdracht (zeg dat ze ... , laat ze komen). Spargere is een infinitivus bij properet, monstrata een participium."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Cara mihi nutrix is een [[*vocativus|nominativus|accusativus]]. Mihi staat in de [[*dativus bij cara|ablativus|genitivus]].",
+              "uitleg": "Lieve voedster: Dido spreekt Barce aan. Carus alicui: iemand dierbaar."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Ensemque recludit / Dardanium, non hos quaesitum munus in usus. Wat is quaesitum?",
+          "opties": [
+            "een participium bij munus",
+            "een supinum dat een doel uitdrukt na een werkwoord van beweging",
+            "een infinitivus perfectum passief zonder esse",
+            "een gerundium in de accusativus"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een geschenk, gevraagd (of verkregen) niet voor dit gebruik. Quaesitum hoort bij munus, en munus staat als bijstelling bij ensem."
+        },
+        {
+          "casus": "Lees opnieuw: vixi et quem dederat cursum Fortuna peregi, / et nunc magna mei sub terras ibit imago (Aeneis IV, 653-654).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het antecedent van quem?",
+              "opties": [
+                "cursum",
+                "Fortuna, die de weg gegeven had",
+                "imago, het beeld dat naar beneden gaat",
+                "Aeneas, die niet genoemd wordt"
+              ],
+              "antwoord": 0,
+              "uitleg": "Quem dederat cursum Fortuna peregi = cursum, quem Fortuna dederat, peregi. Het antecedent is in de bijzin opgenomen."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vixi is een [[*perfectum: ik heb geleefd, mijn leven is voorbij|imperfectum: ik leefde|praesens: ik leef]]. Magna mei imago is [[*mijn grote schim|het grote beeld van mij in de stad|mijn grote vertegenwoordiger]].",
+              "uitleg": "Vixi heeft de kracht van een slotsom: ik heb geleefd. Imago is hier de schim die naar de onderwereld gaat."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Hauriat hunc oculis ignem crudelis ab alto / Dardanus: hauriat is een [[*conjunctivus van wens|indicativus futurum|imperativus]]. Ab alto betekent hier [[*vanop de open zee|van boven uit de hemel|uit de diepte]].",
+          "uitleg": "Laat de wrede Dardaniër dit vuur met zijn ogen indrinken vanop zee. Altum is de diepe, open zee, zoals in Aeneis I (terris iactatus et alto)."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Vergelijk Dido in boek IV en in boek VI. Klopt dit?",
+          "rijen": [
+            "In boek IV houdt Dido lange redes, in VI zwijgt ze.",
+            "In VI vlucht ze naar Sychaeus.",
+            "In VI zegt Aeneas dat hij uit eigen wil vertrok.",
+            "In VI kijkt Dido Aeneas recht in de ogen aan."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Invitus, regina, tuo de litore cessi: tegen zijn zin. Illa solo fixos oculos aversa tenebat: ze kijkt naar de grond."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Quam si dura silex aut stet Marpesia cautes: stet staat in de conjunctivus omdat [[*quam si een vergelijking met iets onwerkelijks inleidt|het een wens is|het een bevel is]]. Silex en cautes zijn [[*onderwerp van stet|lijdend voorwerp|vocativi]].",
+          "uitleg": "Zij bewoog haar gezicht niet meer dan wanneer een harde keisteen of een rots van Marpessus daar zou staan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom staat de beschrijving van de zelfdoders (qui sibi letum insontes peperere manu) vlak voor de Lugentes campi, waar Dido is?",
+          "opties": [
+            "Dido stierf zelf door eigen hand.",
+            "Vergilius wilde de onderwereld van links naar rechts beschrijven, zonder verband.",
+            "Dido moest als koningin altijd bij de rechters wachten, zoals Minos.",
+            "De zelfdoders zijn allemaal vrouwen die door Aeneas verlaten werden."
+          ],
+          "antwoord": 0,
+          "uitleg": "Dido hoort bij twee groepen: wie door eigen hand stierf en wie door liefde stierf. Vergilius plaatst haar bij de slachtoffers van durus amor."
+        },
+        {
+          "casus": "Lees opnieuw: quam multa in foliis avium se milia condunt / vesper ubi aut hibernus agit de montibus imber (Georgica IV, 473-474).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is quam multa hier?",
+              "opties": [
+                "zoveel als",
+                "hoeveel? (een vraag)",
+                "dan veel (een vergelijking met een comparativus)",
+                "hoe veel liever (een wens)"
+              ],
+              "antwoord": 0,
+              "uitleg": "Quam multa ... milia: zo talrijk als de duizenden vogels die zich in de bladeren verbergen. Een vergelijking voor de massa schimmen."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vesper ubi = [[*ubi vesper|vesper et|ubi est]]: het voegwoord staat [[*achter het eerste woord van de bijzin|vooraan zoals gewoonlijk|helemaal achteraan]].",
+              "uitleg": "Dichters plaatsen ubi, cum en dergelijke graag na het eerste woord. Als de avond of een winterse regenbui ze uit de bergen drijft."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort deze plaats of figuur bij Orpheus in de Georgica of bij Aeneas in Aeneis VI?",
+          "kolommen": [
+            "Orpheus, Georgica IV",
+            "Aeneas, Aeneis VI"
+          ],
+          "items": [
+            [
+              "Taenarias fauces",
+              "Orpheus, Georgica IV"
+            ],
+            [
+              "quaesitor Minos",
+              "Aeneas, Aeneis VI"
+            ],
+            [
+              "Ixionii rota orbis",
+              "Orpheus, Georgica IV"
+            ],
+            [
+              "Lugentes campi",
+              "Aeneas, Aeneis VI"
+            ],
+            [
+              "tria Cerberus ora",
+              "Orpheus, Georgica IV"
+            ],
+            [
+              "Marpesia cautes",
+              "Aeneas, Aeneis VI"
+            ]
+          ],
+          "uitleg": "Beide teksten beschrijven de onderwereld, en het vers over de Styx (novies Styx interfusa coercet) staat in allebei."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Cicero laat Appius Claudius vragen: Ideone ego pacem Pyrrhi diremi, ut tu amorum turpissimorum cotidie foedera ferires? Wat is het woordspel?",
+          "opties": [
+            "Foedera ferire: een verdrag sluiten.",
+            "Pacem en Pyrrhi beginnen met dezelfde letter, wat het grappig maakt.",
+            "Turpissimorum is een superlativus die eigenlijk geen betekenis heeft.",
+            "Cotidie en diremi rijmen op elkaar op het einde van de zin."
+          ],
+          "antwoord": 0,
+          "uitleg": "Appius weigerde een vrede met Pyrrhus te sluiten. Clodia sluit elke dag verbonden (foedera ferire, de vaste uitdrukking voor een verdrag sluiten), maar dan van schandelijke liefdes."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Aliquis mihi ab inferis excitandus est: excitandus est is een [[*gerundivum dat noodzaak uitdrukt|futurum passief|participium perfectum]]. Mihi is de [[*dativus van de handelende persoon|ablativus van middel|accusativus]].",
+          "uitleg": "Iemand moet door mij uit de onderwereld gewekt worden: ik moet iemand oproepen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Pro Caelio 34. Klopt dit over de retoriek?",
+          "rijen": [
+            "Cicero kiest een blinde voorvader, zodat die Clodia niet hoeft te zien.",
+            "De reeks non patrem ... non atavum is een climax terug in de tijd.",
+            "Appius spreekt Clodia aan met haar naam Clodia.",
+            "Cicero zegt rechtstreeks dat Clodia haar man vermoordde.",
+            "Quid tibi cum Caelio? betekent: wat had jij met Caelius te maken?"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "uitleg": "Appius zegt enkel Mulier: een koele, afstandelijke aanspreking. Cicero suggereert veel, maar beschuldigt niet rechtstreeks."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Pro Caelio 33-34. Staat het werkwoord in de conjunctivus?",
+          "rijen": [
+            "utrum me ... agere malit",
+            "non patrem tuum videras",
+            "ut aurum commodares",
+            "te Q. Metelli matrimonium tenuisse sciebas",
+            "cur tibi Caelius tam coniunctus fuit?"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Malit staat in een indirecte vraag (utrum ... an), commodares in een gevolgzin (tam familiaris ... ut). Videras, sciebas en fuit zijn indicativi in rechtstreekse vragen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom laat Cicero de dode spreken in plaats van zelf Clodia te bekritiseren?",
+          "opties": [
+            "Zo valt de kritiek niet op hem terug.",
+            "Cicero kende de familie van Clodia niet goed genoeg om zelf iets te zeggen.",
+            "Een levende advocaat mocht in Rome nooit een vrouw aanspreken in de rechtszaal.",
+            "Appius Claudius was nog in leven en zat zelf in de rechtszaal."
+          ],
+          "antwoord": 0,
+          "uitleg": "Ne mihi ista forte suscenseat: zodat ze niet boos op mij wordt. En het oordeel van een eerbiedwaardige voorvader weegt zwaarder dan dat van een tegenstander."
+        },
+        {
+          "casus": "Lees opnieuw: O ignaros malorum suorum, quibus non mors ut optimum inventum naturae laudatur expectaturque (Seneca, Consolatio ad Marciam XX, 1).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "O ignaros malorum suorum is een [[*accusativus van uitroep|vocativus meervoud|nominativus]]. Malorum suorum hangt af van [[*ignaros|mors|naturae]].",
+              "uitleg": "O, die mensen die hun eigen ellende niet kennen! Een uitroep in de accusativus, zoals o me miserum."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is de functie van ut in ut optimum inventum naturae?",
+              "opties": [
+                "als, in de rol van",
+                "opdat, met een doel van de natuur",
+                "zodat, met een gevolg",
+                "toen, met een tijdstip"
+              ],
+              "antwoord": 0,
+              "uitleg": "Ut zonder werkwoord: als. Mensen die de dood niet prijzen als de beste uitvinding van de natuur. Seneca wil Marcia troosten: haar zoon is niet ongelukkig."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Seneca stapelt zinnen die beginnen met haec en haec est. Wat wil hij daarmee bereiken bij Marcia?",
+          "opties": [
+            "Haar overtuigen door herhaling.",
+            "Haar vervelen zodat ze ophoudt met rouwen en aan iets anders denkt.",
+            "Haar tonen hoe goed hij de grammatica van het Latijn beheerst.",
+            "Haar uitleggen hoe haar zoon precies gestorven is."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een anafoor van wel tien keer: telkens een nieuw aspect van dezelfde gedachte. De herhaling werkt als een refrein dat blijft hangen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Video istic cruces ne unius quidem generis sed aliter ab aliis fabricatas. Wat betekent ne unius quidem generis?",
+          "opties": [
+            "niet eens van één soort",
+            "van geen enkele soort, want er zijn geen kruisen",
+            "niet van één soort maar van twee, zoals bij de Romeinen",
+            "van één enkele soort, overal dezelfde"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ne ... quidem: zelfs niet, niet eens. Seneca somt de wreedheden op die mensen elkaar aandoen, en zet daar de dood tegenover als einde van alle lijden."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Seneca over Pompeius en Cicero. Klopt dit?",
+          "rijen": [
+            "Si Pompeium valetudo abstulisset ... excesserat: de hoofdzin staat in de indicativus.",
+            "Seneca vindt dat Pompeius beter in Napels aan zijn ziekte was gestorven.",
+            "Cicero stierf volgens Seneca in de strijd tegen Catilina.",
+            "Seneca noemt de Egyptische koning de redder van Pompeius."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Excesserat is een indicativus plusquamperfectum in een irreële zin: zo zeker was het. Cicero ontsnapte aan de dolken van Catilina (devitavit) en stierf pas in 43."
+        },
+        {
+          "casus": "Lees opnieuw: Chirurgus fuerat, nunc est vispillo Diaulus. / coepit quo poterat clinicus esse modo (Martialis I, 30).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is de pointe van het tweede vers?",
+              "opties": [
+                "Clinicus heeft twee betekenissen.",
+                "Diaulus is een betere dokter geworden door zijn nieuwe beroep.",
+                "Diaulus kreeg nooit een kans om in een ziekenhuis te werken.",
+                "Een chirurg mocht in Rome geen lijkdrager worden."
+              ],
+              "antwoord": 0,
+              "uitleg": "Een clinicus is een dokter aan het bed (kline), maar ook een lijkdrager die met een bed komt. Hij werd clinicus op de enige manier die hij kon."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Quo ... modo betekent [[*op welke manier|met welke maat|naar welke plaats]]. Fuerat is een [[*plusquamperfectum|perfectum|futurum exactum]].",
+              "uitleg": "Hij was vroeger chirurg geweest; nu is hij lijkdrager. Het plusquamperfectum zet het vroegere beroep af tegen het nu."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Martialis. Klopt dit over de vormen?",
+          "rijen": [
+            "Tussit is een vorm van tussire, hoesten.",
+            "Voras is een futurum.",
+            "Edas is een conjunctivus van wens.",
+            "Peremit is een praesens.",
+            "Foedius is een superlativus."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Voras is praesens (vorare). Peremit is perfectum (perimo, peremi). Foedius is een comparativus: niets is lelijker (foedius nil est)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Non luget quisquis laudari, Gellia, quaerit. Wat betekent laudari quaerit?",
+          "opties": [
+            "wie geprezen wil worden",
+            "wie anderen wil prijzen om hun verdriet",
+            "wie vraagt of het verdriet wel gemeend is",
+            "wie geprezen werd door de dode vader"
+          ],
+          "antwoord": 0,
+          "uitleg": "Laudari is een infinitivus praesens passief: geprezen worden. Wie met zijn rouw lof zoekt, rouwt niet echt."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Martialis spot met wie de dood misbruikt. Koppel de persoon aan zijn of haar streek.",
+          "paren": [
+            [
+              "Gemellus",
+              "trouwen met een zieke vrouw voor de erfenis"
+            ],
+            [
+              "Gellia",
+              "huilen enkel als er getuigen zijn"
+            ],
+            [
+              "Galla",
+              "in het donker rouwen om niet te tonen dat ze niet huilt"
+            ],
+            [
+              "Lycoris",
+              "al haar vriendinnen begraven"
+            ]
+          ],
+          "extra": [
+            "haar liefde bewijzen door op de brandstapel te springen"
+          ],
+          "uitleg": "Evadne sprong op de brandstapel van haar man; Martialis prijst Nigrina omdat zij haar liefde niet met haar dood hoefde te bewijzen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In IV, 75 noemt Martialis Evadne en Alcestis, en zegt dan tu melius. Waarom doet Nigrina het beter?",
+          "opties": [
+            "Zij bewijst haar liefde terwijl ze leeft.",
+            "Zij stierf zelf in de plaats van haar man, net als Alcestis.",
+            "Zij liet haar man alle bezittingen na in haar testament.",
+            "Zij hertrouwde snel, wat Romeinen een deugd vonden."
+          ],
+          "antwoord": 0,
+          "uitleg": "Te patrios miscere iuvat cum coniuge census: ze deelt haar erfdeel met haar man. Ut tibi non esset morte probandus amor."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Rangschik deze schrijvers van oud naar jong.",
+          "opties": [
+            "Cicero (Pro Caelio)",
+            "Vergilius (Georgica)",
+            "Seneca (Consolatio ad Marciam)",
+            "Martialis (Epigrammata)"
+          ],
+          "uitleg": "Pro Caelio is van 56 voor Christus, de Georgica van rond 29 voor Christus. Seneca schreef de troostbrief rond 40 na Christus, Martialis zijn epigrammen tussen 86 en 101."
+        },
+        {
+          "type": "open",
+          "vraag": "Dido, de zelfdoders bij Vergilius en Fannius bij Martialis: drie teksten tonen een dood door eigen hand, maar telkens anders. Leg uit hoe Vergilius en Martialis zo'n dood voorstellen en wat het verschil in toon is.",
+          "antwoord": "Vergilius toont de dood van Dido als een tragedie: ze is wanhopig, haar stad rouwt alsof Carthago valt, en in de onderwereld zegt hij van de zelfdoders dat ze nu graag zelfs in armoede en zwaar werk zouden leven (quam vellent aethere in alto ...). Martialis is kort en spottend: Fannius doodt zich om niet door de vijand gedood te worden, en de dichter noemt dat waanzin (ne moriare, mori). Bij Vergilius is er medelijden en spijt, bij Martialis een scherpe pointe.",
+          "uitleg": "Denk aan quam vellent aethere in alto bij Vergilius en aan ne moriare, mori bij Martialis."
+        }
+      ]
+    },
+    {
+      "titel": "Leven en dood: van Augustinus tot Vesalius — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lees opnieuw: frater autem meus quiddam locutus est, quo eam non in peregre, sed in patria defungi tamquam felicius optaret (Augustinus, Confessiones IX, 27).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom staat optaret in de conjunctivus?",
+              "opties": [
+                "Een betrekkelijke bijzin van gevolg.",
+                "Het is een irreële voorwaarde in het verleden, die niet uitgekomen is.",
+                "Optare is een werkwoord dat in het Latijn enkel in de conjunctivus bestaat.",
+                "Het is een bevel van de broer aan zijn stervende moeder Monica."
+              ],
+              "antwoord": 0,
+              "uitleg": "Quo (= quibus verbis) ... optaret: hij zei iets waarmee hij leek te wensen dat ze thuis zou sterven."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Tamquam felicius is [[*alsof dat gelukkiger was|zo gelukkig als mogelijk|zeer gelukkig]]. Felicius is een [[*comparativus van een bijwoord|superlativus|positivus van een bijvoeglijk naamwoord]].",
+              "uitleg": "Augustinus neemt afstand: de broer denkt dat sterven in het vaderland beter is, maar Monica ziet dat anders."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Ponite hoc corpus ubicumque. Waarom zegt Monica hoc corpus en niet me?",
+          "opties": [
+            "Ze maakt afstand van haar lichaam.",
+            "Ze bedoelt het lichaam van haar overleden man Patricius.",
+            "Ze wijst naar een beeld van een heilige dat naast haar bed staat.",
+            "Ze spreekt over het lichaam van een vriendin uit Ostia."
+          ],
+          "antwoord": 0,
+          "uitleg": "Dit lichaam: wat begraven wordt, is niet zijzelf. Voor haar telt het gebed (ut ad domini altare memineritis mei), niet de plaats van het graf."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Confessiones IX, 27-28. Klopt dit over de vormen?",
+          "rijen": [
+            "Memineritis is een conjunctivus perfectum met de betekenis van een praesens.",
+            "Fueritis in ubiubi fueritis is een futurum exactum of conjunctivus perfectum.",
+            "Conticuit is een praesens van conticescere.",
+            "Soluta est in corpore soluta est is een deponens.",
+            "Resuscitet is een indicativus."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Conticuit is een perfectum (ze werd stil). Soluta est is een gewoon perfectum passief van solvere. Resuscitet is een conjunctivus in een indirecte vraag (unde me resuscitet)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Monica stierf quinquagesimo et sexto anno aetatis suae, tricesimo et tertio aetatis meae. Hoeveel jaar was Monica ouder dan Augustinus? Schrijf het getal in cijfers.",
+          "antwoord": [
+            "23"
+          ],
+          "uitleg": "56 min 33 is 23. Augustinus geeft de leeftijden als rangtelwoorden: in haar zesenvijftigste, in mijn drieëndertigste levensjaar."
+        },
+        {
+          "casus": "Lees opnieuw uit Boëthius: Quis, inquit, has scenicas meretriculas ad hunc aegrum permisit accedere quae dolores eius non modo nullis remediis foverent, verum dulcibus insuper alerent venenis?",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Non modo ... verum ... insuper betekent [[*niet alleen ... maar bovendien|niet zozeer ... als wel|nooit ... maar altijd]]. Nullis remediis foverent: ze verzachtten zijn pijn [[*met geen enkel geneesmiddel|met veel middelen|met gif]].",
+              "uitleg": "Ze genazen hem niet alleen niet, maar voedden zijn pijn bovendien met zoet gif. Een opbouw naar een sterkere beschuldiging."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke tegenstelling zit in dulcibus ... venenis?",
+              "opties": [
+                "zoet tegenover gif",
+                "toneel tegenover filosofie, zoals in de hele tekst",
+                "ziek tegenover gezond, zoals bij een dokter",
+                "Muzen tegenover Sirenen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Gif dat zoet smaakt: een oxymoron. Poëzie die je laat zwelgen in je verdriet voelt aangenaam, maar maakt je zieker."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Boëthius, boek I, prosa 1. Klopt dit?",
+          "rijen": [
+            "De Filosofie gaat op de rand van het bed zitten.",
+            "De Muzen verlaten de kamer met rode wangen.",
+            "Boëthius herkent de vrouw meteen.",
+            "De Filosofie prijst de Muzen als goede helpsters.",
+            "Boëthius spreekt de Filosofie als eerste aan."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "In extrema lectuli mei parte consedit. Confessusque rubore verecundiam. Hij ziet niet wie ze is (nec dinoscere possem) en wacht zwijgend af (exspectare tacitus coepi)."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Vergelijk de Orpheus van Vergilius (Georgica IV) met die van Boëthius (III M12). Bij wie lees je dit?",
+          "kolommen": [
+            "enkel bij Boëthius",
+            "bij allebei"
+          ],
+          "items": [
+            [
+              "Tantalus versmaadt de rivier",
+              "enkel bij Boëthius"
+            ],
+            [
+              "Cerberus staat versteld",
+              "bij allebei"
+            ],
+            [
+              "het wiel van Ixion staat stil",
+              "bij allebei"
+            ],
+            [
+              "de gier laat de lever van Tityus met rust",
+              "enkel bij Boëthius"
+            ],
+            [
+              "een les voor wie naar het hoge licht wil",
+              "enkel bij Boëthius"
+            ],
+            [
+              "Taenarum als ingang van de onderwereld",
+              "bij allebei"
+            ]
+          ],
+          "uitleg": "Boëthius voegt Tantalus en Tityus toe en trekt een filosofische les. Vergilius heeft Taenarias fauces, Boëthius Taenara commovens."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Boëthius schrijft Quis legem det amantibus? Maior lex amor est sibi. Wat is sibi?",
+          "opties": [
+            "een dativus: voor zichzelf",
+            "een ablativus van vergelijking bij maior",
+            "een accusativus van richting",
+            "een genitivus bij lex"
+          ],
+          "antwoord": 0,
+          "uitleg": "Liefde is voor zichzelf een grotere wet. Het vergelijkingsdeel staat er niet: groter dan elke wet die van buitenaf komt."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Vidit, perdidit, occidit: occidit betekent hier [[*hij doodde (haar)|zij ging onder|hij viel]]. De drie werkwoorden vormen een [[*climax zonder voegwoorden|polysyndeton|chiasme]].",
+          "uitleg": "Hij zag haar, verloor haar, doodde haar: door om te kijken is hij zelf de oorzaak van haar tweede dood. Occīdit (lange i) is doden."
+        },
+        {
+          "casus": "Lees opnieuw: Quid sum miser tunc dicturus? / Quem patronum rogaturus, / Cum vix iustus sit securus? (Dies irae).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Sum dicturus is een [[*coniugatio periphrastica activa: ik zal zeggen|perfectum passief|gerundivum met esse: ik moet zeggen]]. Bij rogaturus ontbreekt [[*sum|est|esse]].",
+              "uitleg": "Wat zal ik ellendige dan zeggen? Welke verdediger zal ik aanroepen? Het participium futurum met esse drukt uit wat zal of gaat gebeuren."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom staat sit in de conjunctivus?",
+              "opties": [
+                "Cum is hier toegevend: terwijl, hoewel.",
+                "Cum betekent hier: met, en dan volgt altijd een conjunctivus.",
+                "Sit hangt af van quid als een indirecte vraag.",
+                "Het is een wens: moge de rechtvaardige zeker zijn."
+              ],
+              "antwoord": 0,
+              "uitleg": "Cum met conjunctivus kan een tegenstelling of reden geven: als (terwijl) zelfs de rechtvaardige nauwelijks zeker is."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Dies irae. Is de vorm een futurum?",
+          "rijen": [
+            "solvet",
+            "coget",
+            "iudicetur",
+            "apparebit",
+            "salvas",
+            "resurget",
+            "absolvisti",
+            "praesta"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Solvet, coget, apparebit en resurget zijn futura van de derde en tweede vervoeging. Iudicetur is een conjunctivus, salvas een praesens, absolvisti een perfectum, praesta een imperativus."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Recordare, Jesu pie: recordare is een imperativus. Van welk werkwoord? Geef de infinitivus praesens.",
+          "antwoord": [
+            "recordari"
+          ],
+          "uitleg": "Recordari is een deponens: de imperativus enkelvoud eindigt dan op -re (recordare: herinner je). Verwar het niet met een infinitivus actief."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Iuste Iudex ultionis, / Donum fac remissionis / Ante diem rationis. Welke tegenstelling zit hierin?",
+          "opties": [
+            "straf tegenover vergeving",
+            "dag tegenover nacht, zoals in het hele gedicht",
+            "rechter tegenover verdediger in een gewone rechtszaak",
+            "rijk tegenover arm, op de dag van het oordeel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ultio (straf, wraak) tegenover remissio (kwijtschelding). De zondaar vraagt de rechter om genade voor het oordeel begint (dies rationis, de dag van de afrekening)."
+        },
+        {
+          "casus": "Lees opnieuw: Expostulant, qui te diligunt, meis ut te litteris soler (Piccolomini aan Kaspar Schlick, 1448).",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Meis ut te litteris soler: ut staat [[*achter meis, niet vooraan|vooraan zoals gewoonlijk|niet in de zin]]. Soler is een [[*conjunctivus van een deponens|passief van solere|infinitivus]].",
+              "uitleg": "Ze vragen dat ik je met mijn brieven troost. Humanisten plaatsten ut graag later, zoals Cicero. Solari: troosten, een deponens."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het onderwerp van expostulant?",
+              "opties": [
+                "qui te diligunt: wie van je houden",
+                "de brieven van Piccolomini",
+                "de vrienden uit Oostenrijk die zelf rouwen",
+                "de dode echtgenote en haar kind"
+              ],
+              "antwoord": 0,
+              "uitleg": "De betrekkelijke bijzin is zelf het onderwerp: zij die van je houden, vragen dringend dat ik je troost."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Piccolomini en Seneca troosten allebei. Wat vind je enkel bij Piccolomini, en niet bij Seneca (Ad Marciam XX)?",
+          "rijen": [
+            "Een voorbeeld uit het evangelie: Martha en Maria bij Lazarus.",
+            "De gedachte dat de dood een natuurwet is.",
+            "God die van boven de levens van de mensen bekijkt.",
+            "Een voorbeeld van een Romein die beter vroeger was gestorven.",
+            "De schrijver zegt dat hij zelf ook gewond is en mee lijdt."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Ook Seneca ziet de dood als iets natuurlijks en noemt Pompeius en Cicero. Piccolomini voegt christelijke voorbeelden en zijn eigen medeleven toe."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Multis modis amittitur uxor, sed nullo melius quam morte. Wat is nullo?",
+          "opties": [
+            "nullo modo: op geen enkele manier",
+            "nullo uxore: door geen enkele vrouw",
+            "een dativus: aan niemand",
+            "een nominativus bij amittitur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Modis staat er al; bij nullo vul je modo aan. Op veel manieren verliest men een vrouw, maar op geen enkele beter dan door de dood."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bembo, carmen 29: tale decus te, Bembe, tuis mala fata tulerunt. Te is [[*lijdend voorwerp van tulerunt|onderwerp|een vocativus]]. Tuis staat in de [[*dativus: van de jouwen weg|ablativus van middel|genitivus]].",
+          "uitleg": "Zo een sieraad heeft het boze lot jou, Bembo, van de jouwen weggenomen. Bembe is de vocativus; tale decus staat als bijstelling bij te."
+        },
+        {
+          "casus": "Lees opnieuw: Nil tibi non dominus tribuit, Bembine catelle, / A quo nomen habes, et tumulum et lachrymas (Bembo, Carmen 38).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe heet het hondje?",
+              "opties": [
+                "Bembinus",
+                "Catellus, naar de baas die hem een naam gaf",
+                "Dominus, omdat hij de baas was in huis",
+                "Lachrymas, omdat zijn baas om hem huilde"
+              ],
+              "antwoord": 0,
+              "uitleg": "A quo nomen habes: van wie je je naam hebt. Bembinus, kleine Bembo: het hondje kreeg de naam van zijn baas. Catelle is gewoon: hondje."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Lachrymas is een spelling van [[*lacrimas|lacrimis|lachrymae]]. Tumulum et lachrymas zijn, net als nomen, [[*lijdend voorwerp van habes|onderwerp|vocativi]].",
+              "uitleg": "Je hebt van hem je naam, en een graf en tranen. Humanisten schreven soms ch en y in Latijnse woorden die ze Grieks vonden."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bembo zet boven carmen 39 de woorden fictum pro antiquo. Waaraan herken je dat het als een Romeins grafschrift bedoeld is?",
+          "opties": [
+            "De naam van de dode, de goden en de manes.",
+            "Het gedicht heeft rijm en een refrein, zoals een middeleeuwse hymne.",
+            "Het gedicht spreekt Christus aan en vraagt om genade.",
+            "Het gedicht staat in het Italiaans, de taal van Bembo."
+          ],
+          "antwoord": 0,
+          "uitleg": "Aelia Septimiana, haar man Turrinus, de manes, de goden (Crudeles Divi): allemaal elementen van echte Romeinse grafstenen. Bembo bootst ze na."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Vesalius. Klopt dit over de taal?",
+          "rijen": [
+            "Simijs is een spelling met j voor ii.",
+            "Quatuor is een spelling van quattuor.",
+            "Oscitantia betekent letterlijk gapen: slordigheid.",
+            "Galeno successerunt: Galeno is een ablativus van vergelijking.",
+            "Verbulo is een comparativus van verbum."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Succedere vraagt een dativus: wie Galenus opvolgden. Verbulum is een verkleinwoord: een woordje."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Galeni descriptiones in aliquibus falsas, in plerisque simijs et canibus ... convenientes. Wat betekent in plerisque?",
+          "opties": [
+            "in de meeste gevallen",
+            "in veel boeken van Galenus en zijn leerlingen",
+            "in een paar gevallen, maar zeker niet vaak",
+            "in alle gevallen, zonder enige uitzondering"
+          ],
+          "antwoord": 0,
+          "uitleg": "Aliqui: sommige, plerique: de meeste. In sommige gevallen fout, in de meeste passend bij apen en honden, niet bij mensen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Quo minus turpiter ipsius quoque autoritatem neglexisse videamur. Waarom wil Vesalius Galenus zelf ook bespreken?",
+          "opties": [
+            "Hij wil niet de indruk geven Galenus te negeren.",
+            "Hij wil Galenus prijzen omdat hij nooit fouten maakte.",
+            "Hij wil bewijzen dat Galenus zelf mensen ontleedde.",
+            "Hij wil Galenus uit het onderwijs in Padua verbannen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Quo minus met conjunctivus: om niet ... Hij neemt het gezag van de grote meester ernstig, en net daarom toont hij waar die zich vergiste."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke houding tegenover de dood hoort bij welke tekst?",
+          "paren": [
+            [
+              "Augustinus",
+              "het graf is niet belangrijk, God vindt je overal"
+            ],
+            [
+              "Boëthius",
+              "kijk niet om naar het aardse"
+            ],
+            [
+              "Dies irae",
+              "angst voor het oordeel en hoop op genade"
+            ],
+            [
+              "Vesalius",
+              "het dode lichaam onderzoeken om de levenden te helpen"
+            ]
+          ],
+          "extra": [
+            "de dood als een rust die je zelf mag kiezen"
+          ],
+          "uitleg": "Elke tekst bekijkt de dood vanuit een andere hoek: geloof, filosofie, liturgie en wetenschap."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Welke tekst over de dood is de oudste? Zet ze in de juiste volgorde.",
+          "opties": [
+            "Augustinus, Confessiones",
+            "Boëthius, De consolatione philosophiae",
+            "Dies irae",
+            "Piccolomini aan Kaspar Schlick",
+            "Vesalius, De humani corporis fabrica"
+          ],
+          "uitleg": "Augustinus schreef rond 400, Boëthius in 524, het Dies irae ontstond in de dertiende eeuw, Piccolomini schreef in 1448 en Vesalius gaf zijn Fabrica uit in 1543."
+        },
+        {
+          "type": "open",
+          "vraag": "Augustinus en Piccolomini schrijven allebei over het verlies van een vrouw. Vergelijk hoe ze troost vinden: welke argumenten komen uit de oudheid, welke uit het christendom?",
+          "antwoord": "Augustinus vindt troost in het geloof van zijn moeder: het graf doet er niet toe, want voor God is niets ver en Hij zal haar opwekken (nihil longe est deo). Piccolomini combineert beide werelden: uit de oudheid haalt hij de natuurwet dat iedereen sterft, Lachesis en de levensdraad, en de wijze die zei sciebam me genuisse mortalem; uit het christendom het evangelie (Martha en Maria) en God die van boven de levens bekijkt.",
+          "uitleg": "Denk aan nihil longe est deo bij Augustinus en aan Lachesis, de wijze vader en het evangelie bij Piccolomini."
+        }
+      ]
+    }
+  ]
+}

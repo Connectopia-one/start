@@ -1,0 +1,111 @@
+# -*- coding: utf-8 -*-
+from _b import *
+
+_A = verzen('Antonio Beccadelli, Hermaphroditus, I, 13', 1)[:4]
+_B = verzen('Antonio Beccadelli, Hermaphroditus, II, 2', 1)
+_C = verzen('Antonio Beccadelli, Hermaphroditus, II, 30', 1)[:10]
+TITEL = "Verboden liefde: Beccadelli, een schandaalboek uit de renaissance (Hermaphroditus)"
+BRON = ("Antonio Beccadelli, Hermaphroditus I,13 (vers 1-4), II,2 en II,30 (vers 1-10). " + BRONREGEL +
+        " Op dit platform staat een selectie: de verzen met grove seksuele woorden zijn weggelaten. De volledige gedichten staan in de bijlage bij het leerplan.")
+INLEIDING = ("Waar gaat het over? Antonio Beccadelli (1394 tot 1471), bijgenaamd Panormita omdat hij uit Palermo kwam, was een Italiaanse humanist. "
+             "In 1425 bracht hij de Hermaphroditus uit: een bundel korte, vaak grove gedichten in het Latijn, naar het voorbeeld van de Romeinse dichter Martialis. Hij droeg hem op aan Cosimo de' Medici. "
+             "Het boek was meteen een succes en een schandaal: predikers lieten het publiek verbranden en de paus verbood het te lezen. "
+             "Je leest hier drie gedichten: een spotgedicht op een zekere Lentulus, een waarschuwing aan kuise meisjes en het grafschrift van Nichina, een prostituee uit Vlaanderen. Lees eerst de tekst, tik op een onderstreept woord voor de betekenis.")
+TEKST = ("Hermaphroditus I, 13 (vers 1-4)\n\n" + " / ".join(t for n, t in _A) +
+         "\n\nHermaphroditus II, 2\n\n" + " / ".join(t for n, t in _B) +
+         "\n\nHermaphroditus II, 30 (vers 1-10)\n\n" + vers_tekst(_C))
+WOORDEN = Wl(
+    ("nummos", "van nummus, de munt, het geld"),
+    ("pallia", "van pallium, de mantel"),
+    ("demas", "van demere, wegnemen"),
+    ("castae", "van castus, kuis"),
+    ("lascivos", "van lascivus, wulps, ondeugend"),
+    ("modos", "van modus, hier: de melodie, het lied"),
+    ("vates", "van vates, de dichter, de profeet"),
+    ("severos", "van severus, streng, ernstig"),
+    ("fornice", "van fornix, het gewelf; ook: het bordeel"),
+    ("gnosces", "= nosces, van noscere, leren kennen"),
+    ("meretrix", "de prostituee"),
+    ("tumulatur", "van tumulare, begraven"),
+    ("pulchella", "verkleinwoord van pulcher: mooi, lief"),
+    ("proci", "van procus, de minnaar, de vrijer"),
+    ("Flandria", "Vlaanderen"),
+    ("Senae", "Siena, een stad in Toscane"),
+    ("lupanar", "het bordeel"),
+    ("redolens", "van redolere, geuren"),
+    ("candidiora", "van candidus, stralend wit"),
+)
+
+VRAGEN = [
+    mk("Waarom kreeg Beccadelli de bijnaam Panormita?",
+       ["hij kwam uit Palermo", "hij kende alle Griekse en Latijnse auteurs", "hij schreef over landschappen", "hij was bevriend met de paus"], 0,
+       "Panormus is de Latijnse naam van Palermo, op Sicilië. Humanisten gaven zichzelf graag een Latijnse naam."),
+    mk("Welke Romeinse dichter is het grote voorbeeld voor de Hermaphroditus?",
+       ["Martialis", "Vergilius, de dichter van het epos", "Lucretius, de filosoof", "Seneca, de toneelschrijver"], 0,
+       "Martialis schreef in de eerste eeuw na Christus honderden korte, scherpe epigrammen, vaak met een grove of spottende pointe."),
+    tabel("Klopt dit over de Hermaphroditus?",
+          [("Het boek verscheen in 1425.", J),
+           ("Het werd opgedragen aan Cosimo de' Medici.", J),
+           ("Het werd gelezen in de kerk als stichtend voorbeeld.", F),
+           ("Er werden exemplaren publiek verbrand.", J),
+           ("Het is geschreven in het Italiaans.", F)],
+          "Predikers als Bernardino van Siena preekten ertegen en lieten het boek verbranden. Paus Eugenius IV verbood het te lezen. Toch werd het vlijtig gekopieerd."),
+    mk("Hoe heet een kort gedicht met een verrassende of scherpe slotzin?",
+       ["een epigram", "een epos", "een ode", "een elegie"], 0,
+       "Het epigram eindigt met een pointe. In I,13 zegt de dichter dat Lentulus alles alleen heeft, en in het laatste distichon volgt een grove pointe: één ding deelt Lentulus met het hele volk."),
+    mk("Welk metrum gebruikt Beccadelli in deze gedichten?",
+       ["het elegisch distichon", "de hendecasyllabus", "de Sapphische strofe", "de jambische trimeter"], 0,
+       "Een hexameter met een kortere pentameter erachter, zoals bij Martialis en Catullus. Je ziet het aan de inspringende tweede regels."),
+    keuze("In I,13 herhaalt Beccadelli het woord solus heel vaak: dat is een [[*herhaling met nadruk|litotes|eufemisme]]. Het effect is [[*spottend|plechtig|droevig]].",
+          "Solus habes nummos, et solus ... libros, solus habes pueros: Lentulus heeft alles voor zich alleen. Juist die opbouw maakt de pointe scherp."),
+    mk("Wat betekent unum si demas, omnia solus habes?",
+       ["op één ding na heb je alles alleen", "als je één ding geeft, heb je niets meer", "als je alleen bent, heb je alles", "één ding is genoeg voor jou"], 0,
+       "Si demas: als je één ding wegneemt. Demere is wegnemen, afhalen."),
+    tabel("Klopt dit over gedicht II,2?",
+          [("De dichter richt zich tot kuise meisjes.", J),
+           ("Hij raadt hen aan zijn ondeugende liederen niet te lezen.", J),
+           ("Hij raadt hen aan vooral zijn boek te lezen.", F),
+           ("Hij wil dat zijn gedichten op school gelezen worden.", F)],
+          "Nolite discere lascivos modos; vates celebrate severos. Hij weet dat een verbod nieuwsgierig maakt: met een knipoog spoort hij hen eigenlijk aan."),
+    keuze("Nolite discere is een [[*ontkennende imperativus|futurum|conjunctivus van wens]]. Vertaal: [[*leer niet|jullie zullen niet leren|jullie hebben niet geleerd]].",
+          "Noli of nolite met een infinitivus is de gewone manier om in het Latijn een verbod uit te drukken."),
+    mk("Wie wil de dichter wel als lezeres in II,2?",
+       ["Thais", "zijn moeder", "de vrouw van Cosimo", "een kuise non"], 0,
+       "Me Thais medio fornice blanda legat: Thais, een naam voor een courtisane, mag hem lezen. Thais is ook de naam van een courtisane in een komedie van Terentius."),
+    mk("Wie spreekt in gedicht II,30 vanaf vers 3?",
+       ["de dode Nichina", "de dichter zelf", "een voorbijganger", "de stad Siena"], 0,
+       "Het is een grafschrift: de dode vrouw spreekt de voorbijganger aan die even blijft staan (si steteris paulum)."),
+    tabel("Wat vertelt Nichina over haar leven?",
+          [("Ze werd geboren in Vlaanderen.", J),
+           ("Ze werd als jong meisje meegenomen door een minnaar.", J),
+           ("Ze reisde de hele wereld rond.", J),
+           ("Ze keerde op het einde terug naar Vlaanderen.", F),
+           ("Ze trouwde met een rijke koopman uit Siena.", F)],
+          "Flandria me genuit, totum peragravimus orbem, tandem me placidae continuere Senae."),
+    keuze("Flandria me genuit doet denken aan het grafschrift van [[*Vergilius|Catullus|Cicero]]: Mantua me genuit. Beccadelli maakt zo een [[*parodie|vertaling|kopie zonder bedoeling]].",
+          "Op het graf van Vergilius stond Mantua me genuit, Calabri rapuere, tenet nunc Parthenope. Beccadelli geeft een prostituee hetzelfde plechtige grafschrift."),
+    mk("Welke vorm is gnosces in hac gnosces meretrix quae tumulatur humo?",
+       ["futurum van (g)noscere", "praesens van gnoscere", "imperativus van noscere", "perfectum van gignere"], 0,
+       "Gnosces is een oudere spelling van nosces: je zult te weten komen. De humanisten schreven graag zulke oude vormen."),
+    mk("Wat bedoelt Nichina met fulgor fornicis unus eram?",
+       ["ze was de ster van het bordeel", "ze werkte in een kerk", "ze was de enige vrouw in Siena", "ze was de dienares van een koning"], 0,
+       "Fulgor: de glans, het schitterende licht. Fornix: het gewelf, en daarom ook het bordeel, dat vaak onder gewelven lag."),
+    tabel("Klopt dit over de stijl van het grafschrift?",
+          [("Mota proci lacrimis, mota proci precibus is een herhaling met parallelle bouw.", J),
+           ("Nomen erat, nomen gnotum is een herhaling.", J),
+           ("Candidiora nive is een litotes.", F),
+           ("Het gedicht is volledig in proza.", F)],
+          "Beccadelli gebruikt de plechtige stijlmiddelen van de klassieke poëzie voor een onderwerp dat men niet plechtig vond. Daar zit de spot."),
+    mk("Waarom past de Hermaphroditus bij het thema Verboden liefde?",
+       ["hij bezingt wat de kerk verbood", "hij gaat over een liefde tussen goden", "hij verbiedt de liefde aan jonge mensen", "hij gaat over een huwelijk tussen koningen"], 0,
+       "Prostitutie, overspel en homoseksualiteit waren in de vijftiende eeuw zonden. Beccadelli schrijft er openlijk en spottend over, in het Latijn van de klassieke dichters."),
+    sleep("Vul aan: Flandria me [[genuit]], totum [[peragravimus]] orbem.",
+          ["amavit", "vidimus"],
+          "Vlaanderen bracht me voort, de hele wereld heb ik doorkruist."),
+    mk("Van welk woord uit de tekst komt het Nederlandse woord kastijden?",
+       ["castus", "carmen", "cunctis", "certe"], 0,
+       "Kastijden komt van castigare, rein maken, straffen. Daarin zit castus, kuis, rein."),
+    open_("Waarom was de Hermaphroditus tegelijk een schandaal en een succes? Geef twee redenen.",
+          "Het was een schandaal omdat Beccadelli openlijk en grof schreef over seks, prostitutie en homoseksualiteit, wat de kerk als zonde zag; predikers verbrandden het en de paus verbood het. Het was een succes omdat het knap en geestig Latijn was, in de stijl van Martialis en Catullus, en de humanisten de antieke dichters wilden navolgen. Het verbod maakte het boek bovendien nog nieuwsgieriger.",
+          "Denk aan de kerk, aan de humanisten en aan het voorbeeld van Martialis."),
+]

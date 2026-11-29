@@ -1,0 +1,720 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Uitdaging — alles door elkaar",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "koppelen",
+          "vraag": "Koppel de schrijver aan zijn werk.",
+          "paren": [
+            [
+              "Vergilius",
+              "Aeneis"
+            ],
+            [
+              "Tacitus",
+              "Annales"
+            ],
+            [
+              "Boëthius",
+              "De consolatione philosophiae"
+            ],
+            [
+              "Augustinus",
+              "Confessiones"
+            ],
+            [
+              "Vesalius",
+              "De humani corporis fabrica"
+            ]
+          ],
+          "extra": [
+            "Res gestae"
+          ],
+          "uitleg": "De Res gestae zijn van Augustus zelf: een verslag van zijn daden op bronzen zuilen."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Bij welk thema hoort de tekst?",
+          "kolommen": [
+            "Helden",
+            "Verboden liefde",
+            "Terra incognita",
+            "Leven en dood"
+          ],
+          "items": [
+            [
+              "Petrarca over Scipio",
+              "Helden"
+            ],
+            [
+              "Hrotsvita, Dulcitius",
+              "Verboden liefde"
+            ],
+            [
+              "Rubroek bij de Mongolen",
+              "Terra incognita"
+            ],
+            [
+              "het Dies irae",
+              "Leven en dood"
+            ],
+            [
+              "Sint-Maarten deelt zijn mantel",
+              "Helden"
+            ],
+            [
+              "Bembo over Columbus",
+              "Terra incognita"
+            ],
+            [
+              "Janus Secundus, Basia",
+              "Verboden liefde"
+            ],
+            [
+              "Seneca troost Marcia",
+              "Leven en dood"
+            ]
+          ],
+          "uitleg": "Elk thema loopt van de oudheid tot de renaissance: zo zie je hoe hetzelfde onderwerp telkens anders behandeld wordt."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet deze schrijvers in de volgorde waarin ze leefden.",
+          "opties": [
+            "Plautus",
+            "Catullus",
+            "Seneca",
+            "Hrotsvita",
+            "Petrarca",
+            "Vesalius"
+          ],
+          "uitleg": "Plautus rond 200 voor Christus, Catullus in de eerste eeuw voor Christus, Seneca in de eerste eeuw na Christus, Hrotsvita in de tiende eeuw, Petrarca in de veertiende, Vesalius in de zestiende."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort de schrijver bij de klassieke oudheid, bij de late oudheid en middeleeuwen, of bij de renaissance?",
+          "kolommen": [
+            "klassieke oudheid",
+            "late oudheid en middeleeuwen",
+            "renaissance"
+          ],
+          "items": [
+            [
+              "Horatius",
+              "klassieke oudheid"
+            ],
+            [
+              "Proba",
+              "late oudheid en middeleeuwen"
+            ],
+            [
+              "Maffeo Vegio",
+              "renaissance"
+            ],
+            [
+              "Martialis",
+              "klassieke oudheid"
+            ],
+            [
+              "Geoffrey van Monmouth",
+              "late oudheid en middeleeuwen"
+            ],
+            [
+              "Cleynaerts",
+              "renaissance"
+            ]
+          ],
+          "uitleg": "Proba schreef in de vierde eeuw, Geoffrey in de twaalfde. Vegio (1428) en Cleynaerts (1540) zijn humanisten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekst is geen poëzie?",
+          "opties": [
+            "Cicero aan Tiro",
+            "Catullus 85, Odi et amo",
+            "Horatius, Carmina IV, 5",
+            "Boëthius, het gedicht over Orpheus"
+          ],
+          "antwoord": 0,
+          "uitleg": "De brief aan Tiro is proza. Catullus schrijft elegische disticha, Horatius een ode en Boëthius wisselt proza en gedichten af."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over het metrum?",
+          "rijen": [
+            "De Aeneis staat in dactylische hexameters.",
+            "Odi et amo is een elegisch distichon.",
+            "Het Dies irae staat in hexameters.",
+            "De Res gestae zijn in verzen geschreven.",
+            "Marullus schreef zijn lof van Ragusa in Alcaeïsche strofen.",
+            "De Carmina Burana tellen lettergrepen en rijmen."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "uitleg": "Het Dies irae rijmt per strofe van drie verzen, zoals middeleeuwse hymnen. De Res gestae zijn een zakelijke inscriptie in proza."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een ablativus absolutus?",
+          "rijen": [
+            "arrepto ferro (Sint-Maarten)",
+            "confectis duabus leucis (Cleynaerts)",
+            "te sospite (Bembo)",
+            "Musa, mihi causas memora (Vergilius)",
+            "dum spiritus hos reget artus (Piccolomini)"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Een naamwoord met een participium of bijvoeglijk naamwoord in de ablativus, los van de zin. Musa is een vocativus; dum ... reget is een bijzin van tijd."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Sunt qui tradiderint (Tacitus) en Non intellexi quod ipsi recondant (Rubroek): bij Tacitus staat een [[*betrekkelijke bijzin van soort|accusativus met infinitivus|ablativus absolutus]], bij Rubroek vervangt quod met een bijzin een [[*accusativus met infinitivus|gerundium|ablativus absolutus]].",
+          "uitleg": "Er zijn er die vertellen: sunt qui met conjunctivus. In het middeleeuwse Latijn wordt de AcI vaak een bijzin met quod, zoals dat in het Nederlands."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is het een gerundium of een gerundivum?",
+          "kolommen": [
+            "gerundium",
+            "gerundivum"
+          ],
+          "items": [
+            [
+              "tuendo (Dido kijkt naar Cupido)",
+              "gerundium"
+            ],
+            [
+              "excitandus est (Cicero, Pro Caelio)",
+              "gerundivum"
+            ],
+            [
+              "auctor audendi (Proba)",
+              "gerundium"
+            ],
+            [
+              "probandus amor (Martialis)",
+              "gerundivum"
+            ],
+            [
+              "salvandos (Dies irae)",
+              "gerundivum"
+            ],
+            [
+              "ad confirmandum testimonium (Vita Martini)",
+              "gerundivum"
+            ]
+          ],
+          "uitleg": "Een gerundium is een zelfstandig gebruikt werkwoord (door te kijken, van het durven). Een gerundivum hoort bij een naamwoord en drukt vaak een noodzaak uit: ad confirmandum testimonium is eigenlijk een gerundivum bij testimonium."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zin staat een irreële voorwaarde in het verleden?",
+          "opties": [
+            "si ... numquam tetigissent carinae (Dido)",
+            "si te mecum existente vir adventaret",
+            "si quis adest, iussae prosiliunt lacrimae",
+            "si naturam sucini admoto igni temptes"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dido zegt: felix, si litora tantum numquam Dardaniae tetigissent nostra carinae. Tetigissent is een conjunctivus plusquamperfectum: was het maar nooit gebeurd. Si quis adest is een reële voorwaarde, temptes een potentialis."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een verkorte vorm van het perfectum, derde persoon meervoud (-ere voor -erunt)?",
+          "rijen": [
+            "petiere (Aeneis IV)",
+            "assensere (Vegio)",
+            "stupuere (Georgica IV)",
+            "eripiare (Aeneis XII)",
+            "mirere (Ausonius)",
+            "procubuere (Aeneis IX)"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "uitleg": "Eripiare en mirere hebben -re voor -ris: tweede persoon enkelvoud van een passieve of deponensvorm."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Na een werkwoord van vrezen: Romae vereor ne ... magni tumultus sint (Cicero) betekent ik vrees [[*dat er grote onrust zal zijn|dat er geen grote onrust zal zijn|om onrust te maken]]. Neque timendum est, ne ille non agnoscat (Monica) betekent: we moeten niet vrezen [[*dat Hij niet zou herkennen|dat Hij zou herkennen|opdat Hij herkent]].",
+          "uitleg": "Ne na vrezen: dat. Ne non of ut: dat niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vorm is een adhortativus (laten we ...)?",
+          "opties": [
+            "moriamur (Dido)",
+            "moriemur (Dido)",
+            "conticuit (Monica)",
+            "ibit (Dido)"
+          ],
+          "antwoord": 0,
+          "uitleg": "Moriamur: laten we sterven. Moriemur is een futurum: we zullen sterven. Conticuit is een perfectum, ibit een futurum."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Vul de juiste vorm in: Vivamus, mea Lesbia, atque [[amemus]] ... dicam horrida bella, dicam [[acies]].",
+          "extra": [
+            "amabimus",
+            "aciem"
+          ],
+          "uitleg": "Amemus is net als vivamus een adhortativus. In Aeneis VII herhaalt de dichter dicam: ik zal bezingen ... de slaglinies (acies, accusativus meervoud)."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het voorbeeld aan de stijlfiguur.",
+          "paren": [
+            [
+              "Odi et amo",
+              "paradox"
+            ],
+            [
+              "haud segnis",
+              "litotes"
+            ],
+            [
+              "Dies irae, dies illa",
+              "herhaling (anafoor)"
+            ],
+            [
+              "Bellum ... bello ... bellum",
+              "polyptoton"
+            ]
+          ],
+          "extra": [
+            "eufemisme"
+          ],
+          "uitleg": "Een eufemisme verzacht iets onaangenaams; daar staat hier geen voorbeeld van."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een apostrofe (een rechtstreekse aanspreking van iemand of iets afwezigs)?",
+          "rijen": [
+            "ante, Pudor, quam te violo (Dido)",
+            "Caram te, vita, beneficio mortis habeo (Seneca)",
+            "Palinure, non secure classem solvis (Carmina Burana)",
+            "Italiam primus conclamat Achates (Vergilius)",
+            "Rhacusa multis gens Epidauria (Marullus)"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Dido spreekt de eerbaarheid aan, Seneca het leven, de Dido van de Carmina Burana de stuurman Palinurus. Achates roept Italië, maar spreekt het niet aan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke schrijver neemt het duidelijkst afstand van wat hij vertelt?",
+          "opties": [
+            "Tacitus: quod ego ut incompertum in medio relinquam",
+            "Martialis: ille dolet vere qui sine teste dolet",
+            "Augustus: Annos undeviginti natus exercitum comparavi",
+            "Horatius: Iam nox inducere terris umbras parabat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tacitus laat het verhaal over mensen met dierenlichamen in het midden als onbewezen. Augustus spreekt net met grote zekerheid over zichzelf."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke latere tekst gebruikt welke oudere tekst?",
+          "paren": [
+            [
+              "Proba, Cento",
+              "de verzen van Vergilius"
+            ],
+            [
+              "Vegio, Aeneis XIII",
+              "het einde van de Aeneis"
+            ],
+            [
+              "Carmina Burana 100",
+              "Dido uit Aeneis IV"
+            ],
+            [
+              "Janus Secundus, Basia",
+              "de kussen van Catullus"
+            ]
+          ],
+          "extra": [
+            "de Annales van Tacitus"
+          ],
+          "uitleg": "Al deze schrijvers bouwen voort op een klassiek voorbeeld: ze citeren, vullen aan of maken een nieuw gedicht."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over Vergilius als voorbeeld voor latere schrijvers?",
+          "rijen": [
+            "Proba maakte een christelijk gedicht uit zijn verzen.",
+            "Petrarca schreef zijn Africa in hexameters, zoals Vergilius.",
+            "Vegio vond het einde van de Aeneis te gelukkig en maakte het droeviger.",
+            "Piccolomini noemt zijn minnaar Euryalus, naar de vriend van Nisus.",
+            "Boëthius vertelt het verhaal van Orpheus, dat ook in de Georgica staat.",
+            "Augustinus verbiedt het lezen van Vergilius in de Confessiones."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Vegio vond het einde net te abrupt en gaf de Aeneis een gelukkig slot. Over Vergilius schrijft Augustinus elders; in dit fragment gaat het over zijn moeder."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hebben Dido in de Carmina Burana en Lucretia bij Piccolomini gemeen?",
+          "opties": [
+            "Ze kiezen voor een vreemdeling.",
+            "Ze worden allebei door hun broer uit hun stad verdreven.",
+            "Ze schrijven allebei een brief aan hun geliefde in de oorlog.",
+            "Ze trouwen allebei met de man van wie ze houden."
+          ],
+          "antwoord": 0,
+          "uitleg": "Dido kiest de Trojaan Aeneas, Lucretia de Duitse Euryalus uit het gevolg van de keizer. Beide liefdes zijn verboden en lopen slecht af."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de helden in dit vak?",
+          "rijen": [
+            "Aeneas is pius: plichtsgetrouw tegenover goden, vaderland en familie.",
+            "Augustus noemt in de Res gestae zijn tegenstanders bij naam.",
+            "Martinus deelt zijn mantel als soldaat, nog voor zijn doop.",
+            "Scipio is bij Petrarca een held met een gebiedende en toch minzame blik.",
+            "Horatius vraagt Augustus om naar de oorlog in het oosten te vertrekken."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Augustus spreekt van een factio en van de moordenaars van zijn vader, zonder namen. Horatius vraagt hem net om terug te komen: redi."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke held spaart een smekeling niet?",
+          "opties": [
+            "Aeneas",
+            "Augustus, volgens de Res gestae",
+            "Martinus, volgens Sulpicius Severus",
+            "Scipio, volgens Petrarca"
+          ],
+          "antwoord": 0,
+          "uitleg": "Aeneas doodt Turnus, al vraagt die om genade. Augustus schrijft dat hij burgers die om genade vroegen, spaarde (peperci)."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Wie spreekt: een vrouw of een man?",
+          "kolommen": [
+            "een vrouw",
+            "een man"
+          ],
+          "items": [
+            [
+              "Anna soror, quae me suspensam insomnia terrent!",
+              "een vrouw"
+            ],
+            [
+              "Odi et amo.",
+              "een man"
+            ],
+            [
+              "Salve, mi anime ... unicum vitae praesidium",
+              "een man"
+            ],
+            [
+              "Ventrem feri",
+              "een vrouw"
+            ],
+            [
+              "Rivales oculi mei non ferunt mea labra",
+              "een man"
+            ],
+            [
+              "Tune hic es, paupercule?",
+              "een vrouw"
+            ]
+          ],
+          "uitleg": "Dido, Agrippina en Lucretia tegenover Catullus, Euryalus bij Piccolomini en Janus Secundus."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord gebruiken zowel Catullus (gedicht 87) als het Romeinse recht, maar in een andere zin?",
+          "opties": [
+            "foedus",
+            "basiationes",
+            "Lesbia mea",
+            "passer deliciae"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij Catullus is het liefdesverbond een foedus; in het recht en de politiek is een foedus een verdrag. Fides hoort er telkens bij."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Wie kende het land dat hij beschrijft uit eigen ervaring?",
+          "rijen": [
+            "Rubroek, over de Mongolen",
+            "Cleynaerts, over Fez",
+            "Tacitus, over de Fenni",
+            "Bembo, over de eilanden van Columbus",
+            "Horatius, over de weg naar Brundisium"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "uitleg": "Tacitus en Bembo schrijven op wat anderen vertelden. Rubroek, Cleynaerts en Horatius waren er zelf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom noemen Bembo en Tacitus allebei het goud of het barnsteen van een ver volk?",
+          "opties": [
+            "Om het verschil met Rome te tonen.",
+            "Omdat ze allebei met die volken handel dreven.",
+            "Omdat ze het goud en het barnsteen zelf hadden gevonden.",
+            "Omdat goud en barnsteen bij de Romeinen niets waard waren."
+          ],
+          "antwoord": 0,
+          "uitleg": "De Aestii vinden barnsteen waardeloos (ipsis in nullo usu), de eilandbewoners gebruiken goud enkel als sieraad en kennen geen geld. Romeinen en Europeanen zijn daar net op uit."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bembo telt de jaren anno ab urbe condita millesimo septuagesimo primo, Cicero schrijft a.u.c. 704. Bij Cicero is de urbs [[*Rome|Venetië|Brundisium]], bij Bembo [[*Venetië|Rome|Carthago]].",
+          "uitleg": "Cicero telt vanaf de stichting van Rome (753 voor Christus), Bembo vanaf die van Venetië (421 na Christus): zo komt hij op 1492."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de onderwereld in Aeneis VI, Georgica IV en bij Boëthius?",
+          "rijen": [
+            "Cerberus heeft drie koppen.",
+            "Het wiel van Ixion staat even stil bij Orpheus.",
+            "Minos is de rechter in de onderwereld bij Vergilius.",
+            "Dido gaat in de onderwereld terug naar Aeneas.",
+            "Orpheus brengt bij Boëthius Eurydice veilig naar boven."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Dido vlucht naar Sychaeus. Orpheus kijkt om en verliest Eurydice: vidit, perdidit, occidit."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is het een christelijke of een niet-christelijke kijk op de dood?",
+          "kolommen": [
+            "christelijk",
+            "niet-christelijk"
+          ],
+          "items": [
+            [
+              "nihil longe est deo (Monica)",
+              "christelijk"
+            ],
+            [
+              "omnibus finis, multis remedium (Seneca)",
+              "niet-christelijk"
+            ],
+            [
+              "Liber scriptus proferetur (Dies irae)",
+              "christelijk"
+            ],
+            [
+              "sciebam me genuisse mortalem (de wijze bij Piccolomini)",
+              "niet-christelijk"
+            ],
+            [
+              "magna mei sub terras ibit imago (Dido)",
+              "niet-christelijk"
+            ],
+            [
+              "Inter oves locum praesta (Dies irae)",
+              "christelijk"
+            ]
+          ],
+          "uitleg": "Piccolomini is een christen, maar het woord van de wijze vader komt uit de oudheid. Dido's schim gaat naar de onderwereld; christenen spreken van opstanding en oordeel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke twee teksten zijn een troostbrief (consolatio)?",
+          "opties": [
+            "Seneca aan Marcia en Piccolomini aan Schlick",
+            "Cicero aan Tiro en Cleynaerts aan Latomus",
+            "Martialis over Gellia en Bembo over zijn zoon",
+            "Augustinus over Monica en het Dies irae"
+          ],
+          "antwoord": 0,
+          "uitleg": "Seneca en Piccolomini schrijven om een rouwende te troosten. De brieven van Cicero en Cleynaerts zijn reisbrieven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Martialis spot met Gellia, die enkel huilt als er getuigen zijn. Welke andere tekst toont oprecht, stil verdriet?",
+          "opties": [
+            "Augustinus: ego silebam et fletum frenabam",
+            "Gemellus, die Maronilla ten huwelijk vraagt",
+            "Cicero, die Clodia op een strenge manier berispt",
+            "Ausonius, die zijn stad Burdigala prijst"
+          ],
+          "antwoord": 0,
+          "uitleg": "Augustinus zwijgt en houdt zijn tranen in bij zijn stervende moeder. Ille dolet vere qui sine teste dolet."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het Latijnse woord aan het Nederlandse woord dat ervan komt.",
+          "paren": [
+            [
+              "letum",
+              "letaal"
+            ],
+            [
+              "superstitio",
+              "superstitieus"
+            ],
+            [
+              "atavus",
+              "atavisme"
+            ],
+            [
+              "requies",
+              "requiem"
+            ],
+            [
+              "custos",
+              "custode"
+            ]
+          ],
+          "extra": [
+            "libido"
+          ],
+          "uitleg": "Libido is ook Nederlands, maar staat hier niet als afleiding van een ander woord."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "In welke stad schreef Cleynaerts zijn brief aan Latomus? Geef de Nederlandse naam.",
+          "antwoord": [
+            "Fez",
+            "Fes",
+            "Fès"
+          ],
+          "uitleg": "Fesae, VIII. Maii, anno 1540: in Fez, in Marokko. Hij was er om Arabisch te leren."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je krijgt een ongeziene tekst. Wat doe je best met een woord dat je niet kent?",
+          "opties": [
+            "Kijk eerst naar de zin errond.",
+            "Sla de hele zin over, want die telt toch niet mee.",
+            "Vertaal het woord letterlijk met het eerste dat in je opkomt.",
+            "Zoek elk woord van de tekst op, ook de woorden die je wel kent."
+          ],
+          "antwoord": 0,
+          "uitleg": "Lees de zin, zoek persoonsvorm en onderwerp. Vaak geeft de context of een afgeleid woord de betekenis. Het woordenboek gebruik je doelgericht."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Quo usque tandem abutere, Catilina, patientia nostra? Welke vorm is abutere?",
+          "opties": [
+            "futurum, tweede persoon, van abuti",
+            "imperativus van abuti, zoals recordare",
+            "infinitivus praesens actief van abutere",
+            "conjunctivus imperfectum van abuti"
+          ],
+          "antwoord": 0,
+          "uitleg": "Abuti is een deponens met een ablativus (patientia nostra). Abutere = abuteris: hoelang nog zul je ons geduld misbruiken?"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de vertaling van deze zinnen?",
+          "rijen": [
+            "Vixi: ik heb geleefd (mijn leven is voorbij).",
+            "Ne moriare, mori: sterven om niet te sterven.",
+            "Nil inultum remanebit: niets zal ongestraft blijven.",
+            "Ponitis hic matrem vestram: legt jullie moeder neer bij de rivier.",
+            "Quo usque tandem: waarom eigenlijk?"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Ponitis hic: jullie zullen hier begraven. Quo usque tandem: hoelang nog?"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de plaats waar deze teksten spelen?",
+          "rijen": [
+            "Het verhaal van Euryalus en Lucretia speelt in Siena.",
+            "Horatius reist van Rome naar Carthago.",
+            "Cleynaerts schrijft zijn brief vanuit Lissabon.",
+            "Dido is koningin van Troje.",
+            "De Fenni wonen volgens Tacitus in het zuiden van Italië."
+          ],
+          "antwoord": [
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "uitleg": "Horatius reist naar Brundisium, Cleynaerts schrijft uit Fez, Dido is koningin van Carthago en de Fenni wonen in het verre noorden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekst eindigt met een gebed om rust voor de doden?",
+          "opties": [
+            "het Dies irae",
+            "de Res gestae van Augustus",
+            "Martialis over de rouw van Gellia",
+            "Tacitus over de Fenni en de Aestii"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het Dies irae eindigt met Pie Iesu Domine, dona eis requiem: goede Heer Jezus, geef hun rust."
+        },
+        {
+          "type": "open",
+          "vraag": "Kies een tekst uit de oudheid en een uit de middeleeuwen of de renaissance die over hetzelfde thema gaan. Leg uit wat gelijk blijft en wat verandert.",
+          "antwoord": "Voorbeeld: Vergilius beschrijft in Aeneis VI de onderwereld met Minos en de Lugentes campi; het Dies irae beschrijft het Laatste Oordeel. Gelijk blijft dat de doden geoordeeld worden en dat er straf is. Wat verandert: bij Vergilius rouwen de zielen eeuwig om wat ze verloren, in het Dies irae smeekt de zondaar Christus om genade en is er hoop op redding.",
+          "uitleg": "Kies twee teksten uit hetzelfde thema en noem telkens één overeenkomst en één verschil, met een woord uit de tekst."
+        },
+        {
+          "type": "open",
+          "vraag": "Welke held of heldin uit dit vak bewonder jij het meest, en waarom? Steun je antwoord met de Latijnse tekst.",
+          "antwoord": "Voorbeeld: Martinus, omdat hij als soldaat, nog niet gedoopt, de helft van zijn mantel geeft aan een arme die iedereen voorbijloopt (omnesque miserum praeterirent). Zijn heldendaad is geen overwinning maar barmhartigheid.",
+          "uitleg": "Er is geen enkel juist antwoord. Gebruik minstens één Latijns citaat."
+        }
+      ]
+    }
+  ]
+}

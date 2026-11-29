@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Nieuw vak: Latijn in Beyond doorstroom",
+    tekst:
+      "Latijn staat nu ook in Beyond doorstroom, voor wie het examen Latijn van de 3de graad voorbereidt. Je leest de opgelegde teksten van de vier thema's: helden, verboden liefde, terra incognita en leven en dood, van Vergilius en Catullus tot Petrarca en Vesalius. Er zijn ook hoofdstukken over huwelijk, barbaren, het literaire leven en hoe teksten bewaard bleven, en een hoofdstuk over hoe je een ongeziene tekst aanpakt. Per hoofdstuk horen er twintig vragen bij, een leerbundel, een oefenbundel en een uitlegblad om af te drukken. Wie meer wil, vindt per thema dertig pittige vragen zoals op het examen, een uitdaging van veertig vragen en een eigen niveau in de begrippenarena.",
+    link: { tekst: "Naar Latijn in Beyond", href: "/niveaus/beyond-doorstroom/latijn" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Tekeningen en foto's bij nog meer vakken",
     tekst:
       "Na aardrijkskunde en chemie krijgen nu ook biologie, fysica, natuurwetenschappen en geschiedenis in Boost bij een paar vragen per hoofdstuk een tekening of een foto, en in Spark staan er nu foto's bij aardrijkskunde, natuurwetenschappen, geschiedenis en techniek, zoals een duin, een terril, een ijsbeer, een mummie, Griekse zuilen of een Romeins mozaïek. In Boost zie je bijvoorbeeld een doorsnede van het oog of het oor, een neuron, een hond met een teek, een grafiek, een stroomkring, krachten op een blok, een tijdbalk of een kaartje van de driehoekshandel. Zo zie je beter waar de vraag over gaat. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",

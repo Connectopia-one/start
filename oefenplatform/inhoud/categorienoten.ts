@@ -202,7 +202,7 @@ export const categorienoten: Record<string, Categorienoot> = {
     // hier ook niet. Tel dit na in plaats van de zin van de vorige keer over
     // te nemen.
     komtNog:
-      "Nog in de maak: bedrijfseconomie en Latijn.",
+      "Nog in de maak: bedrijfseconomie.",
   },
 };
 
