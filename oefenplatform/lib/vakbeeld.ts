@@ -22,6 +22,7 @@ const ICONEN: Record<string, string> = {
   "samenleving-en-economie": "🤝",
   economie: "📊",
   "bedrijfswetenschappen-en-recht": "💼",
+  bedrijfseconomie: "🧾",
   latijn: "🏺",
   duits: "🥨",
   // De vakken van 🔭 de uitdagingshoek.
@@ -53,6 +54,7 @@ const AFBREEKPUNTEN: Record<string, string> = {
   aardrijkskunde: "Aardrijks\u00ADkunde",
   "samenleving-en-economie": "Samenleving en econo\u00ADmie",
   "bedrijfswetenschappen-en-recht": "Bedrijfs\u00ADwetenschappen en recht",
+  bedrijfseconomie: "Bedrijfs\u00ADeconomie",
   "coderen-en-computers": "Coderen en com\u00ADputers",
   "geschiedenis-van-belgie": "Geschiedenis van Bel\u00ADgië",
   "paradoxen-en-weetjes": "Paradoxen en weet\u00ADjes",

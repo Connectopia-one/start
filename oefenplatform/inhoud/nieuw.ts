@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Nieuw vak in Beyond doorstroom: bedrijfseconomie",
+    tekst:
+      "Voor wie economie-wiskunde volgt, staat bedrijfseconomie er nu als apart vak bij. De leerstof is dezelfde als in een groot stuk van bedrijfswetenschappen en recht: belastingen en boekhouden, kerncijfers, financiering en investeringen, het Business Model Canvas, de BCG-matrix en marketing. Je vindt daarom dezelfde vragen, pittige vragen en bundels, zonder de stukken die niet bij jouw examen horen. Er is ook een nieuw hoofdstuk over waarom een onderneming een strategie nodig heeft en hoe wat er in de wereld gebeurt haar beslissingen verandert, met een leerbundel en een oefenbundel.",
+    link: { tekst: "Naar bedrijfseconomie", href: "/niveaus/beyond-doorstroom/bedrijfseconomie" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Nieuw in Spark: Latijn, als extra",
     tekst:
       "Latijn begint op school al in het 1ste middelbaar. Daarom staat het nu ook in Spark, als iets extra van ons: het hoort niet bij de examens van de Examencommissie. In twintig hoofdstukken leer je Latijn lezen, van de uitspraak en de naamvallen tot de werkwoordstijden, het deelwoord en de accusativus met infinitivus. Elk hoofdstuk heeft een kort Latijns tekstje over het leven in Rome: het huis, de school, de thermen, het leger, de goden en de gladiatoren. Bij elk hoofdstuk horen twintig vragen, een leerbundel, een oefenbundel en een uitlegblad. Er zijn ook pittige vragen, een uitdaging en een eigen niveau in de begrippenarena. De leerstof volgt het leerplan Klassieke talen van de 1ste graad.",

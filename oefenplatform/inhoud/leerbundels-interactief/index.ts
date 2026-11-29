@@ -23,6 +23,7 @@ export const KLIKBARE_BUNDELS: Record<string, () => Promise<{ default: unknown }
   "beyond-doorstroom/aardrijkskunde/situeren-kaarten-en-observatie": () => import("./aardrijkskunde--situeren-kaarten-en-observatie-beyond.json"),
   "beyond-doorstroom/aardrijkskunde/verstedelijking-en-ruimtegebruik": () => import("./aardrijkskunde--verstedelijking-en-ruimtegebruik-beyond.json"),
   "beyond-doorstroom/aardrijkskunde/verwering-karst-en-massatransport": () => import("./aardrijkskunde--verwering-karst-en-massatransport-beyond.json"),
+  "beyond-doorstroom/bedrijfseconomie/het-belang-van-een-bedrijfsstrategie-en-actuele-ontwikkelingen": () => import("./bedrijfseconomie--het-belang-van-een-bedrijfsstrategie-en-actuele-ontwikkelingen-beyond-doorstroom.json"),
   "beyond-doorstroom/bedrijfswetenschappen-en-recht/aankopen-boeken-facturen-kortingen-kosten-en-btw": () => import("./bedrijfswetenschappen-en-recht--aankopen-boeken-facturen-kortingen-kosten-en-btw-beyond-doorstroom.json"),
   "beyond-doorstroom/bedrijfswetenschappen-en-recht/de-arbeidsovereenkomst-begin-schorsing-en-einde": () => import("./bedrijfswetenschappen-en-recht--de-arbeidsovereenkomst-begin-schorsing-en-einde-beyond-doorstroom.json"),
   "beyond-doorstroom/bedrijfswetenschappen-en-recht/de-balans-voor-financiele-analyse": () => import("./bedrijfswetenschappen-en-recht--de-balans-voor-financiele-analyse-beyond-doorstroom.json"),

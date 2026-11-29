@@ -85,6 +85,14 @@ export const vaknoten: Record<string, string> = {
     "andere richting, dan zit de statistiek die jij nodig hebt gewoon in " +
     "wiskunde gevorderd.",
 
+  "beyond-doorstroom/bedrijfseconomie":
+    "Dit vak is voor de richting economie-wiskunde. Het volgt het examen " +
+    "bedrijfseconomie: fiscaliteit en boekhouden telt voor 50 procent, " +
+    "financieel beleid voor 30 procent en strategische planning voor 20 " +
+    "procent. Je krijgt het rekeningstelsel en een formularium erbij. De " +
+    "leerstof is dezelfde als in dat stuk van bedrijfswetenschappen en recht, " +
+    "dus de vragen en bundels zijn ook dezelfde. Hou een rekenmachine bij de hand.",
+
   "beyond-doorstroom/bedrijfswetenschappen-en-recht":
     "Dit vak is enkel voor de richting bedrijfswetenschappen. Het volgt het " +
     "examen bedrijfswetenschappen en recht: belastingen en boekhouden, " +

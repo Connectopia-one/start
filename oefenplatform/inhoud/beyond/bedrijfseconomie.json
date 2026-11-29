@@ -1,0 +1,216 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Het belang van een bedrijfsstrategie en actuele ontwikkelingen",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat beschrijft de missie van een onderneming?",
+          "opties": [
+            "waarom ze bestaat en wat ze doet",
+            "hoeveel winst ze volgend jaar wil maken",
+            "in welk land haar magazijn ligt",
+            "hoeveel werknemers ze in dienst heeft"
+          ],
+          "antwoord": 0,
+          "uitleg": "De missie gaat over het bestaansrecht van de onderneming en blijft lang hetzelfde."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat beschrijft de visie van een onderneming?",
+          "opties": [
+            "waar ze in de toekomst wil staan",
+            "wat ze vandaag verkoopt en aan wie",
+            "wie vandaag haar leveranciers zijn",
+            "hoeveel ze vorig jaar heeft verdiend"
+          ],
+          "antwoord": 0,
+          "uitleg": "De visie is een toekomstbeeld, bijvoorbeeld: in 2030 de meest duurzame bakkerij van de streek zijn."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de bedrijfsstrategie?",
+          "opties": [
+            "het plan om van de missie naar de visie te gaan",
+            "de lijst met alle klanten en al hun bestellingen",
+            "het organigram met alle afdelingen en chefs",
+            "de jaarrekening van het voorbije boekjaar"
+          ],
+          "antwoord": 0,
+          "uitleg": "De strategie zegt welke doelen en acties de onderneming kiest om haar toekomstbeeld te halen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De visie beschrijft hoe de onderneming er vandaag voor staat.",
+          "antwoord": false,
+          "uitleg": "De visie beschrijft de gewenste toekomst, niet de toestand van vandaag."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een missie verandert meestal elk jaar.",
+          "antwoord": false,
+          "uitleg": "Een missie blijft lang hetzelfde. De doelen en acties van de strategie kunnen wel elk jaar veranderen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is een bedrijfsstrategie belangrijk? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "iedereen in de onderneming werkt in dezelfde richting",
+            "geld, tijd en mensen gaan naar de juiste keuzes",
+            "de onderneming hoeft dan geen boekhouding meer te voeren",
+            "er zijn dan geen concurrenten meer op de markt"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Een strategie geeft richting. Ze verandert niets aan de wettelijke boekhouding en ze haalt de concurrentie niet weg."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke aspecten bepalen de bedrijfsstrategie? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "de doelgroep",
+            "de concurrentie",
+            "de middelen van de onderneming",
+            "de kleur van de bureaustoelen"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Ook de producten en de omgeving spelen mee. De kleur van de stoelen niet."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een goede strategie houdt rekening met wat er buiten de onderneming gebeurt.",
+          "antwoord": true,
+          "uitleg": "De omgeving verandert: prijzen, wetten, technologie, wat klanten willen. Een strategie die daar blind voor is, loopt vast."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Als een strategie eenmaal op papier staat, moet je ze nooit meer aanpassen.",
+          "antwoord": false,
+          "uitleg": "Bij nieuwe ontwikkelingen stuurt een onderneming haar doelen en acties bij. De missie blijft meestal wel hetzelfde."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelen we met een actuele ontwikkeling?",
+          "opties": [
+            "een verandering in de omgeving die nu speelt",
+            "een nieuwe afdeling die het bedrijf zelf opricht",
+            "een fout die de boekhouder in het journaal maakte",
+            "het jaarlijkse personeelsfeest van de onderneming"
+          ],
+          "antwoord": 0,
+          "uitleg": "Actuele ontwikkelingen komen van buiten: stijgende prijzen, een nieuwe wet, een nieuwe technologie, een trend bij klanten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "De energieprijzen stijgen sterk. Welke beslissing is een logische reactie van een bakkerij?",
+          "opties": [
+            "investeren in zuinigere ovens",
+            "de missie van de bakkerij volledig schrappen",
+            "stoppen met het bijhouden van de voorraad",
+            "alle prijzen van alle concurrenten overnemen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ook zonnepanelen zijn een goede keuze. Hogere energiekosten drukken de winst. Door zuiniger te werken of zelf stroom op te wekken, beperkt de bakkerij die kosten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een strengere wet op plastic verpakkingen komt eraan. Voor wie is dat een belangrijke actuele ontwikkeling?",
+          "opties": [
+            "een maker van plastic flessen",
+            "een kapper die enkel haar knipt",
+            "een advocatenkantoor in de stad",
+            "een rijschool met drie lesauto's"
+          ],
+          "antwoord": 0,
+          "uitleg": "De maker moet misschien andere materialen kiezen of investeren in recyclage. Voor de anderen verandert er weinig."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Steeds meer mensen kopen online. Welke beslissing past bij die ontwikkeling voor een kledingwinkel?",
+          "opties": [
+            "een webshop starten naast de winkel",
+            "de openingsuren van de winkel inkorten zonder meer",
+            "de winkel een nieuwe naam geven",
+            "stoppen met reclame maken"
+          ],
+          "antwoord": 0,
+          "uitleg": "De winkel volgt de klant: wie online koopt, moet de winkel ook online kunnen vinden."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De rente op leningen stijgt. Dat kan een onderneming doen twijfelen aan een grote investering met geleend geld.",
+          "antwoord": true,
+          "uitleg": "Een hogere rente maakt lenen duurder, dus een investering met vreemd vermogen brengt minder op."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Actuele ontwikkelingen hebben alleen invloed op grote ondernemingen, niet op kleine.",
+          "antwoord": false,
+          "uitleg": "Ook een kleine zaak merkt stijgende prijzen, nieuwe regels of ander koopgedrag, soms zelfs sneller."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke ontwikkelingen zijn technologisch? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "artificiële intelligentie die klantvragen beantwoordt",
+            "betalen met de smartphone",
+            "een stijging van de btw op een product",
+            "meer oudere mensen in de bevolking"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Een btw-stijging is een wettelijke en fiscale verandering. Meer ouderen is een maatschappelijke ontwikkeling."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "De bevolking vergrijst: er komen meer oudere mensen bij. Welke onderneming kan daar het meest op inspelen?",
+          "opties": [
+            "een thuiszorgdienst",
+            "een winkel in babykleding",
+            "een speelgoedwinkel",
+            "een studentenkot-verhuurder"
+          ],
+          "antwoord": 0,
+          "uitleg": "Meer ouderen betekent meer vraag naar zorg aan huis."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een actuele ontwikkeling kan voor de ene onderneming een kans zijn en voor de andere een bedreiging.",
+          "antwoord": true,
+          "uitleg": "Meer online kopen helpt een webshop, maar kan een winkel zonder website klanten kosten."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het juiste woord in. Het toekomstbeeld van een onderneming noem je haar ...",
+          "antwoord": [
+            "visie",
+            "de visie"
+          ],
+          "uitleg": "De missie zegt waarom de onderneming bestaat, de visie waar ze naartoe wil."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een leverancier uit het buitenland kan door een conflict niet meer leveren. Wat is een verstandige beslissing?",
+          "opties": [
+            "een tweede leverancier zoeken",
+            "gewoon wachten en niets veranderen",
+            "de verkoopprijs van alles halveren",
+            "de boekhouding tijdelijk stopzetten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Liefst een leverancier dichterbij. Door niet van één leverancier af te hangen, verkleint de onderneming het risico bij problemen in de wereld."
+        }
+      ]
+    }
+  ]
+}

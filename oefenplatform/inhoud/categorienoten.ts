@@ -200,9 +200,8 @@ export const categorienoten: Record<string, Categorienoot> = {
     // Kims usb-stick (E:\vakfiches examencommissie). Kim, 9 november: Duits,
     // Spaans en taalwetenschappen bieden we voorlopig niet aan, dus die staan
     // hier ook niet. Tel dit na in plaats van de zin van de vorige keer over
-    // te nemen.
-    komtNog:
-      "Nog in de maak: bedrijfseconomie.",
+    // te nemen. 29 november 2026: bedrijfseconomie staat erbij, dus er komt
+    // niets meer bij en de regel "Nog in de maak" valt weg.
   },
 };
 

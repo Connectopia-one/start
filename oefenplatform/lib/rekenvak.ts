@@ -21,6 +21,7 @@ const REKENVAKKEN = [
   "toegepaste-economie",
   "economie-en-bedrijfswetenschappen",
   "bedrijfswetenschappen-en-recht",
+  "bedrijfseconomie",
   "samenleving-en-economie",
   "sociale-en-gedragswetenschappen",
   "gezondheid-zorg-en-welzijn",

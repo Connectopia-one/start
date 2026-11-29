@@ -62,6 +62,22 @@ function bundelVak(vakSlug: string, niveau: string): string {
     : vakSlug;
 }
 
+/*
+  Bedrijfseconomie (economie-wiskunde) heeft dezelfde leerdoelen als
+  bedrijfswetenschappen en recht, op één eigen hoofdstuk na. De gekopieerde
+  hoofdstukken vinden hun klikbare bundel dus bij bedrijfswetenschappen en
+  recht (Kim, 29 november 2026).
+*/
+const LEENT_BUNDELS: Record<string, string> = {
+  bedrijfseconomie: "bedrijfswetenschappen-en-recht",
+};
+
+function zoekBundel(vakSlug: string, hoofdstukTitel: string, niveau: string) {
+  const eigen = KLIKBARE_BUNDELS[bundelSleutel(vakSlug, hoofdstukTitel, niveau)];
+  if (eigen || !LEENT_BUNDELS[vakSlug]) return eigen;
+  return KLIKBARE_BUNDELS[bundelSleutel(LEENT_BUNDELS[vakSlug], hoofdstukTitel, niveau)];
+}
+
 export function bundelSleutel(
   vakSlug: string,
   hoofdstukTitel: string,
@@ -76,8 +92,7 @@ export async function laadKlikbareBundel(
   hoofdstukTitel: string,
   niveau: string,
 ): Promise<KlikbareBundel | null> {
-  const laden =
-    KLIKBARE_BUNDELS[bundelSleutel(vakSlug, hoofdstukTitel, niveau)];
+  const laden = zoekBundel(vakSlug, hoofdstukTitel, niveau);
   if (!laden) return null;
   const mod = await laden();
   return mod.default as KlikbareBundel;
@@ -89,9 +104,7 @@ export function heeftKlikbareBundel(
   hoofdstukTitel: string,
   niveau: string,
 ): boolean {
-  return Boolean(
-    KLIKBARE_BUNDELS[bundelSleutel(vakSlug, hoofdstukTitel, niveau)],
-  );
+  return Boolean(zoekBundel(vakSlug, hoofdstukTitel, niveau));
 }
 
 /*
