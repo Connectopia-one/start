@@ -1160,3 +1160,226 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Het zelfconcept: zelfbeeld en zelfwaardering — deel 1, vraag 6: `toets-9-op-10.svg` — Een rekentoets met 9 op 10 en een leerling die zegt: ik kan niks van rekenen
   - vraag: Iemand kan goed rekenen maar zegt dat hij er niets van kan. Welk zelfbeeld is dat?
 
+## boost-dubbele-finaliteit/aardrijkskunde.json
+
+- Waar ligt het, en hoe weet je dat? — deel 1, vraag 6: `aardrijkskunde-boost/poolcirkels.svg` (hergebruikt uit een ander vak)
+  - vraag: Op welke breedte liggen de poolcirkels?
+- Waar ligt het, en hoe weet je dat? — deel 1, vraag 20: `aardrijkskunde-boost/kwadranten.svg` (hergebruikt uit een ander vak)
+  - vraag: Een plaats met coördinaten 15° ZB en 47° WL ligt op het zuidelijk halfrond, ten westen van de nulmeridiaan.
+- Waar ligt het, en hoe weet je dat? — deel 2, vraag 1: `aardrijkskunde-boost/mercator-raster.svg` (hergebruikt uit een ander vak)
+  - vraag: Op een gewone schoolwereldkaart lijkt Groenland ongeveer even groot als Afrika. Hoe komt dat?
+- Waar ligt het, en hoe weet je dat? — deel 2, vraag 10: `aardrijkskunde-boost/twee-ritten.svg` (hergebruikt uit een ander vak)
+  - vraag: Dezelfde 55 kilometer voelt korter in een koele auto over de snelweg dan in een warme auto over kleine wegen. Over welke afstand gaat dat?
+- Waar wonen de mensen? — deel 1, vraag 6: `aardrijkskunde-boost/foto-sahara.webp` (hergebruikt uit een ander vak)
+  - vraag: De Sahara is dunbevolkt vooral omdat er te weinig neerslag valt.
+- Waar wonen de mensen? — deel 1, vraag 7: `aardrijkskunde-boost/nijlvallei.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom wonen er in de Nijlvallei zoveel mensen op een smalle strook?
+- Waar wonen de mensen? — deel 1, vraag 11: `aardrijkskunde-boost/twee-spreidingen.svg` (hergebruikt uit een ander vak)
+  - vraag: Twee gebieden hebben dezelfde bevolkingsdichtheid, maar in het ene wonen alle mensen in drie steden en in het andere overal verspreid. Wat besluit je?
+- Waar wonen de mensen? — deel 1, vraag 14: `aardrijkskunde-boost/foto-toendra.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom is het noorden van Canada zo dunbevolkt?
+- Waar wonen de mensen? — deel 1, vraag 16: `aardrijkskunde-boost/foto-nijldelta.webp` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de vruchtbare vlakte die een rivier afzet waar ze in zee uitmondt?
+- Waar wonen de mensen? — deel 1, vraag 18: `aardrijkskunde-boost/foto-nijl-nacht.webp` (hergebruikt uit een ander vak)
+  - vraag: Op een kaart valt op dat de bevolking van Egypte in een smalle lijn ligt. Hoe noem je zo'n verspreiding?
+- Hoe een bevolking verandert — deel 1, vraag 9: `aardrijkskunde-boost/histogram-brede-basis.svg` (hergebruikt uit een ander vak)
+  - vraag: Een leeftijdshistogram heeft een heel brede basis en loopt snel smal toe. Wat zegt dat?
+- Hoe een bevolking verandert — deel 1, vraag 11: `aardrijkskunde-boost/histogram-inkeping.svg` (hergebruikt uit een ander vak)
+  - vraag: Een inkeping halverwege een leeftijdshistogram schuift na een paar jaar vanzelf weer dicht.
+- Stad en platteland — deel 1, vraag 4: `aardrijkskunde-boost/stad-naar-dorp.svg` (hergebruikt uit een ander vak)
+  - vraag: Een gezin verhuist van de stad naar een dorp twintig kilometer verderop, voor een tuin en een rustiger straat. Hoe noem je dat?
+- Stad en platteland — deel 1, vraag 20: `aardrijkskunde-boost/bedrijf-snelweg.svg` (hergebruikt uit een ander vak)
+  - vraag: Een bedrijf kiest voor een terrein vlak bij een snelwegafrit buiten de stad. Waarom?
+- Stad en platteland — deel 2, vraag 16: `aardrijkskunde-boost/temperatuur-stad.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe heet het verschijnsel waarbij het in een stad meetbaar warmer is dan op het platteland eromheen?
+- Stad en platteland — deel 2, vraag 19: `aardrijkskunde-boost/gemeente-1970-nu.svg` (hergebruikt uit een ander vak)
+  - vraag: Je vergelijkt twee luchtfoto's van dezelfde gemeente uit 1970 en nu. Waaraan zie je verstedelijking het snelst?
+- Grondstoffen, energie en industrie — deel 1, vraag 1: `aardrijkskunde-boost/groeve-en-mijn.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat is het verschil tussen een groeve en een mijn?
+- Grondstoffen, energie en industrie — deel 1, vraag 2: `aardrijkskunde-boost/foto-dagbouw.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom kiest een bedrijf voor dagbouw als dat kan?
+- Grondstoffen, energie en industrie — deel 1, vraag 7: `aardrijkskunde-boost/foto-windmolens-zee.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom staan windmolenparken in België vooral op de Noordzee en in open landschap?
+- Grondstoffen, energie en industrie — deel 1, vraag 9: `aardrijkskunde-boost/foto-zonnepark.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom liggen zonneparken vooral in gebieden met veel zonuren?
+- Grondstoffen, energie en industrie — deel 1, vraag 16: `aardrijkskunde-boost/stuwdam.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je energiecentrales die stroom maken uit stromend water in een stuwdam?
+- Grondstoffen, energie en industrie — deel 2, vraag 4: `aardrijkskunde-boost/haven-chemie.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom liggen de grote chemische bedrijven van ons land in en rond de haven van Antwerpen?
+- Grondstoffen, energie en industrie — deel 2, vraag 12: `aardrijkskunde-boost/kledingketen.svg` (hergebruikt uit een ander vak)
+  - vraag: Een fabrikant van kleding laat naaien in een land met lage lonen en verkoopt in Europa. Wat zegt dat over productie en afzetmarkt?
+- Grondstoffen, energie en industrie — deel 2, vraag 20: `aardrijkskunde-boost/foto-haven.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom is een haven zo belangrijk voor de industrie van een land?
+- Landbouw, handel en toerisme — deel 1, vraag 3: `aardrijkskunde-boost/intensief-extensief.svg` (hergebruikt uit een ander vak)
+  - vraag: Intensieve landbouw haalt per hectare meer op dan extensieve landbouw.
+- Landbouw, handel en toerisme — deel 1, vraag 4: `aardrijkskunde-boost/foto-rijstterrassen.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom wordt rijst vooral in Zuid- en Oost-Azië geteeld?
+- Landbouw, handel en toerisme — deel 1, vraag 8: `aardrijkskunde-boost/foto-serres-almeria.webp` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de landbouwtak die zich met groenten, fruit en sierteelt bezighoudt, vaak in serres?
+- Landbouw, handel en toerisme — deel 1, vraag 15: `aardrijkskunde-boost/foto-ontbossing.webp` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je het kappen van bos om er landbouwgrond of weiland van te maken?
+- Landbouw, handel en toerisme — deel 2, vraag 5: `aardrijkskunde-boost/wintersport-hoogte.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom ligt wintersporttoerisme vooral in hooggebergte?
+- Landbouw, handel en toerisme — deel 2, vraag 17: `aardrijkskunde-boost/distributie-snelweg.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom liggen veel grote distributiecentra langs autosnelwegen in plaats van in de stad?
+- Mondialisering — deel 1, vraag 4: `aardrijkskunde-boost/gsm-keten.svg` (hergebruikt uit een ander vak)
+  - vraag: Een gsm bevat metalen uit Congo, wordt ontworpen in de Verenigde Staten en gemonteerd in Azië. Van welke vorm van mondialisering is dat een voorbeeld?
+- Mondialisering — deel 1, vraag 8: `aardrijkskunde-boost/container.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de metalen bak waarin vracht over zee, spoor en weg vervoerd wordt zonder overladen?
+- Mondialisering — deel 2, vraag 9: `aardrijkskunde-boost/verpleegkundigen.svg` (hergebruikt uit een ander vak)
+  - vraag: Een Afrikaans land leidt verpleegkundigen op, en velen vertrekken naar Europa. Wat gebeurt er?
+- Mondialisering — deel 2, vraag 14: `aardrijkskunde-boost/lege-streek.svg` (hergebruikt uit een ander vak)
+  - vraag: Een streek in Zuid-Europa loopt leeg omdat jongeren naar de steden en naar het buitenland trekken. Welke gevolgen verwacht je? (meerdere antwoorden mogelijk)
+- Duurzaam omgaan met de ruimte — deel 1, vraag 14: `aardrijkskunde-boost/akker-wordt-terrein.svg` (hergebruikt uit een ander vak)
+  - vraag: Een gemeente legt een nieuw bedrijventerrein aan op akkerland. Vanuit welke P is dat het moeilijkst te verdedigen?
+- Duurzaam omgaan met de ruimte — deel 1, vraag 17: `aardrijkskunde-boost/compact-of-verspreid.svg` (hergebruikt uit een ander vak)
+  - vraag: Duurzaam ruimtegebruik betekent dat je met dezelfde oppervlakte meer doet, in plaats van telkens nieuwe ruimte aan te snijden.
+- Duurzaam omgaan met de ruimte — deel 2, vraag 1: `aardrijkskunde-boost/versnippering.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom is versnippering van de open ruimte een probleem voor de natuur?
+- Duurzaam omgaan met de ruimte — deel 2, vraag 15: `aardrijkskunde-boost/verharding-regen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom is verharding een probleem bij hevige regen?
+- Het versterkte broeikaseffect — deel 1, vraag 13: `aardrijkskunde-boost/broeikas-schema.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat doen broeikasgassen met de warmte die de aarde uitstraalt?
+- Het versterkte broeikaseffect — deel 2, vraag 4: `aardrijkskunde-boost/foto-gletsjer-smelt.webp` (hergebruikt uit een ander vak)
+  - vraag: Waarom stijgt de zeespiegel door de opwarming?
+- Het versterkte broeikaseffect — deel 2, vraag 5: `aardrijkskunde-boost/landijs-zeeijs.svg` (hergebruikt uit een ander vak)
+  - vraag: Als drijvend zee-ijs smelt, stijgt daardoor de zeespiegel.
+- Het versterkte broeikaseffect — deel 2, vraag 9: `aardrijkskunde-boost/foto-orkaan.webp` (hergebruikt uit een ander vak)
+  - vraag: Welke extreme weerfenomenen worden met de opwarming in verband gebracht? (meerdere antwoorden mogelijk)
+- Het versterkte broeikaseffect — deel 2, vraag 18: `aardrijkskunde-boost/co2-grafiek.svg` (hergebruikt uit een ander vak)
+  - vraag: Je krijgt een grafiek van de CO₂-hoeveelheid in de lucht sinds 1960. Waarop let je bij het lezen?
+- Een geografisch onderzoek voeren — deel 1, vraag 11: `aardrijkskunde-boost/systeemdenkschema.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat toont een systeemdenkschema in een onderzoek?
+- Een geografisch onderzoek voeren — deel 2, vraag 7: `aardrijkskunde-boost/kaartlagen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom zou je een kaartlaag transparant maken?
+- Een geografisch onderzoek voeren — deel 2, vraag 9: `aardrijkskunde-boost/overstroming-wijk.svg` (hergebruikt uit een ander vak)
+  - vraag: Je legt de laag met overstromingsgevoelige gebieden over een luchtfoto van je wijk. Wat onderzoek je?
+- Het historisch referentiekader — deel 1, vraag 2: `geschiedenis-boost/tijdbalk-periodes.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke periode komt meteen na de klassieke oudheid?
+- Het historisch referentiekader — deel 1, vraag 13: `geschiedenis-boost/vier-domeinen.svg` (hergebruikt uit een ander vak)
+  - vraag: In welk maatschappelijk domein hoort een godsdienst thuis?
+- Het historisch referentiekader — deel 2, vraag 2: `geschiedenis-boost/ruraal-stedelijk.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat betekent 'ruraal'?
+- Het historisch referentiekader — deel 2, vraag 8: `geschiedenis-boost/tijdbalk-476.svg` (hergebruikt uit een ander vak)
+  - vraag: Het einde van het West-Romeinse Rijk wordt gebruikt als grens tussen de klassieke oudheid en de middeleeuwen.
+- Van Rome naar de Franken — deel 1, vraag 14: `geschiedenis-boost/erfrecht-verdeling.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat houdt het Frankische erfrecht in?
+- Van Rome naar de Franken — deel 2, vraag 12: `geschiedenis-boost/verdun-drie-delen.svg` (hergebruikt uit een ander vak)
+  - vraag: Is het Verdrag van Verdun een voorbeeld van eenheid of van verdeeldheid?
+- Standen, domein en stad — deel 1, vraag 14: `geschiedenis-boost/drieslagstelsel.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je het deel van de grond dat een jaar niet bewerkt wordt om te herstellen?
+- Standen, domein en stad — deel 1, vraag 20: `geschiedenis-boost/drie-standen-prent.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom is de voorstelling van de drie standen zelf een bron die je kritisch moet bekijken?
+- Standen, domein en stad — deel 2, vraag 2: `geschiedenis-boost/stad-aan-rivier.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom ontstonden veel steden aan een rivier?
+- Standen, domein en stad — deel 2, vraag 13: `geschiedenis-boost/belfort-en-kerk.svg` (hergebruikt uit een ander vak)
+  - vraag: Het belfort was het wereldlijke tegenbeeld van de kerktoren: het luidde de klok van de stad en bewaarde haar oorkonden.
+- Geloof, kunst en macht in de middeleeuwen — deel 1, vraag 14: `geschiedenis-boost/bogen-rond-spits.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de boog met een punt bovenaan, kenmerkend voor de gotiek?
+- Geloof, kunst en macht in de middeleeuwen — deel 2, vraag 12: `geschiedenis-boost/zijderoute.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de handelswegen die het Westen met China verbonden?
+- De 'Nieuwe' Wereld en de driehoekshandel — deel 1, vraag 3: `geschiedenis-boost/astrolabium.svg` (hergebruikt uit een ander vak)
+  - vraag: Welk instrument gebruikte een zeevaarder om op open zee zijn breedtegraad te bepalen?
+- De 'Nieuwe' Wereld en de driehoekshandel — deel 2, vraag 1: `geschiedenis-boost/driehoekshandel.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke drie hoekpunten had de driehoekshandel?
+- De 'Nieuwe' Wereld en de driehoekshandel — deel 2, vraag 3: `geschiedenis-boost/driehoekshandel-oversteek.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noemt men de oversteek van Afrika naar Amerika in de driehoekshandel?
+- Humanisme, Reformatie, renaissance en barok — deel 1, vraag 4: `geschiedenis-boost/drukpers.svg` (hergebruikt uit een ander vak)
+  - vraag: De boekdrukkunst hielp de ideeën van de humanisten snel verspreiden.
+- Humanisme, Reformatie, renaissance en barok — deel 1, vraag 9: `geschiedenis-boost/kerkdeur-stellingen.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke monnik hing in 1517 zijn stellingen tegen de aflaathandel op?
+- Humanisme, Reformatie, renaissance en barok — deel 2, vraag 3: `geschiedenis-boost/perspectief.svg` (hergebruikt uit een ander vak)
+  - vraag: Het perspectief laat toe om op een plat vlak de indruk van diepte te wekken.
+- Vorsten, opstand en de Verlichting — deel 1, vraag 3: `geschiedenis-boost/zonne-embleem.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke Franse koning noemde men de Zonnekoning?
+- Vorsten, opstand en de Verlichting — deel 2, vraag 3: `geschiedenis-boost/drie-machten.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke filosoof verdedigde de scheiding der machten?
+- Amerika, Frankrijk en de industriële omwenteling — deel 1, vraag 9: `geschiedenis-boost/burcht-parijs.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke gevangenis in Parijs werd op 14 juli 1789 bestormd?
+- Amerika, Frankrijk en de industriële omwenteling — deel 2, vraag 3: `geschiedenis-boost/stoommachine.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke machine zette warmte om in beweging en dreef de fabrieken aan?
+- Het Ottomaanse Rijk en samenlevingen vergelijken — deel 1, vraag 18: `geschiedenis-boost/moskee-koepels.svg` (hergebruikt uit een ander vak)
+  - vraag: Waaraan herken je Ottomaanse bouwkunst?
+- Het Ottomaanse Rijk en samenlevingen vergelijken — deel 2, vraag 18: `geschiedenis-boost/anachronisme.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat is een anachronisme?
+- Redeneren met historische bronnen — deel 1, vraag 4: `geschiedenis-boost/bron-oud-nieuw.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat is het verschil tussen een primaire en een secundaire bron?
+- Redeneren met historische bronnen — deel 1, vraag 14: `geschiedenis-boost/scherven-en-munt.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je een bron die geen woorden gebruikt maar een voorwerp of gebouw is?
+- Micro-organismen, het microbioom en bewaring — deel 2, vraag 1: `biologie-boost/gist-deeg.svg` (hergebruikt uit een ander vak)
+  - vraag: Welk micro-organisme laat brood rijzen?
+- Voortplanting en de hormonale regeling — deel 1, vraag 5: `biologie-boost/cyclus-28-dagen.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je het vrijkomen van de eicel uit de eierstok, rond het midden van de cyclus?
+- Voortplanting en de hormonale regeling — deel 1, vraag 18: `biologie-boost/vrouwelijke-organen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waar vindt de bevruchting normaal plaats?
+- Mengsels en zuivere stoffen — deel 1, vraag 1: `chemie-boost/deeltjes-stof-mengsel.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat is een zuivere stof?
+- Mengsels en zuivere stoffen — deel 1, vraag 5: `chemie-boost/suspensie-sap.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je een mengsel van vaste deeltjes die zweven in een vloeistof?
+- Mengsels en zuivere stoffen — deel 2, vraag 11: `natuurwetenschappen-boost/chromatografie.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat gebeurt er bij chromatografie?
+- Chemische formules en chemische reacties — deel 1, vraag 13: `chemie-boost/grafiet-diamant.svg` (hergebruikt uit een ander vak)
+  - vraag: Grafiet en diamant zijn allebei opgebouwd uit koolstof. Hoe komt het dat ze zo verschillen?
+- Chemische formules en chemische reacties — deel 2, vraag 1: `chemie-boost/balans-gesloten-fles.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat zegt de wet van behoud van massa?
+- Chemische formules en chemische reacties — deel 2, vraag 12: `chemie-boost/balans-gesloten-fles.svg` (hergebruikt uit een ander vak)
+  - vraag: Je verbrandt magnesium in een afgesloten vat en weegt opnieuw. Wat lees je af?
+- Chemische formules en chemische reacties — deel 2, vraag 14: `chemie-boost/energiediagram-as.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke assen staan er op een energiediagram van een reactie?
+- De bouw van het atoom en het periodiek systeem — deel 1, vraag 1: `chemie-boost/atoommodel.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke deeltjes zitten in de atoomkern?
+- De bouw van het atoom en het periodiek systeem — deel 1, vraag 8: `chemie-boost/kern-stadion.svg` (hergebruikt uit een ander vak)
+  - vraag: Waar zit bijna de hele massa van een atoom?
+- De bouw van het atoom en het periodiek systeem — deel 2, vraag 19: `chemie-boost/pse-kolom.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je een verticale kolom in het periodiek systeem?
+- Energieomzettingen, vermogen en rendement — deel 1, vraag 8: `fysica-boost/bal-valt-muur.svg` (hergebruikt uit een ander vak)
+  - vraag: Welke energieomzetting gebeurt er bij een vallende steen?
+- Warmte, faseovergangen en inwendige energie — deel 2, vraag 5: `fysica-boost/fasen-driehoek.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe noem je de overgang van vast rechtstreeks naar gas?
+- Warmte, faseovergangen en inwendige energie — deel 2, vraag 11: `fysica-boost/opwarmingscurve.svg` (hergebruikt uit een ander vak)
+  - vraag: Een smeltcurve van een zuivere stof heeft een vlak stuk. Wat gebeurt er in dat stuk?
+- Kracht als vector en bewegingstoestand — deel 1, vraag 13: `fysica-boost/boek-op-tafel.svg` (hergebruikt uit een ander vak)
+  - vraag: Een boek ligt stil op een tafel. Welke krachten werken erop?
+- Kracht als vector en bewegingstoestand — deel 1, vraag 14: `fysica-boost/parachutist.svg` (hergebruikt uit een ander vak)
+  - vraag: Een parachutist valt na een tijdje met een constante snelheid. Wat weet je dan?
+- Kracht als vector en bewegingstoestand — deel 2, vraag 8: `natuurwetenschappen-boost/krachten-90-graden.svg` (hergebruikt uit een ander vak)
+  - vraag: Twee krachten van \(30\) en \(40\) newton werken op hetzelfde punt en maken een hoek van \(90\) graden. Hoe groot is de resultante?
+- Druk in het dagelijkse leven — deel 1, vraag 4: `fysica-boost/sneeuwschoenen.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom zak je met sneeuwschoenen minder diep weg in de sneeuw?
+- Druk in het dagelijkse leven — deel 1, vraag 16: `fysica-boost/blok-twee-zijden.svg` (hergebruikt uit een ander vak)
+  - vraag: Je legt dezelfde baksteen eerst op zijn platte kant en dan op zijn smalle kant. Wat verandert er?
+- Druk in het dagelijkse leven — deel 2, vraag 1: `fysica-boost/gas-deeltjes-vat.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoe ontstaat de druk van een gas volgens het deeltjesmodel?
+- Druk in het dagelijkse leven — deel 2, vraag 16: `natuurwetenschappen-boost/ballon-koelkast.svg` (hergebruikt uit een ander vak)
+  - vraag: Waarom loopt een ballon die je in de koelkast legt, wat leeg?
+- Elektriciteit, de wet van Ohm en veiligheid — deel 1, vraag 4: `natuurwetenschappen-boost/kring-12-volt.svg` (hergebruikt uit een ander vak)
+  - vraag: Je legt \(12\) volt over een weerstand van \(4\) ohm. Hoe groot is de stroomsterkte?
+- Elektriciteit, de wet van Ohm en veiligheid — deel 2, vraag 20: `natuurwetenschappen-boost/stekkerdoos-vol.svg` (hergebruikt uit een ander vak)
+  - vraag: Je zekering slaat af zodra je de wasmachine en de oven samen aanzet. Wat is er aan de hand?
+- Een opgave aanpakken: van context naar wiskunde — deel 1, vraag 12: `wiskunde-boost/ladder-muur.svg` (hergebruikt uit een ander vak)
+  - vraag: Een opgave geeft een tekening met een ladder tegen een muur. Wat doe je eerst?
+- Een opgave aanpakken: van context naar wiskunde — deel 2, vraag 7: `wiskunde-boost/toren-kijkhoek.svg` (hergebruikt uit een ander vak)
+  - vraag: Een opgave vraagt de hoogte van een toren uit de kijkhoek en de afstand. Welk plan past?
+- Ordenen, afronden en intervallen — deel 1, vraag 13: `wiskunde-boost/weegschaal-2-5.svg` (hergebruikt uit een ander vak)
+  - vraag: Een weegschaal geeft \(2{,}5\) kilogram en rondt af op honderd gram. Tussen welke waarden ligt het echte gewicht?
+- Ordenen, afronden en intervallen — deel 2, vraag 11: `wiskunde-boost/aarde-zon.svg` (hergebruikt uit een ander vak)
+  - vraag: De afstand aarde-zon is ongeveer \(1{,}5 \cdot 10^{11}\) meter. Hoeveel kilometer is dat?
+- Rechten, vlakken en gelijkvormigheid — deel 1, vraag 13: `wiskunde-boost/balk.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoeveel ribben heeft een balk?
+- Rechten, vlakken en gelijkvormigheid — deel 2, vraag 5: `wiskunde-boost/kaart-8cm.svg` (hergebruikt uit een ander vak)
+  - vraag: Op een kaart met schaal \(1 : 25\,000\) meet een weg \(8\) centimeter. Hoe lang is die weg in het echt?
+- Pythagoras en de rechthoekige driehoek — deel 1, vraag 6: `wiskunde-boost/ladder-5-3.svg` (hergebruikt uit een ander vak)
+  - vraag: Een ladder van \(5\) meter staat met de voet \(3\) meter van de muur. Hoe hoog reikt hij?
+- Pythagoras en de rechthoekige driehoek — deel 2, vraag 4: `wiskunde-boost/boom-kijkhoek.svg` (hergebruikt uit een ander vak)
+  - vraag: Je kent de kijkhoek naar de top van een boom en je afstand tot de boom. Welk goniometrisch getal gebruik je?
+- Functies en de rechte — deel 1, vraag 11: `wiskunde-boost/tabel-4-7-10.svg` (hergebruikt uit een ander vak)
+  - vraag: Een tabel geeft bij \(x = 1, 2, 3\) de waarden \(4\), \(7\), \(10\). Wat voor groei is dat?
+- Functies en de rechte — deel 2, vraag 9: `wiskunde-boost/fietser-5km.svg` (hergebruikt uit een ander vak)
+  - vraag: Een fietser rijdt aan \(18\) kilometer per uur en is al \(5\) kilometer ver. Welk voorschrift hoort bij de afgelegde weg?
+- Telproblemen met boom- en venndiagram — deel 1, vraag 10: `wiskunde-boost/menu-3-4-2.svg` (hergebruikt uit een ander vak)
+  - vraag: Een menu heeft 3 voorgerechten, 4 hoofdgerechten en 2 desserts. Hoeveel menu's kan je samenstellen?
+- Telproblemen met boom- en venndiagram — deel 2, vraag 5: `wiskunde-boost/venn-25-sport.svg` (hergebruikt uit een ander vak)
+  - vraag: In een klas van 25 doen er 14 aan voetbal en 11 aan zwemmen; 5 doen allebei. Hoeveel doen er minstens één van de twee?
+- Statistiek: voorstellingen, centrum en spreiding — deel 1, vraag 4: `wiskunde-spark/klas-fiets.svg` (hergebruikt uit een ander vak)
+  - vraag: Van 25 leerlingen komen er 10 met de fiets. Wat is de relatieve frequentie?
+

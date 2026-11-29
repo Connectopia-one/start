@@ -37,6 +37,7 @@ VAKKEN = [  # module, importbestand (vanaf inhoud/)
     ("wi_boost", "boost-doorstroom/wiskunde-gevorderd.json"),
     ("kf_boost", "boost-doorstroom/kunstbeschouwing-en-filosofie.json"),
     ("sgw_boost", "boost-doorstroom/sociale-en-gedragswetenschappen.json"),
+    ("df_boost", "boost-dubbele-finaliteit/aardrijkskunde.json"),
 ]
 
 

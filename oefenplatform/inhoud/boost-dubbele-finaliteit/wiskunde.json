@@ -147,7 +147,8 @@
             "je rekenmachine op graden zetten"
           ],
           "antwoord": 0,
-          "uitleg": "Begrijp het probleem komt voor maak een plan. Wie te snel rekent, rekent vaak het verkeerde uit."
+          "uitleg": "Begrijp het probleem komt voor maak een plan. Wie te snel rekent, rekent vaak het verkeerde uit.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/ladder-muur.svg"
         },
         {
           "type": "meerkeuze",
@@ -302,7 +303,8 @@
             "de gegevens optellen en delen door twee"
           ],
           "antwoord": 0,
-          "uitleg": "Overstaande en aanliggende rechthoekszijde samen: \\(\\tan \\alpha = \\dfrac{\\text{overstaande}}{\\text{aanliggende}}\\)."
+          "uitleg": "Overstaande en aanliggende rechthoekszijde samen: \\(\\tan \\alpha = \\dfrac{\\text{overstaande}}{\\text{aanliggende}}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/toren-kijkhoek.svg"
         },
         {
           "type": "meerkeuze",
@@ -1020,7 +1022,8 @@
             "precies op \\(2{,}5\\) kilogram"
           ],
           "antwoord": 0,
-          "uitleg": "Alles vanaf \\(2{,}45\\) rondt af naar \\(2{,}5\\), en alles onder \\(2{,}55\\) ook."
+          "uitleg": "Alles vanaf \\(2{,}45\\) rondt af naar \\(2{,}5\\), en alles onder \\(2{,}55\\) ook.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/weegschaal-2-5.svg"
         },
         {
           "type": "waarofniet",
@@ -1208,7 +1211,8 @@
             "\\(1{,}5 \\cdot 10^{12}\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Een kilometer is duizend meter, dus je deelt door \\(10^{3}\\): de exponent daalt met \\(3\\)."
+          "uitleg": "Een kilometer is duizend meter, dus je deelt door \\(10^{3}\\): de exponent daalt met \\(3\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/aarde-zon.svg"
         },
         {
           "type": "meerkeuze",
@@ -1447,7 +1451,8 @@
             "vier"
           ],
           "antwoord": 0,
-          "uitleg": "Een balk heeft \\(8\\) hoekpunten, \\(12\\) ribben en \\(6\\) zijvlakken."
+          "uitleg": "Een balk heeft \\(8\\) hoekpunten, \\(12\\) ribben en \\(6\\) zijvlakken.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/balk.svg"
         },
         {
           "type": "waarofniet",
@@ -1566,7 +1571,8 @@
             "\\(25\\) kilometer"
           ],
           "antwoord": 0,
-          "uitleg": "\\(8 \\cdot 25\\,000 = 200\\,000\\) centimeter, dus \\(2000\\) meter."
+          "uitleg": "\\(8 \\cdot 25\\,000 = 200\\,000\\) centimeter, dus \\(2000\\) meter.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/kaart-8cm.svg"
         },
         {
           "type": "meerkeuze",
@@ -1793,7 +1799,8 @@
             "\\(8\\) meter"
           ],
           "antwoord": 0,
-          "uitleg": "\\(25 - 9 = 16\\), en \\(\\sqrt{16} = 4\\)."
+          "uitleg": "\\(25 - 9 = 16\\), en \\(\\sqrt{16} = 4\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/ladder-5-3.svg"
         },
         {
           "type": "meerkeuze",
@@ -1981,7 +1988,8 @@
             "de grondformule"
           ],
           "antwoord": 0,
-          "uitleg": "Je kent de aanliggende zijde en zoekt de overstaande, en dat is precies de tangens."
+          "uitleg": "Je kent de aanliggende zijde en zoekt de overstaande, en dat is precies de tangens.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/boom-kijkhoek.svg"
         },
         {
           "type": "meerkeuze",
@@ -3571,7 +3579,8 @@
             "geen enkel herkenbaar verband"
           ],
           "antwoord": 0,
-          "uitleg": "Bij lineaire groei is het verschil per stap constant. Het voorschrift is \\(y = 3x + 1\\)."
+          "uitleg": "Bij lineaire groei is het verschil per stap constant. Het voorschrift is \\(y = 3x + 1\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/tabel-4-7-10.svg"
         },
         {
           "type": "meerkeuze",
@@ -3759,7 +3768,8 @@
             "\\(s = 23t\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Dit is de eenparig rechtlijnige beweging: de beginpositie is \\(b\\) en de snelheid is de richtingscoëfficiënt."
+          "uitleg": "Dit is de eenparig rechtlijnige beweging: de beginpositie is \\(b\\) en de snelheid is de richtingscoëfficiënt.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/fietser-5km.svg"
         },
         {
           "type": "meerkeuze",
@@ -4405,7 +4415,8 @@
             "12"
           ],
           "antwoord": 0,
-          "uitleg": "\\(3 \\cdot 4 \\cdot 2 = 24\\)."
+          "uitleg": "\\(3 \\cdot 4 \\cdot 2 = 24\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/menu-3-4-2.svg"
         },
         {
           "type": "meerkeuze",
@@ -4557,7 +4568,8 @@
             "15"
           ],
           "antwoord": 0,
-          "uitleg": "\\(14 + 11 = 25\\), min de \\(5\\) die dubbel geteld zijn."
+          "uitleg": "\\(14 + 11 = 25\\), min de \\(5\\) die dubbel geteld zijn.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/venn-25-sport.svg"
         },
         {
           "type": "meerkeuze",
@@ -4758,7 +4770,8 @@
             "\\(15\\,\\%\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\frac{10}{25} = 0{,}4 = 40\\,\\%\\)."
+          "uitleg": "\\(\\frac{10}{25} = 0{,}4 = 40\\,\\%\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-spark/klas-fiets.svg"
         },
         {
           "type": "meerkeuze",
