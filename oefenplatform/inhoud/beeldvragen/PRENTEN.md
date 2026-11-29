@@ -1558,3 +1558,28 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Licht, geluid en het elektromagnetisch spectrum — deel 2, vraag 3: `bliksem-donder.svg` — Een bliksemflits boven een veld en een stopwatch die 6,0 s aangeeft
   - vraag: Je ziet een bliksem en hoort de donder \(6{,}0\) s later. Hoe ver is het onweer ongeveer?
 
+## beyond/aardrijkskunde.json
+
+- Situeren, kaarten en observatie — deel 2, vraag 6: `poolster-oslo.svg` — Iemand in Oslo (60° NB) kijkt 's nachts naar de poolster; de hoek boven de horizon is een vraagteken
+  - vraag: Je staat in Oslo, op ongeveer 60° noorderbreedte. Hoe hoog staat de poolster er boven de horizon?
+- Situeren, kaarten en observatie — deel 2, vraag 16: `planeet-verschuift.svg` — Een sterrenhemel op drie avonden: één helder puntje schuift telkens een stukje op tussen de sterren
+  - vraag: Je ziet 's avonds een helder puntje dat niet flikkert en dat dag na dag verschuift tussen de sterren. Wat is dat waarschijnlijk?
+- Het heelal: ontstaan en afstanden — deel 2, vraag 3: `zonlicht-8-minuten.svg` — De zon en de aarde met een lichtstraal ertussen: 8 minuten onderweg
+  - vraag: Het zonlicht doet ongeveer 8 minuten over de reis naar de aarde. Wat volgt daaruit?
+- Het heelal: ontstaan en afstanden — deel 2, vraag 20: `sonde-5-lichtuur.svg` — De aarde stuurt een bericht naar een ruimtesonde op 5 lichtuur; het antwoord komt terug
+  - vraag: Een ruimtesonde staat 5 lichtuur van de aarde. Hoelang duurt het voor je antwoord op haar bericht aankomt?
+- De bewegingen van de aarde — deel 1, vraag 9: `zonnetijd-45-ol.svg` — Een wereldbol met de meridianen van Brussel (12 uur) en 45° oosterlengte (vraagteken)
+  - vraag: In Brussel is het 12 uur. Hoe laat is het ongeveer op 45° oosterlengte, als je alleen met de zonnetijd rekent?
+- De bewegingen van de aarde — deel 1, vraag 14: `datumgrens-tokio-hawai.svg` — Een vliegtuig vliegt van Tokio naar Hawaï over de datumgrens, van west naar oost
+  - vraag: Je vliegt van Tokio naar Hawaï en steekt de datumgrens over naar het oosten. Wat gebeurt er met de datum?
+- De bewegingen van de aarde — deel 2, vraag 11: `zon-21-maart-51nb.svg` — Iemand op 51° NB kijkt op 21 maart 's middags naar de zon; de hoogte van de zon is een vraagteken
+  - vraag: Je staat op 51° noorderbreedte. Hoe hoog staat de zon er op 21 maart 's middags?
+- De maan, getijden en verduisteringen — deel 1, vraag 16: `maan-wordt-kleiner.svg` — Drie avonden na elkaar: een halve maan die elke avond kleiner wordt
+  - vraag: Je ziet een halve maan die elke avond kleiner wordt. Welke schijngestalte is dat?
+- Luchtdruk en winden — deel 1, vraag 8: `isobaren-dicht.svg` — Een weerkaartje met isobaren die heel dicht bij elkaar liggen rond een L
+  - vraag: Je ziet op een weerkaart isobaren die heel dicht bij elkaar liggen. Wat betekent dat?
+- Klimaatgebieden, biomen en zeestromen — deel 1, vraag 18: `klimatogram-warm-nat.svg` — Een klimatogram: twaalf maanden boven 25 °C en elke maand meer dan 150 mm neerslag
+  - vraag: Je ziet een klimatogram met twaalf maanden boven 25 °C en elke maand meer dan 150 mm regen. Welk bioom hoort daarbij?
+- Gesteenten, mineralen en datering — deel 2, vraag 3: `magmagang-aardlagen.svg` — Een doorsnede met horizontale aardlagen en een gang van gestold magma die er schuin dwars doorheen snijdt
+  - vraag: Een gang magma snijdt dwars door een reeks aardlagen. Wat weet je dan?
+

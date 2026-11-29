@@ -41,6 +41,7 @@ VAKKEN = [  # module, importbestand (vanaf inhoud/)
     ("bio_beyond", "beyond/biologie.json"),
     ("ch_beyond", "beyond/chemie.json"),
     ("fys_beyond", "beyond/fysica.json"),
+    ("ak_beyond", "beyond/aardrijkskunde.json"),
 ]
 
 
