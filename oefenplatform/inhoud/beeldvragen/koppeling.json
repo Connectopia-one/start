@@ -1496,5 +1496,107 @@
     "Wetenschappelijk onderzoek, ontwerpen en STEM — deel 1": {
       "9": "/beeldvragen/biologie-beyond/meststof-zon-schaduw.svg"
     }
+  },
+  "beyond/chemie.json": {
+    "Chemisch rekenen: mol, molaire massa en concentratie — deel 1": {
+      "2": "/beeldvragen/chemie-beyond/water-36-gram.svg"
+    },
+    "Chemisch rekenen: mol, molaire massa en concentratie — deel 2": {
+      "0": "/beeldvragen/chemie-beyond/maatkolf-2-liter.svg",
+      "5": "/beeldvragen/chemie-beyond/verdunnen-10-100.svg",
+      "9": "/beeldvragen/chemie-beyond/wijn-12-procent.svg"
+    },
+    "Stoichiometrie, overmaat en de algemene gaswet — deel 1": {
+      "3": "/beeldvragen/chemie-beyond/n2-3h2-reactie.svg"
+    },
+    "Stoichiometrie, overmaat en de algemene gaswet — deel 2": {
+      "1": "/beeldvragen/chemie-beyond/h2-o2-deeltjes.svg",
+      "9": "/beeldvragen/chemie-beyond/kalksteen-ballon.svg"
+    },
+    "Chemisch evenwicht en de wet van Le Chatelier — deel 2": {
+      "3": "/beeldvragen/chemie-beyond/spuit-gas-indrukken.svg",
+      "16": "/beeldvragen/chemie-beyond/evenwicht-koud-warm.svg"
+    },
+    "pH, pOH en rekenen met zuren en basen — deel 1": {
+      "17": "/beeldvragen/chemie-beyond/regenwater-ph.svg"
+    },
+    "Buffers en zuurbasetitraties — deel 2": {
+      "11": "/beeldvragen/chemie-beyond/titratie-20-ml.svg"
+    },
+    "Oxidatiegetallen en redoxreacties — deel 2": {
+      "8": "/beeldvragen/chemie-beyond/zink-in-kopersulfaat.svg"
+    },
+    "Galvanische cellen en elektrolyse — deel 2": {
+      "15": "/beeldvragen/chemie-beyond/elektrolyse-water.svg"
+    },
+    "Veilig werken, meetinstrumenten en beduidende cijfers — deel 1": {
+      "9": "/beeldvragen/chemie-beyond/maatcilinder-500-weinig.svg"
+    },
+    "Kunststoffen: polymeren en hun eigenschappen — deel 2": {
+      "16": "/beeldvragen/chemie-beyond/stressbal-indrukken.svg"
+    }
+  },
+  "beyond/fysica.json": {
+    "Elektrische lading, geleiders en influentie — deel 1": {
+      "12": "/beeldvragen/fysica-beyond/pvc-wol.svg"
+    },
+    "Elektrische lading, geleiders en influentie — deel 2": {
+      "1": "/beeldvragen/fysica-beyond/twee-bollen-raken.svg"
+    },
+    "De wet van Coulomb en het elektrisch veld — deel 1": {
+      "7": "/beeldvragen/fysica-beyond/drie-ladingen-lijn.svg"
+    },
+    "Elektrodynamica: stroom, weerstand en schakelingen — deel 2": {
+      "2": "/beeldvragen/fysica-beyond/serie-4-6.svg",
+      "3": "/beeldvragen/fysica-beyond/parallel-4-6.svg",
+      "13": "/beeldvragen/fysica-beyond/gemengd-10-20-20.svg"
+    },
+    "Magneten en het magnetisch veld — deel 1": {
+      "9": "/beeldvragen/fysica-beyond/magneten-n-n.svg"
+    },
+    "De magnetische kracht op een stroom en op een lading — deel 1": {
+      "7": "/beeldvragen/fysica-beyond/twee-draden-zelfde-zin.svg"
+    },
+    "Elektromagnetische inductie — deel 1": {
+      "8": "/beeldvragen/fysica-beyond/magneet-in-spoel.svg"
+    },
+    "Elektromagnetische inductie — deel 2": {
+      "4": "/beeldvragen/fysica-beyond/transformator-500-50.svg"
+    },
+    "Statica: krachten, moment en evenwicht — deel 2": {
+      "8": "/beeldvragen/fysica-beyond/wip-30-40.svg"
+    },
+    "Statica: krachten, moment en evenwicht — deel 1": {
+      "7": "/beeldvragen/fysica-beyond/kist-op-helling.svg"
+    },
+    "De wetten van Newton — deel 2": {
+      "13": "/beeldvragen/fysica-beyond/paard-kar.svg",
+      "17": "/beeldvragen/fysica-beyond/lift-omhoog.svg"
+    },
+    "Rechtlijnige beweging: ERB en EVRB — deel 1": {
+      "6": "/beeldvragen/fysica-beyond/fietser-heen-terug.svg"
+    },
+    "De horizontale worp — deel 1": {
+      "4": "/beeldvragen/fysica-beyond/twee-kogels-tafel.svg"
+    },
+    "De horizontale worp — deel 2": {
+      "10": "/beeldvragen/fysica-beyond/klif-voetbal.svg"
+    },
+    "De gravitatiekracht en de cirkelbeweging — deel 1": {
+      "15": "/beeldvragen/fysica-beyond/steen-touw-rond.svg"
+    },
+    "Arbeid, energie en vermogen — deel 2": {
+      "8": "/beeldvragen/fysica-beyond/slee-heuvel-5m.svg",
+      "17": "/beeldvragen/fysica-beyond/bal-stuitert.svg"
+    },
+    "De gaswetten en de algemene gaswet — deel 2": {
+      "17": "/beeldvragen/fysica-beyond/duiker-20m.svg"
+    },
+    "Warmteleer: temperatuur, warmte en faseovergangen — deel 1": {
+      "13": "/beeldvragen/fysica-beyond/water-80-20.svg"
+    },
+    "Licht, geluid en het elektromagnetisch spectrum — deel 2": {
+      "2": "/beeldvragen/fysica-beyond/bliksem-donder.svg"
+    }
   }
 }

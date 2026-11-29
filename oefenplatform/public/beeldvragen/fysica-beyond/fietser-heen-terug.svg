@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="200" y1="450" x2="200" y2="60" stroke="#8a8470" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="230" y1="440" x2="230.0" y2="94.4" stroke="#3b6fa0" stroke-width="6" stroke-linecap="round"/>
+<polygon points="230,80 237.8,96.2 222.2,96.2" fill="#3b6fa0"/>
+<text x="260" y="270" font-size="28" text-anchor="start" fill="#3b6fa0" font-weight="bold">4,5 km</text>
+<line x1="330" y1="80" x2="330.0" y2="185.6" stroke="#b5651d" stroke-width="6" stroke-linecap="round"/>
+<polygon points="330,200 322.2,183.8 337.8,183.8" fill="#b5651d"/>
+<text x="360" y="150" font-size="28" text-anchor="start" fill="#b5651d" font-weight="bold">1,5 km</text>
+<circle cx="200" cy="450" r="10" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<text x="120" y="460" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">start</text>
+<text x="680" y="90" font-size="34" text-anchor="middle" fill="#24331b" font-weight="bold">N</text>
+<line x1="680" y1="200" x2="680.0" y2="124.4" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="680,110 687.8,126.2 672.2,126.2" fill="#24331b"/>
+</svg>

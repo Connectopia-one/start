@@ -154,7 +154,8 @@
             "beide blijven neutraal, want wrijven laadt niet op"
           ],
           "antwoord": 0,
-          "uitleg": "Pvc trekt elektronen harder aan dan wol, dus komen er elektronen op de staaf terecht. De doek blijft met evenveel positieve lading achter."
+          "uitleg": "Pvc trekt elektronen harder aan dan wol, dus komen er elektronen op de staaf terecht. De doek blijft met evenveel positieve lading achter.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/pvc-wol.svg"
         },
         {
           "type": "meerkeuze",
@@ -254,7 +255,8 @@
             "\\(0\\ \\text{nC}\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Lading blijft behouden, dus de som blijft \\(Q_{1}+Q_{2}=+12-4=+8\\ \\text{nC}\\). Over twee even grote bollen verdeelt die zich eerlijk: elk \\(+4\\ \\text{nC}\\). Zijn de bollen niet even groot, dan krijgt de grootste een groter deel."
+          "uitleg": "Lading blijft behouden, dus de som blijft \\(Q_{1}+Q_{2}=+12-4=+8\\ \\text{nC}\\). Over twee even grote bollen verdeelt die zich eerlijk: elk \\(+4\\ \\text{nC}\\). Zijn de bollen niet even groot, dan krijgt de grootste een groter deel.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/twee-bollen-raken.svg"
         },
         {
           "type": "invultekst",
@@ -554,7 +556,8 @@
             "een kracht loodrecht op de lijn, naar boven toe"
           ],
           "antwoord": 0,
-          "uitleg": "De twee buren zijn even groot en staan even ver, dus duwen ze even hard in tegengestelde zin. De resulterende kracht op de middelste is dan nul."
+          "uitleg": "De twee buren zijn even groot en staan even ver, dus duwen ze even hard in tegengestelde zin. De resulterende kracht op de middelste is dan nul.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/drie-ladingen-lijn.svg"
         },
         {
           "type": "meerkeuze",
@@ -1654,7 +1657,8 @@
             "\\(5{,}0\\ \\Omega\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(R_{v}=R_{1}+R_{2}=4{,}0+6{,}0=10\\ \\Omega\\). In serie is \\(R_{v}\\) altijd groter dan de grootste."
+          "uitleg": "\\(R_{v}=R_{1}+R_{2}=4{,}0+6{,}0=10\\ \\Omega\\). In serie is \\(R_{v}\\) altijd groter dan de grootste.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/serie-4-6.svg"
         },
         {
           "type": "meerkeuze",
@@ -1666,7 +1670,8 @@
             "\\(24\\ \\Omega\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\dfrac{1}{R_{v}}=\\dfrac{1}{4{,}0}+\\dfrac{1}{6{,}0}\\), of voor twee weerstanden korter \\(R_{v}=\\dfrac{R_{1}R_{2}}{R_{1}+R_{2}}=\\dfrac{24}{10}=2{,}4\\ \\Omega\\). Parallel ligt \\(R_{v}\\) altijd onder de kleinste."
+          "uitleg": "\\(\\dfrac{1}{R_{v}}=\\dfrac{1}{4{,}0}+\\dfrac{1}{6{,}0}\\), of voor twee weerstanden korter \\(R_{v}=\\dfrac{R_{1}R_{2}}{R_{1}+R_{2}}=\\dfrac{24}{10}=2{,}4\\ \\Omega\\). Parallel ligt \\(R_{v}\\) altijd onder de kleinste.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/parallel-4-6.svg"
         },
         {
           "type": "invultekst",
@@ -1773,7 +1778,8 @@
             "\\(10\\ \\Omega\\)"
           ],
           "antwoord": 0,
-          "uitleg": "De twee parallelle geven \\(\\dfrac{20}{2}=10\\ \\Omega\\), en die staan in serie met de eerste: \\(10+10=20\\ \\Omega\\). Werk bij een gemengde schakeling altijd van binnen naar buiten."
+          "uitleg": "De twee parallelle geven \\(\\dfrac{20}{2}=10\\ \\Omega\\), en die staan in serie met de eerste: \\(10+10=20\\ \\Omega\\). Werk bij een gemengde schakeling altijd van binnen naar buiten.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/gemengd-10-20-20.svg"
         },
         {
           "type": "meerkeuze",
@@ -1958,7 +1964,8 @@
             "ze draaien zich samen een kwartslag"
           ],
           "antwoord": 0,
-          "uitleg": "Gelijksoortige polen stoten elkaar af, ongelijksoortige trekken elkaar aan. Dat is dezelfde regel als bij elektrische lading."
+          "uitleg": "Gelijksoortige polen stoten elkaar af, ongelijksoortige trekken elkaar aan. Dat is dezelfde regel als bij elektrische lading.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/magneten-n-n.svg"
         },
         {
           "type": "waarofniet",
@@ -2388,7 +2395,8 @@
             "ze draaien allebei een kwartslag weg"
           ],
           "antwoord": 0,
-          "uitleg": "Elke draad zit in het veld van de andere, en de laplacekracht wijst dan naar elkaar toe. Lopen de stromen tegengesteld, dan stoten ze elkaar af."
+          "uitleg": "Elke draad zit in het veld van de andere, en de laplacekracht wijst dan naar elkaar toe. Lopen de stromen tegengesteld, dan stoten ze elkaar af.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/twee-draden-zelfde-zin.svg"
         },
         {
           "type": "meerkeuze",
@@ -2856,7 +2864,8 @@
             "ze maakt een veld dwars op de as van de magneet"
           ],
           "antwoord": 0,
-          "uitleg": "Volgens de wet van Lenz werkt ze het naderen tegen. Trek je de magneet er weer uit, dan maakt ze juist een zuidpool en houdt ze hem tegen."
+          "uitleg": "Volgens de wet van Lenz werkt ze het naderen tegen. Trek je de magneet er weer uit, dan maakt ze juist een zuidpool en houdt ze hem tegen.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/magneet-in-spoel.svg"
         },
         {
           "type": "waarofniet",
@@ -3040,7 +3049,8 @@
             "hij verlaagt ze tot \\(115\\ \\text{V}\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\dfrac{U_{1}}{U_{2}} = \\dfrac{N_{1}}{N_{2}}\\), dus \\(U_{2} = 230\\cdot\\dfrac{50}{500} = 23\\ \\text{V}\\): tien keer minder windingen geeft tien keer minder spanning."
+          "uitleg": "\\(\\dfrac{U_{1}}{U_{2}} = \\dfrac{N_{1}}{N_{2}}\\), dus \\(U_{2} = 230\\cdot\\dfrac{50}{500} = 23\\ \\text{V}\\): tien keer minder windingen geeft tien keer minder spanning.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/transformator-500-50.svg"
         },
         {
           "type": "meerkeuze",
@@ -3299,7 +3309,8 @@
             "de wrijvingskracht van het oppervlak"
           ],
           "antwoord": 0,
-          "uitleg": "De component loodrecht op het vlak wordt door de normaalkracht opgeheven. Hoe steiler de helling, hoe groter de component langs het vlak."
+          "uitleg": "De component loodrecht op het vlak wordt door de normaalkracht opgeheven. Hoe steiler de helling, hoe groter de component langs het vlak.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/kist-op-helling.svg"
         },
         {
           "type": "invultekst",
@@ -3540,7 +3551,8 @@
             "1 m"
           ],
           "antwoord": 0,
-          "uitleg": "De momenten moeten gelijk zijn: \\(30\\cdot 2{,}0 = 40\\cdot d\\), dus \\(d = \\dfrac{60}{40}\\) is 1,5 meter. Het zwaarste kind zit dus dichter bij het midden."
+          "uitleg": "De momenten moeten gelijk zijn: \\(30\\cdot 2{,}0 = 40\\cdot d\\), dus \\(d = \\dfrac{60}{40}\\) is 1,5 meter. Het zwaarste kind zit dus dichter bij het midden.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/wip-30-40.svg"
         },
         {
           "type": "waarofniet",
@@ -4044,7 +4056,8 @@
             "de wrijving van de wielen duwt de kar vooruit"
           ],
           "antwoord": 0,
-          "uitleg": "Voor de beweging van het geheel tellen de krachten van búiten. De grond duwt het paard vooruit, en dat is de kracht die alles in beweging brengt."
+          "uitleg": "Voor de beweging van het geheel tellen de krachten van búiten. De grond duwt het paard vooruit, en dat is de kracht die alles in beweging brengt.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/paard-kar.svg"
         },
         {
           "type": "waarofniet",
@@ -4089,7 +4102,8 @@
             "je voelt helemaal geen gewicht meer"
           ],
           "antwoord": 0,
-          "uitleg": "De vloer moet je niet alleen dragen maar ook versnellen, dus duwt hij harder. Bij het vertrek naar beneden voel je je juist lichter."
+          "uitleg": "De vloer moet je niet alleen dragen maar ook versnellen, dus duwt hij harder. Bij het vertrek naar beneden voel je je juist lichter.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/lift-omhoog.svg"
         },
         {
           "type": "waarofniet",
@@ -4188,7 +4202,8 @@
             "\\(s = 4{,}5\\) km en \\(\\Delta x = 1{,}5\\) km"
           ],
           "antwoord": 0,
-          "uitleg": "De weg telt elke meter mee: \\(4{,}5 + 1{,}5 = 6{,}0\\) km. De verplaatsing is het verschil: \\(4{,}5 - 1{,}5 = 3{,}0\\) km naar het noorden."
+          "uitleg": "De weg telt elke meter mee: \\(4{,}5 + 1{,}5 = 6{,}0\\) km. De verplaatsing is het verschil: \\(4{,}5 - 1{,}5 = 3{,}0\\) km naar het noorden.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/fietser-heen-terug.svg"
         },
         {
           "type": "meerkeuze",
@@ -4633,7 +4648,8 @@
             "dat hangt af van hoe zwaar elke kogel is"
           ],
           "antwoord": 0,
-          "uitleg": "De verticale beweging is bij allebei dezelfde vrije val, met dezelfde \\(t = \\sqrt{\\dfrac{2h}{g}}\\). De horizontale snelheid verandert daar niets aan."
+          "uitleg": "De verticale beweging is bij allebei dezelfde vrije val, met dezelfde \\(t = \\sqrt{\\dfrac{2h}{g}}\\). De horizontale snelheid verandert daar niets aan.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/twee-kogels-tafel.svg"
         },
         {
           "type": "waarofniet",
@@ -4916,7 +4932,8 @@
             "\\(30\\) m/s"
           ],
           "antwoord": 0,
-          "uitleg": "\\(t = \\sqrt{\\dfrac{90}{10}} = 3{,}0\\) s, dus \\(v_{0} = \\dfrac{60}{3{,}0} = 20\\) m/s."
+          "uitleg": "\\(t = \\sqrt{\\dfrac{90}{10}} = 3{,}0\\) s, dus \\(v_{0} = \\dfrac{60}{3{,}0} = 20\\) m/s.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/klif-voetbal.svg"
         },
         {
           "type": "meerkeuze",
@@ -5205,7 +5222,8 @@
             "de steen blijft nog even in zijn cirkel verder gaan"
           ],
           "antwoord": 0,
-          "uitleg": "Er is geen kracht meer naar het midden, dus geldt de traagheidswet: de steen gaat door in de richting die hij op dat ogenblik had."
+          "uitleg": "Er is geen kracht meer naar het midden, dus geldt de traagheidswet: de steen gaat door in de richting die hij op dat ogenblik had.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/steen-touw-rond.svg"
         },
         {
           "type": "meerkeuze",
@@ -5834,7 +5852,8 @@
             "50 m/s"
           ],
           "antwoord": 0,
-          "uitleg": "Stel \\(m\\,g\\,h = \\tfrac{1}{2}m\\,v^{2}\\); de massa valt weg en er blijft \\(v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 5} = 10\\) m/s over."
+          "uitleg": "Stel \\(m\\,g\\,h = \\tfrac{1}{2}m\\,v^{2}\\); de massa valt weg en er blijft \\(v = \\sqrt{2gh} = \\sqrt{2 \\times 10 \\times 5} = 10\\) m/s over.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/slee-heuvel-5m.svg"
         },
         {
           "type": "waarofniet",
@@ -5937,7 +5956,8 @@
             "ze is gewoon verdwenen, want energie gaat verloren"
           ],
           "antwoord": 0,
-          "uitleg": "De bal en de vloer vervormen even en worden daarbij warm. Energie gaat nooit verloren, ze verandert van vorm."
+          "uitleg": "De bal en de vloer vervormen even en worden daarbij warm. Energie gaat nooit verloren, ze verandert van vorm.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/bal-stuitert.svg"
         },
         {
           "type": "waarofniet",
@@ -6403,7 +6423,8 @@
             "de lucht wordt bij het stijgen zwaarder dan water"
           ],
           "antwoord": 0,
-          "uitleg": "Bij constante temperatuur is \\(p\\,V\\) constant. Van \\(3\\) naar \\(1\\) bar betekent dus een drie keer zo groot volume."
+          "uitleg": "Bij constante temperatuur is \\(p\\,V\\) constant. Van \\(3\\) naar \\(1\\) bar betekent dus een drie keer zo groot volume.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/duiker-20m.svg"
         },
         {
           "type": "waarofniet",
@@ -6581,7 +6602,8 @@
             "\\(30\\ ^\\circ\\text{C}\\)"
           ],
           "antwoord": 0,
-          "uitleg": "De massa's zijn gelijk, dus ligt het antwoord precies in het midden. De warmte die het ene afgeeft, neemt het andere op."
+          "uitleg": "De massa's zijn gelijk, dus ligt het antwoord precies in het midden. De warmte die het ene afgeeft, neemt het andere op.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/water-80-20.svg"
         },
         {
           "type": "waarofniet",
@@ -8070,7 +8092,8 @@
             "ongeveer \\(20\\) km"
           ],
           "antwoord": 0,
-          "uitleg": "Met \\(v = 340\\) m/s is \\(d = v\\,t = 340 \\times 6{,}0 = 2040\\) m. Het licht is er zo goed als meteen."
+          "uitleg": "Met \\(v = 340\\) m/s is \\(d = v\\,t = 340 \\times 6{,}0 = 2040\\) m. Het licht is er zo goed als meteen.",
+          "afbeelding_url": "/beeldvragen/fysica-beyond/bliksem-donder.svg"
         },
         {
           "type": "meerkeuze",

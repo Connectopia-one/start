@@ -1476,3 +1476,85 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Wetenschappelijk onderzoek, ontwerpen en STEM — deel 1, vraag 10: `meststof-zon-schaduw.svg` — Proef: tien planten met meststof in de zon en tien planten zonder meststof in de schaduw
   - vraag: Je test een meststof op tien planten in de zon en tien zonder meststof in de schaduw. Wat is er fout?
 
+## beyond/chemie.json
+
+- Chemisch rekenen: mol, molaire massa en concentratie — deel 1, vraag 3: `water-36-gram.svg` — Een beker water op een weegschaal die 36 gram aangeeft
+  - vraag: Hoeveel mol water zit er in \(36\) gram water, met een molaire massa van \(18\) g/mol?
+- Chemisch rekenen: mol, molaire massa en concentratie — deel 2, vraag 1: `maatkolf-2-liter.svg` — Een maatkolf van 2 liter met een etiket: 0,5 mol opgeloste stof
+  - vraag: Wat is de molaire concentratie van een oplossing met \(0{,}5\) mol opgeloste stof in \(2\) liter?
+- Chemisch rekenen: mol, molaire massa en concentratie — deel 2, vraag 6: `verdunnen-10-100.svg` — Een pipet van 10 mL met een oplossing van 2 mol/L boven een maatkolf van 100 mL
+  - vraag: Je verdunt \(10\) mL van een oplossing van \(2\) mol/L tot \(100\) mL. Wat is de nieuwe concentratie?
+- Chemisch rekenen: mol, molaire massa en concentratie — deel 2, vraag 10: `wijn-12-procent.svg` — Een wijnfles met een etiket waarop 12 % vol staat, en een glas
+  - vraag: Een wijn van \(12\) volumeprocent alcohol. Wat betekent dat?
+- Stoichiometrie, overmaat en de algemene gaswet — deel 1, vraag 4: `n2-3h2-reactie.svg` — Deeltjesmodel: één N₂-molecule en drie H₂-moleculen links van een pijl, rechts een vraagteken
+  - vraag: In de reactie N₂ + 3 H₂ → 2 NH₃ reageert 1 mol stikstofgas. Hoeveel ammoniak ontstaat er?
+- Stoichiometrie, overmaat en de algemene gaswet — deel 2, vraag 2: `h2-o2-deeltjes.svg` — Een bak met twee H₂-moleculen en twee O₂-moleculen die gaan reageren
+  - vraag: Je laat 2 mol H₂ reageren met 2 mol O₂ volgens 2 H₂ + O₂ → 2 H₂O. Welke stof is in overmaat?
+- Stoichiometrie, overmaat en de algemene gaswet — deel 2, vraag 10: `kalksteen-ballon.svg` — Kalksteen wordt verhit in een proefbuis; het gas vult een ballon met een vraagteken bij het volume
+  - vraag: Bij de ontleding van \(1\) mol kalksteen komt \(1\) mol CO₂ vrij. Welk volume is dat bij normomstandigheden?
+- Chemisch evenwicht en de wet van Le Chatelier — deel 2, vraag 4: `spuit-gas-indrukken.svg` — Een afgesloten spuit met een gasmengsel; de zuiger wordt ingeduwd zodat het volume kleiner wordt
+  - vraag: Je maakt het volume van een gasevenwicht kleiner. Welke kant gaat het op?
+- Chemisch evenwicht en de wet van Le Chatelier — deel 2, vraag 17: `evenwicht-koud-warm.svg` — Twee proefbuizen met hetzelfde gekleurde evenwicht: in koud water donker, in heet water lichter
+  - vraag: Een gekleurd evenwicht wordt lichter als je het verwarmt. Wat weet je dan?
+- pH, pOH en rekenen met zuren en basen — deel 1, vraag 18: `regenwater-ph.svg` — Regen valt in een bekertje; een pH-meter in het water toont 6,5
+  - vraag: Je meet een pH van \(6{,}5\) in regenwater. Wat besluit je?
+- Buffers en zuurbasetitraties — deel 2, vraag 12: `titratie-20-ml.svg` — Titratie: een buret met base van 0,1 mol/L boven een erlenmeyer met 20 mL zuur
+  - vraag: Je titreert \(20\) mL zuur met \(0{,}1\) mol/L base en verbruikt \(20\) mL. Wat is de concentratie van het zuur, als het eenwaardig is?
+- Oxidatiegetallen en redoxreacties — deel 2, vraag 9: `zink-in-kopersulfaat.svg` — Een staafje zink in een beker met blauwe kopersulfaatoplossing, met een vraagteken
+  - vraag: Je legt een stukje zink in een oplossing van kopersulfaat. Wat gebeurt er?
+- Galvanische cellen en elektrolyse — deel 2, vraag 16: `elektrolyse-water.svg` — Elektrolyse van water: twee omgekeerde buisjes boven een min- en een pluspool, nog zonder gas
+  - vraag: Bij de elektrolyse van water ontstaat er waterstofgas en zuurstofgas. Waar ontstaat het waterstofgas?
+- Veilig werken, meetinstrumenten en beduidende cijfers — deel 1, vraag 10: `maatcilinder-500-weinig.svg` — Een grote maatcilinder van 500 mL met maar een heel klein laagje vloeistof onderaan
+  - vraag: Waarom meet je \(5\) mL niet af in een maatcilinder van \(500\) mL?
+- Kunststoffen: polymeren en hun eigenschappen — deel 2, vraag 17: `stressbal-indrukken.svg` — Een zacht balletje wordt platgedrukt en is daarna weer rond
+  - vraag: Je wil een voorwerp dat terugveert na het indrukken. Welke soort kunststof kies je?
+
+## beyond/fysica.json
+
+- Elektrische lading, geleiders en influentie — deel 1, vraag 13: `pvc-wol.svg` — Een pvc-staaf wordt met een wollen doek gewreven
+  - vraag: Je wrijft een pvc-staaf met een wollen doek. Wat gebeurt er?
+- Elektrische lading, geleiders en influentie — deel 2, vraag 2: `twee-bollen-raken.svg` — Twee gelijke metalen bollen op een isolerend voetje: +12 nC en −4 nC, ze raken elkaar even
+  - vraag: Twee gelijke metalen bollen met \(Q_{1}=+12\ \text{nC}\) en \(Q_{2}=-4\ \text{nC}\) raken elkaar even aan. Welke lading draagt elke bol daarna?
+- De wet van Coulomb en het elektrisch veld — deel 1, vraag 8: `drie-ladingen-lijn.svg` — Drie gelijke positieve ladingen op één rechte lijn, op gelijke afstanden
+  - vraag: Drie gelijke positieve ladingen staan op één rechte lijn, op gelijke afstand van elkaar. Welke kracht voelt de middelste?
+- Elektrodynamica: stroom, weerstand en schakelingen — deel 2, vraag 3: `serie-4-6.svg` — Een bron met twee weerstanden van 4,0 Ω en 6,0 Ω in serie
+  - vraag: Twee weerstanden van \(4{,}0\ \Omega\) en \(6{,}0\ \Omega\) staan in serie. Hoe groot is \(R_{v}\)?
+- Elektrodynamica: stroom, weerstand en schakelingen — deel 2, vraag 4: `parallel-4-6.svg` — Een bron met twee weerstanden van 4,0 Ω en 6,0 Ω parallel
+  - vraag: Twee weerstanden van \(4{,}0\ \Omega\) en \(6{,}0\ \Omega\) staan parallel. Hoe groot is \(R_{v}\)?
+- Elektrodynamica: stroom, weerstand en schakelingen — deel 2, vraag 14: `gemengd-10-20-20.svg` — Een weerstand van 10 Ω in serie met twee parallelle weerstanden van 20 Ω
+  - vraag: Een weerstand van \(10\ \Omega\) staat in serie met twee parallelle weerstanden van elk \(20\ \Omega\). Hoe groot is \(R_{v}\)?
+- Magneten en het magnetisch veld — deel 1, vraag 10: `magneten-n-n.svg` — Twee staafmagneten met hun noordpolen naar elkaar toe
+  - vraag: Twee magneten worden met hun noordpolen naar elkaar toe geschoven. Wat gebeurt er?
+- De magnetische kracht op een stroom en op een lading — deel 1, vraag 8: `twee-draden-zelfde-zin.svg` — Twee evenwijdige draden waar de stroom in dezelfde zin loopt
+  - vraag: Twee evenwijdige draden voeren stroom in dezelfde zin. Wat gebeurt er?
+- Elektromagnetische inductie — deel 1, vraag 9: `magneet-in-spoel.svg` — De noordpool van een staafmagneet wordt in een spoel geduwd; de spoel hangt aan een meter
+  - vraag: Je duwt de noordpool van een magneet in een spoel. Wat doet de spoel?
+- Elektromagnetische inductie — deel 2, vraag 5: `transformator-500-50.svg` — Een transformator met 500 windingen primair op 230 V en 50 windingen secundair
+  - vraag: Een transformator heeft \(500\) windingen primair en \(50\) secundair. Wat doet hij met \(230\ \text{V}\)?
+- Statica: krachten, moment en evenwicht — deel 2, vraag 9: `wip-30-40.svg` — Een wip: een kind van 30 kg op 2 m van het draaipunt, een kind van 40 kg op een onbekende afstand
+  - vraag: Een kind van 30 kg zit op 2 m van het draaipunt van een wip. Op welke afstand moet een kind van 40 kg zitten voor evenwicht?
+- Statica: krachten, moment en evenwicht — deel 1, vraag 8: `kist-op-helling.svg` — Een kist staat op een schuine helling
+  - vraag: Een kist staat op een helling. Welke component van de zwaartekracht laat haar naar beneden glijden?
+- De wetten van Newton — deel 2, vraag 14: `paard-kar.svg` — Een paard trekt een kar
+  - vraag: Een paard trekt aan een kar met dezelfde kracht als waarmee de kar aan het paard trekt. Waarom komt het geheel toch vooruit?
+- De wetten van Newton — deel 2, vraag 18: `lift-omhoog.svg` — Iemand staat in een lift die versnelt naar boven
+  - vraag: Een lift versnelt naar boven. Wat voel je?
+- Rechtlijnige beweging: ERB en EVRB — deel 1, vraag 7: `fietser-heen-terug.svg` — Een fietser rijdt 4,5 km naar het noorden en daarna 1,5 km terug
+  - vraag: Een fietser rijdt \(4{,}5\) km naar het noorden en daarna \(1{,}5\) km terug. Hoe groot zijn de weg \(s\) en de verplaatsing \(\Delta x\)?
+- De horizontale worp — deel 1, vraag 5: `twee-kogels-tafel.svg` — Twee kogels op dezelfde hoogte: de ene valt gewoon los, de andere wordt horizontaal weggeschoten
+  - vraag: Twee kogels vertrekken tegelijk van dezelfde hoogte: de ene valt gewoon, de andere wordt horizontaal weggeschoten. Welke raakt eerst de grond?
+- De horizontale worp — deel 2, vraag 11: `klif-voetbal.svg` — Een voetbal wordt horizontaal van een klif van 45 m weggetrapt en komt 60 m verder neer
+  - vraag: Een voetbal wordt van een klif van \(45\) m horizontaal weggetrapt en komt \(60\) m verder neer. Hoe groot was \(v_{0}\)? Neem \(g = 10\ \text{m/s}^{2}\).
+- De gravitatiekracht en de cirkelbeweging — deel 1, vraag 16: `steen-touw-rond.svg` — Iemand slingert een steen aan een touw rond, van bovenaf gezien
+  - vraag: Een steen aan een touw wordt rondgeslingerd. Wat gebeurt er als het touw breekt?
+- Arbeid, energie en vermogen — deel 2, vraag 9: `slee-heuvel-5m.svg` — Een slee van 20 kg bovenaan een heuvel van 5 m hoog
+  - vraag: Een slee van 20 kg glijdt zonder wrijving van een heuvel van 5 m hoog. Hoe snel is hij beneden? Neem g gelijk aan 10 N/kg.
+- Arbeid, energie en vermogen — deel 2, vraag 18: `bal-stuitert.svg` — Een bal valt van 2 m hoog en stuitert terug tot 1,4 m
+  - vraag: Een bal valt van 2 m hoog en stuitert tot 1,4 m. Wat is er met de rest van de energie gebeurd?
+- De gaswetten en de algemene gaswet — deel 2, vraag 18: `duiker-20m.svg` — Een duiker met een fles op 20 m diepte stijgt op naar het wateroppervlak
+  - vraag: Een duiker ademt op \(20\) m diepte lucht in bij ongeveer \(3\) bar. Waarom mag hij bij het opstijgen niet de adem inhouden?
+- Warmteleer: temperatuur, warmte en faseovergangen — deel 1, vraag 14: `water-80-20.svg` — Een kan met 1,0 kg water van 80 °C wordt gegoten bij 1,0 kg water van 20 °C
+  - vraag: Je giet \(1{,}0\) kg water van \(80\ ^\circ\text{C}\) bij \(1{,}0\) kg water van \(20\ ^\circ\text{C}\). Welke temperatuur krijg je?
+- Licht, geluid en het elektromagnetisch spectrum — deel 2, vraag 3: `bliksem-donder.svg` — Een bliksemflits boven een veld en een stopwatch die 6,0 s aangeeft
+  - vraag: Je ziet een bliksem en hoort de donder \(6{,}0\) s later. Hoe ver is het onweer ongeveer?
+

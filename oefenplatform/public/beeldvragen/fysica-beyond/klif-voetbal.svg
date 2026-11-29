@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="380" width="800" height="120" rx="0" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<polygon points="0,120 200,120 220,380 0,380" fill="#b8a27e" stroke="#24331b" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="185" cy="105" r="15" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<line x1="205" y1="105" x2="275.6" y2="105.0" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="290,105 273.8,112.8 273.8,97.2" fill="#b03a2e"/>
+<text x="300" y="100" font-size="28" text-anchor="start" fill="#b03a2e" font-weight="bold">v₀ = ?</text>
+<line x1="250" y1="120" x2="250" y2="380" stroke="#24331b" stroke-width="2" stroke-linecap="round"/>
+<text x="270" y="260" font-size="26" text-anchor="start" fill="#24331b" font-weight="bold">45 m</text>
+<line x1="220" y1="420" x2="700" y2="420" stroke="#24331b" stroke-width="2" stroke-linecap="round"/>
+<text x="460" y="455" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">60 m</text>
+<circle cx="700" cy="375" r="8" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+</svg>

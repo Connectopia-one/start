@@ -39,6 +39,8 @@ VAKKEN = [  # module, importbestand (vanaf inhoud/)
     ("sgw_boost", "boost-doorstroom/sociale-en-gedragswetenschappen.json"),
     ("df_boost", "boost-dubbele-finaliteit/aardrijkskunde.json"),
     ("bio_beyond", "beyond/biologie.json"),
+    ("ch_beyond", "beyond/chemie.json"),
+    ("fys_beyond", "beyond/fysica.json"),
 ]
 
 
