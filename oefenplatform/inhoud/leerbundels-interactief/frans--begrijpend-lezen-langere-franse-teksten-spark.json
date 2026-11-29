@@ -1,0 +1,92 @@
+{
+ "vak": "Frans",
+ "titel": "Begrijpend lezen: langere Franse teksten",
+ "onder": "Een langere Franse tekst aanpakken: een affiche, een berichtje en een kort verhaal.",
+ "secties": [
+  {
+   "kop": "Een langere tekst? Geen paniek",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "In dit hoofdstuk lees je <strong>één langere tekst</strong>. Hij staat <strong>bovenaan</strong> en blijft staan terwijl je de vragen maakt. Gekleurde woorden kan je aantikken voor de vertaling."
+    },
+    {
+     "soort": "tekst",
+     "html": "Je moet <strong>niet elk woord</strong> kennen. Veel woorden lijken op het Nederlands of het Engels: <em>le programme, la photo, le garage, le tennis</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Zo pak je het aan",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<strong>1.</strong> Kijk wat voor tekst het is: een affiche, een berichtje, een verhaal. <strong>2.</strong> Lees de tekst één keer helemaal. <strong>3.</strong> Lees de vraag en zoek het stukje tekst waar ze over gaat. <strong>4.</strong> Lees dat stukje nog eens en kies dan je antwoord."
+    }
+   ]
+  },
+  {
+   "kop": "Een affiche lezen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een affiche geeft antwoord op korte vragen. Die vraagwoorden helpen je zoeken:"
+    },
+    {
+     "soort": "figuur",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Frans</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Pour qui ?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">voor wie?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">pour les jeunes de 11 à 14 ans</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Quand ?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wanneer?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">du lundi au vendredi, de 9 heures à 16 heures</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Où ?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">waar?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">au centre sportif</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le matin, l'après-midi</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">'s morgens, 's namiddags</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le matin, du football</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Prix</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">prijs</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">120 euros pour la semaine</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">compris</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">inbegrepen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le repas de midi est compris</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">avant le 20 mars</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vóór 20 maart</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">inscriptions avant le 20 mars</td></tr></table>",
+     "onderschrift": "Woorden die op bijna elke affiche staan."
+    },
+    {
+     "soort": "tekst",
+     "html": "Soms moet je iets <strong>tellen</strong>: <em>du lundi au vendredi</em> zijn vijf dagen."
+    }
+   ]
+  },
+  {
+   "kop": "Een berichtje lezen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een berichtje aan een vriend begint met <em>Salut</em> en eindigt met <em>Bisous</em> of <em>À bientôt</em>. Kijk <strong>wie</strong> schrijft, <strong>aan wie</strong>, en <strong>wat</strong> er gevraagd wordt: een vraag eindigt op een vraagteken."
+    },
+    {
+     "soort": "tekst",
+     "html": "<em>J'adore</em> en <em>j'aime</em> betekenen dat iemand iets graag doet, <em>je n'aime pas beaucoup</em> dat het niet zo leuk is."
+    }
+   ]
+  },
+  {
+   "kop": "Een kort verhaal lezen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Let op <strong>wie</strong> er in het verhaal zit, <strong>wat</strong> er gebeurt en <strong>in welke volgorde</strong>. Woorden zoals <em>ce matin, dix minutes plus tard, à midi, le soir</em> tonen de volgorde."
+    },
+    {
+     "soort": "tekst",
+     "html": "Hoe iemand zich voelt, lees je in woorden zoals <em>triste</em> (verdrietig) en <em>content</em> (blij). Een zin met <em>ne … pas</em> zegt dat iets <strong>niet</strong> zo is: <em>Personne n'a vu Minou</em> is niemand heeft Minou gezien."
+    }
+   ]
+  },
+  {
+   "kop": "Oefen dit ook buiten het scherm",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Op het platform oefen je lezen, woordenschat en grammatica. Een taal leer je pas echt door ze te <strong>gebruiken</strong>: door naar Frans te luisteren en zelf iets te zeggen, ook als het niet perfect is."
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Deze week:</strong> zoek een Franse affiche of een Franse website van een kamp of een sportclub, en vertel aan iemand wat er te doen is, voor wie, en hoeveel het kost."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Je moet niet elk woord kennen. Veel woorden lijken op het Nederlands.",
+  "Lees de tekst één keer helemaal, en ga bij elke vraag terug naar het juiste stukje.",
+  "Pour qui, quand, où: daarmee zoek je op een affiche.",
+  "Ne … pas zegt dat iets niet zo is."
+ ]
+}

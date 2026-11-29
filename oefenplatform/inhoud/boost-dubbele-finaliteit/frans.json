@@ -6967,6 +6967,918 @@
           "uitleg": "Een bijwoord verandert nooit van vorm, dus daar valt niets te laten overeenkomen."
         }
       ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 1",
+      "niveau": "boost-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Le matin, nous … les tables avant l'arrivée des clients.' Welke vorm van préparer past?",
+          "opties": [
+            "préparez",
+            "préparent",
+            "préparons",
+            "prépare"
+          ],
+          "antwoord": 2,
+          "uitleg": "Bij nous hoort de uitgang -ons: nous préparons. Préparez hoort bij vous, préparent bij ils."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Pendant mon stage, je … tous les jours à six heures.' Welke vorm van se lever past?",
+          "opties": [
+            "me lève",
+            "se lève",
+            "me lever",
+            "m'ai levé"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij een wederkerend werkwoord past het woordje bij de persoon: je me lève, tu te lèves, il se lève."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Hier, la directrice … une réunion avec toute l'équipe.' Welke vorm past?",
+          "opties": [
+            "a organisé",
+            "est organisée",
+            "organisait",
+            "va organiser"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hier wijst op één afgeronde gebeurtenis: de passé composé. Organiser neemt avoir: elle a organisé."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen staat de passé composé juist?",
+          "opties": [
+            "Les clients sont partis à midi.",
+            "Ma collègue est arrivée en retard.",
+            "Nous sommes travaillé toute la journée.",
+            "Il a venu avec sa voiture."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Partir, arriver en venir nemen être, en het deelwoord past zich aan: sont partis, est arrivée, il est venu. Travailler neemt avoir: nous avons travaillé."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het voltooid deelwoord van aller in: 'Mes collègues Julie et Sarah sont … à Liège.' Eén woord.",
+          "antwoord": [
+            "allées"
+          ],
+          "uitleg": "Met être past het deelwoord zich aan het onderwerp aan. Twee vrouwen: een e en een s. Elles sont allées."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Ce matin, elle … à sept heures.' Welke vorm van se réveiller past?",
+          "opties": [
+            "s'a réveillé",
+            "s'est réveillée",
+            "se réveillé",
+            "s'est réveiller"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een wederkerend werkwoord neemt in de passé composé altijd être, en het deelwoord past zich aan: elle s'est réveillée."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Quand j'étais petit, je jouais souvent au parc' staan beide werkwoorden in de imparfait.",
+          "antwoord": true,
+          "uitleg": "Juist. Étais en jouais eindigen op -ais. Een toestand en een gewoonte van vroeger staan in de imparfait."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Je … dans le bureau quand le téléphone a sonné.' Wat past het best?",
+          "opties": [
+            "ai travaillé",
+            "travaillais",
+            "travaillerai",
+            "vais travailler"
+          ],
+          "antwoord": 1,
+          "uitleg": "Iets wat bezig was, staat in de imparfait (je travaillais). Wat ertussen kwam, staat in de passé composé (le téléphone a sonné)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de passé récent in: 'Le patron … partir, il revient demain.' Twee woorden.",
+          "antwoord": [
+            "vient de"
+          ],
+          "uitleg": "Iets wat net gebeurd is, zeg je met venir de en een infinitief: il vient de partir, hij is net vertrokken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Nous allons commander du papier' gaat het over iets wat al gebeurd is.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Aller in de présent met een infinitief is de futur proche: wij gaan straks papier bestellen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zet in de futur simple: 'La semaine prochaine, je (finir) … mon stage.'",
+          "opties": [
+            "finirai",
+            "finirais",
+            "finissais",
+            "ai fini"
+          ],
+          "antwoord": 0,
+          "uitleg": "De futur simple is de infinitief met de uitgangen -ai, -as, -a: je finirai. Finirais met een s is een andere vorm."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vormen van de futur simple zijn juist?",
+          "opties": [
+            "je serai",
+            "tu auras",
+            "il fera",
+            "nous allerons"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Être, avoir, faire en aller hebben een eigen stam: je serai, tu auras, il fera, nous irons. Allerons bestaat niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je belt naar een bedrijf. Welke zin is het beleefdst?",
+          "opties": [
+            "Je voudrais parler à Madame Dubois, s'il vous plaît.",
+            "Je veux parler tout de suite à Madame Dubois, merci.",
+            "Passe-moi vite Madame Dubois, s'il te plaît, merci.",
+            "Tu peux me passer Madame Dubois maintenant, oui ou non ?"
+          ],
+          "antwoord": 0,
+          "uitleg": "Beleefd vragen doe je met je voudrais, en aan de telefoon met een onbekende zeg je vous en s'il vous plaît."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Maak het beleefd met de conditionnel van pouvoir: '… -vous m'envoyer la facture ?' Eén woord, met hoofdletter of zonder.",
+          "antwoord": [
+            "Pourriez",
+            "pourriez"
+          ],
+          "uitleg": "Pourriez-vous is de beleefde vorm van pouvez-vous: zou u kunnen …?"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je zegt aan een klant dat hij even moet wachten. Welke gebiedende wijs is juist en beleefd?",
+          "opties": [
+            "Attendez un moment, s'il vous plaît.",
+            "Attendez-vous un moment, s'il vous plaît.",
+            "Attends un moment, s'il vous plaît.",
+            "Attendre un moment, s'il vous plaît."
+          ],
+          "antwoord": 0,
+          "uitleg": "Tegen een klant gebruik je de vous-vorm zonder vous: attendez. Attends is de tu-vorm, attendre is de infinitief."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Ne touche pas la machine !' is een juiste ontkennende gebiedende wijs.",
+          "antwoord": true,
+          "uitleg": "Juist. Ne en pas staan rond het werkwoord, ook in de impératif: ne touche pas."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin staat juist in de ontkenning?",
+          "opties": [
+            "Je n'ai jamais travaillé dans un magasin.",
+            "Je n'ai travaillé jamais dans un magasin.",
+            "Je ne jamais ai travaillé dans un magasin.",
+            "Je jamais n'ai travaillé dans un magasin."
+          ],
+          "antwoord": 0,
+          "uitleg": "In de passé composé staan ne en jamais rond het hulpwerkwoord: je n'ai jamais travaillé."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de juiste vorm van être in de imparfait in: 'Hier, les clients … très contents.' Eén woord.",
+          "antwoord": [
+            "étaient"
+          ],
+          "uitleg": "De imparfait van être: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen hebben een juiste tijd bij het tijdwoord?",
+          "opties": [
+            "Demain, je vais appeler le fournisseur.",
+            "Hier, nous avons rangé le stock.",
+            "Demain, j'ai rangé le stock.",
+            "Hier, je vais appeler le fournisseur."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Demain (morgen) vraagt een toekomende tijd, hier (gisteren) een verleden tijd. Demain met j'ai rangé of hier met je vais appeler past niet."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Tu se lèves à quelle heure ?' is een juiste vraag.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Bij tu hoort te, niet se: tu te lèves à quelle heure ? Se hoort bij il, elle en ils."
+        }
+      ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 2",
+      "niveau": "boost-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Pour la fête, nous avons besoin … verres.' Wat past?",
+          "opties": [
+            "des",
+            "de",
+            "les",
+            "du"
+          ],
+          "antwoord": 1,
+          "uitleg": "Na een hoeveelheid of na avoir besoin staat gewoon de: besoin de verres, beaucoup de verres."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Il n'y a plus … lait dans le frigo de la cantine.' Wat past?",
+          "opties": [
+            "du",
+            "de",
+            "le",
+            "des"
+          ],
+          "antwoord": 1,
+          "uitleg": "Na een ontkenning (ne … plus) worden du, de la en des gewoon de: il n'y a plus de lait."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul in: 'Je voudrais un kilo … pommes.' Eén woord.",
+          "antwoord": [
+            "de"
+          ],
+          "uitleg": "Na een hoeveelheid zoals un kilo, un litre of beaucoup komt gewoon de: un kilo de pommes."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen zijn juist?",
+          "opties": [
+            "Je travaille au magasin le samedi.",
+            "Elle revient du bureau à cinq heures.",
+            "Il va à le restaurant à midi.",
+            "Nous parlons de les clients."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "À le wordt au, de le wordt du, de les wordt des: au restaurant, des clients."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'J'ai beaucoup des collègues sympas' is een juiste zin.",
+          "antwoord": false,
+          "uitleg": "Niet waar. Na beaucoup komt de: j'ai beaucoup de collègues sympas."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Madame Lambert cherche … clés.' Het zijn haar sleutels. Wat past?",
+          "opties": [
+            "sa",
+            "son",
+            "ses",
+            "leurs"
+          ],
+          "antwoord": 2,
+          "uitleg": "Clés is meervoud, en het hoort bij één persoon: ses clés. Leurs hoort bij meer dan één eigenaar."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het bezittelijk woordje in: 'Les enfants mettent … manteaux.' Het zijn de jassen van de kinderen. Eén woord.",
+          "antwoord": [
+            "leurs"
+          ],
+          "uitleg": "Meer dan één eigenaar en meer dan één ding: leurs manteaux. Bij één ding is het leur: leur école."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke aanwijzende woordjes staan juist?",
+          "opties": [
+            "cet hôtel",
+            "cette entreprise",
+            "ce adresse",
+            "cette produit"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Cet staat voor een mannelijk woord met een klinker of stomme h: cet hôtel. Entreprise en adresse zijn vrouwelijk: cette entreprise, cette adresse. Produit is mannelijk: ce produit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Tu as vu Marc ? Oui, je … ai vu ce matin.' Welk voornaamwoord vervangt Marc?",
+          "opties": [
+            "lui",
+            "l'",
+            "leur",
+            "la"
+          ],
+          "antwoord": 1,
+          "uitleg": "Marc is hier het lijdend voorwerp (COD): je vois Marc wordt je le vois. Voor een klinker wordt le l': je l'ai vu."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Tu as téléphoné aux clients ? Oui, je … ai téléphoné.' Wat past?",
+          "opties": [
+            "les",
+            "leur",
+            "lui",
+            "eux"
+          ],
+          "antwoord": 1,
+          "uitleg": "Téléphoner à quelqu'un: aux clients is een meewerkend voorwerp (COI) in het meervoud, dus leur."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Je lui donne le dossier' staat lui voor één persoon aan wie je iets geeft.",
+          "antwoord": true,
+          "uitleg": "Waar. Lui is het meewerkend voorwerp voor één persoon, man of vrouw: je donne le dossier à Paul wordt je lui donne le dossier."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Nous cherchons une collègue … pour l'accueil.' Welke vorm van sérieux past?",
+          "opties": [
+            "sérieux",
+            "sérieuse",
+            "sérieuses",
+            "sérieus"
+          ],
+          "antwoord": 1,
+          "uitleg": "Collègue is hier vrouwelijk enkelvoud (une collègue). Sérieux wordt dan sérieuse, zoals heureux heureuse wordt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin heeft het bijvoeglijk naamwoord op de juiste plaats?",
+          "opties": [
+            "C'est un nouveau client.",
+            "C'est un client nouveau très.",
+            "C'est un très client nouveau.",
+            "C'est nouveau un client."
+          ],
+          "antwoord": 0,
+          "uitleg": "Korte, veelgebruikte woorden zoals nouveau, petit, grand, bon en beau staan voor het naamwoord: un nouveau client."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Maak een bijwoord van rapide: 'Elle travaille très … .' Eén woord.",
+          "antwoord": [
+            "rapidement"
+          ],
+          "uitleg": "Een bijwoord maak je vaak met -ment achter de vrouwelijke vorm: rapide wordt rapidement, lente wordt lentement."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Ce café est … que l'autre.' Het is beter. Wat past?",
+          "opties": [
+            "plus bon",
+            "meilleur",
+            "le meilleur",
+            "mieux bon"
+          ],
+          "antwoord": 1,
+          "uitleg": "Plus bon bestaat niet: beter is meilleur. Le meilleur is de beste, de hoogste trap."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Elle parle mieux français que moi' is een juiste zin.",
+          "antwoord": true,
+          "uitleg": "Waar. Mieux is het bijwoord: beter (spreken). Meilleur hoort bij een naamwoord: un meilleur café."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zoek de fout in deze mail: 'Madame, je vous écris pour mon stage. Je suis disponible le lundi et le mardi. Mes horaire sont de 9 h à 16 h.' Welk woord moet anders?",
+          "opties": [
+            "écris",
+            "disponible",
+            "horaire",
+            "suis"
+          ],
+          "antwoord": 2,
+          "uitleg": "Mes is meervoud, dus het naamwoord ook: mes horaires. Disponible blijft zo bij je, je suis disponible."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zoek de fout in dit bericht van een collega: 'Salut ! Hier, j'ai fini à 18 h. Les clients sont venu très tard. Demain, je commence à 8 h.' Welk woord moet anders?",
+          "opties": [
+            "fini",
+            "venu",
+            "commence",
+            "ai"
+          ],
+          "antwoord": 1,
+          "uitleg": "Venir neemt être, en dan past het deelwoord zich aan: les clients sont venus, met een s."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Nous avons reçu votre commande hier et nous l'envoyons demain' staat een fout.",
+          "antwoord": false,
+          "uitleg": "Niet waar, de zin klopt: avons reçu voor gisteren, envoyons (présent voor iets wat vastligt) en l' voor la commande."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen zijn helemaal juist?",
+          "opties": [
+            "Ma collègue est très gentille.",
+            "Nous n'avons pas de rendez-vous aujourd'hui.",
+            "Les enfants est dans la salle de jeux.",
+            "Elle s'est levé tôt ce matin."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Les enfants is ils, dus sont. En met être past het deelwoord zich aan: elle s'est levée."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 1",
+      "niveau": "boost-dubbele-finaliteit",
+      "gratis": false,
+      "leestekst": "Texte A — informations pour les stagiaires\n\nBienvenue à la crèche Les Petits Pas, à Hasselt !\n\nNous accueillons 36 enfants de 3 mois à 3 ans, dans trois groupes : les Bébés, les Moyens et les Grands. Chaque groupe a sa salle, sa cuisine et un petit jardin.\n\nTon horaire : tu commences à 7 h 30 ou à 9 h 30. Tu travailles sept heures et demie par jour, avec une pause de 30 minutes à midi. Le mercredi après-midi, il y a une réunion d'équipe à 14 heures. Tu dois y être.\n\nQuelques règles importantes :\n\n- Lave-toi les mains quand tu arrives, avant chaque repas et après chaque change.\n\n- Ne donne jamais de nourriture à un enfant sans demander à ta responsable. Certains enfants ont des allergies.\n\n- Ton gsm reste dans ton casier. Tu peux l'utiliser pendant ta pause.\n\n- Les parents posent souvent des questions. Si tu ne connais pas la réponse, envoie-les vers la responsable du groupe.\n\nSi tu es malade, téléphone avant 7 heures au 011 23 45 67. N'envoie pas de message : nous ne lisons pas les messages le matin.\n\nTexte B — un mail\n\nBonjour Madame Peeters,\n\nJe m'appelle Lotte et je commence mon stage chez vous lundi prochain. J'ai lu les informations pour les stagiaires et j'ai deux questions.\n\nJe prends le bus et le premier bus arrive à Hasselt à 7 h 40. Est-ce que je peux toujours commencer à 9 h 30 ? Et pour la réunion du mercredi, est-ce que je dois apporter quelque chose, par exemple mon carnet de stage ?\n\nDans mon école, j'ai déjà fait un stage chez les enfants de 4 et 5 ans. J'aime beaucoup chanter et lire des histoires. Je voudrais bien travailler chez les Grands.\n\nMerci beaucoup et à lundi !\n\nLotte Janssens",
+      "woordenlijst": [
+        {
+          "woord": "change",
+          "uitleg": "het verluieren, een nieuwe pamper aandoen"
+        },
+        {
+          "woord": "responsable",
+          "uitleg": "de verantwoordelijke, de begeleider"
+        },
+        {
+          "woord": "allergies",
+          "uitleg": "allergieën"
+        },
+        {
+          "woord": "carnet de stage",
+          "uitleg": "het stageboekje, de stagemap"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Voor wie is tekst A geschreven?",
+          "opties": [
+            "voor de ouders van de kinderen",
+            "voor wie stage komt doen in de crèche",
+            "voor de leerkrachten van een school",
+            "voor de kinderen van de grote groep"
+          ],
+          "antwoord": 1,
+          "uitleg": "De titel zegt informations pour les stagiaires, en de tekst spreekt de lezer aan met tu: ton horaire, tu commences."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoeveel kinderen komen er naar de crèche? Schrijf het getal in cijfers.",
+          "antwoord": [
+            "36"
+          ],
+          "uitleg": "Nous accueillons 36 enfants: 36 kinderen, verdeeld over drie groepen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe oud zijn de kinderen in de crèche?",
+          "opties": [
+            "van 3 maanden tot 3 jaar",
+            "van 3 tot 6 jaar",
+            "van 4 tot 5 jaar",
+            "van 1 tot 3 maanden"
+          ],
+          "antwoord": 0,
+          "uitleg": "De 3 mois à 3 ans: van drie maanden tot drie jaar. Vier en vijf jaar is de leeftijd uit de vorige stage van Lotte."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat heeft elke groep?",
+          "opties": [
+            "een eigen zaal",
+            "een eigen keuken",
+            "een eigen bus",
+            "een eigen verantwoordelijke voor de ouders"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Chaque groupe a sa salle, sa cuisine et un petit jardin: een zaal, een keuken en een tuintje. Van een bus is geen sprake."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een stagiair werkt zeven en een half uur per dag.",
+          "antwoord": true,
+          "uitleg": "Juist. Tu travailles sept heures et demie par jour, met een pauze van dertig minuten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat gebeurt er op woensdagnamiddag?",
+          "opties": [
+            "Er is een teamvergadering.",
+            "De ouders komen op bezoek.",
+            "De crèche is gesloten.",
+            "De kinderen gaan naar het park."
+          ],
+          "antwoord": 0,
+          "uitleg": "Le mercredi après-midi, il y a une réunion d'équipe: een vergadering van het team, om 14 uur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer moet je volgens de regels je handen wassen?",
+          "opties": [
+            "als je aankomt",
+            "voor elke maaltijd",
+            "voor je naar huis gaat",
+            "als je je gsm gebruikt"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Quand tu arrives, avant chaque repas et après chaque change: bij aankomst, voor elke maaltijd en na het verluieren."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Je mag een kind een koekje geven als het honger heeft, zonder iets te vragen.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Ne donne jamais de nourriture sans demander à ta responsable: eerst vragen, want sommige kinderen hebben allergieën."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar blijft je gsm tijdens het werk?",
+          "opties": [
+            "in je jaszak",
+            "in je kastje",
+            "in de keuken van de groep",
+            "bij de verantwoordelijke"
+          ],
+          "antwoord": 1,
+          "uitleg": "Ton gsm reste dans ton casier: in je kastje. Je mag hem gebruiken tijdens je pauze."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een ouder stelt je een vraag en je weet het antwoord niet. Wat doe je?",
+          "opties": [
+            "Je zegt dat je het niet weet en gaat gewoon verder.",
+            "Je stuurt de ouder door naar de verantwoordelijke.",
+            "Je belt zelf naar het nummer van de crèche.",
+            "Je zoekt het antwoord snel op je gsm op."
+          ],
+          "antwoord": 1,
+          "uitleg": "Si tu ne connais pas la réponse, envoie-les vers la responsable du groupe: stuur ze door naar de verantwoordelijke."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Als je ziek bent, mag je voor 7 uur een berichtje sturen.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Téléphone avant 7 heures en N'envoie pas de message: je moet bellen, want 's morgens leest niemand berichten."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Voor welk uur moet je bellen als je ziek bent? Schrijf het uur in cijfers.",
+          "antwoord": [
+            "7"
+          ],
+          "uitleg": "Téléphone avant 7 heures: voor zeven uur 's morgens."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom schrijft Lotte de mail?",
+          "opties": [
+            "om haar stage van maandag af te zeggen",
+            "om twee vragen te stellen voor haar stage",
+            "om te klagen over de bus naar Hasselt",
+            "om een stage in een andere crèche te vragen"
+          ],
+          "antwoord": 1,
+          "uitleg": "J'ai lu les informations et j'ai deux questions: ze stelt twee vragen voor ze begint."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom wil Lotte om 9.30 uur beginnen?",
+          "opties": [
+            "Haar eerste bus komt pas om 7.40 uur aan.",
+            "Ze heeft 's morgens nog les op school.",
+            "Ze moet eerst haar broer naar school brengen.",
+            "De crèche gaat pas om 9 uur open."
+          ],
+          "antwoord": 0,
+          "uitleg": "Le premier bus arrive à Hasselt à 7 h 40: dan is ze te laat voor 7.30 uur, dus vraagt ze of het altijd om 9.30 uur kan."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Lotte vraagt of ze iets moet meebrengen naar de vergadering.",
+          "antwoord": true,
+          "uitleg": "Juist. Est-ce que je dois apporter quelque chose, par exemple mon carnet de stage ?"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat weet je over de vorige stage van Lotte?",
+          "opties": [
+            "Ze werkte met kinderen van 4 en 5 jaar.",
+            "Ze deed die stage al in deze crèche.",
+            "Ze werkte toen vooral met baby's.",
+            "Ze deed die stage in een schoenwinkel."
+          ],
+          "antwoord": 0,
+          "uitleg": "J'ai déjà fait un stage chez les enfants de 4 et 5 ans: met kinderen van vier en vijf jaar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet Lotte graag?",
+          "opties": [
+            "zingen",
+            "verhalen voorlezen",
+            "koken voor de groep",
+            "met de bus rijden"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "J'aime beaucoup chanter et lire des histoires: zingen en verhalen lezen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "In welke groep wil Lotte werken? Vul de naam van de groep in, zoals in de tekst.",
+          "antwoord": [
+            "les Grands",
+            "Grands",
+            "les grands",
+            "grands"
+          ],
+          "uitleg": "Je voudrais bien travailler chez les Grands: de groep van de oudste kinderen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe begint en eindigt Lotte haar mail?",
+          "opties": [
+            "Bonjour Madame Peeters … Merci beaucoup et à lundi !",
+            "Salut Madame Peeters … Bisous et à plus tard !",
+            "Cher ami … À bientôt et bonne journée à vous !",
+            "Madame, Monsieur … Je vous prie d'agréer mes salutations."
+          ],
+          "antwoord": 0,
+          "uitleg": "Ze schrijft aan een volwassene die ze kent van naam: Bonjour Madame Peeters. Ze sluit vriendelijk af met merci en à lundi. Salut en bisous zijn voor vrienden."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De crèche werkt met drie groepen kinderen.",
+          "antwoord": true,
+          "uitleg": "Juist. Dans trois groupes : les Bébés, les Moyens et les Grands."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 2",
+      "niveau": "boost-dubbele-finaliteit",
+      "gratis": false,
+      "leestekst": "Mon premier jour au magasin\n\nSamedi dernier, j'ai commencé mon job d'étudiant dans un magasin de chaussures, à Genk. J'étais un peu nerveux, parce que c'était la première fois que je travaillais dans un magasin.\n\nJe suis arrivé à 8 h 45. La gérante, Madame Claes, m'a donné un t-shirt bleu avec le nom du magasin. Elle m'a montré la caisse, le stock et les étagères. « Aujourd'hui, tu ranges les boîtes et tu aides les clients », a-t-elle dit.\n\nLe matin, il n'y avait pas beaucoup de clients. J'ai rangé des boîtes dans le stock et j'ai mis des prix sur les nouvelles baskets. Vers onze heures, une dame est entrée avec deux enfants. Elle cherchait des bottes pour sa fille, en pointure 32. J'ai cherché pendant dix minutes, mais je n'ai pas trouvé la bonne boîte. Madame Claes est venue m'aider. Les bottes étaient sur la mauvaise étagère ! La dame a souri et elle a acheté deux paires.\n\nL'après-midi, il y avait beaucoup de monde. Un monsieur voulait rendre des chaussures, mais il n'avait pas son ticket de caisse. Je ne savais pas quoi faire. J'ai demandé à Madame Claes. Elle a expliqué au monsieur qu'il pouvait avoir un bon d'achat, mais pas son argent.\n\nÀ 18 heures, j'étais très fatigué, mais content. Madame Claes m'a dit : « Tu as bien travaillé. Tu reviens samedi prochain ? » J'ai dit oui tout de suite.\n\nSimon",
+      "woordenlijst": [
+        {
+          "woord": "gérante",
+          "uitleg": "de zaakvoerster, de bazin van de winkel"
+        },
+        {
+          "woord": "caisse",
+          "uitleg": "de kassa"
+        },
+        {
+          "woord": "rendre",
+          "uitleg": "hier: terugbrengen naar de winkel"
+        },
+        {
+          "woord": "ticket de caisse",
+          "uitleg": "het kasticket"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarover gaat de tekst?",
+          "opties": [
+            "over de eerste werkdag van Simon in een schoenwinkel",
+            "over een dame die in Genk laarzen koopt voor haar zoon",
+            "over een winkel die zaterdag nieuwe schoenen verkoopt",
+            "over de school van Simon en zijn eerste schooldag"
+          ],
+          "antwoord": 0,
+          "uitleg": "Mon premier jour au magasin: Simon vertelt over zijn eerste dag als jobstudent in een schoenwinkel."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Simon had al eerder in een winkel gewerkt.",
+          "antwoord": false,
+          "uitleg": "Niet juist. C'était la première fois que je travaillais dans un magasin: het was de eerste keer."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe voelde Simon zich in het begin?",
+          "opties": [
+            "boos",
+            "een beetje zenuwachtig",
+            "erg moe",
+            "heel blij en rustig"
+          ],
+          "antwoord": 1,
+          "uitleg": "J'étais un peu nerveux: ik was een beetje zenuwachtig."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kreeg Simon van Madame Claes?",
+          "opties": [
+            "een blauw T-shirt",
+            "een paar nieuwe schoenen",
+            "een sleutel van de winkel",
+            "een kasticket"
+          ],
+          "antwoord": 0,
+          "uitleg": "Elle m'a donné un t-shirt bleu avec le nom du magasin: een blauw T-shirt met de naam van de winkel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat liet Madame Claes hem zien?",
+          "opties": [
+            "de kassa",
+            "het stock",
+            "haar kantoor",
+            "de parking"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Elle m'a montré la caisse, le stock et les étagères: de kassa, het stock en de rekken."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe laat kwam Simon aan? Schrijf het uur zoals in de tekst, bijvoorbeeld 9 h 15.",
+          "antwoord": [
+            "8 h 45",
+            "8h45",
+            "8.45"
+          ],
+          "uitleg": "Je suis arrivé à 8 h 45: om kwart voor negen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In de voormiddag was het heel druk in de winkel.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Le matin, il n'y avait pas beaucoup de clients. Het was pas druk in de namiddag."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat deed Simon in de voormiddag?",
+          "opties": [
+            "dozen opruimen in het stock",
+            "prijzen op de nieuwe sportschoenen zetten",
+            "aan de kassa staan",
+            "de vitrine schoonmaken"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "J'ai rangé des boîtes dans le stock et j'ai mis des prix sur les nouvelles baskets."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zocht de dame?",
+          "opties": [
+            "sportschoenen voor haarzelf",
+            "laarzen voor haar dochter",
+            "sandalen voor haar twee kinderen",
+            "laarzen voor haar zoon"
+          ],
+          "antwoord": 1,
+          "uitleg": "Elle cherchait des bottes pour sa fille: laarzen voor haar dochter, in maat 32."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke schoenmaat zocht de dame? Schrijf het getal in cijfers.",
+          "antwoord": [
+            "32"
+          ],
+          "uitleg": "En pointure 32: in maat 32. La pointure is de schoenmaat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom vond Simon de laarzen niet?",
+          "opties": [
+            "Ze waren uitverkocht.",
+            "Ze stonden op het verkeerde rek.",
+            "Hij zocht in de verkeerde maat.",
+            "Madame Claes had ze verkocht."
+          ],
+          "antwoord": 1,
+          "uitleg": "Les bottes étaient sur la mauvaise étagère: ze stonden op het verkeerde rek."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De dame kocht uiteindelijk twee paar schoenen.",
+          "antwoord": true,
+          "uitleg": "Juist. La dame a souri et elle a acheté deux paires."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat wilde de meneer in de namiddag?",
+          "opties": [
+            "schoenen terugbrengen",
+            "een bon kopen voor zijn vrouw",
+            "met de zaakvoerster spreken over een job",
+            "nieuwe laarzen passen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Un monsieur voulait rendre des chaussures: hij wilde schoenen terugbrengen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat was het probleem van de meneer?",
+          "opties": [
+            "Hij had zijn kasticket niet bij.",
+            "De schoenen waren al kapot.",
+            "Hij sprak geen woord Frans.",
+            "De winkel ging net dicht om 18 uur."
+          ],
+          "antwoord": 0,
+          "uitleg": "Il n'avait pas son ticket de caisse: hij had zijn kasticket niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kreeg de meneer uiteindelijk?",
+          "opties": [
+            "zijn geld terug",
+            "een aankoopbon",
+            "nieuwe schoenen",
+            "niets"
+          ],
+          "antwoord": 1,
+          "uitleg": "Il pouvait avoir un bon d'achat, mais pas son argent: een aankoopbon, geen geld."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Simon wist zelf wat hij moest doen met de meneer.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Je ne savais pas quoi faire. J'ai demandé à Madame Claes: hij wist het niet en vroeg het aan de zaakvoerster."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Om 18 uur was Simon moe maar tevreden.",
+          "antwoord": true,
+          "uitleg": "Juist. J'étais très fatigué, mais content."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat vraagt Madame Claes aan het einde?",
+          "opties": [
+            "of Simon volgende zaterdag terugkomt",
+            "of Simon morgen vroeger kan komen",
+            "of Simon het T-shirt wil houden",
+            "of Simon de dozen nog wil opruimen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tu reviens samedi prochain ? Kom je volgende zaterdag terug? Simon zegt meteen ja."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen staat een werkwoord in de imparfait?",
+          "opties": [
+            "J'étais un peu nerveux.",
+            "Elle cherchait des bottes.",
+            "Je suis arrivé à 8 h 45.",
+            "La dame a souri."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Étais en cherchait eindigen op -ais en -ait: imparfait, voor een toestand of iets wat bezig was. Suis arrivé en a souri zijn passé composé."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk Frans woord in de tekst betekent 'rekken'?",
+          "antwoord": [
+            "étagères",
+            "les étagères",
+            "etagères",
+            "etageres"
+          ],
+          "uitleg": "Les étagères zijn de rekken in de winkel. De bottes étaient sur la mauvaise étagère: op het verkeerde rek."
+        }
+      ]
     }
   ]
 }

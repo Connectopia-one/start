@@ -734,6 +734,149 @@ OEFENBUNDELS["oefenbundel-grammatica-werkwoorden-tijden-en-zinsbouw-spark"] = di
 )
 
 
+# ============================================================
+# 29 november 2026: meer grammatica en meer leesopdrachten, na de enquête van
+# een tester die zelf Frans geeft. Andere zinnen en teksten dan op het scherm.
+OEFENBUNDELS["oefenbundel-grammatica-toepassen-zinnen-aanvullen-en-verbeteren-spark"] = dict(
+    vak="Frans", niveau=SPARK, titel="Grammatica toepassen: zinnen aanvullen en verbeteren",
+    onder="{aantal} oefeningen op papier, met een antwoordblad achteraan.",
+    hoe=HOE,
+    reeksen=[
+        dict(kop="Vul het werkwoord in",
+             opdracht="Zet het werkwoord in de présent.",
+             oefeningen=[
+                 ("rij", [("Nous (regarder) … un film.", "regardons"),
+                          ("Les filles (danser) … à la fête.", "dansent"),
+                          ("Tu (être) … malade ?", "es"),
+                          ("Mes amis (avoir) … un chien.", "ont"),
+                          ("Vous (faire) … du sport ?", "faites"),
+                          ("Ils (aller) … au parc.", "vont"),
+                          ("Je (se laver) … les mains.", "me lave")],
+                  None, WW),
+             ]),
+        dict(kop="Gisteren, straks of net?",
+             opdracht="Vul in met de passé composé, de futur proche of de passé récent.",
+             oefeningen=[
+                 ("rij", [("Hier, nous (jouer) … au tennis.", "avons joué"),
+                          ("Hier, Emma (partir) … en vacances.", "est partie"),
+                          ("Demain, je (visiter) … Paris.", "vais visiter"),
+                          ("Le bus (arriver) … , il est là ! (net)", "vient d'arriver"),
+                          ("Samedi dernier, mes cousins (venir) … chez nous.", "sont venus")],
+                  None, WW),
+             ]),
+        dict(kop="Maak de zin ontkennend",
+             opdracht="Herschrijf de zin met ne … pas. Let op de na de ontkenning.",
+             oefeningen=[
+                 ("open", "J'aime les épinards.", "Je n'aime pas les épinards.", 1),
+                 ("open", "Elle a un frère.", "Elle n'a pas de frère.", 1),
+                 ("open", "Nous mangeons de la viande.", "Nous ne mangeons pas de viande.", 1),
+             ]),
+        dict(kop="Lidwoorden en kleine woorden",
+             opdracht="Vul in: au, à la, à l', du, de la, mon, ma, ses, ce, cet of cette.",
+             oefeningen=[
+                 ("rij", [("Je vais … école à pied.", "à l'"),
+                          ("Ce soir, nous allons … théâtre.", "au"),
+                          ("Le matin, je bois … lait.", "du"),
+                          ("Voici … mère, elle s'appelle Anne.", "ma"),
+                          ("Léo cherche … chaussures.", "ses"),
+                          ("… arbre est très vieux.", "Cet"),
+                          ("… robe est jolie.", "Cette")],
+                  None, W),
+             ]),
+        dict(kop="Bijvoeglijke naamwoorden",
+             opdracht="Zet het woord tussen haakjes in de juiste vorm en op de juiste plaats.",
+             oefeningen=[
+                 ("rij", [("une jupe (noir)", "une jupe noire"),
+                          ("des chats (blanc)", "des chats blancs"),
+                          ("mes sœurs sont (grand)", "grandes"),
+                          ("une (petit) maison", "une petite maison")],
+                  None, WW),
+                 ("rij", [("Le chien est … grand … le chat. (groter)", "plus … que"),
+                          ("Ma sœur est … grande … moi. (even groot)", "aussi … que")],
+                  "Vergelijk.", WW),
+             ]),
+        dict(kop="Zoek de vier fouten",
+             opdracht="In dit berichtje staan vier fouten. Onderstreep ze en schrijf de verbetering.",
+             oefeningen=[
+                 ("tekst",
+                  "<div style='border:1px solid #999;padding:.6em .8em'>"
+                  "<p style='margin:0 0 .3em'>Salut Noah !</p>"
+                  "<p style='margin:0 0 .3em'>Hier, je suis allé au zoo avec ma famille. Les singes "
+                  "était très drôles. Ma petite sœur a mangé une glace verte et mes parents ont "
+                  "acheté des cartes postale. Je n'ai pas vu des lions. Demain, nous allons "
+                  "visite le musée.</p>"
+                  "<p style='margin:0'>À bientôt, Lucas</p></div>"),
+                 ("open", "Schrijf de vier verbeteringen.",
+                  "les singes étaient · des cartes postales · pas vu de lions · allons visiter", 3),
+             ]),
+    ],
+)
+
+
+OEFENBUNDELS["oefenbundel-begrijpend-lezen-langere-franse-teksten-spark"] = dict(
+    vak="Frans", niveau=SPARK, titel="Begrijpend lezen: langere Franse teksten",
+    onder="Twee teksten en {aantal} oefeningen op papier, met een antwoordblad achteraan.",
+    hoe=[
+        "Lees de tekst eerst helemaal door. Je moet niet elk woord kennen.",
+        "Onderstreep de woorden die je niet kent en probeer ze eerst te raden.",
+        "Kom bij elke vraag terug naar de tekst.",
+        "Het antwoordblad zit achteraan. Scheur het eraf voor je begint.",
+    ],
+    reeksen=[
+        dict(kop="Texte 1", opdracht="Lees de uitnodiging. De vragen erna gaan alleen hierover.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Fête de fin d'année à l'école</h3>"
+                  "<p>Chers élèves, chers parents,</p>"
+                  "<p>Le vendredi 26 juin, notre école organise une grande fête dans la cour. La "
+                  "fête commence à 17 heures et finit à 21 heures.</p>"
+                  "<p>Au programme : à 17 h 30, les élèves de première chantent deux chansons. À 18 "
+                  "heures, il y a un match de football entre les profs et les élèves de deuxième. "
+                  "Après le match, il y a un barbecue. Une saucisse coûte 2 euros, une boisson 1 "
+                  "euro.</p>"
+                  "<p>Tu peux aussi apporter un gâteau pour le stand de desserts. S'il pleut, la "
+                  "fête est dans la salle de gym.</p>"
+                  "<p>À bientôt ! La directrice, Madame Leroy</p>"),
+                 ("kort", "Op welke dag is het feest?", "vrijdag 26 juni", WW),
+                 ("kort", "Hoe lang duurt het feest? Hoeveel uur?", "4 uur", W),
+                 ("open", "Wat doen de leerlingen van het eerste jaar?", "Ze zingen twee liedjes.", 1),
+                 ("kies", "Wie speelt de voetbalmatch?",
+                  ["de leerkrachten tegen het tweede jaar", "het eerste tegen het tweede jaar",
+                   "de ouders tegen de leerkrachten"], 0),
+                 ("kort", "Wat kost een worst en een drankje samen?", "3 euro", W),
+                 ("waar", "Je mag een taart meebrengen.", True),
+                 ("open", "Wat gebeurt er als het regent?", "Het feest gaat door in de turnzaal.", 1),
+             ]),
+        dict(kop="Texte 2", opdracht="Lees dit verhaal. De vragen erna gaan alleen hierover.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Le nouveau voisin</h3>"
+                  "<p>Samedi, un camion s'arrête devant la maison de Jules. Une famille arrive dans "
+                  "la rue : un papa, une maman et un garçon avec des lunettes rouges. Le garçon "
+                  "porte un grand sac de sport.</p>"
+                  "<p>Jules regarde par la fenêtre. Il est curieux, mais il est aussi un peu timide. "
+                  "Sa mère dit : « Va dire bonjour ! » Jules ne veut pas.</p>"
+                  "<p>L'après-midi, Jules joue au basket dans le jardin. Tout à coup, le ballon "
+                  "passe au-dessus de la haie, chez les nouveaux voisins. Le garçon aux lunettes "
+                  "rouges revient avec le ballon. « Salut ! Je m'appelle Malik. Tu joues au "
+                  "basket ? Moi aussi ! »</p>"
+                  "<p>Les deux garçons jouent ensemble jusqu'au soir. Le lundi, ils vont à l'école "
+                  "à vélo, ensemble.</p>"),
+                 ("open", "Wie komt er in de straat wonen?", "een gezin: een papa, een mama en een jongen", 1),
+                 ("kort", "Welke kleur heeft de bril van de jongen?", "rood", W),
+                 ("waar", "Jules gaat meteen goeiedag zeggen.", False),
+                 ("open", "Hoe is Jules? Noem twee woorden uit de tekst en vertaal ze.",
+                  "curieux (nieuwsgierig) en timide (verlegen)", 2),
+                 ("open", "Waarom komt Malik naar Jules?", "Hij brengt de bal terug.", 1),
+                 ("kies", "Wat hebben Jules en Malik gemeen?",
+                  ["Ze spelen allebei basket.", "Ze hebben allebei een rode bril.",
+                   "Ze zitten allebei in een voetbalclub."], 0),
+                 ("open", "Hoe gaan ze maandag naar school?", "samen met de fiets", 1),
+             ]),
+    ],
+)
+
+
 if __name__ == "__main__":
     for naam, b in OEFENBUNDELS.items():
         oefenbundel.schrijf(b, naam)

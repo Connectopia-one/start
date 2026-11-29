@@ -18,6 +18,7 @@ Frans stond nog nergens in de databank, dus er wordt hier niets hernoemd.
 import importlib
 import json
 import pathlib
+import re
 import sys
 
 HIER = pathlib.Path(__file__).parent
@@ -42,6 +43,11 @@ THEMAS = [
     ("fr_tijd", "Woordenschat: getallen, tijd, weer, reizen en landen"),
     ("fr_woordsoorten", "Grammatica: lidwoorden, naamwoorden en voornaamwoorden"),
     ("fr_werkwoorden", "Grammatica: werkwoorden, tijden en zinsbouw"),
+    # 29 november 2026, na de enquête van een tester die Frans geeft: meer
+    # grammatica en meer leesopdrachten. Achteraan, zodat de hoofdstukken die al
+    # in de databank staan hun plaats houden.
+    ("fr_grammatica", "Grammatica toepassen: zinnen aanvullen en verbeteren"),
+    ("fr_leesteksten", "Begrijpend lezen: langere Franse teksten"),
 ]
 
 
@@ -89,8 +95,29 @@ def hoofdstukken_van(modulenaam: str, thema: str) -> list:
         meerdere = sum(1 for v in vragen if isinstance(v.get("antwoord"), list))
         if meerdere < 2:
             raise SystemExit(f"{titel} heeft maar {meerdere} vragen met meerdere juiste antwoorden")
-        uit.append({"titel": titel, "niveau": "spark", "gratis": False, "vragen": vragen})
+        hoofdstuk = {"titel": titel, "niveau": "spark", "gratis": False}
+        if hasattr(mod, f"TEKST{nummer}"):
+            hoofdstuk.update(leestekst_van(titel, getattr(mod, f"TEKST{nummer}"),
+                                           getattr(mod, f"WOORDEN{nummer}")))
+        hoofdstuk["vragen"] = vragen
+        uit.append(hoofdstuk)
     return uit
+
+
+def leestekst_van(titel: str, bron: str, woorden: list) -> dict:
+    """Een lange tekst die bovenaan het hoofdstuk blijft staan, zoals bij
+    begrijpend lezen in Start. Woorden tussen sterretjes moeten in de
+    woordenlijst staan, en omgekeerd. Een alinea wordt één regel."""
+    stukken = [re.sub(r"\s+", " ", s).strip() for s in re.split(r"\n\s*\n", bron)]
+    tekst = "\n\n".join(s for s in stukken if s)
+    gemarkeerd = {w.lower() for w in re.findall(r"\*([^*\n]+)\*", tekst)}
+    lijst = {w.lower() for w, _ in woorden}
+    if gemarkeerd != lijst:
+        raise SystemExit(f"{titel}: sterretjes en woordenlijst verschillen: {gemarkeerd ^ lijst}")
+    return {
+        "leestekst": tekst.replace("*", ""),
+        "woordenlijst": [{"woord": w, "uitleg": u} for w, u in woorden],
+    }
 
 
 def gokpatronen(titel: str, vragen: list) -> list:

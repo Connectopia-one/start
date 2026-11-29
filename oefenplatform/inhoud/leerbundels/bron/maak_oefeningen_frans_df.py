@@ -1624,6 +1624,178 @@ zet("zinsbouw-zinsdelen-voegwoorden-en-de-overeenkomst",
 )
 
 
+# ============================================================
+# 29 november 2026: meer grammatica en meer leesopdrachten, na de enquête van
+# een tester die zelf Frans geeft. Andere zinnen en teksten dan op het scherm.
+zet("grammatica-toepassen-zinnen-aanvullen-en-verbeteren",
+    titel="Grammatica toepassen: zinnen aanvullen en verbeteren",
+    reeksen=[
+        dict(kop="De juiste tijd kiezen",
+             opdracht="Vul het werkwoord in de juiste tijd in. Kijk eerst naar de tijdswoorden.",
+             oefeningen=[
+                 ("rij", [("Tous les jours, nous (ouvrir) … le magasin à neuf heures.", "ouvrons"),
+                          ("Hier, j'(envoyer) … trois mails à des clients.", "ai envoyé"),
+                          ("Quand j'étais petite, je (vouloir) … être infirmière.", "voulais"),
+                          ("Demain, tu (avoir) … ton premier jour de stage.", "auras"),
+                          ("Attends, la réunion (venir) … de commencer.", "vient"),
+                          ("Ce soir, nous (aller) … ranger le stock.", "allons"),
+                          ("La semaine prochaine, vous (être) … en vacances.", "serez")],
+                  None, WW),
+             ]),
+        dict(kop="Être of avoir, en de overeenkomst",
+             opdracht="Zet in de passé composé. Let op de e en de s.",
+             oefeningen=[
+                 ("rij", [("Les infirmières (arriver) … à six heures.", "sont arrivées"),
+                          ("Nous (nettoyer) … la cuisine.", "avons nettoyé"),
+                          ("Ma responsable (partir) … en réunion.", "est partie"),
+                          ("Elle (se lever) … très tôt.", "s'est levée"),
+                          ("Vous (finir) … le rapport ?", "avez fini")],
+                  None, WW),
+             ]),
+        dict(kop="Bezig, of kwam het ertussen?",
+             opdracht="Kies tussen imparfait en passé composé.",
+             oefeningen=[
+                 ("rij", [("Je (ranger) … les boîtes quand le patron est entré.", "rangeais"),
+                          ("Il (pleuvoir) … quand nous sommes sortis.", "pleuvait"),
+                          ("Pendant que je téléphonais, un client (arriver) … .", "est arrivé")],
+                  None, WW),
+             ]),
+        dict(kop="Beleefd vragen en zeggen",
+             opdracht="Maak de zin beleefder.",
+             oefeningen=[
+                 ("open", "Je veux un rendez-vous.", "Je voudrais un rendez-vous, s'il vous plaît.", 1),
+                 ("open", "Vous pouvez répéter ?", "Pourriez-vous répéter, s'il vous plaît ?", 1),
+                 ("open", "Attends ici ! (tegen een klant)", "Attendez ici, s'il vous plaît.", 1),
+             ]),
+        dict(kop="Lidwoorden en kleine woorden",
+             opdracht="Vul één woord in: de, d', du, des, au, ce, cet, cette, ses of leurs.",
+             oefeningen=[
+                 ("rij", [("Nous n'avons plus … savon.", "de"),
+                          ("Elle achète un litre … lait.", "de"),
+                          ("Je vais … bureau à pied.", "au"),
+                          ("Il parle … problèmes du stock.", "des"),
+                          ("… ordinateur est nouveau.", "Cet"),
+                          ("… salle est pour les réunions.", "Cette"),
+                          ("Les parents attendent … enfants.", "leurs"),
+                          ("Tom a oublié … gants.", "ses")],
+                  None, W),
+             ]),
+        dict(kop="Vervang door een voornaamwoord",
+             opdracht="Herschrijf de zin met le, la, l', les, lui of leur.",
+             oefeningen=[
+                 ("open", "Je prépare <u>la salle</u>.", "Je la prépare.", 1),
+                 ("open", "Elle téléphone <u>à sa responsable</u>.", "Elle lui téléphone.", 1),
+                 ("open", "Nous aidons <u>les clients</u>.", "Nous les aidons.", 1),
+                 ("open", "J'écris <u>aux parents</u>.", "Je leur écris.", 1),
+             ]),
+        dict(kop="Overeenkomst en bijwoorden",
+             opdracht="Zet het woord tussen haakjes in de juiste vorm.",
+             oefeningen=[
+                 ("rij", [("une réunion (important)", "une réunion importante"),
+                          ("des collègues (gentil)", "des collègues gentils / gentilles"),
+                          ("une (nouveau) cliente", "une nouvelle cliente"),
+                          ("une infirmière (heureux)", "une infirmière heureuse")],
+                  None, WW),
+                 ("rij", [("calme → …", "calmement"),
+                          ("doux → …", "doucement"),
+                          ("sérieux → …", "sérieusement")],
+                  "Maak er een bijwoord op -ment van.", W),
+                 ("rij", [("Ce gâteau est (bon) … que l'autre.", "meilleur"),
+                          ("Elle travaille (bien) … que moi.", "mieux")],
+                  "Vul meilleur of mieux in.", WW),
+             ]),
+        dict(kop="Zoek de vijf fouten",
+             opdracht="In deze mail staan vijf fouten. Onderstreep ze en schrijf de verbetering.",
+             oefeningen=[
+                 ("tekst",
+                  "<div style='border:1px solid #999;padding:.6em .8em'>"
+                  "<p style='margin:0 0 .3em'>Bonjour Monsieur Lenoir,</p>"
+                  "<p style='margin:0 0 .3em'>Hier, je suis arrivé à la maison de repos à huit "
+                  "heures. Les résidents était très gentils. Ma collègue Sarah est parti à midi, "
+                  "alors j'ai aidé les infirmière tout seul. Nous n'avons pas eu des problèmes. "
+                  "Demain, je viens à sept heures, si c'est possible. Est-ce que je peux vous "
+                  "téléphoner ? Je voudrais savoir mes horaire pour la semaine prochaine.</p>"
+                  "<p style='margin:0'>Merci beaucoup, Yassine</p></div>"),
+                 ("open", "Schrijf de vijf verbeteringen.",
+                  "les résidents étaient · Sarah est partie · les infirmières · pas eu de "
+                  "problèmes · mes horaires", 4),
+             ]),
+    ])
+
+
+zet("begrijpend-lezen-langere-franse-teksten",
+    titel="Begrijpend lezen: langere Franse teksten",
+    onder="Twee langere teksten en {aantal} oefeningen op papier, met een antwoordblad achteraan.",
+    hoe=HOE_LEZEN,
+    reeksen=[
+        dict(kop="Texte 1", opdracht="Lees de advertentie helemaal. De vragen erna gaan alleen hierover.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Le Resto du Cœur de Seraing cherche des bénévoles</h3>"
+                  "<p>Chaque semaine, notre restaurant social sert un repas chaud à 120 personnes "
+                  "qui n'ont pas assez d'argent. Nous ouvrons le lundi, le mercredi et le vendredi, "
+                  "de 11 h 30 à 14 heures.</p>"
+                  "<p>Nous cherchons des bénévoles de plus de 16 ans pour trois tâches : préparer "
+                  "les légumes en cuisine (de 9 heures à 11 h 30), servir les repas, et faire la "
+                  "vaisselle après le service. Tu peux venir une fois par mois ou chaque semaine : "
+                  "c'est toi qui choisis.</p>"
+                  "<p>Tu ne reçois pas d'argent, mais tu manges avec l'équipe et tu reçois une "
+                  "attestation pour ton CV. Pour la cuisine, porte des chaussures fermées et attache "
+                  "tes cheveux.</p>"
+                  "<p>Intéressé ? Viens à la réunion d'information le samedi 12 octobre à 10 heures, "
+                  "ou envoie un mail à Patrick, notre coordinateur.</p>"),
+                 ("kies", "Wat voor tekst is dit?",
+                  ["een oproep voor vrijwilligers", "een menu van een restaurant",
+                   "een krantenartikel over armoede"], 0),
+                 ("kort", "Hoeveel mensen krijgen elke week een maaltijd?", "120", W),
+                 ("kort", "Op welke dagen is het restaurant open?", "maandag, woensdag en vrijdag", WL),
+                 ("kort", "Hoe oud moet je minstens zijn?", "ouder dan 16 jaar", WW),
+                 ("open", "Noem de drie taken die een vrijwilliger kan doen.",
+                  "groenten klaarmaken in de keuken, de maaltijden opdienen, afwassen na de dienst", 2),
+                 ("waar", "Je moet elke week komen.", False),
+                 ("open", "Wat krijg je als vrijwilliger, als je geen geld krijgt? Noem twee dingen.",
+                  "je eet mee met het team, en je krijgt een attest voor je cv", 2),
+                 ("open", "Wat moet je doen als je in de keuken werkt?",
+                  "gesloten schoenen dragen en je haar samenbinden", 2),
+                 ("kort", "Hoe laat begint de infovergadering?", "om 10 uur", W),
+             ]),
+        dict(kop="Texte 2", opdracht="Lees dit verhaal. De vragen erna gaan alleen hierover.",
+             oefeningen=[
+                 ("tekst",
+                  "<h3 style='margin:0 0 .4em'>Le jour où j'ai perdu les clés</h3>"
+                  "<p>Pendant mon stage dans une école maternelle, j'avais une tâche importante : "
+                  "le soir, je fermais la salle de gym avec une grosse clé. Un vendredi, j'ai fermé "
+                  "la porte et je suis rentrée chez moi en bus.</p>"
+                  "<p>Le lundi matin, je cherchais la clé dans mon sac, mais elle n'était pas là. "
+                  "J'étais très inquiète. Ma tutrice, Madame Mertens, devait donner un cours de gym "
+                  "à neuf heures. J'ai téléphoné à ma mère, j'ai regardé dans mes poches et dans "
+                  "ma veste. Rien.</p>"
+                  "<p>À huit heures et demie, je suis allée voir Madame Mertens. J'avais peur, "
+                  "mais je lui ai tout expliqué. Elle a souri : « Le concierge a une autre clé. "
+                  "Mais merci de me le dire tout de suite. » Le cours a commencé à l'heure.</p>"
+                  "<p>Le soir, j'ai trouvé la clé… dans la poche de mon manteau d'hiver. Depuis ce "
+                  "jour, je mets toujours les clés dans la même petite boîte.</p>"),
+                 ("kies", "Waar deed de vertelster stage?",
+                  ["in een kleuterschool", "in een sporthal", "in een busbedrijf"], 0),
+                 ("open", "Wat moest ze elke avond doen?", "de turnzaal afsluiten met een grote sleutel", 1),
+                 ("waar", "Ze zag op vrijdagavond al dat de sleutel weg was.", False),
+                 ("kort", "Hoe voelde ze zich op maandagochtend? Geef één Frans woord uit de tekst.",
+                  "inquiète", WW),
+                 ("open", "Noem twee plaatsen waar ze zocht.", "in haar tas, in haar zakken of in haar vest", 2),
+                 ("open", "Waarom was Madame Mertens niet boos?",
+                  "De conciërge had een andere sleutel, en de stagiaire vertelde het meteen.", 2),
+                 ("waar", "De turnles begon te laat.", False),
+                 ("kort", "Waar vond ze de sleutel uiteindelijk?", "in de zak van haar winterjas", WL),
+                 ("open", "Wat heeft ze geleerd? Wat doet ze sindsdien?",
+                  "Ze legt de sleutels altijd in hetzelfde doosje.", 2),
+                 ("open", "Zoek twee werkwoorden in de imparfait en twee in de passé composé.",
+                  "imparfait: avais, fermais, cherchais, était, étais, devait · passé composé: ai "
+                  "fermé, suis rentrée, ai téléphoné, ai regardé, suis allée, a souri, a commencé, ai "
+                  "trouvé", 3),
+             ]),
+    ])
+
+
 if __name__ == "__main__":
     for naam, b in OEFENBUNDELS.items():
         oefenbundel.schrijf(b, naam)

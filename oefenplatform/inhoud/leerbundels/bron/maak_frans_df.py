@@ -1960,3 +1960,182 @@ BUNDELS["zinsbouw-zinsdelen-voegwoorden-en-de-overeenkomst" + NIVEAU] = dict(
         "Drie overeenkomsten: onderwerp met persoonsvorm, naamwoord met adjectief, être met deelwoord.",
     ],
 )
+
+
+# ───────────────────── 17. Grammatica toepassen (29 november 2026)
+# Na de enquête van een tester die zelf Frans geeft: meer grammatica. Niets
+# nieuws, wel dezelfde grammaticalijst toegepast in zinnen, mails en berichten.
+def _buiten(opdracht):
+    return dict(kop="Oefen dit ook buiten het scherm", blokken=[
+        ("p", "Op het platform oefen je lezen, woordenschat en grammatica. Een taal leer je pas "
+              "echt door ze te <strong>gebruiken</strong>: door te luisteren naar mensen die Frans "
+              "spreken en zelf iets te zeggen, ook als het niet perfect is."),
+        ("kader", "<strong>Deze week:</strong> " + opdracht),
+    ])
+
+
+BUNDELS["grammatica-toepassen-zinnen-aanvullen-en-verbeteren" + NIVEAU] = dict(
+    vak=VAK, niveau=DF, titel="Grammatica toepassen: zinnen aanvullen en verbeteren",
+    onder="De juiste tijd kiezen in een zin of een mail, de kleine woorden goed zetten, en je eigen bericht nalezen.",
+    secties=[
+        dict(kop="Hoe pak je een grammaticavraag aan?", blokken=[
+            ("p", "Op het examen zie je grammatica bijna nooit als losse regel. Je ziet ze <strong>in "
+                  "een zin</strong>, <strong>een mail</strong> of <strong>een bericht van een "
+                  "collega</strong>, en je moet zelf zien welke vorm er hoort. In je eigen "
+                  "schrijfopdracht zoek je de foutjes zelf."),
+            ("kader", "<strong>Drie vragen bij elk gat in een zin.</strong> 1. Wie is het "
+                      "<strong>onderwerp</strong>? 2. Welke <strong>tijdswoorden</strong> staan er "
+                      "(hier, demain, le matin, la semaine prochaine, quand j'étais petit)? 3. Is het "
+                      "woord dat je zoekt <strong>mannelijk of vrouwelijk, enkelvoud of "
+                      "meervoud</strong>?"),
+        ]),
+        dict(kop="Welke tijd kies je?", blokken=[
+            ("fig", tabel(["Wat zegt de zin?", "Tijd", "Voorbeeld"], [
+                ["iets wat nu gebeurt of altijd zo is", "présent", "Le matin, nous préparons les tables."],
+                ["een bevel, een raad of een verbod", "impératif",
+                 "Attendez un moment, s'il vous plaît. · Ne touche pas la machine !"],
+                ["een afgeronde gebeurtenis in het verleden", "passé composé",
+                 "Hier, la directrice a organisé une réunion."],
+                ["een gewoonte, een toestand of iets wat bezig was in het verleden", "imparfait",
+                 "Quand j'étais petit, je jouais au parc. · Je travaillais quand le téléphone a sonné."],
+                ["iets wat net gebeurd is", "passé récent: venir de + infinitief", "Le patron vient de partir."],
+                ["iets wat je straks gaat doen", "futur proche: aller + infinitief", "Nous allons commander du papier."],
+                ["iets wat later gebeurt", "futur simple", "La semaine prochaine, je finirai mon stage."],
+                ["beleefd iets vragen", "conditionnel de politesse",
+                 "Je voudrais parler à Madame Dubois. · Pourriez-vous m'envoyer la facture ?"],
+            ]), "Kijk eerst wat de zin wil zeggen, en kies dan de tijd."),
+            ("p", "<strong>Demain</strong> vraagt een toekomende tijd, <strong>hier</strong> een "
+                  "verleden tijd. Staan er twee dingen in het verleden, dan is wat <strong>bezig "
+                  "was</strong> een imparfait, en wat <strong>ertussen kwam</strong> een passé "
+                  "composé."),
+            ("p", "De futur simple is de infinitief met <em>-ai, -as, -a, -ons, -ez, -ont</em>: <em>je "
+                  "finirai</em>. Vier vaak gebruikte werkwoorden hebben een eigen stam: <em>je "
+                  "serai</em> (être), <em>tu auras</em> (avoir), <em>il fera</em> (faire), <em>nous "
+                  "irons</em> (aller)."),
+        ]),
+        dict(kop="De passé composé goed maken", blokken=[
+            ("fig", tabel(["Hulpwerkwoord", "Wanneer", "Voorbeeld"], [
+                ["être", "werkwoorden van beweging zoals aller, venir, partir, arriver, en alle "
+                         "wederkerende werkwoorden",
+                 "les clients sont partis · elle s'est réveillée · elles sont allées"],
+                ["avoir", "alle andere werkwoorden", "elle a organisé · nous avons travaillé"],
+            ]), "Met être gaat het deelwoord mee met het onderwerp: een e voor een vrouw, een s voor meer."),
+            ("p", "In de ontkenning staan <em>ne</em> en het tweede woordje rond het "
+                  "<strong>hulpwerkwoord</strong>: <em>je n'ai jamais travaillé dans un magasin</em>. "
+                  "In de impératif staan ze rond het werkwoord: <em>ne touche pas</em>."),
+            ("p", "Bij een wederkerend werkwoord past het woordje bij de persoon: <em>je me lève, tu te "
+                  "lèves, il se lève</em>. <em>Se</em> hoort nooit bij je of tu."),
+        ]),
+        dict(kop="De kleine woorden", blokken=[
+            ("fig", tabel(["Regel", "Voorbeeld"], [
+                ["na een ontkenning wordt du, de la, des gewoon de", "Il n'y a plus de lait."],
+                ["na een hoeveelheid of avoir besoin staat de", "un kilo de pommes · beaucoup de collègues · besoin de verres"],
+                ["à + le = au, de + le = du, de + les = des", "au magasin · du bureau · des clients"],
+                ["het bezittelijk woordje volgt het naamwoord", "ses clés (van één persoon) · leurs manteaux (van meer)"],
+                ["ce wordt cet vóór een klinker of stomme h", "cet hôtel · ce produit · cette entreprise"],
+                ["het bijvoeglijk naamwoord past zich aan", "une collègue sérieuse · ma collègue est gentille"],
+                ["korte, veelgebruikte woorden staan vóór het naamwoord", "un nouveau client · une petite salle"],
+                ["een bijwoord op -ment maak je van de vrouwelijke vorm", "rapide → rapidement · lent → lente → lentement"],
+                ["beter: meilleur bij een naamwoord, mieux bij een werkwoord", "un meilleur café · elle parle mieux"],
+            ]), "Lidwoorden, bepalers, bijvoeglijke naamwoorden en bijwoorden."),
+            ("fig", tabel(["Woordje", "Wat het vervangt", "Voorbeeld"], [
+                ["le, la, l', les", "het lijdend voorwerp (COD), zonder à", "Marc ? Je l'ai vu ce matin."],
+                ["lui", "het meewerkend voorwerp (COI) voor één persoon, met à", "Je lui donne le dossier."],
+                ["leur", "het meewerkend voorwerp (COI) voor meer personen", "Les clients ? Je leur ai téléphoné."],
+            ]), "Voornaamwoorden in een zin. Voor een klinker wordt le of la l'."),
+        ]),
+        dict(kop="Je eigen tekst nalezen", blokken=[
+            ("kader", "<strong>Lees je mail twee keer na.</strong> 1. De <strong>werkwoorden</strong>: "
+                      "past de uitgang bij het onderwerp (<em>les enfants sont</em>, niet <em>est</em>), "
+                      "en heb je avoir of être goed gekozen? 2. De <strong>e en s</strong>: bij een "
+                      "meervoud (<em>mes horaires</em>), bij een vrouwelijk woord, en bij een deelwoord "
+                      "met être (<em>les clients sont venus</em>)."),
+        ]),
+        _buiten("schrijf een korte mail aan je stageplaats: zeg wanneer je kan komen, wat je "
+                "gisteren deed en wat je volgende week gaat doen. Lees ze daarna luidop voor."),
+    ],
+    onthoud=[
+        "Hier: passé composé of imparfait. Demain: futur proche of futur simple.",
+        "Wat bezig was: imparfait. Wat ertussen kwam: passé composé.",
+        "Beweging en wederkerend: être, en het deelwoord krijgt e of s.",
+        "Beleefd: je voudrais, pourriez-vous, attendez s'il vous plaît.",
+        "Na een ontkenning of een hoeveelheid: de.",
+        "Le, la, les zonder à; lui en leur met à.",
+        "Meilleur bij een naamwoord, mieux bij een werkwoord.",
+    ],
+)
+
+
+# ───────────────────── 18. Begrijpend lezen: langere teksten (29 november 2026)
+BUNDELS["begrijpend-lezen-langere-franse-teksten" + NIVEAU] = dict(
+    vak=VAK, niveau=DF, titel="Begrijpend lezen: langere Franse teksten",
+    onder="Een langere Franse tekst van school of werk aanpakken: een infoblad, een mail, een kort verhaal.",
+    secties=[
+        dict(kop="Wat vraagt het examen?", blokken=[
+            ("p", "Op het examen lees je niet alleen korte zinnetjes. Je krijgt ook <strong>langere "
+                  "teksten uit het dagelijkse leven en de werkplek</strong>: een infoblad voor "
+                  "stagiairs, een mail, een verslag van een eerste werkdag. Je zoekt er gegevens in "
+                  "terug, je legt twee teksten naast elkaar, en je begrijpt wat iemand vraagt."),
+            ("p", "In dit hoofdstuk staat de tekst <strong>bovenaan</strong> en blijft hij staan terwijl "
+                  "je de vragen maakt. Gekleurde woorden kan je aantikken voor de vertaling."),
+        ]),
+        dict(kop="Zo pak je een langere tekst aan", blokken=[
+            ("kader", "<strong>1.</strong> Kijk wat voor tekst het is en <strong>voor wie</strong> hij "
+                      "geschreven is: staat er tu of vous, is het voor stagiairs, klanten of ouders? "
+                      "<strong>2.</strong> Lees de tekst één keer helemaal, zonder te stoppen bij elk "
+                      "woord. <strong>3.</strong> Lees de vraag en zoek het stukje tekst waar ze over "
+                      "gaat. <strong>4.</strong> Lees dat stukje traag opnieuw en kies dan je antwoord."),
+            ("weetje", "Een uur schrijf je in het Frans met een h: <em>7 h 30</em> is half acht, "
+                       "<em>8 h 45</em> is kwart voor negen. <em>Sept heures et demie</em> is zeven en "
+                       "een half uur."),
+        ]),
+        dict(kop="Een infoblad of regels lezen", blokken=[
+            ("p", "Een infoblad voor stagiairs zegt <strong>wie, wanneer, hoe lang</strong> en "
+                  "<strong>wat je moet doen of laten</strong>. Regels staan vaak in de "
+                  "<strong>impératif</strong>: <em>lave-toi les mains</em> (doe het), <em>ne donne "
+                  "jamais</em> (doe het nooit), <em>n'envoie pas de message</em> (stuur geen bericht)."),
+            ("fig", tabel(["Frans", "Betekenis"], [
+                ["de 3 mois à 3 ans", "van drie maanden tot drie jaar"],
+                ["par jour, par semaine", "per dag, per week"],
+                ["une pause de 30 minutes", "een pauze van een half uur"],
+                ["tu dois y être", "je moet er zijn"],
+                ["avant 7 heures", "vóór zeven uur"],
+                ["si tu ne connais pas la réponse", "als je het antwoord niet weet"],
+                ["chaque groupe a sa salle", "elke groep heeft zijn eigen zaal"],
+            ]), "Woorden die in bijna elke praktische tekst staan."),
+        ]),
+        dict(kop="Twee teksten naast elkaar", blokken=[
+            ("p", "Krijg je een infoblad en een mail die erop reageert, kijk dan <strong>wat de mail "
+                  "vraagt</strong> en of het antwoord al in het infoblad staat. Wie de eerste bus van "
+                  "7.40 uur neemt, kan niet om 7.30 uur beginnen: dat reken je zelf uit."),
+            ("p", "Let ook op de <strong>toon</strong>. Een mail aan een verantwoordelijke begint met "
+                  "<em>Bonjour Madame …</em> en eindigt met <em>Merci beaucoup</em> of <em>je vous "
+                  "remercie</em>. <em>Salut</em> en <em>bisous</em> zijn voor vrienden."),
+        ]),
+        dict(kop="Een kort verhaal lezen", blokken=[
+            ("p", "Een verhaal over een werkdag staat in de <strong>passé composé</strong> (wat er "
+                  "gebeurt: <em>je suis arrivé, elle a acheté deux paires</em>) en de "
+                  "<strong>imparfait</strong> (hoe het was of wat bezig was: <em>j'étais nerveux, elle "
+                  "cherchait des bottes</em>)."),
+            ("p", "Wat iemand voelt, staat vaak in een bijvoeglijk naamwoord: <em>nerveux</em> "
+                  "(zenuwachtig), <em>fatigué</em> (moe), <em>content</em> (tevreden). Wie iets "
+                  "<em>ne savait pas</em>, wist het niet en vraagt het meestal aan iemand anders."),
+            ("fig", tabel(["Frans", "Betekenis"], [
+                ["un job d'étudiant", "een studentenjob"],
+                ["la pointure", "de schoenmaat"],
+                ["l'étagère", "het rek"],
+                ["un bon d'achat", "een aankoopbon"],
+                ["rendre des chaussures", "schoenen terugbrengen"],
+            ]), "Woorden uit een winkel."),
+        ]),
+        _buiten("lees een Franse folder of een website van een winkel of een jeugdhuis, en vertel "
+                "aan iemand in drie zinnen wat er staat."),
+    ],
+    onthoud=[
+        "Kijk eerst wat voor tekst het is en voor wie hij geschreven is.",
+        "Lees de tekst één keer helemaal, en ga bij elke vraag terug naar het juiste stukje.",
+        "Regels staan vaak in de impératif: doe dit, doe dat nooit.",
+        "Reken zelf uit wat er niet letterlijk staat, zoals een uur of een aantal.",
+        "Passé composé vertelt wat er gebeurt, imparfait hoe het was.",
+    ],
+)

@@ -6526,6 +6526,886 @@
           "uitleg": "'Je maakt je tekst levendig door te variëren tussen verschillende soorten zinnen.' Dat staat zo bij het inzicht in het taalsysteem."
         }
       ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 1",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Le samedi, nous … au foot avec nos copains.' Welke vorm van jouer past?",
+          "opties": [
+            "jouez",
+            "jouons",
+            "jouent",
+            "joue"
+          ],
+          "antwoord": 1,
+          "uitleg": "Bij nous hoort bijna altijd de uitgang -ons: nous jouons, nous mangeons, nous allons."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Mes parents … une grande voiture rouge.' Welke vorm van avoir past?",
+          "opties": [
+            "ont",
+            "sont",
+            "a",
+            "avez"
+          ],
+          "antwoord": 0,
+          "uitleg": "Mes parents is ils: ils ont. Ils sont is de vorm van être."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke zinnen staat de vorm van être juist?",
+          "opties": [
+            "Tu es en retard ce matin.",
+            "Nous sommes dans la même classe.",
+            "Ils est très gentils.",
+            "Je es fatigué."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Je suis, tu es, il est, nous sommes, vous êtes, ils sont. Ils est en je es bestaan niet."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de juiste vorm van aller in: 'Ce soir, je … chez ma tante.' Eén woord.",
+          "antwoord": "vais",
+          "uitleg": "Aller is onregelmatig: je vais, tu vas, il va, nous allons, vous allez, ils vont."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Le matin, je … à sept heures.' Welke vorm van se lever past?",
+          "opties": [
+            "me lève",
+            "se lève",
+            "lève",
+            "te lèves"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een wederkerend werkwoord krijgt een woordje dat bij de persoon past: je me lève, tu te lèves, il se lève."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Tu te lèves tôt' is een juiste zin.",
+          "antwoord": true,
+          "uitleg": "Juist. Bij tu hoort te en de vorm lèves met een s: tu te lèves tôt, jij staat vroeg op."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Hier, j'… une pizza au restaurant.' Welke vorm past?",
+          "opties": [
+            "ai mangé",
+            "suis mangé",
+            "mange",
+            "ai manger"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hier (gisteren) vraagt de passé composé: avoir plus het voltooid deelwoord. Bij -er wordt dat -é: j'ai mangé."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Samedi, Léa … à la piscine avec sa sœur.' Welke vorm van aller in de passé composé past?",
+          "opties": [
+            "a allé",
+            "est allée",
+            "est allé",
+            "va"
+          ],
+          "antwoord": 1,
+          "uitleg": "Aller neemt être in de passé composé. Het onderwerp is een meisje, dus komt er een e bij: Léa est allée."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke werkwoorden nemen être in de passé composé?",
+          "opties": [
+            "arriver",
+            "venir",
+            "regarder",
+            "manger"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Werkwoorden van beweging zoals aller, venir, arriver, partir en entrer nemen être: je suis venu. Regarder en manger nemen avoir."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Nous avons arrivé à l'école' is een juiste zin.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Arriver neemt être: nous sommes arrivés à l'école."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul aan met de futur proche: 'Demain, nous … visiter le musée.' Eén woord.",
+          "antwoord": "allons",
+          "uitleg": "De futur proche is aller in de présent plus een infinitief: nous allons visiter, wij gaan bezoeken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Le film … commencer, dépêche-toi !' De film is net begonnen. Wat past?",
+          "opties": [
+            "va",
+            "vient de",
+            "est",
+            "a"
+          ],
+          "antwoord": 1,
+          "uitleg": "Iets wat net gebeurd is, zeg je met venir de plus een infinitief: le film vient de commencer."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Il va pleuvoir' gaat het over iets wat al voorbij is.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Aller plus een infinitief is de futur proche: het gaat straks regenen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je vraagt in de bakkerij beleefd om een brood. Welke zin past het best?",
+          "opties": [
+            "Je voudrais un pain, s'il vous plaît.",
+            "Je veux un pain tout de suite, toi !",
+            "Tu veux un pain, s'il te plaît, madame ?",
+            "Je voulais un pain, merci bien."
+          ],
+          "antwoord": 0,
+          "uitleg": "Beleefd iets vragen doe je met je voudrais, ik zou graag willen. Tegen een volwassene die je niet kent, zeg je s'il vous plaît."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin is een juiste gebiedende wijs?",
+          "opties": [
+            "Ferme la fenêtre !",
+            "Fermes la fenêtre !",
+            "Tu fermer la fenêtre !",
+            "Fermé la fenêtre !"
+          ],
+          "antwoord": 0,
+          "uitleg": "De impératif is de tu-vorm zonder tu. Bij werkwoorden op -er valt de s weg: tu fermes wordt ferme."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Maak de zin ontkennend: 'Je ne mange … de viande.' Eén woord.",
+          "antwoord": "pas",
+          "uitleg": "De ontkenning staat rond het werkwoord: ne voor, pas erachter. Je ne mange pas de viande."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin staat juist in de ontkenning?",
+          "opties": [
+            "Il ne regarde pas la télé.",
+            "Il ne pas regarde la télé.",
+            "Il regarde ne pas la télé.",
+            "Il pas regarde ne la télé."
+          ],
+          "antwoord": 0,
+          "uitleg": "Ne en pas staan als een boterham rond het werkwoord: il ne regarde pas."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Met welke zinnen stel je een juiste vraag?",
+          "opties": [
+            "Est-ce que tu aimes le chocolat ?",
+            "Tu aimes le chocolat ?",
+            "Est-ce tu que aimes le chocolat ?",
+            "Aimes est-ce que tu le chocolat ?"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Je kan est-ce que voor de zin zetten, of de gewone zin houden en je stem laten stijgen. Zet est-ce que niet midden in de zin."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de juiste vorm van faire in: 'Qu'est-ce que vous … ce week-end ?' Eén woord.",
+          "antwoord": "faites",
+          "uitleg": "Faire is onregelmatig: je fais, tu fais, il fait, nous faisons, vous faites, ils font."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Nous finissons nos devoirs' staat de vorm van finir juist.",
+          "antwoord": true,
+          "uitleg": "Juist. Werkwoorden zoals finir krijgen bij nous -issons: nous finissons."
+        }
+      ]
+    },
+    {
+      "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 2",
+      "niveau": "spark",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'J'ai … chat et deux chiens.' Welk lidwoord past?",
+          "opties": [
+            "une",
+            "un",
+            "des",
+            "la"
+          ],
+          "antwoord": 1,
+          "uitleg": "Chat is mannelijk, en het gaat om één kat die je nog niet genoemd hebt: un chat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Ce week-end, je vais … cinéma.' Wat past?",
+          "opties": [
+            "à le",
+            "au",
+            "à la",
+            "aux"
+          ],
+          "antwoord": 1,
+          "uitleg": "À en le smelten samen tot au: je vais au cinéma. Bij la blijft het à la: à la piscine."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul aan: 'Je reviens … marché avec des fruits.' Eén woord, samengetrokken uit de en le.",
+          "antwoord": "du",
+          "uitleg": "De en le worden du: je reviens du marché. De en les worden des."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen zijn juist?",
+          "opties": [
+            "Je mange de la soupe.",
+            "Il boit du lait.",
+            "Nous mangeons du salade.",
+            "Tu bois de le jus."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Voor een deel van iets gebruik je du (mannelijk) of de la (vrouwelijk): de la soupe, du lait. Salade is vrouwelijk, dus de la salade, en de le bestaat niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Je n'ai pas … frères.' Wat past na de ontkenning?",
+          "opties": [
+            "des",
+            "de",
+            "les",
+            "un"
+          ],
+          "antwoord": 1,
+          "uitleg": "Na een ontkenning worden un, une, des, du en de la gewoon de: je n'ai pas de frères."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Il n'a pas de vélo' is een juiste zin.",
+          "antwoord": true,
+          "uitleg": "Juist. Na ne … pas wordt un vélo gewoon de vélo."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'C'est … sœur, elle s'appelle Emma.' Het is jouw zus. Wat past?",
+          "opties": [
+            "mon",
+            "mes",
+            "ma",
+            "ta"
+          ],
+          "antwoord": 2,
+          "uitleg": "Sœur is vrouwelijk enkelvoud: ma sœur. Mon staat voor mannelijke woorden, mes voor het meervoud, ta betekent jouw."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Tom cherche … stylos.' Het zijn de balpennen van Tom. Wat past?",
+          "opties": [
+            "son",
+            "sa",
+            "ses",
+            "leurs"
+          ],
+          "antwoord": 2,
+          "uitleg": "Stylos is meervoud, en het is van één persoon: ses stylos, zijn balpennen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het aanwijzende woordje in: '… maison est très grande.' Eén woord, maison is vrouwelijk.",
+          "antwoord": "cette",
+          "uitleg": "Ce voor een mannelijk woord, cet voor een mannelijk woord met een klinker, cette voor een vrouwelijk woord, ces voor het meervoud."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke aanwijzende woordjes staan juist?",
+          "opties": [
+            "ce livre",
+            "cet ami",
+            "ce école",
+            "cette garçon"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Ce livre en cet ami (voor een klinker) zijn juist. École is vrouwelijk: cette école. Garçon is mannelijk: ce garçon."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Ma grand-mère a une maison … .' Wat past?",
+          "opties": [
+            "blanc",
+            "blanche",
+            "blancs",
+            "blanches"
+          ],
+          "antwoord": 1,
+          "uitleg": "Maison is vrouwelijk enkelvoud, dus het bijvoeglijk naamwoord ook: blanc wordt blanche."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Une voiture rouge' en 'une rouge voiture' zijn allebei juist.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Een kleur staat in het Frans na het naamwoord: une voiture rouge."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees: 'Mes copines sont très … .' Welke vorm van petit past?",
+          "opties": [
+            "petit",
+            "petite",
+            "petits",
+            "petites"
+          ],
+          "antwoord": 3,
+          "uitleg": "Copines zijn meisjes, meervoud: er komt een e en een s bij. Petites."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vergelijk: 'Paul est … grand que son frère.' Paul is groter. Eén woord.",
+          "antwoord": "plus",
+          "uitleg": "Plus … que is groter dan of meer dan: Paul est plus grand que son frère."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin zegt dat de fiets even duur is als de gsm?",
+          "opties": [
+            "Le vélo est aussi cher que le portable.",
+            "Le vélo est plus cher que le portable.",
+            "Le vélo est moins cher que le portable.",
+            "Le vélo est très cher pour un portable."
+          ],
+          "antwoord": 0,
+          "uitleg": "Aussi … que betekent even … als. Plus is meer, moins is minder."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zoek de fout: 'Hier, je suis allé au parc avec mon chien. Il fait beau.' Welk woord moet anders?",
+          "opties": [
+            "suis",
+            "allé",
+            "fait",
+            "au"
+          ],
+          "antwoord": 2,
+          "uitleg": "De tekst gaat over gisteren, dus ook het weer staat in het verleden: il faisait beau. Il fait beau is nu."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Zoek de fout in dit bericht: 'Salut ! Je suis en vacances à la mer. La plage est super belle et les glaces sont bon. Mon frère a un nouveau ballon.'",
+          "opties": [
+            "bon",
+            "belle",
+            "nouveau",
+            "suis"
+          ],
+          "antwoord": 0,
+          "uitleg": "Glaces is vrouwelijk meervoud, dus bon wordt bonnes: les glaces sont bonnes. De rest klopt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Les enfants joue dans le jardin' is het werkwoord juist vervoegd.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Les enfants is ils, en bij ils komt -ent: les enfants jouent."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zinnen zijn helemaal juist?",
+          "opties": [
+            "Nous sommes allés à la plage.",
+            "Ma mère est contente.",
+            "Ils a des chats noirs.",
+            "Je n'ai pas des devoirs."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Ils a moet ils ont zijn, en na een ontkenning komt de: je n'ai pas de devoirs."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Mon amie Sarah est française' is een juiste zin.",
+          "antwoord": true,
+          "uitleg": "Juist. Voor een vrouwelijk woord met een klinker gebruik je mon: mon amie. Française krijgt een e omdat Sarah een meisje is."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 1",
+      "niveau": "spark",
+      "gratis": false,
+      "leestekst": "Texte A — une affiche\n\nStage multisport à Namur, pendant les vacances de Pâques !\n\nPour qui ? Pour les jeunes de 11 à 14 ans. Quand ? Du lundi 6 au vendredi 10 avril, de 9 heures à 16 heures. Où ? Au centre sportif Les Peupliers, rue du Parc 12, à Namur.\n\nAu programme : le matin, du football, du basket et du tennis. L'après-midi, de l'escalade, de la natation à la piscine du centre et des jeux en équipe. Le vendredi, il y a un grand tournoi et une fête avec les parents.\n\nPrix : 120 euros pour la semaine. Le deuxième enfant de la famille paie 100 euros. Le repas de midi est compris. Apporte ta gourde, ton maillot de bain et des baskets propres pour la salle.\n\nInscriptions : sur notre site, avant le 20 mars.\n\nTexte B — un message\n\nSalut Lucas !\n\nTu as vu l'affiche du stage à Namur ? Moi, je vais m'inscrire avec mon petit frère Hugo. J'adore l'escalade, mais je n'aime pas beaucoup nager. Hugo, lui, veut surtout jouer au foot.\n\nTu viens avec nous ? Ma mère peut nous conduire le matin, parce qu'elle travaille à Namur. Le soir, c'est ton père qui vient nous chercher ?\n\nRéponds-moi vite, il faut s'inscrire avant le 20 mars !\n\nBisous, Inès",
+      "woordenlijst": [
+        {
+          "woord": "gourde",
+          "uitleg": "een drinkbus"
+        },
+        {
+          "woord": "baskets",
+          "uitleg": "sportschoenen"
+        },
+        {
+          "woord": "conduire",
+          "uitleg": "met de auto brengen, voeren"
+        },
+        {
+          "woord": "chercher",
+          "uitleg": "hier: ophalen"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat voor tekst is tekst A?",
+          "opties": [
+            "een affiche voor een sportkamp",
+            "een brief van een school",
+            "een menu van een restaurant",
+            "een verhaal over een tornooi"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tekst A geeft wat, voor wie, wanneer, waar en hoeveel. Dat is een affiche die reclame maakt voor een stage, een kamp."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Voor wie is het kamp?",
+          "opties": [
+            "voor kinderen van 6 tot 10 jaar",
+            "voor jongeren van 11 tot 14 jaar",
+            "voor ouders en hun kinderen",
+            "voor jongeren vanaf 16 jaar"
+          ],
+          "antwoord": 1,
+          "uitleg": "Pour les jeunes de 11 à 14 ans: voor jongeren van 11 tot 14 jaar. Zes en tien zijn de datums, geen leeftijden."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoeveel dagen duurt het kamp? Schrijf het getal in cijfers.",
+          "antwoord": "5",
+          "uitleg": "Du lundi au vendredi: van maandag tot vrijdag, dat zijn vijf dagen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke sporten doe je in de VOORMIDDAG?",
+          "opties": [
+            "voetbal",
+            "basket",
+            "klimmen",
+            "zwemmen"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Le matin: du football, du basket et du tennis. Klimmen (l'escalade) en zwemmen (la natation) zijn in de namiddag."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Op vrijdag mogen de ouders naar het kamp komen.",
+          "antwoord": true,
+          "uitleg": "Juist. Le vendredi, il y a une fête avec les parents: een feest met de ouders."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoeveel betaalt het tweede kind van een gezin? Schrijf het getal in cijfers, zonder 'euro'.",
+          "antwoord": "100",
+          "uitleg": "Le deuxième enfant de la famille paie 100 euros. Het eerste kind betaalt 120 euro."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Je moet zelf een lunchpakket meebrengen.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Le repas de midi est compris: het middageten is inbegrepen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat moet je meebrengen naar het kamp?",
+          "opties": [
+            "een drinkbus",
+            "een zwempak",
+            "een tennisracket",
+            "een fiets"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Apporte ta gourde, ton maillot de bain et des baskets: een drinkbus, een zwempak en propere sportschoenen. Een racket of fiets staat er niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Tot wanneer kan je je inschrijven?",
+          "opties": [
+            "tot 6 april",
+            "tot 10 april",
+            "tot 20 maart",
+            "tot de eerste kampdag"
+          ],
+          "antwoord": 2,
+          "uitleg": "Inscriptions avant le 20 mars: inschrijven voor 20 maart. Dat staat ook in het bericht van Inès."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar vind je het kamp?",
+          "opties": [
+            "in een school in Namen",
+            "in het sportcentrum Les Peupliers",
+            "in een park naast de piscine",
+            "bij Inès thuis in Namen"
+          ],
+          "antwoord": 1,
+          "uitleg": "Où ? Au centre sportif Les Peupliers: in het sportcentrum. Rue du Parc is de straat, geen park."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat voor tekst is tekst B?",
+          "opties": [
+            "een bericht van Inès aan Lucas",
+            "een antwoord van Lucas aan Inès",
+            "een mail van het kamp aan de ouders",
+            "een brief van Hugo aan zijn moeder"
+          ],
+          "antwoord": 0,
+          "uitleg": "Salut Lucas ! … Bisous, Inès: Inès schrijft aan Lucas."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Met wie gaat Inès naar het kamp?",
+          "opties": [
+            "met haar moeder",
+            "met haar kleine broer",
+            "met haar oudere zus",
+            "met haar vader"
+          ],
+          "antwoord": 1,
+          "uitleg": "Je vais m'inscrire avec mon petit frère Hugo: met haar kleine broer Hugo."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Inès zwemt heel graag.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Je n'aime pas beaucoup nager: ze zwemt niet zo graag. Ze houdt wel van klimmen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat wil Hugo vooral doen?",
+          "opties": [
+            "klimmen",
+            "zwemmen",
+            "voetballen",
+            "tennissen"
+          ],
+          "antwoord": 2,
+          "uitleg": "Hugo, lui, veut surtout jouer au foot: hij wil vooral voetballen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De moeder van Inès kan 's morgens rijden omdat ze in Namen werkt.",
+          "antwoord": true,
+          "uitleg": "Juist. Ma mère peut nous conduire le matin, parce qu'elle travaille à Namur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat vraagt Inès aan Lucas?",
+          "opties": [
+            "of hij meegaat naar het kamp",
+            "of zijn vader hen 's avonds ophaalt",
+            "of hij haar zwempak heeft",
+            "of hij al ingeschreven is voor de school"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Tu viens avec nous ? en Le soir, c'est ton père qui vient nous chercher ? Twee vragen: ga je mee, en haalt je vader ons op?"
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Om hoe laat begint een kampdag? Schrijf het uur in cijfers.",
+          "antwoord": "9",
+          "uitleg": "De 9 heures à 16 heures: van 9 uur tot 16 uur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'Réponds-moi vite' aan het einde?",
+          "opties": [
+            "Antwoord me snel.",
+            "Bel me morgen.",
+            "Kom me snel halen.",
+            "Schrijf je snel in."
+          ],
+          "antwoord": 0,
+          "uitleg": "Répondre is antwoorden, vite is snel. Het is een gebiedende wijs: antwoord me snel."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Inès zegt waarom Lucas snel moet antwoorden. Vul het Franse woord aan: 'il faut s'… avant le 20 mars'.",
+          "antwoord": "inscrire",
+          "uitleg": "S'inscrire betekent zich inschrijven. Het staat ook op de affiche: Inscriptions."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin vat het bericht van Inès het best samen?",
+          "opties": [
+            "Inès gaat naar het kamp en vraagt of Lucas meegaat.",
+            "Inès wil niet naar het kamp omdat ze niet zwemt.",
+            "Inès vraagt Lucas om haar broer naar het voetbal te brengen.",
+            "Inès vertelt over het tornooi van vorig jaar."
+          ],
+          "antwoord": 0,
+          "uitleg": "Inès schrijft zich in met Hugo, vraagt of Lucas mee wil en regelt het vervoer. Dat ze niet graag zwemt, houdt haar niet tegen."
+        }
+      ]
+    },
+    {
+      "titel": "Begrijpend lezen: langere Franse teksten — deel 2",
+      "niveau": "spark",
+      "gratis": false,
+      "leestekst": "Où est Minou ?\n\nCe matin, Chloé se lève à sept heures. Elle va dans la cuisine pour donner à manger à Minou, son chat gris. Mais Minou n'est pas là. Il n'est pas dans le jardin, il n'est pas sous le lit et il n'est pas sur le canapé.\n\nChloé est triste. Elle téléphone à sa copine Yasmine. « Minou a disparu ! Tu peux m'aider ? » Yasmine arrive dix minutes plus tard avec son vélo. Les deux filles cherchent dans la rue. Elles demandent aux voisins : « Vous avez vu un chat gris avec une tache blanche sur le nez ? » Personne n'a vu Minou.\n\nAlors, Chloé fait une petite affiche avec une photo de Minou et son numéro de téléphone. Yasmine met les affiches dans les magasins de la rue.\n\nÀ midi, le téléphone sonne. C'est Monsieur Martin, le vieux voisin d'en face. « Bonjour Chloé ! Ton chat est dans mon garage. Il dort sur une vieille couverture. Hier soir, j'ai laissé la porte ouverte. »\n\nChloé et Yasmine courent chez Monsieur Martin. Minou est là, il se réveille et il dit « miaou ». Chloé est très contente. Elle donne un gros bisou à son chat et elle dit merci à Monsieur Martin. Le soir, elle mange une glace avec Yasmine pour fêter le retour de Minou.",
+      "woordenlijst": [
+        {
+          "woord": "canapé",
+          "uitleg": "de zetel, de sofa"
+        },
+        {
+          "woord": "disparu",
+          "uitleg": "verdwenen"
+        },
+        {
+          "woord": "voisins",
+          "uitleg": "de buren"
+        },
+        {
+          "woord": "couverture",
+          "uitleg": "een deken"
+        },
+        {
+          "woord": "bisou",
+          "uitleg": "een kusje"
+        }
+      ],
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarover gaat het verhaal?",
+          "opties": [
+            "over een kat die weg is en terugkomt",
+            "over twee vriendinnen die een kat kopen",
+            "over een buurman die een nieuwe garage bouwt",
+            "over een fietstocht door de straat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Minou is 's morgens weg, Chloé en Yasmine zoeken hem, en 's middags vindt de buurman hem in zijn garage."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Om hoe laat staat Chloé op? Schrijf het uur in cijfers.",
+          "antwoord": "7",
+          "uitleg": "Chloé se lève à sept heures: om zeven uur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom gaat Chloé eerst naar de keuken?",
+          "opties": [
+            "om te ontbijten",
+            "om haar kat eten te geven",
+            "om Yasmine te bellen",
+            "om een affiche te maken"
+          ],
+          "antwoord": 1,
+          "uitleg": "Elle va dans la cuisine pour donner à manger à Minou: om Minou eten te geven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar zoekt Chloé eerst, nog in huis en in de tuin?",
+          "opties": [
+            "in de tuin",
+            "onder het bed",
+            "in de garage",
+            "in de winkels"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Il n'est pas dans le jardin, il n'est pas sous le lit, il n'est pas sur le canapé. In de garage en de winkels zoekt ze niet zelf."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Yasmine komt te voet naar Chloé.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Yasmine arrive avec son vélo: ze komt met de fiets."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe ziet Minou eruit?",
+          "opties": [
+            "zwart met een witte vlek op de staart",
+            "grijs met een witte vlek op de neus",
+            "wit met een grijze vlek op de neus",
+            "grijs met witte poten en oren"
+          ],
+          "antwoord": 1,
+          "uitleg": "Un chat gris avec une tache blanche sur le nez: een grijze kat met een witte vlek op de neus."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De buren hebben Minou gezien in de straat.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Personne n'a vu Minou: niemand heeft Minou gezien."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat staat er op de affiche van Chloé?",
+          "opties": [
+            "een foto van Minou",
+            "haar telefoonnummer",
+            "het adres van de buurman",
+            "een beloning in euro"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Une affiche avec une photo de Minou et son numéro de téléphone. Een adres of een beloning staat er niet op."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie hangt de affiches op in de winkels?",
+          "opties": [
+            "Chloé",
+            "Yasmine",
+            "Monsieur Martin",
+            "de moeder van Chloé"
+          ],
+          "antwoord": 1,
+          "uitleg": "Yasmine met les affiches dans les magasins: Yasmine hangt ze op."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Wanneer belt Monsieur Martin? Vul het Franse woord uit de tekst in: 'À …, le téléphone sonne.'",
+          "antwoord": "midi",
+          "uitleg": "À midi betekent om twaalf uur 's middags."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie is Monsieur Martin?",
+          "opties": [
+            "de vader van Yasmine, die fietst",
+            "de oude buurman van de overkant",
+            "de dierenarts van de kat Minou",
+            "de leerkracht Frans van Chloé"
+          ],
+          "antwoord": 1,
+          "uitleg": "Le vieux voisin d'en face: de oude buurman van de overkant."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Minou slaapt in de garage op een oude deken.",
+          "antwoord": true,
+          "uitleg": "Juist. Il dort sur une vieille couverture: hij slaapt op een oude deken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe kon Minou in de garage komen?",
+          "opties": [
+            "De buurman heeft hem binnengedragen.",
+            "De deur stond gisteravond open.",
+            "Yasmine heeft hem daar gezet.",
+            "Het raam van de garage was kapot."
+          ],
+          "antwoord": 1,
+          "uitleg": "Hier soir, j'ai laissé la porte ouverte: gisteravond liet de buurman de deur open."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Monsieur Martin is boos op Chloé omdat haar kat in zijn garage zit.",
+          "antwoord": false,
+          "uitleg": "Niet juist. Hij begint met Bonjour Chloé en belt om te helpen. Nergens staat dat hij boos is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet Chloé als ze Minou terugziet?",
+          "opties": [
+            "Ze geeft hem een dikke kus.",
+            "Ze bedankt de buurman.",
+            "Ze geeft Minou meteen eten.",
+            "Ze belt haar mama op het werk."
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Elle donne un gros bisou à son chat et elle dit merci à Monsieur Martin. Eten geven en bellen staat er niet."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'s Avonds eten Chloé en Yasmine samen een ijsje.",
+          "antwoord": true,
+          "uitleg": "Juist. Le soir, elle mange une glace avec Yasmine pour fêter le retour de Minou."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'pour fêter le retour de Minou'?",
+          "opties": [
+            "om te vieren dat Minou terug is",
+            "om Minou te laten slapen",
+            "om Minou een nieuwe naam te geven",
+            "om de buurman te verrassen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Fêter is vieren, le retour is de terugkeer: ze vieren dat Minou terug is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe voelt Chloé zich in het begin en op het einde van het verhaal?",
+          "opties": [
+            "eerst blij, dan boos",
+            "eerst verdrietig, dan heel blij",
+            "eerst bang, dan moe",
+            "de hele tijd een beetje boos"
+          ],
+          "antwoord": 1,
+          "uitleg": "Chloé est triste in het begin, en Chloé est très contente als Minou terug is."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het woord uit de tekst in dat 'buren' betekent: 'Elles demandent aux … '.",
+          "antwoord": "voisins",
+          "uitleg": "Les voisins zijn de buren. Monsieur Martin is le voisin, één buurman."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke tijd staat het grootste deel van het verhaal?",
+          "opties": [
+            "in de présent",
+            "in de futur proche",
+            "in de passé récent",
+            "in de impératif"
+          ],
+          "antwoord": 0,
+          "uitleg": "Se lève, va, téléphone, arrive, cherchent: het verhaal staat in de présent. Alleen de buurman vertelt iets van gisteren in de passé composé: j'ai laissé."
+        }
+      ]
     }
   ]
 }

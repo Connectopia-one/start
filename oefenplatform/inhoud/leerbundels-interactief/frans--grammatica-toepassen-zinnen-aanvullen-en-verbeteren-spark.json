@@ -1,0 +1,113 @@
+{
+ "vak": "Frans",
+ "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren",
+ "onder": "De juiste vorm kiezen in een zin of een berichtje, de kleine woorden goed zetten, en je eigen tekst nalezen.",
+ "secties": [
+  {
+   "kop": "Hoe pak je een grammaticavraag aan?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Grammatica zie je bijna nooit als losse regel. Je ziet ze <strong>in een zin</strong> of <strong>een kort berichtje</strong>, en je moet zelf zien welke vorm er hoort."
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Drie vragen bij elk gat in een zin.</strong> 1. Wie is het <strong>onderwerp</strong>: je, tu, il, nous, vous of ils? 2. Welke <strong>tijdswoorden</strong> staan er (hier, demain, ce soir, le samedi)? 3. Is het woord dat je zoekt <strong>mannelijk of vrouwelijk, enkelvoud of meervoud</strong>?"
+    }
+   ]
+  },
+  {
+   "kop": "De werkwoorden in hun zin",
+   "blokken": [
+    {
+     "soort": "figuur",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\"></th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">être</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">avoir</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">aller</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">faire</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">je</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">suis</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ai</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vais</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">fais</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tu</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">es</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">as</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vas</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">fais</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">il, elle</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">est</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">a</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">va</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">fait</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nous</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sommes</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">avons</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">allons</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">faisons</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vous</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">êtes</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">avez</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">allez</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">faites</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ils, elles</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sont</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ont</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vont</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">font</td></tr></table>",
+     "onderschrift": "Vier werkwoorden die je uit het hoofd kent."
+    },
+    {
+     "soort": "tekst",
+     "html": "Gewone werkwoorden op <em>-er</em> krijgen <em>-e, -es, -e, -ons, -ez, -ent</em>: <em>nous jouons, les enfants jouent</em>. Werkwoorden zoals <em>finir</em> krijgen bij nous <em>-issons</em>: <em>nous finissons</em>."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een <strong>wederkerend werkwoord</strong> krijgt een woordje dat bij de persoon past: <em>je me lève, tu te lèves, il se lève</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Welke tijd kies je?",
+   "blokken": [
+    {
+     "soort": "figuur",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat zegt de zin?</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Tijd</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets wat nu gebeurt of altijd zo is</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">présent</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Le samedi, nous jouons au foot.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets wat al gebeurd is (hier, samedi dernier)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">passé composé</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hier, j'ai mangé une pizza. · Léa est allée à la piscine.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hoe het was, in het verleden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">imparfait</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hier, il faisait beau.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets wat net gebeurd is</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">passé récent: venir de + infinitief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Le film vient de commencer.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets wat je straks gaat doen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">futur proche: aller + infinitief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Demain, nous allons visiter le musée.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een bevel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">impératif</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ferme la fenêtre !</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">beleefd iets vragen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">je voudrais</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Je voudrais un pain, s'il vous plaît.</td></tr></table>",
+     "onderschrift": "Kijk eerst wat de zin wil zeggen, en kies dan de tijd."
+    },
+    {
+     "soort": "tekst",
+     "html": "De passé composé is <strong>avoir</strong> of <strong>être</strong> met een voltooid deelwoord. Werkwoorden van <strong>beweging</strong> zoals <em>aller, venir, arriver, partir</em> nemen être, en dan past het deelwoord zich aan: <em>Léa est allée</em>, <em>nous sommes arrivés</em>. De andere nemen avoir: <em>j'ai mangé</em>."
+    },
+    {
+     "soort": "tekst",
+     "html": "In de impératif valt bij werkwoorden op -er de <strong>s</strong> weg: <em>tu fermes</em> wordt <em>ferme !</em>"
+    }
+   ]
+  },
+  {
+   "kop": "Ontkennen en vragen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<strong>Ne … pas</strong> staat als een boterham rond het werkwoord: <em>il ne regarde pas la télé</em>. Na de ontkenning wordt <em>un, une, des, du, de la</em> gewoon <em>de</em>: <em>je n'ai pas de frères</em>, <em>il n'a pas de vélo</em>."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een vraag stel je met <strong>est-ce que</strong> vooraan (<em>Est-ce que tu aimes le chocolat ?</em>) of met de gewone zin en je stem omhoog (<em>Tu aimes le chocolat ?</em>)."
+    }
+   ]
+  },
+  {
+   "kop": "De kleine woorden",
+   "blokken": [
+    {
+     "soort": "figuur",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Regel</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">un, une: één ding dat je nog niet noemde</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">un chat · une maison</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">à + le = au, de + le = du</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">au cinéma · du marché · à la piscine</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een deel van iets: du, de la</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">du lait · de la soupe · de la salade</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mon, ma, mes · son, sa, ses</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ma sœur · ses stylos · mon amie</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ce, cet, cette, ces</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ce livre · cet ami · cette maison · ces chaussures</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een kleur staat achter het naamwoord</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">une voiture rouge · une maison blanche</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een e voor vrouwelijk, een s voor meervoud</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">petit → petite → petites</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vergelijken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">plus grand que · aussi cher que · moins cher que</td></tr></table>",
+     "onderschrift": "Lidwoorden, bepalers en bijvoeglijke naamwoorden."
+    },
+    {
+     "soort": "tekst",
+     "html": "Voor een vrouwelijk woord met een klinker vooraan wordt <em>ma</em> gewoon <em>mon</em>: <em>mon amie Sarah</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Je eigen berichtje nalezen",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<strong>Lees je bericht twee keer na.</strong> 1. De <strong>werkwoorden</strong>: past de uitgang bij het onderwerp (<em>les enfants jouent</em>), en staat alles in dezelfde tijd (<em>hier … il faisait beau</em>)? 2. De <strong>e en s</strong> bij bijvoeglijke naamwoorden: <em>les glaces sont bonnes</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Oefen dit ook buiten het scherm",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Op het platform oefen je lezen, woordenschat en grammatica. Een taal leer je pas echt door ze te <strong>gebruiken</strong>: door naar Frans te luisteren en zelf iets te zeggen, ook als het niet perfect is."
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Deze week:</strong> schrijf een berichtje aan een vriend over wat je gisteren deed en wat je morgen gaat doen. Lees het daarna luidop voor."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Nous: -ons. Ils: -ent.",
+  "Hier: passé composé. Demain: aller + infinitief.",
+  "Beweging: être, en het deelwoord krijgt e of s.",
+  "Ne … pas rond het werkwoord, en daarna de.",
+  "Au, du, de la; ma sœur, mon amie; cette maison, cet ami.",
+  "Een kleur staat achter het naamwoord en past zich aan."
+ ]
+}

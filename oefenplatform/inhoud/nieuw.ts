@@ -41,6 +41,14 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Frans Spark en Boost dubbele finaliteit: meer leesteksten en grammatica",
+    tekst:
+      "Nu hebben ook Frans in Spark en in Boost dubbele finaliteit de twee nieuwe onderdelen, elk met twee keer twintig vragen. In Grammatica toepassen kies je zelf de juiste vorm of het juiste woordje in een zin, een berichtje of een mail, en zoek je foutjes zoals bij het nalezen. In Begrijpend lezen krijg je een langere Franse tekst die bovenaan blijft staan terwijl je de vragen maakt: in Spark een affiche van een sportkamp en een verhaal over een verdwenen kat, in Boost dubbele finaliteit een infoblad van een kinderopvang en een verhaal over een eerste werkdag in een winkel. Tik op een gekleurd woord voor de vertaling. Bij alles horen een leerbundel en een oefenbundel om af te drukken.",
+    opVraag: true,
+    link: { tekst: "Naar Frans in Spark", href: "/niveaus/spark/frans" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Nieuw vak: Latijn in Beyond doorstroom",
     tekst:
       "Latijn staat nu ook in Beyond doorstroom, voor wie het examen Latijn van de 3de graad voorbereidt. Je leest de opgelegde teksten van de vier thema's: helden, verboden liefde, terra incognita en leven en dood, van Vergilius en Catullus tot Petrarca en Vesalius. Er zijn ook hoofdstukken over huwelijk, barbaren, het literaire leven en hoe teksten bewaard bleven, en een hoofdstuk over hoe je een ongeziene tekst aanpakt. Per hoofdstuk horen er twintig vragen bij, een leerbundel, een oefenbundel en een uitlegblad om af te drukken. Wie meer wil, vindt per thema dertig pittige vragen zoals op het examen, een uitdaging van veertig vragen en een eigen niveau in de begrippenarena.",
