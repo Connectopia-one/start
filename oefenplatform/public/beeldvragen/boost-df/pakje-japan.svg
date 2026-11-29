@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<ellipse cx="400" cy="260" rx="360" ry="200" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<path d="M110,170 Q170,110 260,140 Q300,200 250,260 Q180,300 130,250 Z" fill="#a8c98a" stroke="#24331b" stroke-width="2" stroke-linejoin="round" />
+<path d="M560,180 Q600,140 640,170 Q660,230 620,280 Q590,250 575,220 Z" fill="#a8c98a" stroke="#24331b" stroke-width="2" stroke-linejoin="round" />
+<circle cx="205" cy="200" r="10" fill="#b03a2e" stroke="#24331b" stroke-width="2" />
+<text x="205" y="180" font-size="22" text-anchor="middle" fill="#24331b" font-weight="bold">België</text>
+<circle cx="615" cy="215" r="10" fill="#b03a2e" stroke="#24331b" stroke-width="2" />
+<text x="640" y="310" font-size="22" text-anchor="middle" fill="#24331b" font-weight="bold">Japan</text>
+<path d="M215,195 Q410,40 605,205" fill="none" stroke="#b03a2e" stroke-width="5" marker-end="url(#kopb03a2e)"/>
+<rect x="330" y="330" width="140" height="100" rx="6" fill="#e9d7a8" stroke="#7a5230" stroke-width="3" />
+<line x1="400" y1="330" x2="400" y2="430" stroke="#7a5230" stroke-width="3" stroke-linecap="round"/>
+<rect x="345" y="345" width="110" height="34" rx="4" fill="#ffffff" stroke="#b03a2e" stroke-width="2" />
+<text x="400" y="370" font-size="18" text-anchor="middle" fill="#b03a2e" font-weight="bold">DRINGEND</text>
+</svg>

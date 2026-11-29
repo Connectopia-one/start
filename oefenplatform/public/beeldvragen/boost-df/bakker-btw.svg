@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="30" y="170" width="190" height="110" rx="14" fill="#e6e2d6" stroke="#24331b" stroke-width="3" />
+<text x="125.0" y="234.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">Molen</text>
+<rect x="305" y="170" width="190" height="110" rx="14" fill="#f3e3c3" stroke="#24331b" stroke-width="3" />
+<text x="400.0" y="234.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">Bakker</text>
+<rect x="580" y="170" width="190" height="110" rx="14" fill="#e6e2d6" stroke="#24331b" stroke-width="3" />
+<text x="675.0" y="234.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">Klant</text>
+<line x1="220" y1="225" x2="285.6" y2="225.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="300,225 283.8,232.8 283.8,217.2" fill="#24331b"/>
+<line x1="495" y1="225" x2="560.6" y2="225.0" stroke="#24331b" stroke-width="4" stroke-linecap="round"/>
+<polygon points="575,225 558.8,232.8 558.8,217.2" fill="#24331b"/>
+<text x="262" y="150" font-size="22" text-anchor="middle" fill="#24331b">bloem</text>
+<text x="262" y="320" font-size="22" text-anchor="middle" fill="#3b6fa0" font-weight="bold">btw 6 euro</text>
+<text x="537" y="150" font-size="22" text-anchor="middle" fill="#24331b">brood</text>
+<text x="537" y="320" font-size="22" text-anchor="middle" fill="#3b6fa0" font-weight="bold">btw 18 euro</text>
+<line x1="400" y1="285" x2="400.0" y2="375.6" stroke="#b03a2e" stroke-width="4" stroke-linecap="round"/>
+<polygon points="400,390 392.2,373.8 407.8,373.8" fill="#b03a2e"/>
+<rect x="300" y="395" width="200" height="70" rx="14" fill="#eef3e6" stroke="#24331b" stroke-width="3" />
+<text x="400.0" y="439.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">Staat</text>
+<text x="450" y="360" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

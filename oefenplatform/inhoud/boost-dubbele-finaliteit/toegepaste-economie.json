@@ -644,7 +644,8 @@
             "80000 euro ervan"
           ],
           "antwoord": 0,
-          "uitleg": "Bezit min schulden is het eigen vermogen: 80000 min 30000 is 50000."
+          "uitleg": "Bezit min schulden is het eigen vermogen: 80000 min 30000 is 50000.",
+          "afbeelding_url": "/beeldvragen/boost-df/balans-80-30.svg"
         },
         {
           "type": "meerkeuze",
@@ -811,7 +812,8 @@
             "95000 euro winst"
           ],
           "antwoord": 0,
-          "uitleg": "120000 min 95000 is 25000 euro winst."
+          "uitleg": "120000 min 95000 is 25000 euro winst.",
+          "afbeelding_url": "/beeldvragen/boost-df/opbrengsten-kosten.svg"
         },
         {
           "type": "meerkeuze",
@@ -1651,7 +1653,8 @@
             "1100 euro samen"
           ],
           "antwoord": 0,
-          "uitleg": "10 procent van 1000 is 100, en 1000 min 100 is 900."
+          "uitleg": "10 procent van 1000 is 100, en 1000 min 100 is 900.",
+          "afbeelding_url": "/beeldvragen/boost-df/factuur-1000-korting.svg"
         },
         {
           "type": "invultekst",
@@ -1781,7 +1784,8 @@
             "op 605 euro ervan"
           ],
           "antwoord": 0,
-          "uitleg": "Doorgerekende kosten horen bij de maatstaf van heffing."
+          "uitleg": "Doorgerekende kosten horen bij de maatstaf van heffing.",
+          "afbeelding_url": "/beeldvragen/boost-df/factuur-vervoer.svg"
         },
         {
           "type": "meerkeuze",
@@ -2181,7 +2185,8 @@
             "270 euro ervan"
           ],
           "antwoord": 0,
-          "uitleg": "36 euro plus 84 euro is 120 euro."
+          "uitleg": "36 euro plus 84 euro is 120 euro.",
+          "afbeelding_url": "/beeldvragen/boost-df/factuur-twee-tarieven.svg"
         },
         {
           "type": "meerkeuze",
@@ -2454,7 +2459,8 @@
             "24 euro samen"
           ],
           "antwoord": 0,
-          "uitleg": "18 verschuldigd min 6 aftrekbaar is 12 euro. Hij betaalt dus enkel op wat hij toevoegde."
+          "uitleg": "18 verschuldigd min 6 aftrekbaar is 12 euro. Hij betaalt dus enkel op wat hij toevoegde.",
+          "afbeelding_url": "/beeldvragen/boost-df/bakker-btw.svg"
         },
         {
           "type": "meerkeuze",
@@ -2637,7 +2643,8 @@
             "2800 euro te betalen"
           ],
           "antwoord": 0,
-          "uitleg": "4200 min 2800 is 1400 euro te betalen."
+          "uitleg": "4200 min 2800 is 1400 euro te betalen.",
+          "afbeelding_url": "/beeldvragen/boost-df/btw-saldo.svg"
         },
         {
           "type": "meerkeuze",
@@ -3382,7 +3389,8 @@
             "3200 euro in debet"
           ],
           "antwoord": 0,
-          "uitleg": "5000 min 3200 is 1800 euro, aan de kant met het grootste totaal."
+          "uitleg": "5000 min 3200 is 1800 euro, aan de kant met het grootste totaal.",
+          "afbeelding_url": "/beeldvragen/boost-df/kas-t-rekening.svg"
         },
         {
           "type": "meerkeuze",
@@ -3461,7 +3469,8 @@
             "20000 euro ervan"
           ],
           "antwoord": 0,
-          "uitleg": "20000 gedeeld door 5 is 4000 euro per jaar."
+          "uitleg": "20000 gedeeld door 5 is 4000 euro per jaar.",
+          "afbeelding_url": "/beeldvragen/boost-df/machine-5-jaar.svg"
         },
         {
           "type": "meerkeuze",
@@ -4593,7 +4602,8 @@
             "B-3"
           ],
           "antwoord": 0,
-          "uitleg": "Eerst de letter van de kolom, dan het nummer van de rij."
+          "uitleg": "Eerst de letter van de kolom, dan het nummer van de rij.",
+          "afbeelding_url": "/beeldvragen/boost-df/rekenblad-cel.svg"
         },
         {
           "type": "meerkeuze",

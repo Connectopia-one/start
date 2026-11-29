@@ -1382,4 +1382,52 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
   - vraag: In een klas van 25 doen er 14 aan voetbal en 11 aan zwemmen; 5 doen allebei. Hoeveel doen er minstens één van de twee?
 - Statistiek: voorstellingen, centrum en spreiding — deel 1, vraag 4: `wiskunde-spark/klas-fiets.svg` (hergebruikt uit een ander vak)
   - vraag: Van 25 leerlingen komen er 10 met de fiets. Wat is de relatieve frequentie?
+- De balans en de resultatenrekening — deel 1, vraag 17: `balans-80-30.svg` — Een balans: links bezit 80 000 euro, rechts schulden 30 000 euro en een vraagteken bij het eigen vermogen
+  - vraag: Een zaak bezit voor 80000 euro en heeft 30000 euro schulden. Hoe groot is het eigen vermogen?
+- De balans en de resultatenrekening — deel 2, vraag 11: `opbrengsten-kosten.svg` — Twee staven: opbrengsten 120 000 euro en kosten 95 000 euro, met een vraagteken bij het resultaat
+  - vraag: Een zaak heeft 120000 euro opbrengsten en 95000 euro kosten. Wat is het resultaat?
+- Aankopen: documenten, kortingen en btw — deel 2, vraag 4: `factuur-1000-korting.svg` — Een factuur met 1 000 euro goederen, 10 procent handelskorting en een vraagteken bij wat overblijft
+  - vraag: Een factuur van 1000 euro krijgt 10 procent handelskorting. Wat blijft er over?
+- Aankopen: documenten, kortingen en btw — deel 2, vraag 17: `factuur-vervoer.svg` — Een factuur met 500 euro goederen en 50 euro vervoer; de btw-lijn heeft een vraagteken
+  - vraag: Een factuur heeft 500 euro goederen en 50 euro doorgerekend vervoer. Waarop reken je de btw?
+- Verkopen en de verkoopfactuur — deel 2, vraag 11: `factuur-twee-tarieven.svg` — Een factuur met 600 euro aan 6 procent en 400 euro aan 21 procent btw; de btw is een vraagteken
+  - vraag: Een factuur telt 600 euro aan 6 procent en 400 euro aan 21 procent. Hoeveel btw is dat samen?
+- De btw en de btw-aangifte — deel 1, vraag 16: `bakker-btw.svg` — Molen, bakker en klant: de bakker betaalt 6 euro btw op bloem en rekent 18 euro btw op brood; wat hij doorstort is een vraagteken
+  - vraag: Een bakker betaalt 6 euro btw op bloem en rekent 18 euro btw aan op brood. Hoeveel stort hij door?
+- De btw en de btw-aangifte — deel 2, vraag 11: `btw-saldo.svg` — Twee vakken van een btw-aangifte: verschuldigd 4 200 euro, aftrekbaar 2 800 euro, saldo vraagteken
+  - vraag: Een zaak heeft 4200 euro verschuldigde btw en 2800 euro aftrekbare. Wat is het saldo?
+- Van proefbalans tot eindbalans — deel 1, vraag 17: `kas-t-rekening.svg` — T-rekening Kas met 5 000 euro in debet en 3 200 euro in credit; het saldo is een vraagteken
+  - vraag: De kasrekening heeft 5000 euro in debet en 3200 euro in credit. Wat is het saldo?
+- Van proefbalans tot eindbalans — deel 2, vraag 3: `machine-5-jaar.svg` — Een machine met een prijskaartje van 20 000 euro en vijf kalenderbladen voor vijf jaar
+  - vraag: Een machine kost 20000 euro en gaat 5 jaar mee. Hoeveel schrijf je lineair per jaar af?
+- Het rekenblad: cellen, bereiken en opmaak — deel 1, vraag 2: `rekenblad-cel.svg` — Een stukje rekenblad met kolommen A tot E en rijen 1 tot 6; één cel is groen gekleurd
+  - vraag: Wat is het celadres van de cel in kolom B, rij 3?
+- De organisatiestructuur van een onderneming — deel 2, vraag 4: `organogram-stippel.svg` — Een organogram: directeur bovenaan, drie afdelingen eronder, en een vakje opzij verbonden met een stippellijn
+  - vraag: Wat betekent een stippellijn naar een vakje naast de lijn?
+- Transport, expeditie en logistiek — deel 1, vraag 10: `pakje-japan.svg` — Een klein pakje met een etiket 'dringend' en een gestippelde pijl van België naar Japan
+  - vraag: Welke modus kies je voor een dringend klein pakje naar Japan?
+- De productiefactoren en de productie — deel 2, vraag 16: `werkplaats-vol.svg` — Een kleine werkplaats met één machine waar al zes werkers rond staan, en een zevende komt binnen
+  - vraag: Wat gebeurt er met de productie als er een werker bijkomt na het keerpunt?
+- Nut, voorkeuren en de vraag van de consument — deel 1, vraag 3: `vier-glazen-water.svg` — Na het sporten: vier glazen water op een rij, genummerd 1 tot 4
+  - vraag: Wat gebeurt er met het marginale nut als je meer van hetzelfde krijgt?
+- Gezondheid in kaart: Gordon en het ICF — deel 2, vraag 10: `rolstoel-trap.svg` — Een kind in een rolstoel staat voor een trap naar de deur van een school
+  - vraag: Een kind in een rolstoel kan niet in de klas omdat er een trap is. Wat is die trap in het ICF?
+- Het oog en het oor — deel 1, vraag 9: `pupil-licht-donker.svg` — Twee ogen: links in het donker met een grote pupil, rechts in fel licht met een kleine pupil
+  - vraag: Hoe heet de reflex waarbij de pupil zich aanpast aan het licht?
+- Voedsel bewaren — deel 2, vraag 1: `koelkast-thermometers.svg` — Een open koelkast met drie plaatsen waar een thermometer met een vraagteken hangt
+  - vraag: Waarom is de temperatuur in een koelkast niet overal gelijk?
+- Linnenzorg: sorteren, wassen en strijken — deel 1, vraag 10: `onderhoudsetiket.svg` — Een onderhoudsetiket met vijf symbolen; één symbool is doorstreept
+  - vraag: Wat betekent een doorstreept symbool op een onderhoudsetiket?
+- Gezondheid bevorderen: preventie, voeding en beweging — deel 1, vraag 6: `vaccinatie.svg` — Een verpleegkundige geeft een kind een prik in de bovenarm
+  - vraag: Een vaccinatie tegen mazelen is een voorbeeld van welke preventie?
+- Wat bepaalt onze gezondheid — deel 2, vraag 5: `sporter-geen-club.svg` — Iemand met een sporttas op straat bij een wegwijzer: 'sportclub 30 km'
+  - vraag: Iemand wil sporten maar er is geen club in de buurt. Welke determinant ontbreekt?
+- Ontwikkeling: de basisbegrippen — deel 1, vraag 5: `meetlat-10cm.svg` — Een kind tegen een meetlat aan de muur met twee streepjes: vorig jaar en nu, tien centimeter hoger
+  - vraag: Een kind wordt tien centimeter langer. Wat is dat?
+- Ontwikkeling: de basisbegrippen — deel 1, vraag 6: `eerste-stapjes.svg` — Een baby zet zijn eerste stapjes, met kleine voetafdrukken erachter
+  - vraag: Een baby kan plots stappen zonder dat iemand het hem leerde. Wat is dat?
+- Kohlberg en Erikson — deel 1, vraag 5: `koekjestrommel.svg` — Een kind kijkt naar een koekjestrommel op tafel en houdt zijn handen thuis; een volwassene kijkt streng
+  - vraag: Een kind doet iets niet omdat het straf krijgt. Welk stadium is dat?
+- De volwassene en de oudere — deel 2, vraag 12: `woonzorgcentrum.svg` — Een oudere dame met een koffer en een wandelstok voor de deur van een woonzorgcentrum
+  - vraag: Wat helpt een oudere bij een verhuis naar een woonzorgcentrum?
 
