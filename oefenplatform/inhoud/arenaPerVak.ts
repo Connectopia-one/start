@@ -118,6 +118,10 @@ export const arenaPerVak: Record<string, Arena> = {
   "beyond-dubbele-finaliteit/geschiedenis": a(GES, "beyond"),
   "beyond-dubbele-finaliteit/natuurwetenschappen": a(NAT, "beyond"),
   "beyond-dubbele-finaliteit/nederlands": a(NL, "beyond"),
+  "beyond-dubbele-finaliteit/samenleving-en-economie": a(MENS, "se_beyond"),
+  "beyond-dubbele-finaliteit/economie": a(ECO, "beyond"),
+  "beyond-dubbele-finaliteit/bedrijfseconomie-en-boekhouden": a(ECO, "bedrijf"),
+  "beyond-dubbele-finaliteit/commercieel-project": a(ECO, "commercieel"),
   "beyond-dubbele-finaliteit/wiskunde": a(WIS, "beyond"),
 
   /* 🔭 Uitdagingshoek */

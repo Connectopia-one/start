@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Beyond dubbele finaliteit: alle vakken van commerciële organisatie",
+    tekst:
+      "Wie commerciële organisatie volgt, vindt nu ook de vier richtingsvakken in Beyond dubbele finaliteit. Samenleving en economie is hetzelfde als in doorstroom. Economie (algemene economie) is een lichtere versie van doorstroom, met een nieuw hoofdstuk over handelsbelemmeringen. Bedrijfseconomie en boekhouden bevat boekhouden, belastingen, strategie, kerncijfers en vier nieuwe hoofdstukken over marktonderzoek, verkoop, prijs, distributie, promotie en de regels voor handelaars. Commercieel project oefent wat je nodig hebt voor het praktijkexamen: het ERP-pakket Odoo, offertes en facturen, leads in het CRM, betalingen opvolgen, klachten, klanttevredenheid, Word en Excel. Elk vak heeft pittige vragen, een uitdaging, bundels om af te drukken en een niveau in de begrippenarena. Bij commercieel project lees je ook hoe je Odoo gratis zelf uitprobeert.",
+    link: { tekst: "Naar Beyond dubbele finaliteit", href: "/niveaus/beyond-dubbele-finaliteit" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Tekeningen en foto's bij wiskunde in Spark en bij de vakken van Start",
     tekst:
       "Ook wiskunde in Spark en de vakken van Start (wiskunde, wetenschap en techniek, aardrijkskunde en geschiedenis) krijgen nu bij een paar vragen een tekening of een foto. Je ziet bijvoorbeeld een thermometer, een venndiagram, een klok, een strook met breuken, een dobbelsteen, een tijdlijn, een kompas, de Nijl, een middeleeuwse markt, een bouwkraan of een kaars onder een glas. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",

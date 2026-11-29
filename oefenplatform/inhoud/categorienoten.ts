@@ -136,17 +136,18 @@ export const categorienoten: Record<string, Categorienoot> = {
   // connectopia-beyond-structuur in memory.
   "beyond-dubbele-finaliteit": {
     kop:
-      "Deze vakken zijn de basisvorming van de dubbele finaliteit van de " +
-      "derde graad: ze gelden voor elke richting.",
+      "Deze vakken horen bij de dubbele finaliteit van de derde graad. De " +
+      "basisvorming geldt voor elke richting.",
     punten: [
       {
         kop: "Commerciële organisatie",
         tekst:
-          "De vakken die enkel bij jouw richting horen, staan er nog niet. " +
-          "De basisvorming hieronder is wel al voor jou.",
+          "Bij de basisvorming hoort ook samenleving en economie. Daarna leg je " +
+          "economie (algemene economie) en bedrijfseconomie en boekhouden af. " +
+          "Ben je voor alles geslaagd, dan volgt commercieel project, met Odoo, " +
+          "Word en Excel.",
       },
     ],
-    komtNog: "Nog in de maak: de richtingsvakken van commerciële organisatie.",
   },
 
   "beyond-doorstroom": {

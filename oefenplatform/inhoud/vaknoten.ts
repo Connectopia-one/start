@@ -116,6 +116,37 @@ export const vaknoten: Record<string, string> = {
     "Dit vak is voor economie-wiskunde en bedrijfswetenschappen: zij leggen " +
     "allebei het examen algemene economie af.",
 
+  "beyond-dubbele-finaliteit/economie":
+    "Dit vak is voor de richting commerciële organisatie. Het volgt het " +
+    "examen algemene economie van de dubbele finaliteit: de economie als " +
+    "systeem telt voor 17,5 procent, de productmarkt voor 40 procent, de " +
+    "conjunctuur voor 15 procent, internationale handel voor 17,5 procent en " +
+    "onderzoekscompetenties voor 10 procent. De leerstof is lichter dan in " +
+    "doorstroom. Bij een paar hoofdstukken leen je de bundel van doorstroom; " +
+    "daar staat soms iets meer in dan je moet kennen. Hou een rekenmachine bij de hand.",
+
+  "beyond-dubbele-finaliteit/bedrijfseconomie-en-boekhouden":
+    "Dit vak is voor de richting commerciële organisatie. Het volgt het " +
+    "examen bedrijfseconomie en boekhouden: fiscaliteit en boekhouden telt " +
+    "voor 50 procent, strategische planning voor 35 procent en financieel " +
+    "beleid voor 15 procent. Je krijgt het rekeningstelsel en een formularium " +
+    "erbij. Veel hoofdstukken komen uit bedrijfswetenschappen en recht, zonder " +
+    "de lonen en zonder de kerncijfers die je niet moet kennen. Bij die " +
+    "hoofdstukken leen je de bundel van doorstroom; daar staat soms iets meer " +
+    "in. Vier hoofdstukken over marketing en verkoop zijn nieuw, met een eigen " +
+    "bundel. Hou een rekenmachine bij de hand.",
+
+  "beyond-dubbele-finaliteit/commercieel-project":
+    "Dit vak is het laatste examen van commerciële organisatie: je legt het " +
+    "pas af als je voor alle andere vakken geslaagd bent. Het examen duurt " +
+    "180 minuten op een laptop met Odoo, Word en Excel. Het ERP-pakket Odoo " +
+    "telt voor 60 procent, documenten en data verwerken voor 40 procent. Hier " +
+    "oefen je de kennis die je daarvoor nodig hebt. Oefen ook in Odoo zelf: op " +
+    "odoo.com kan je gratis een proefversie starten. " +
+    "Maak daar een offerte, zet ze om in een verkooporder en een factuur, en " +
+    "volg een lead op in het CRM. Op de website van de Examencommissie staat " +
+    "een oefenexamen om de vraagtypes uit te proberen.",
+
   "beyond-doorstroom/wiskunde":
     "Dit vak is voor economie-wiskunde, Latijn-wiskunde-wetenschappen en " +
     "wetenschappen-wiskunde. Het dekt de drie wiskunde-examens van die " +

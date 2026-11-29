@@ -1,0 +1,102 @@
+{
+ "vak": "Economie",
+ "titel": "Handelsbelemmeringen en de argumenten van de overheid",
+ "onder": "Waarom een overheid de internationale handel soms afremt, met welke middelen, en wat dat doet met de markt.",
+ "secties": [
+  {
+   "kop": "Protectionisme",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Bij <strong>vrijhandel</strong> kopen en verkopen landen zonder hindernissen aan elkaar. Soms schermt een overheid haar markt toch af tegen buitenlandse concurrentie. Dat heet <strong>protectionisme</strong>. Ze doet dat met <strong>handelsbelemmeringen</strong>."
+    }
+   ]
+  },
+  {
+   "kop": "Waarom belemmert een overheid de handel?",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">argument</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat de overheid wil</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vergeldingsargument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">terugslaan als een ander land de handel belemmert</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het ene land belast staal, het andere antwoordt met een heffing op wijn</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zelfvoorzieningsargument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">niet afhankelijk zijn van het buitenland voor wat je in een crisis nodig hebt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zelf voedsel, energie, medicijnen of mondmaskers kunnen maken</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tewerkstellingsargument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">banen in het eigen land beschermen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">goedkope ingevoerde kleding beperken om eigen fabrieken open te houden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">duurzaamheidsargument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">milieu en klimaat beschermen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een CO2-heffing op staal uit landen zonder klimaatbeleid, geen producten van ontbossing</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gezondheidsargument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de gezondheid van de consument beschermen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geen rundvlees met groeihormonen, geen speelgoed met giftige verf</td></tr></table>"
+    },
+    {
+     "soort": "weetje",
+     "html": "Een vergeldingsmaatregel lokt vaak een nieuwe uit. Zo ontstaat een <strong>handelsoorlog</strong>, waarin beide landen minder verkopen."
+    }
+   ]
+  },
+  {
+   "kop": "Tarifaire en niet-tarifaire belemmeringen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<strong>Tarifaire</strong> belemmeringen werken via de prijs: een heffing of een subsidie. <strong>Niet-tarifaire</strong> belemmeringen beperken de hoeveelheid zelf of maken invoeren moeilijker, zonder heffing."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">soort</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">belemmering</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat het is</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tarifair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">invoerrecht of douanerecht</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een belasting op goederen die het land binnenkomen; levert de overheid inkomsten op</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tarifair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">productsubsidie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de overheid betaalt een deel van de kosten van de eigen producenten, zodat ze goedkoper kunnen verkopen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tarifair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">exportsubsidie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de overheid betaalt een bedrag per uitgevoerd product, zodat het in het buitenland goedkoper wordt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">niet-tarifair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">importquotum</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een maximale hoeveelheid die het land mag binnenkomen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">niet-tarifair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">exportquotum</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een maximale hoeveelheid die het land mag uitvoeren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">niet-tarifair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">administratieve en technische vereisten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">normen, keuringen, certificaten, etiketten en papierwerk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">niet-tarifair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">embargo</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een verbod op handel met een land of in bepaalde goederen, vaak om politieke redenen</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Een invoerrecht in de grafiek",
+   "blokken": [
+    {
+     "soort": "figuur",
+     "html": "<svg viewBox=\"0 0 300 210\" width=\"300\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"212.0,142.8 236.0,142.8 212.0,127.2\" fill=\"#c17f2b\" fill-opacity=\".22\" stroke=\"none\"/><polygon points=\"92.0,142.8 116.0,142.8 116.0,127.2\" fill=\"#c17f2b\" fill-opacity=\".22\" stroke=\"none\"/><polygon points=\"116.0,142.8 212.0,142.8 212.0,127.2 116.0,127.2\" fill=\"#2f5d50\" fill-opacity=\".22\" stroke=\"none\"/><line x1=\"44\" y1=\"14\" x2=\"44\" y2=\"174\" stroke=\"#23291f\" stroke-width=\"1.8\"/><line x1=\"44\" y1=\"174\" x2=\"288\" y2=\"174\" stroke=\"#23291f\" stroke-width=\"1.8\"/><text x=\"42.0\" y=\"12.0\" text-anchor=\"start\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#6b7260\">prijs</text><text x=\"288.0\" y=\"190.0\" text-anchor=\"end\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"10.5\" font-weight=\"600\" fill=\"#6b7260\">hoeveelheid</text><text x=\"164.0\" y=\"139.0\" text-anchor=\"middle\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"10\" font-weight=\"600\" fill=\"#23291f\">C</text><line x1=\"68.0\" y1=\"33.6\" x2=\"250.4\" y2=\"152.2\" stroke=\"#2f5d50\" stroke-width=\"2.2\"/><text x=\"255.4\" y=\"156.2\" text-anchor=\"start\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#2f5d50\">V</text><line x1=\"68.0\" y1=\"158.4\" x2=\"260.0\" y2=\"33.6\" stroke=\"#c17f2b\" stroke-width=\"2.2\"/><text x=\"265.0\" y=\"37.6\" text-anchor=\"start\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#c17f2b\">A</text><line x1=\"44.0\" y1=\"142.8\" x2=\"260.0\" y2=\"142.8\" stroke=\"#6b7260\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><text x=\"265.0\" y=\"146.8\" text-anchor=\"start\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#6b7260\">Pw</text><line x1=\"44.0\" y1=\"127.2\" x2=\"260.0\" y2=\"127.2\" stroke=\"#6b7260\" stroke-width=\"2.2\" stroke-dasharray=\"6 4\"/><text x=\"265.0\" y=\"131.2\" text-anchor=\"start\" font-family=\"IBM Plex Sans,sans-serif\" font-size=\"11\" font-weight=\"600\" fill=\"#6b7260\">Pw+t</text><line x1=\"44.0\" y1=\"142.8\" x2=\"92.0\" y2=\"142.8\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"92.0\" y1=\"174.0\" x2=\"92.0\" y2=\"142.8\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"92.0\" cy=\"142.8\" r=\"3.6\" fill=\"#23291f\"/><line x1=\"44.0\" y1=\"142.8\" x2=\"236.0\" y2=\"142.8\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"236.0\" y1=\"174.0\" x2=\"236.0\" y2=\"142.8\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"236.0\" cy=\"142.8\" r=\"3.6\" fill=\"#23291f\"/><line x1=\"44.0\" y1=\"127.2\" x2=\"116.0\" y2=\"127.2\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"116.0\" y1=\"174.0\" x2=\"116.0\" y2=\"127.2\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"116.0\" cy=\"127.2\" r=\"3.6\" fill=\"#23291f\"/><line x1=\"44.0\" y1=\"127.2\" x2=\"212.0\" y2=\"127.2\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><line x1=\"212.0\" y1=\"174.0\" x2=\"212.0\" y2=\"127.2\" stroke=\"#6b7260\" stroke-width=\"1\" stroke-dasharray=\"3 3\"/><circle cx=\"212.0\" cy=\"127.2\" r=\"3.6\" fill=\"#23291f\"/></svg>",
+     "onderschrift": "V en A zijn de binnenlandse vraag en het binnenlandse aanbod. Pw is de wereldprijs, Pw + t de prijs met invoerrecht."
+    },
+    {
+     "soort": "tekst",
+     "html": "Bij de <strong>wereldprijs Pw</strong> vragen de consumenten veel en bieden de eigen producenten weinig aan. Het verschil tussen vraag en binnenlands aanbod is de <strong>invoer</strong>."
+    },
+    {
+     "soort": "tekst",
+     "html": "Komt er een <strong>invoerrecht t</strong>, dan stijgt de binnenlandse prijs tot Pw + t. Gevolgen in het <strong>importerende land</strong>:"
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wie</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat er gebeurt</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">consumenten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">betalen meer en kopen minder: het consumentensurplus daalt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">binnenlandse producenten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verkopen meer tegen een hogere prijs: het producentensurplus stijgt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">overheid</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ontvangt het invoerrecht: t maal de nieuwe invoer (rechthoek C)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">invoer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">daalt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">samenleving</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verliest: twee driehoekjes (oranje) wint niemand. Dat is het welvaartsverlies</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Rekenvoorbeeld: Qv = 100 − P, Qa = P − 20, wereldprijs 40. Dan is Qv = 60, Qa = 20 en de invoer 40. Met een invoerrecht van 10 wordt de prijs 50: Qv = 50, Qa = 30, de invoer 20 en de overheid ontvangt 10 · 20 = 200."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een <strong>importquotum</strong> kan de prijs evenveel doen stijgen. Het verschil: de overheid krijgt dan niets. Het bedrag van rechthoek C gaat naar wie mag invoeren."
+    }
+   ]
+  },
+  {
+   "kop": "En in het exporterende land?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een invoerrecht in het importerende land doet de vraag naar de export dalen. In het <strong>exporterende land</strong> blijft er meer over op de eigen markt: de prijs zakt en de producenten verliezen. Een <strong>embargo</strong> laat een hele afzetmarkt wegvallen."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een <strong>exportsubsidie</strong> werkt andersom: uitvoeren levert meer op, de export stijgt, en op de eigen markt wordt het product schaarser en duurder. Een <strong>exportquotum</strong> houdt meer op de eigen markt, zodat de binnenlandse prijs daalt."
+    }
+   ]
+  },
+  {
+   "kop": "Protectionisme afbouwen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Landen bouwen handelsbelemmeringen af in <strong>samenwerkingsverbanden</strong>: een vrijhandelszone, een douane-unie, een gemeenschappelijke markt, een economische unie en een monetaire unie. Wereldwijd onderhandelt de <strong>Wereldhandelsorganisatie (WTO)</strong> over lagere invoerrechten en beslecht ze handelsconflicten."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Vijf argumenten: vergelding, zelfvoorziening, tewerkstelling, duurzaamheid, gezondheid.",
+  "Tarifair = via de prijs (invoerrecht, product- en exportsubsidie). Niet-tarifair = quota, vereisten, embargo.",
+  "Invoerrecht: prijs omhoog, eigen aanbod omhoog, vraag en invoer omlaag.",
+  "Consumenten verliezen meer dan producenten en overheid winnen: welvaartsverlies.",
+  "Quotum: zelfde prijsstijging, maar geen inkomsten voor de overheid.",
+  "Samenwerkingsverbanden en de WTO bouwen protectionisme af."
+ ]
+}

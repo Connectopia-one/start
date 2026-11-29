@@ -1,0 +1,47 @@
+{
+ "vak": "Commercieel project",
+ "titel": "Debiteurenbeheer, klachten en dienst na verkoop",
+ "onder": "Betalingen opvolgen, klachten oplossen en de klant helpen na de aankoop.",
+ "secties": [
+  {
+   "kop": "Debiteurenbeheer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een <strong>debiteur</strong> is een klant die nog moet betalen. Je kijkt welke vorderingen openstaan, welke vervallen zijn, en wat er in het contract afgesproken is."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">stap</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">toon</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">herinnering</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vriendelijk: factuurnummer, bedrag, vervaldag, nieuwe termijn</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aanmaning</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dringender, met de gevolgen als de klant niet betaalt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dossier naar de bevoegde dienst</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">juridische dienst, incassobureau of advocaat, volgens de procedure</td></tr></table>"
+    },
+    {
+     "soort": "weetje",
+     "html": "Sinds 1 september 2023 moet de eerste herinnering aan een consument gratis zijn, met minstens 14 dagen om te betalen (boek XIX van het Wetboek van economisch recht)."
+    },
+    {
+     "soort": "tekst",
+     "html": "Vervaldag berekenen: een factuur van 10 maart met 30 dagen termijn vervalt op 9 april (21 dagen in maart + 9 in april)."
+    }
+   ]
+  },
+  {
+   "kop": "Klachten en dienst na verkoop",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\"></th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">regel</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ruil</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ander product</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in een winkel een gunst van de verkoper, tenzij defect</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">retour en herroeping</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">terugsturen, geld terug</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bij online aankoop 14 kalenderdagen zonder reden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">garantie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">herstellen of vervangen, anders terugbetalen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">2 jaar wettelijke garantie op nieuwe goederen</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Bij een klacht: luisteren, de klacht registreren, de voorwaarden controleren, een oplossing voorstellen en de klant op de hoogte houden. Service na verkoop is ook uitleg bij de ingebruikname, de bediening en onderhoud."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Herinnering → aanmaning → bevoegde dienst.",
+  "Eerste herinnering aan een consument is gratis, minstens 14 dagen.",
+  "Herroeping online 14 dagen; garantie 2 jaar; ruilen in de winkel is een gunst.",
+  "Een klacht registreer je en volg je op tot ze opgelost is."
+ ]
+}

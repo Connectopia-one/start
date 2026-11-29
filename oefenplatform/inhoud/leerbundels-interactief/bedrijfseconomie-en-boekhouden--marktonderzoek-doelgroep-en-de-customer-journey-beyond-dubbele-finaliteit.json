@@ -1,0 +1,70 @@
+{
+ "vak": "Bedrijfseconomie en boekhouden",
+ "titel": "Marktonderzoek, doelgroep en de customer journey",
+ "onder": "Wie zijn je klanten, wat willen ze, en welke weg leggen ze af van de eerste kennismaking tot trouwe klant?",
+ "secties": [
+  {
+   "kop": "Marktonderzoek",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Met een <strong>marktonderzoek</strong> verzamelt een onderneming informatie over klanten, concurrenten en de markt, zodat ze betere beslissingen neemt."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">vorm</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">primair (fieldresearch)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zelf nieuwe gegevens verzamelen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">enquête, interview, observatie, test</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">secundair (deskresearch)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bestaande gegevens gebruiken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Statbel, sectorrapporten, jaarverslagen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kwantitatief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">cijfers over een grote groep</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">enquête bij 1 000 mensen met gesloten vragen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kwalitatief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">diepgaand, waarom, bij een kleine groep</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">focusgroep, diepte-interview</td></tr></table>"
+    },
+    {
+     "soort": "weetje",
+     "html": "Secundair onderzoek is goedkoper en sneller. Primair onderzoek kost meer, maar past precies bij jouw vraag."
+    }
+   ]
+  },
+  {
+   "kop": "Segmentatie en doelgroep",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Bij <strong>marktsegmentatie</strong> deel je de markt op in groepen klanten met gelijkaardige kenmerken: leeftijd, geslacht, woonplaats, levensstijl, interesses, koopgedrag. Het segment waarop je je richt, is je <strong>doelgroep</strong>. Zo stem je de marketingmix af en verspil je minder geld."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een <strong>buyer persona</strong> is een verzonnen maar realistisch portret van een typische klant, met naam, leeftijd, wensen en gewoontes."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">vorm</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">verkoper</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">koper</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">B2B</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderneming</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderneming</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">groothandel levert aan restaurants</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">B2C</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderneming</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">consument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">webwinkel verkoopt sneakers</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">C2B</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">consument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderneming</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">fotograaf verkoopt een foto aan een reclamebureau</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">C2C</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">consument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">consument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tweedehandsfiets via een app</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "SEO en SEA",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\"></th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">kost</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">SEO, search engine optimization</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">je website verbeteren zodat ze hoger staat in de gewone zoekresultaten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geen betaling per klik, wel werk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">SEA, search engine advertising</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">betaalde advertenties in de zoekmachine</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">je betaalt per klik of vertoning</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "De customer journey",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">fase</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat de klant doet</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld van een touchpoint</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bewustwording</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">merkt een behoefte en leert het merk kennen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">advertentie, affiche, video van een influencer</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">overweging</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vergelijkt en weegt af</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">reviews, vergelijkingssite, website</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aankoop</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bestelt en betaalt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kassa, betaalpagina van de webshop</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">service</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">krijgt hulp na de aankoop</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">handleiding, chat, herstelling, mail met tips</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">loyaliteit</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">komt terug en raadt aan</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">klantenkaart, nieuwsbrief, verjaardagsbon</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Een <strong>touchpoint</strong> is elk contactmoment tussen klant en merk. Wie de journey in kaart brengt, ziet waar klanten twijfelen of afhaken."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Primair = zelf verzamelen, secundair = bestaande gegevens.",
+  "Kwantitatief = cijfers over veel mensen, kwalitatief = waarom, bij weinig mensen.",
+  "Segmenteren → doelgroep kiezen → buyer persona uitwerken.",
+  "SEO = gewone zoekresultaten, SEA = betaalde advertenties.",
+  "Customer journey: bewustwording, overweging, aankoop, service, loyaliteit."
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "vak": "Commercieel project",
+ "titel": "CRM: leads en de verkooppijplijn",
+ "onder": "Hoe je in Odoo verkoopkansen aanmaakt, opvolgt en afsluit.",
+ "secties": [
+  {
+   "kop": "Leads aanmaken",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "CRM staat voor <strong>customer relationship management</strong>. Een <strong>lead</strong> of verkoopkans is een mogelijke verkoop. Je maakt leads voor bestaande klanten en voor nieuwe contacten."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">stap</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat je doet</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">1</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bestaande klant selecteren, of de bedrijfsgegevens van het nieuwe contact toevoegen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">2</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de lead een gepaste naam geven, zoals 'Gemeente Alken - 40 bureaustoelen'</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">3</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de verwachte omzet berekenen en invullen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">4</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de prioriteit instellen met sterren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">5</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een activiteit inplannen: herinnering, belafspraak, mail</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "De pijplijn",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "De standaardfasen zijn <strong>Nieuw, Gekwalificeerd, Voorstel, Gewonnen</strong>. Je sleept een lead naar de volgende kolom. Een activiteit die te laat is, staat in het rood."
+    },
+    {
+     "soort": "tekst",
+     "html": "Via de <strong>chatter</strong> stuur je een bericht aan de klant (bijvoorbeeld extra korting, een welkomstgeschenk, een uitnodiging) of log je een interne notitie voor collega's."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">situatie</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat je doet</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de klant bestelt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lead op gewonnen zetten en omzetten in een offerte</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de klant kiest een concurrent</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lead op verloren zetten, met een reden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een verloren klant toont weer interesse</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de verloren lead herstellen</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Prognose",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Gewogen omzet = verwachte omzet · kans. Een lead van 8 000 euro met 25 % kans weegt voor 2 000 euro. Het CRM-dashboard toont zo de prognose per lead en per fase, en welke taken prioritair zijn."
+    },
+    {
+     "soort": "weetje",
+     "html": "Oefen ook in Odoo zelf. Op odoo.com kan je gratis een proefversie starten. Probeer de stappen uit deze bundel daar uit."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Nieuw → Gekwalificeerd → Voorstel → Gewonnen.",
+  "Bericht = naar de klant. Notitie = intern.",
+  "Verloren altijd met een reden; herstellen kan.",
+  "Gewogen omzet = verwachte omzet · kans."
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "vak": "Commercieel project",
+ "titel": "Klantenfiches en verkoopdocumenten in Odoo",
+ "onder": "Van klantenfiche tot creditnota: de documenten van een verkoop, met kortingen en leveringskosten.",
+ "secties": [
+  {
+   "kop": "De klantenfiche",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Op een klantenfiche staan naam en adres, btw-nummer, contactpersonen, leverings- en factuuradres, betalingscondities en interne notities. Een nieuwe klant maak je aan via Contacten of rechtstreeks vanuit een offerte. Een wachtwoord of pincode vraag je nooit."
+    }
+   ]
+  },
+  {
+   "kop": "De documenten na elkaar",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">document</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">in Odoo</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">offerte</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">prijsvoorstel aan de klant</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">module Verkoop, je kan ze nog aanpassen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verkooporder en orderbevestiging</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de bestelling is aanvaard</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">na bevestigen van de offerte</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leveringsbon</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gaat mee met de goederen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">levering valideren in Voorraad</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">factuur</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vraagt de betaling</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">maken vanuit de verkooporder, dan bevestigen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">creditnota</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">draait een factuur geheel of deels terug</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bij retour of een fout op een geboekte factuur</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Een <strong>backorder</strong> is het deel van een levering dat later volgt, omdat niet alles op voorraad is. Een geboekte factuur wis je nooit: je corrigeert met een creditnota."
+    }
+   ]
+  },
+  {
+   "kop": "Kortingen en kosten",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\"></th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wanneer</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">handelskorting</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">voor de klant of de hoeveelheid</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">10 % voor 50 stuks</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">betalingskorting</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">als de klant snel betaalt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">2 % bij betaling binnen 8 dagen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leveringskosten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aparte lijn op offerte en factuur</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">40 euro + btw</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Voorbeeld: 4 kasten van 250 euro = 1 000 euro. Min 10 % handelskorting = 900 euro. Plus 40 euro levering = 940 euro. Plus 21 % btw = 1 137,40 euro."
+    }
+   ]
+  },
+  {
+   "kop": "Meer verkopen, goed verkopen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Is een artikel niet op voorraad, stel dan een <strong>alternatief</strong> voor. Met <strong>cross-selling</strong> bied je iets aanvullends aan (een hoes bij een laptop), met <strong>upselling</strong> een beter model. Je kan ook bijkomende diensten aanbieden, zoals een onderhoudscontract of een verzekering. Controleer elk document voor je het via een zakelijke mail verstuurt."
+    },
+    {
+     "soort": "weetje",
+     "html": "Oefen ook in Odoo zelf. Op odoo.com kan je gratis een proefversie starten. Probeer de stappen uit deze bundel daar uit."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Offerte → verkooporder → leveringsbon → factuur → (creditnota).",
+  "Handelskorting = klant of hoeveelheid. Betalingskorting = snel betalen.",
+  "Backorder = de rest volgt later.",
+  "Een geboekte factuur corrigeer je met een creditnota."
+ ]
+}

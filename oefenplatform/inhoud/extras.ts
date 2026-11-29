@@ -512,6 +512,13 @@ export const spelKaarten: SpelKaart[] = [
     niveau: "🌍 Beyond · bedrijfswetenschappen (5de en 6de middelbaar)",
     niveauInSpel: "bedrijf",
     tekst: `Bijna tachtig begrippen bedrijfswetenschappen en recht, van ondernemingsvormen en boekhouden tot kerncijfers, marketing, de arbeidsovereenkomst en databanken. ${zesSpellen}`,
+  },
+  {
+    spel: "begrippenarena-economie",
+    school: "middelbaar",
+    niveau: "🌍 Beyond dubbele finaliteit · Commerciële organisatie",
+    niveauInSpel: "commercieel",
+    tekst: `Ruim vijftig begrippen voor commercieel project, van ERP, offerte en creditnota tot leads, NPS, draaitabellen en samenvoegvelden. ${zesSpellen}`,
   },  {
     spel: "begrippenarena-aardrijkskunde",
     school: "middelbaar",

@@ -1,0 +1,43 @@
+{
+ "vak": "Commercieel project",
+ "titel": "Klanttevredenheid meten en communicatiekanalen opvolgen",
+ "onder": "Vier maatstaven om tevredenheid te meten, en hoe je informatie op alle kanalen juist houdt.",
+ "secties": [
+  {
+   "kop": "Vier maatstaven",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">maatstaf</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">vraag of gegevens</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">berekening</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">CSAT (klanttevredenheidsscore)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hoe tevreden bent u? (1 tot 5)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">antwoorden 4 of 5 / alle antwoorden · 100</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">NPS (net promoter score)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hoe waarschijnlijk raadt u ons aan? (0 tot 10)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">% promotors (9-10) − % criticasters (0-6)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">CES (customer effort score)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hoeveel moeite moest u doen?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">som van de scores / aantal antwoorden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">KBP (klantenbehoudpercentage)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">klanten bij begin en einde, nieuwe klanten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">(einde − nieuwe) / begin · 100</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Voorbeelden: 150 van 200 klanten geven 4 of 5: CSAT 75 %. 50 % promotors en 20 % criticasters: NPS +30. 400 klanten bij het begin, 420 op het einde waarvan 60 nieuwe: KBP (420 − 60) / 400 · 100 = 90 %."
+    },
+    {
+     "soort": "weetje",
+     "html": "Bij de CES hangt het van de schaal af of een hoge score goed of slecht is. Lees altijd wat 1 en wat het hoogste cijfer betekent."
+    }
+   ]
+  },
+  {
+   "kop": "Communicatiekanalen opvolgen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Digitaal: website, webshop, sociale media, nieuwsbrief. Niet-digitaal: folders, flyers, prijslijsten. Je controleert overal prijs, levertermijn en promoties, en vergelijkt met wat in het ERP staat."
+    },
+    {
+     "soort": "tekst",
+     "html": "Klopt iets niet, dan formuleer je een zakelijk voorstel: wat staat er, wat klopt niet, wat stel je voor. Op reacties van klanten antwoord je kort, beleefd en met een volgende stap."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "CSAT = tevredenheid, NPS = aanbevelen, CES = moeite, KBP = trouw.",
+  "NPS: promotors 9-10, passieven 7-8, criticasters 0-6.",
+  "KBP: eerst de nieuwe klanten aftrekken.",
+  "Informatie moet op alle kanalen gelijk zijn."
+ ]
+}

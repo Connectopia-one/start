@@ -1,0 +1,397 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Uitdaging — alles door elkaar",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "volgorde",
+          "vraag": "Volg een verkoop van begin tot einde. Zet in de juiste volgorde.",
+          "opties": [
+            "Lead aanmaken in het CRM",
+            "Lead op gewonnen zetten",
+            "Offerte maken en versturen",
+            "Offerte bevestigen tot verkooporder",
+            "Levering valideren",
+            "Factuur maken en versturen",
+            "Betaling koppelen aan de factuur"
+          ],
+          "uitleg": "Van verkoopkans tot betaling: zo volgen CRM, Verkoop, Voorraad en Facturatie op elkaar."
+        },
+        {
+          "casus": "Kantoorpunt bv verkoopt 8 bureaus van 350 euro zonder btw aan Garage Peeters, met 5 % handelskorting en 60 euro leveringskosten zonder btw. Btw 21 %.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro is de prijs van de bureaus na korting?",
+              "antwoord": [
+                "2660",
+                "2 660"
+              ],
+              "uitleg": "8 · 350 = 2 800; − 5 % = 2 660 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro is het totaal zonder btw?",
+              "antwoord": [
+                "2720",
+                "2 720"
+              ],
+              "uitleg": "2 660 + 60 = 2 720 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro is het totaal met btw? Schrijf het bedrag met een komma.",
+              "antwoord": [
+                "3291,2",
+                "3291,20",
+                "3 291,20"
+              ],
+              "uitleg": "2 720 · 1,21 = 3 291,20 euro."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Er zijn maar 5 bureaus op voorraad. Wat volgt?",
+              "opties": [
+                "een backorder voor 3 bureaus",
+                "een creditnota voor 3 bureaus",
+                "een nieuwe lead",
+                "niets"
+              ],
+              "antwoord": 0,
+              "uitleg": "De rest wordt later geleverd."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke maatstaf bereken je?",
+          "rijen": [
+            "% tevreden antwoorden op 'Hoe tevreden bent u?'",
+            "% promotors − % criticasters",
+            "Gemiddelde score op 'Hoeveel moeite kostte het?'",
+            "Bestaande klanten op het einde gedeeld door klanten bij het begin"
+          ],
+          "antwoord": [
+            "CSAT",
+            "NPS",
+            "CES",
+            "KBP"
+          ],
+          "uitleg": "Vier maatstaven, vier vragen.",
+          "kolommen": [
+            "CSAT",
+            "NPS",
+            "CES",
+            "KBP"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "200 klanten: 120 promotors, 50 passieven, 30 criticasters. Hoeveel is de NPS? Schrijf enkel het getal.",
+          "antwoord": [
+            "45",
+            "+45"
+          ],
+          "uitleg": "60 % − 15 % = 45."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een lead van 12 000 euro met een kans van 40 %. Hoeveel euro is de gewogen omzet?",
+          "antwoord": [
+            "4800",
+            "4 800"
+          ],
+          "uitleg": "12 000 · 0,40 = 4 800 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant vraagt hoeveel watt een stofzuiger verbruikt en of hij hem binnen 30 dagen mag terugbrengen. Wat klopt?",
+          "opties": [
+            "de eerste is technisch, de tweede commercieel",
+            "allebei technisch, want het gaat over de stofzuiger",
+            "allebei commercieel, want hij wil iets kopen",
+            "de eerste is commercieel, de tweede technisch"
+          ],
+          "antwoord": 0,
+          "uitleg": "Verbruik gaat over het product, terugbrengen over de verkoopafspraken."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "In welke module van Odoo?",
+          "kolommen": [
+            "CRM",
+            "Verkoop",
+            "Facturatie"
+          ],
+          "items": [
+            [
+              "Een prognose van de omzet per fase bekijken",
+              "CRM"
+            ],
+            [
+              "Een offerte met korting opmaken",
+              "Verkoop"
+            ],
+            [
+              "Een creditnota maken",
+              "Facturatie"
+            ],
+            [
+              "Een verloren lead herstellen",
+              "CRM"
+            ]
+          ],
+          "uitleg": "Elke module, zelfde gegevens."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een factuur van 15 maart met 30 dagen betalingstermijn vervalt op [[*14 april|15 april]]. De eerste herinnering aan een consument is [[*gratis|betalend]].",
+          "uitleg": "Maart heeft 31 dagen: 16 dagen in maart + 14 in april = 30."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke formule telt de omzet van verkoper Lies in een lijst met verkopers in B en omzet in C?",
+          "opties": [
+            "=SOM.ALS(B:B;\"Lies\";C:C)",
+            "=AANTAL.ALS(B:B;\"Lies\")",
+            "=SOM(C:C)",
+            "=ALS(B:B=\"Lies\")"
+          ],
+          "antwoord": 0,
+          "uitleg": "SOM.ALS telt enkel de omzet op waar Lies staat."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Word of Excel?",
+          "rijen": [
+            "Een draaitabel",
+            "Afdruk samenvoegen",
+            "Een inhoudsopgave",
+            "Gegevensvalidatie",
+            "Een index"
+          ],
+          "antwoord": [
+            "Excel",
+            "Word",
+            "Word",
+            "Excel",
+            "Word"
+          ],
+          "uitleg": "Samenvoegen gebeurt in Word, met een gegevensbron die vaak uit Excel komt.",
+          "kolommen": [
+            "Word",
+            "Excel"
+          ]
+        },
+        {
+          "casus": "Je stuurt een bulkmail naar 300 klanten met hun persoonlijke klantcode. De gegevens staan in een rekenblad.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke functie in Word gebruik je?",
+              "opties": [
+                "afdruk samenvoegen",
+                "een index",
+                "een sectie-einde",
+                "een watermerk"
+              ],
+              "antwoord": 0,
+              "uitleg": "Ook voor e-mails."
+            },
+            {
+              "type": "waarofniet",
+              "vraag": "Je typt in het hoofddocument de klantcode van elke klant.",
+              "antwoord": false,
+              "uitleg": "Je voegt een samenvoegveld in. Word vult de code per klant in."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat doe je voor je de 300 mails verstuurt?",
+              "opties": [
+                "een voorbeeld van de resultaten bekijken",
+                "niets, Word doet alles vanzelf goed",
+                "alle 300 mails eerst afdrukken op papier",
+                "de gegevensbron wissen voor de privacy"
+              ],
+              "antwoord": 0,
+              "uitleg": "Zo zie je fouten voor ze bij 300 klanten aankomen."
+            }
+          ]
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een klant die online kocht, heeft 14 kalenderdagen na de levering om zonder reden af te zien van de aankoop.",
+          "antwoord": true,
+          "uitleg": "Het herroepingsrecht bij verkoop op afstand."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een interne notitie bij een lead ziet de klant ook.",
+          "antwoord": false,
+          "uitleg": "Een notitie is enkel voor collega's."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een fitnesszaak begint het jaar met 500 leden en eindigt met 540, waarvan 90 nieuwe. Hoeveel procent is het KBP? Schrijf enkel het getal.",
+          "antwoord": [
+            "90",
+            "90 %"
+          ],
+          "uitleg": "(540 − 90) / 500 · 100 = 90 %."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het probleem aan de juiste aanpak.",
+          "paren": [
+            [
+              "Factuur vervallen, eerste keer",
+              "vriendelijke herinnering"
+            ],
+            [
+              "Verkeerd bedrag op een geboekte factuur",
+              "creditnota"
+            ],
+            [
+              "Gevraagd product niet op voorraad",
+              "alternatief voorstellen"
+            ],
+            [
+              "Klant twijfelt al lang over een offerte",
+              "activiteit inplannen en opvolgen"
+            ]
+          ],
+          "extra": [
+            "lead verwijderen"
+          ],
+          "uitleg": "Elke situatie vraagt haar eigen stap."
+        },
+        {
+          "type": "open",
+          "vraag": "Een klant geeft een NPS-score van 3 en schrijft: 'Levering te laat, niemand belde terug.' Wat doe je als commercieel assistent? Noem drie acties.",
+          "antwoord": "Bijvoorbeeld: de klacht registreren en de klant snel en beleefd contacteren; nagaan in Odoo waar de levering bleef en de klant informeren; een oplossing of gebaar voorstellen volgens het bedrijfsbeleid, zoals gratis levering bij een volgende bestelling; intern melden waar de opvolging misliep."
+        },
+        {
+          "casus": "Een klant belt: 'Ik kocht vorige maand online een koffiezet bij jullie. Hij lekt. Ik heb ook nog een factuur van 89 euro open staan, maar ik betaal pas als dit opgelost is.'",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke regel geldt voor de lekkende koffiezet?",
+              "opties": [
+                "de wettelijke garantie van 2 jaar",
+                "het herroepingsrecht van 14 dagen",
+                "geen enkele regel",
+                "de ruilbepalingen van de concurrent"
+              ],
+              "antwoord": 0,
+              "uitleg": "De 14 dagen zijn voorbij, maar het defect valt onder de garantie."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat doe je met de factuur van 89 euro?",
+              "opties": [
+                "eerst de klacht oplossen, dan vriendelijk om betaling vragen",
+                "meteen het dossier naar een advocaat sturen",
+                "de factuur van 89 euro gewoon wissen",
+                "niets doen tot de klant zelf betaalt"
+              ],
+              "antwoord": 0,
+              "uitleg": "Je lost eerst het probleem op en volgt dan de betaling op."
+            },
+            {
+              "type": "waarofniet",
+              "vraag": "Je registreert de klacht zodat collega's ze kunnen opvolgen.",
+              "antwoord": true,
+              "uitleg": "Een klacht die niet genoteerd is, raakt vergeten."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Hoort dit bij Odoo (60 %) of bij documenten en data verwerken (40 %)?",
+          "rijen": [
+            "Een lead op gewonnen zetten",
+            "Een draaitabel maken",
+            "Een creditnota opmaken",
+            "Een brief samenvoegen",
+            "Een aanmaning sturen"
+          ],
+          "antwoord": [
+            "Odoo",
+            "Documenten en data",
+            "Odoo",
+            "Documenten en data",
+            "Odoo"
+          ],
+          "uitleg": "Zo is het examen verdeeld.",
+          "kolommen": [
+            "Odoo",
+            "Documenten en data"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een factuur van 1 500 euro zonder btw met 2 % betalingskorting. Hoeveel euro is de korting?",
+          "antwoord": [
+            "30"
+          ],
+          "uitleg": "2 % van 1 500 = 30 euro."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Op het examen werk je echt in [[Odoo]] en in [[Excel]], en je laadt soms een pdf of schermafdruk op.",
+          "extra": [
+            "Photoshop",
+            "Teams"
+          ],
+          "uitleg": "Daarom oefen je ook zelf in een proefversie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke formule geeft het aantal dagen tussen de factuurdatum in A2 en vandaag?",
+          "opties": [
+            "=VANDAAG()-A2",
+            "=A2-VANDAAG()",
+            "=DAG(A2)",
+            "=NU()"
+          ],
+          "antwoord": 0,
+          "uitleg": "Vandaag min de factuurdatum."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een CSAT van 80 % betekent dat 80 % van de klanten 9 of 10 gaf op 10.",
+          "antwoord": false,
+          "uitleg": "De CSAT telt de tevreden antwoorden, meestal 4 of 5 op 5. 9 of 10 op 10 hoort bij de promotors van de NPS."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel de afkorting aan haar betekenis.",
+          "paren": [
+            [
+              "ERP",
+              "enterprise resource planning"
+            ],
+            [
+              "CRM",
+              "customer relationship management"
+            ],
+            [
+              "NPS",
+              "net promoter score"
+            ],
+            [
+              "CES",
+              "customer effort score"
+            ]
+          ],
+          "extra": [
+            "key performance indicator"
+          ],
+          "uitleg": "Vier begrippen die je op het examen moet kennen."
+        }
+      ]
+    }
+  ]
+}

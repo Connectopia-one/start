@@ -1,0 +1,4143 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Het ERP-pakket Odoo en informatie voor de klant — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": true,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een ERP-systeem?",
+          "opties": [
+            "één pakket dat alle bedrijfsprocessen met één databank verbindt",
+            "een programma dat enkel facturen afdrukt voor de boekhouding",
+            "een sociaal netwerk waarop werknemers berichten delen",
+            "een rekenblad met de boekhouding van één boekjaar"
+          ],
+          "antwoord": 0,
+          "uitleg": "ERP staat voor enterprise resource planning: verkoop, aankoop, voorraad, boekhouding en CRM werken in één pakket met dezelfde gegevens."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar staan de letters ERP voor?",
+          "opties": [
+            "electronic retail payment",
+            "enterprise resource planning",
+            "external relation program",
+            "easy report printing"
+          ],
+          "antwoord": 1,
+          "uitleg": "Enterprise resource planning: de planning van alle middelen van een onderneming."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk voordeel heeft een ERP-systeem?",
+          "opties": [
+            "het is gratis voor elke onderneming",
+            "het werkt zonder computer of internet",
+            "gegevens worden maar één keer ingevoerd",
+            "het personeel hoeft nooit opleiding te volgen"
+          ],
+          "antwoord": 2,
+          "uitleg": "Een klant die de verkoop invoert, is meteen ook bekend bij de boekhouding en het magazijn. Dubbel werk en tikfouten verdwijnen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk nadeel heeft een ERP-systeem?",
+          "opties": [
+            "de invoering kost veel geld en tijd",
+            "elke afdeling heeft andere klantgegevens",
+            "je kan geen facturen maken",
+            "het magazijn kan de voorraad niet zien"
+          ],
+          "antwoord": 0,
+          "uitleg": "Licenties, aanpassingen en opleiding kosten geld, en de overstap vraagt tijd. Bovendien wordt de onderneming afhankelijk van één leverancier."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een ERP-systeem ziet de verkoopafdeling meteen of een product in voorraad is.",
+          "antwoord": true,
+          "uitleg": "Verkoop en voorraad gebruiken dezelfde databank."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een ERP-systeem heeft elke afdeling een eigen lijst met klantgegevens die apart wordt bijgehouden.",
+          "antwoord": false,
+          "uitleg": "Net niet: alle afdelingen werken met dezelfde klantgegevens. Pas je een adres aan, dan ziet iedereen het nieuwe adres."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is Odoo?",
+          "opties": [
+            "een boekhoudprogramma dat enkel btw-aangiftes maakt",
+            "een ERP-pakket dat uit modules bestaat",
+            "een webwinkel voor kantoorbenodigdheden",
+            "een programma om presentaties te ontwerpen"
+          ],
+          "antwoord": 1,
+          "uitleg": "Odoo heeft modules zoals Verkoop, CRM, Voorraad, Facturatie en Contacten, die je naar behoefte aanzet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke informatie is technische informatie over een product? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "de levertermijn",
+            "het materiaal",
+            "het gewicht",
+            "de garantietermijn"
+          ],
+          "antwoord": [
+            1,
+            2
+          ],
+          "uitleg": "Technische informatie gaat over het product zelf: modellen, afmetingen, gewicht, materiaal, werking en gebruik."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke informatie is commerciële informatie over een product?",
+          "opties": [
+            "het materiaal",
+            "de afmetingen",
+            "de werking",
+            "de beschikbaarheid"
+          ],
+          "antwoord": 3,
+          "uitleg": "Commerciële informatie: prijs, levertermijn, beschikbaarheid, ruil-, retour- en garantiebepalingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant vraagt hoe breed een bureaustoel is. Waar zoek je dat in Odoo?",
+          "opties": [
+            "in de productfiche",
+            "in de klantenfiche",
+            "in de creditnota",
+            "in het CRM-dashboard"
+          ],
+          "antwoord": 0,
+          "uitleg": "De productfiche bevat de gegevens van het product, zoals afmetingen, gewicht en een omschrijving."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant belt en vraagt of zijn bestelling al vertrokken is. Wat bekijk je?",
+          "opties": [
+            "de productfiche van het bestelde artikel",
+            "de lijst met alle leads van die klant",
+            "de levering bij zijn verkooporder",
+            "de prijslijst van de belangrijkste concurrent"
+          ],
+          "antwoord": 2,
+          "uitleg": "Bij een bevestigde verkooporder hoort een levering. Daar zie je of ze klaargezet of al verzonden is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelen we met de beschikbaarheid van een product?",
+          "opties": [
+            "of het in voorraad is of wanneer het binnenkomt",
+            "hoe lang het product meegaat bij normaal gebruik",
+            "uit welk materiaal het product gemaakt is",
+            "hoeveel btw er op het product betaald wordt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Beschikbaarheid is commerciële informatie: kan de klant het meteen krijgen, of moet hij wachten?"
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De garantiebepalingen van een product zijn technische informatie.",
+          "antwoord": false,
+          "uitleg": "Garantie, ruil en retour zijn commerciële informatie: ze gaan over de afspraken bij de verkoop, niet over het product zelf."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De werking en het gebruik van een product zijn technische informatie.",
+          "antwoord": true,
+          "uitleg": "Ze beschrijven wat het product doet en hoe je het gebruikt."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de afkorting voor een softwarepakket dat alle bedrijfsprocessen verbindt?",
+          "antwoord": [
+            "ERP",
+            "erp",
+            "ERP-systeem"
+          ],
+          "uitleg": "Enterprise resource planning."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom geef je een klant juiste en volledige informatie over een product?",
+          "opties": [
+            "om het product duurder te maken",
+            "om klanten te winnen en te houden",
+            "omdat de wet elke vraag van een klant verplicht",
+            "om minder producten te verkopen"
+          ],
+          "antwoord": 1,
+          "uitleg": "Goede informatie geeft vertrouwen. Zo verwerf en behoud je klanten en stimuleer je de verkoop."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een prospect is …",
+          "opties": [
+            "een klant die al jaren bij je koopt",
+            "een mogelijke klant die nog niets kocht",
+            "een leverancier van grondstoffen",
+            "een werknemer van de verkoopafdeling"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een prospect is een mogelijke klant. Je probeert hem met goede informatie over de streep te trekken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een nadeel van een ERP-systeem is dat de onderneming afhankelijk wordt van één softwareleverancier.",
+          "antwoord": true,
+          "uitleg": "Overstappen naar een ander pakket is later moeilijk en duur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke module in Odoo gebruik je om offertes en verkooporders te maken?",
+          "opties": [
+            "Voorraad",
+            "Verkoop",
+            "Werknemers",
+            "Website"
+          ],
+          "antwoord": 1,
+          "uitleg": "In de module Verkoop maak je offertes en verkooporders."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een ERP-pakket moet je een nieuwe klant apart invoeren bij de verkoop, bij het magazijn en bij de boekhouding.",
+          "antwoord": false,
+          "uitleg": "Je voert de klant één keer in. Alle modules gebruiken dezelfde klantenfiche."
+        }
+      ]
+    },
+    {
+      "titel": "Het ERP-pakket Odoo en informatie voor de klant — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant vraagt wat de levertermijn is van een kast. Welk soort informatie is dat?",
+          "opties": [
+            "technische informatie",
+            "commerciële informatie",
+            "persoonlijke informatie",
+            "boekhoudkundige informatie"
+          ],
+          "antwoord": 1,
+          "uitleg": "De levertermijn hoort bij de verkoopafspraken, net als prijs en beschikbaarheid."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant twijfelt tussen twee modellen printers. Wat doe je eerst?",
+          "opties": [
+            "je verkoopt hem meteen het duurste model van de twee",
+            "je vraagt waarvoor hij hem gebruikt en vergelijkt",
+            "je zegt dat beide modellen even goed zijn voor hem",
+            "je stuurt hem eerst een creditnota voor de twijfel"
+          ],
+          "antwoord": 1,
+          "uitleg": "Je onderzoekt de vraag van de klant technisch en commercieel, en geeft dan advies dat bij zijn gebruik past."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zijn ruilbepalingen?",
+          "opties": [
+            "regels over het omwisselen van een product",
+            "regels over het betalen van de btw aan de staat",
+            "regels over de werktijden van het winkelpersoneel",
+            "regels over het maximale gewicht van een pakket"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ruilbepalingen zeggen binnen welke termijn en onder welke voorwaarden een klant een product mag omwisselen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zijn retourbepalingen?",
+          "opties": [
+            "regels over terugsturen en je geld terugkrijgen",
+            "regels over het herstellen van een defect product",
+            "regels over korting bij een grote bestelling",
+            "regels over de verpakking van een verzonden product"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij een retour stuurt de klant het product terug. De retourbepalingen zeggen wanneer en hoe dat mag."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Je zoekt de prijs van een product in Odoo op in de productfiche.",
+          "antwoord": true,
+          "uitleg": "In de productfiche staan onder meer de verkoopprijs en de kostprijs."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De stand van zaken van een order kan je in Odoo enkel opvragen bij de boekhouding.",
+          "antwoord": false,
+          "uitleg": "Je ziet de status rechtstreeks op de verkooporder: offerte, verkooporder, geleverd, gefactureerd."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zie je in Odoo aan de status van een verkoopdocument?",
+          "opties": [
+            "in welke fase het zit, zoals offerte",
+            "hoe tevreden de klant is over de levering",
+            "hoeveel werknemers de onderneming heeft",
+            "welk lettertype de factuur gebruikt voor de titel"
+          ],
+          "antwoord": 0,
+          "uitleg": "De status toont waar het document staat in het verkoopproces."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is één gemeenschappelijke databank handig voor de klantendienst?",
+          "opties": [
+            "ze ziet bestellingen, leveringen en facturen samen",
+            "ze hoeft de klant dan nooit meer iets te vragen",
+            "ze kan dan zelf de prijzen van producten verhogen",
+            "ze heeft dan geen telefoon of mail meer nodig"
+          ],
+          "antwoord": 0,
+          "uitleg": "Alles van één klant staat bij elkaar. Zo help je de klant snel."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je een mogelijke klant die nog niets gekocht heeft?",
+          "antwoord": [
+            "prospect",
+            "een prospect",
+            "prospecten"
+          ],
+          "uitleg": "Een prospect: je wil hem klant maken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant vraagt of een stofzuiger ook op tapijt werkt. Welk soort informatie geef je?",
+          "opties": [
+            "commerciële informatie over de prijs",
+            "technische informatie over de werking",
+            "informatie over de betalingstermijn",
+            "informatie over de levering"
+          ],
+          "antwoord": 1,
+          "uitleg": "Hoe een product werkt en waarvoor je het gebruikt, is technische informatie."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een ERP-systeem maakt rapporten over verkoop, voorraad en boekhouding snel beschikbaar.",
+          "antwoord": true,
+          "uitleg": "Omdat alles in één databank zit, kan het pakket meteen overzichten maken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een ERP-systeem invoeren gaat altijd snel en kost weinig opleiding.",
+          "antwoord": false,
+          "uitleg": "De invoering vraagt veel tijd, geld en opleiding van het personeel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een module in Odoo?",
+          "opties": [
+            "een onderdeel voor één taak, zoals Verkoop",
+            "een factuur die de klant nog niet betaald heeft",
+            "een klant die in het CRM drie sterren heeft",
+            "een bijlage die je bij een e-mail aan de klant voegt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een onderneming zet de modules aan die ze nodig heeft. Ze werken samen met dezelfde gegevens."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke module gebruik je om leads en verkoopkansen op te volgen?",
+          "opties": [
+            "Facturatie",
+            "CRM",
+            "Voorraad",
+            "Aankoop"
+          ],
+          "antwoord": 1,
+          "uitleg": "CRM staat voor customer relationship management: het beheer van de relatie met klanten en prospecten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke module toont hoeveel stuks van een product er in het magazijn liggen?",
+          "opties": [
+            "Voorraad",
+            "CRM",
+            "Contacten",
+            "Agenda"
+          ],
+          "antwoord": 0,
+          "uitleg": "De module Voorraad houdt bij wat er binnenkomt en buitengaat."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Garantiebepalingen zeggen hoe lang en onder welke voorwaarden de verkoper een defect product herstelt of vervangt.",
+          "antwoord": true,
+          "uitleg": "Bij nieuwe goederen geldt voor consumenten minstens de wettelijke garantie van 2 jaar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant vraagt of hij een trui mag ruilen voor een andere maat. Wat gebruik je om te antwoorden?",
+          "opties": [
+            "de ruilbepalingen van de onderneming",
+            "de productfiche van de trui",
+            "het CRM-dashboard",
+            "de balans"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je volgt de ruilbepalingen en de bedrijfsprocedures."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een prospect en een klant zijn hetzelfde.",
+          "antwoord": false,
+          "uitleg": "Een klant kocht al iets. Een prospect is nog maar een mogelijke klant."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke module van Odoo gebruik je voor de relatie met klanten en prospecten? Schrijf de afkorting.",
+          "antwoord": [
+            "CRM",
+            "crm"
+          ],
+          "uitleg": "Customer relationship management."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vraag gaat over de stand van zaken van een order?",
+          "opties": [
+            "Is mijn bestelling al verzonden?",
+            "Uit welk hout is deze tafel?",
+            "Hoeveel weegt deze laptop?",
+            "Hoe zet ik dit toestel aan?"
+          ],
+          "antwoord": 0,
+          "uitleg": "De andere vragen gaan over technische informatie van het product."
+        }
+      ]
+    },
+    {
+      "titel": "Klantenfiches en verkoopdocumenten in Odoo — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke gegevens zet je op een klantenfiche? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "naam en adres",
+            "btw-nummer",
+            "het wachtwoord van zijn mailbox",
+            "de pincode van zijn bankkaart"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Ook contactpersonen, leverings- en factuuradres, betalingscondities en interne notities. Een wachtwoord of pincode vraag je nooit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom vul je het btw-nummer in op de klantenfiche van een onderneming?",
+          "opties": [
+            "het moet op de factuur aan die klant staan",
+            "dan hoeft de klant de prijs niet te betalen",
+            "dan kan de klant geen nieuwe bestelling plaatsen",
+            "zo kent de verkoper de geboortedatum van de klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "Op een factuur aan een btw-plichtige klant staan het btw-nummer van de verkoper en dat van de klant."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zijn betalingscondities?",
+          "opties": [
+            "afspraken over wanneer en hoe de klant betaalt",
+            "de kleuren van het logo bovenaan op de factuur",
+            "de openingsuren van het magazijn in de week",
+            "het aantal producten dat in één doos zit"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld: betalen binnen 30 dagen na factuurdatum."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een klant kan een ander leveringsadres hebben dan factuuradres.",
+          "antwoord": true,
+          "uitleg": "Bijvoorbeeld een bedrijf met een hoofdzetel en een aparte werf of winkel."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Interne notities op een klantenfiche zie je ook op de factuur aan de klant.",
+          "antwoord": false,
+          "uitleg": "Interne notities zijn enkel voor de medewerkers, bijvoorbeeld 'belt liefst na 14 uur'."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke volgorde volgen de verkoopdocumenten meestal op elkaar?",
+          "opties": [
+            "factuur, offerte, leveringsbon, verkooporder",
+            "verkooporder, factuur, offerte, leveringsbon",
+            "offerte, verkooporder, leveringsbon, factuur",
+            "leveringsbon, offerte, factuur, verkooporder"
+          ],
+          "antwoord": 2,
+          "uitleg": "Eerst een prijsvoorstel, dan de bevestigde bestelling, dan de levering, dan de factuur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een offerte?",
+          "opties": [
+            "een prijsvoorstel aan de klant",
+            "een bewijs van betaling",
+            "een document bij de levering",
+            "een document om geld terug te geven"
+          ],
+          "antwoord": 0,
+          "uitleg": "In een offerte staan de producten, de prijzen en de voorwaarden. De klant beslist dan of hij bestelt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat gebeurt er in Odoo als de klant de offerte aanvaardt en jij ze bevestigt?",
+          "opties": [
+            "de offerte wordt een verkooporder",
+            "de offerte wordt een creditnota",
+            "de klant wordt verwijderd",
+            "de prijs wordt automatisch verdubbeld"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na de bevestiging is het een verkooporder. Odoo maakt dan ook de levering aan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk document gaat mee met de goederen naar de klant?",
+          "opties": [
+            "de offerte",
+            "de leveringsbon",
+            "de creditnota",
+            "de klantenfiche"
+          ],
+          "antwoord": 1,
+          "uitleg": "Op de leveringsbon staat wat er geleverd wordt. De klant tekent soms voor ontvangst."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer maak je een creditnota?",
+          "opties": [
+            "om een factuur geheel of deels terug te draaien",
+            "als de klant een nieuwe offerte vraagt voor later",
+            "als je een nieuwe klant invoert in de module Contacten",
+            "als je een nieuwe lead aanmaakt in het CRM"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld bij een retour, een fout op de factuur of een toegestane korting achteraf."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een creditnota verhoogt het bedrag dat de klant moet betalen.",
+          "antwoord": false,
+          "uitleg": "Een creditnota verlaagt het bedrag: je geeft geld terug of verrekent het."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een orderbevestiging laat de klant weten dat zijn bestelling aanvaard is.",
+          "antwoord": true,
+          "uitleg": "Daarin staan de bestelde producten, prijzen en de verwachte levering."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een handelskorting?",
+          "opties": [
+            "korting op de prijs, bijvoorbeeld voor veel stuks",
+            "korting omdat de klant zijn factuur snel betaalt",
+            "extra kosten die je aanrekent voor de levering",
+            "de btw die op de prijs van het product komt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een handelskorting staat meteen op de factuur, bijvoorbeeld 10 % voor een vaste klant of een grote hoeveelheid."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een betalingskorting?",
+          "opties": [
+            "korting voor een grote bestelling van een vaste klant",
+            "korting als de klant binnen korte tijd betaalt",
+            "korting die je enkel aan nieuwe klanten geeft",
+            "korting die je tijdens de wettelijke solden geeft"
+          ],
+          "antwoord": 1,
+          "uitleg": "Bijvoorbeeld 2 % korting bij betaling binnen 8 dagen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een kast kost 400 euro zonder btw. De klant krijgt 10 % handelskorting. Hoeveel euro is de prijs na korting, zonder btw?",
+          "antwoord": [
+            "360",
+            "360 euro"
+          ],
+          "uitleg": "400 − 40 = 360 euro."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een bestelling kost na korting 500 euro zonder btw. De leveringskosten zijn 25 euro zonder btw. Hoeveel euro is het totaal zonder btw?",
+          "antwoord": [
+            "525",
+            "525 euro"
+          ],
+          "uitleg": "500 + 25 = 525 euro. Op de leveringskosten komt ook btw."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom controleer je een commercieel document voor je het verstuurt?",
+          "opties": [
+            "om fouten in prijs, korting of adres te vermijden",
+            "omdat Odoo nooit juist rekent met kortingen",
+            "omdat de klant anders zijn factuur niet mag betalen",
+            "om het document langer en uitgebreider te maken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een fout op een offerte of factuur kost tijd en geeft een slechte indruk."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een offerte kan je vanuit Odoo enkel afdrukken, niet per e-mail versturen.",
+          "antwoord": false,
+          "uitleg": "Met de knop om te verzenden maakt Odoo een zakelijke mail met de offerte als pdf in bijlage."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat pas je aan in een productfiche?",
+          "opties": [
+            "de prijs of de omschrijving",
+            "het adres en het btw-nummer van een klant",
+            "de fase van een lead in de pijplijn",
+            "het bedrag van een aanmaning aan een klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "De productfiche bevat de gegevens van het product zelf."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een nieuwe klant maak je in Odoo aan via de module Contacten of rechtstreeks vanuit een offerte.",
+          "antwoord": true,
+          "uitleg": "Typ je een nieuwe naam in het veld klant, dan kan je meteen een nieuwe klantenfiche aanmaken."
+        }
+      ]
+    },
+    {
+      "titel": "Klantenfiches en verkoopdocumenten in Odoo — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant bestelt 50 stoelen, maar er zijn er maar 30 in voorraad. Je levert er nu 30. Wat maak je aan voor de andere 20?",
+          "opties": [
+            "een creditnota",
+            "een backorder",
+            "een nieuwe lead",
+            "een aanmaning"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een backorder is het deel van de levering dat later volgt, zodra de goederen er zijn."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een backorder krijgt de klant zijn hele bestelling in één keer.",
+          "antwoord": false,
+          "uitleg": "Net niet: de klant krijgt eerst een deel, de rest volgt later."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Het gevraagde artikel is niet in voorraad. Wat doe je volgens een goede verkooppraktijk?",
+          "opties": [
+            "je zegt dat het niet kan en beëindigt het gesprek",
+            "je stelt een gelijkaardig alternatief voor",
+            "je stuurt toch al een factuur voor het artikel",
+            "je verhoogt de prijs omdat het artikel schaars is"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een passend alternatief houdt de klant tevreden en de verkoop gaat door."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is cross-selling?",
+          "opties": [
+            "een aanvullend product aanbieden, zoals een hoes",
+            "hetzelfde product duurder maken voor vaste klanten",
+            "een klant doorsturen naar een concurrent",
+            "een creditnota maken voor een tevreden klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je biedt iets aan dat bij de aankoop past."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is upselling?",
+          "opties": [
+            "een goedkoper model aanbieden",
+            "een duurder of beter model aanbieden",
+            "een klant een korting geven voor snelle betaling",
+            "een product terugnemen"
+          ],
+          "antwoord": 1,
+          "uitleg": "Je stelt een uitgebreidere versie voor, bijvoorbeeld een laptop met meer geheugen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke bijkomende dienst kan je aanbieden bij de verkoop van een wasmachine?",
+          "opties": [
+            "een onderhoudscontract",
+            "een creditnota bij de factuur",
+            "een backorder voor de levering",
+            "een leveringsbon in tweevoud"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ook een verlengde garantie of een verzekering zijn bijkomende diensten."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Voorstellen doen voor een toekomstige aankoop is ook een taak van de verkoopondersteuning.",
+          "antwoord": true,
+          "uitleg": "Bijvoorbeeld: nieuwe inktpatronen voorstellen een paar maanden na de aankoop van een printer."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant stuurt een beschadigd product terug. Wat doe je in Odoo?",
+          "opties": [
+            "de retour verwerken, met een creditnota of vervanging",
+            "de klant en al zijn gegevens uit Odoo verwijderen",
+            "een nieuwe lead aanmaken voor die klant in het CRM",
+            "de prijs van het product aanpassen in de productfiche"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je volgt de retourbepalingen: de klant krijgt zijn geld terug of een nieuw product."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een retour volg je de retourbepalingen en procedures van het bedrijf.",
+          "antwoord": true,
+          "uitleg": "Zo behandel je elke klant op dezelfde, correcte manier."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een factuur is in Odoo nog een concept. Wat moet je doen voor je ze verstuurt?",
+          "opties": [
+            "ze bevestigen",
+            "ze verwijderen",
+            "er een lead van maken",
+            "er een backorder van maken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een conceptfactuur kan je nog wijzigen. Na bevestiging krijgt ze een nummer en wordt ze geboekt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een bevestigde factuur kan je gewoon wissen als er een fout op staat.",
+          "antwoord": false,
+          "uitleg": "Een geboekte factuur corrigeer je met een creditnota. Zo blijft de boekhouding volledig."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een factuur van 1 000 euro zonder btw. De klant krijgt 2 % korting bij betaling binnen 8 dagen. Hoeveel euro korting is dat?",
+          "antwoord": [
+            "20",
+            "20 euro"
+          ],
+          "uitleg": "2 % van 1 000 = 20 euro."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een offerte voor 12 bureaus van 150 euro zonder btw per stuk. Hoeveel euro is het totaal zonder btw?",
+          "antwoord": [
+            "1800",
+            "1 800",
+            "1800 euro"
+          ],
+          "uitleg": "12 · 150 = 1 800 euro."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een product kost 80 euro zonder btw. Hoeveel euro is het met 21 % btw?",
+          "antwoord": [
+            "96,8",
+            "96,80",
+            "96,80 euro"
+          ],
+          "uitleg": "80 · 1,21 = 96,80 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk document is géén commercieel document?",
+          "opties": [
+            "de offerte",
+            "de factuur",
+            "de leveringsbon",
+            "het loonbriefje"
+          ],
+          "antwoord": 3,
+          "uitleg": "Het loonbriefje gaat over het loon van een werknemer, niet over de verkoop."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een offerte kan je nog aanpassen voor je ze bevestigt.",
+          "antwoord": true,
+          "uitleg": "Pas na bevestiging wordt ze een verkooporder."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom stuur je commerciële documenten via een zakelijke mail?",
+          "opties": [
+            "om professioneel en duidelijk te communiceren",
+            "omdat het gratis moet zijn",
+            "om de klant te laten wachten",
+            "omdat een mail geen onderwerp nodig heeft"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een zakelijke mail heeft een duidelijk onderwerp, een beleefde aanspreking, een korte tekst en een handtekening."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een zakelijke mail naar een klant gebruik je emoji's en sms-taal.",
+          "antwoord": false,
+          "uitleg": "Een zakelijke mail is beleefd en verzorgd, zonder sms-taal."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat staat er op een leveringsbon, maar meestal niet op een offerte?",
+          "opties": [
+            "de geleverde hoeveelheden",
+            "de naam van de verkoper",
+            "de producten",
+            "de naam van de klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "De leveringsbon toont wat er echt geleverd werd, ook als dat minder is dan besteld."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Leveringskosten zet je als een aparte lijn op de offerte en de factuur.",
+          "antwoord": true,
+          "uitleg": "Zo ziet de klant duidelijk wat hij betaalt voor de levering."
+        }
+      ]
+    },
+    {
+      "titel": "CRM: leads en de verkooppijplijn — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is CRM?",
+          "opties": [
+            "het beheer van de relatie met klanten",
+            "het beheer van de voorraad in het magazijn",
+            "het berekenen van de lonen van het personeel",
+            "het maken van een presentatie over een product"
+          ],
+          "antwoord": 0,
+          "uitleg": "CRM staat voor customer relationship management."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een lead?",
+          "opties": [
+            "een betaalde factuur van een vaste klant",
+            "een mogelijke verkoop aan een klant",
+            "een levering die te laat aankomt bij de klant",
+            "een product dat niet meer in voorraad is"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een lead of verkoopkans is een kans om iets te verkopen. Je volgt ze op tot ze gewonnen of verloren is."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Prospecten- en klantenbestanden zijn de basis voor leads bij marketing en direct marketing.",
+          "antwoord": true,
+          "uitleg": "Uit die bestanden haal je wie je kan aanschrijven of opbellen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke informatie houd je bij in de CRM-module? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "contactpersonen",
+            "contactmomenten",
+            "de verwachte omzet",
+            "de pincode van de klant",
+            "de slagingskans van een offerte"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "uitleg": "Ook algemene bedrijfsinformatie. Een pincode hoort er nooit bij."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je maakt een lead aan voor een nieuw contact. Wat doe je eerst?",
+          "opties": [
+            "de bedrijfsgegevens van het contact invullen",
+            "meteen een creditnota maken voor het contact",
+            "de lead direct op verloren zetten",
+            "een aanmaning sturen naar het nieuwe contact"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij een bestaande klant selecteer je de klant. Bij een nieuw contact vul je de gegevens in."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke naam geef je best aan een lead?",
+          "opties": [
+            "Lead nummer 1 van vandaag",
+            "Bakkerij Smet - 3 koelvitrines",
+            "Heel belangrijk, niet vergeten!!!",
+            "nieuwe klant, zie later"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een gepaste naam zegt meteen om welke klant en welke verkoop het gaat."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een school wil 25 laptops van 600 euro. Hoeveel euro is de verwachte omzet?",
+          "antwoord": [
+            "15000",
+            "15 000",
+            "15000 euro"
+          ],
+          "uitleg": "25 · 600 = 15 000 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat duid je in Odoo aan met sterren bij een lead?",
+          "opties": [
+            "de prioriteit",
+            "de btw",
+            "de leveringskosten",
+            "het aantal producten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Meer sterren betekent een hogere prioriteit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke activiteit kan je inplannen bij een lead?",
+          "opties": [
+            "een belafspraak",
+            "een creditnota",
+            "een backorder",
+            "een inventaris"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ook een herinnering, een mail of een vergadering. Zo vergeet je de opvolging niet."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De pijplijn in Odoo toont de leads per fase, van nieuw tot gewonnen.",
+          "antwoord": true,
+          "uitleg": "Elke kolom is een fase. Je sleept een lead naar de volgende fase als het verkoopproces vordert."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de standaardvolgorde van de fasen in de pijplijn van Odoo?",
+          "opties": [
+            "Gewonnen, Voorstel, Nieuw, Gekwalificeerd",
+            "Nieuw, Gekwalificeerd, Voorstel, Gewonnen",
+            "Voorstel, Nieuw, Gewonnen, Gekwalificeerd",
+            "Gekwalificeerd, Gewonnen, Nieuw, Voorstel"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een onderneming kan de fasen ook aanpassen, maar dit is de standaard."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Je kan een lead enkel aanmaken voor een klant die al iets gekocht heeft.",
+          "antwoord": false,
+          "uitleg": "Je maakt leads voor bestaande klanten en voor nieuwe contacten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant twijfelt nog. Wat kan je via de chatter van de lead aanbieden?",
+          "opties": [
+            "een extra korting of een welkomstgeschenk",
+            "een aanmaning voor een vervallen factuur",
+            "een creditnota voor de vorige bestelling",
+            "een backorder voor een levering die niet bestaat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Via de chatter communiceer je met de klant over de lead, bijvoorbeeld met een extra voordeel of een uitnodiging voor een evenement."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een notitie loggen in de chatter stuurt automatisch een mail naar de klant.",
+          "antwoord": false,
+          "uitleg": "Een notitie is intern. Wil je de klant iets laten weten, dan verstuur je een bericht."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "De klant aanvaardt je voorstel. Wat doe je met de lead?",
+          "opties": [
+            "ze als gewonnen registreren",
+            "ze op verloren zetten met een reden",
+            "ze verwijderen uit de pijplijn",
+            "ze terugzetten naar de fase Nieuw"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een gewonnen lead kan je daarna omzetten in een offerte."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een gewonnen lead kan je in Odoo omzetten in een offerte.",
+          "antwoord": true,
+          "uitleg": "Zo neem je de klantgegevens meteen mee naar de verkoop."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet een mogelijke verkoop die je in het CRM opvolgt? Eén woord.",
+          "antwoord": [
+            "lead",
+            "verkoopkans",
+            "een lead"
+          ],
+          "uitleg": "Een lead of verkoopkans."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat toont het CRM-dashboard?",
+          "opties": [
+            "prioritaire taken en de verwachte omzet",
+            "de lonen van alle personeelsleden",
+            "de balans van de onderneming op 31 december",
+            "de openingsuren van de winkels en het magazijn"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo zie je welke leads je eerst opvolgt en wat de prognose van de omzet is."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Klantenvoorkeuren onthouden in het CRM helpt om klanten later gericht aan te spreken.",
+          "antwoord": true,
+          "uitleg": "Weet je dat een klant liefst mailt in de voormiddag, dan houd je daar rekening mee."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een lead die je als gewonnen registreert, verdwijnt uit het CRM.",
+          "antwoord": false,
+          "uitleg": "Een gewonnen lead blijft bewaard, in de fase Gewonnen. Zo blijft de geschiedenis van de klant zichtbaar."
+        }
+      ]
+    },
+    {
+      "titel": "CRM: leads en de verkooppijplijn — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "De klant kiest voor een concurrent. Wat doe je met de lead?",
+          "opties": [
+            "je registreert ze als verloren, met een reden",
+            "je laat ze gewoon in de fase Voorstel staan",
+            "je maakt er een factuur van",
+            "je zet ze op gewonnen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met een reden van verlies, zoals 'te duur', leer je wat je beter kan doen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een verloren lead kan je later terugplaatsen als de klant toch weer interesse toont.",
+          "antwoord": true,
+          "uitleg": "Je zoekt ze via de filter Verloren en herstelt ze."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een lead heeft een verwachte omzet van 8 000 euro en een kans van 25 %. Hoeveel euro is de gewogen omzet?",
+          "antwoord": [
+            "2000",
+            "2 000",
+            "2000 euro"
+          ],
+          "uitleg": "8 000 · 0,25 = 2 000 euro."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Drie leads: 10 000 euro met 50 % kans, 4 000 euro met 25 % kans en 2 000 euro met 100 % kans. Hoeveel euro is de totale gewogen omzet?",
+          "antwoord": [
+            "8000",
+            "8 000",
+            "8000 euro"
+          ],
+          "uitleg": "5 000 + 1 000 + 2 000 = 8 000 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent de kans of slagingskans bij een lead?",
+          "opties": [
+            "hoe groot de kans is dat de verkoop doorgaat",
+            "hoeveel procent korting de klant zeker krijgt",
+            "hoeveel dagen het duurt voor de levering aankomt",
+            "hoeveel btw er op de offerte voor de klant staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hoe verder de lead in de pijplijn zit, hoe groter meestal de kans."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke lead volg je het eerst op?",
+          "opties": [
+            "drie sterren en een activiteit die vandaag vervalt",
+            "een lead die al maanden geleden verloren is",
+            "een lead zonder naam, adres of telefoonnummer",
+            "een lead van een jaar geleden zonder activiteit"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hoge prioriteit en een activiteit die vervalt, gaan voor."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een activiteit die te laat is, verdwijnt in Odoo vanzelf uit de lijst.",
+          "antwoord": false,
+          "uitleg": "Ze blijft staan en valt op in het rood, zodat je meteen ziet wat dringend is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen een bericht versturen en een notitie loggen in de chatter?",
+          "opties": [
+            "een bericht gaat naar de klant, een notitie blijft intern",
+            "een notitie gaat naar de klant, een bericht blijft intern",
+            "er is geen verschil",
+            "een bericht wist de lead"
+          ],
+          "antwoord": 0,
+          "uitleg": "Collega's zien de notitie, de klant niet."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In de pijplijn sleep je een lead naar een andere kolom om de fase te wijzigen.",
+          "antwoord": true,
+          "uitleg": "De kanbanweergave werkt met slepen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom plan je na elk gesprek een volgende activiteit in?",
+          "opties": [
+            "zodat de lead niet vergeten wordt",
+            "om de prijs te verhogen",
+            "om de lead te wissen",
+            "omdat de klant anders niet mag betalen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een goede opvolging maakt de kans op een verkoop groter."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een bestaande klant wil misschien een tweede machine. Wat maak je aan?",
+          "opties": [
+            "een nieuwe lead voor die klant",
+            "een tweede klantenfiche voor die klant",
+            "een creditnota op zijn laatste factuur",
+            "een backorder voor de eerste machine"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je selecteert de bestaande klant. Een nieuwe klantenfiche zou een dubbele klant maken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Je maakt best twee klantenfiches voor dezelfde klant, één voor de verkoop en één voor het CRM.",
+          "antwoord": false,
+          "uitleg": "Eén klant, één klantenfiche. Dubbele klantenfiches geven fouten in de opvolging."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is direct marketing?",
+          "opties": [
+            "klanten persoonlijk aanspreken, zoals met een gerichte mail",
+            "reclame op een groot bord langs de snelweg voor iedereen",
+            "producten verkopen aan een concurrent in dezelfde sector",
+            "de prijs van alle producten zo laag mogelijk zetten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je richt je rechtstreeks tot één persoon of bedrijf, vaak met gegevens uit het klantenbestand."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een lead heeft een verwachte omzet van 3 000 euro en 60 % kans. Hoeveel euro is de gewogen omzet?",
+          "antwoord": [
+            "1800",
+            "1 800",
+            "1800 euro"
+          ],
+          "uitleg": "3 000 · 0,60 = 1 800 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een prognose van de omzet?",
+          "opties": [
+            "een schatting van de omzet uit de leads",
+            "de omzet van vorig jaar uit de jaarrekening",
+            "de prijs van één product uit de productfiche",
+            "het bedrag van alle openstaande facturen samen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het CRM berekent de prognose per lead en per verkoopfase."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Contactmomenten met een klant hoef je niet bij te houden in het CRM.",
+          "antwoord": false,
+          "uitleg": "Juist wel: zo weet elke collega wat er al besproken is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke informatie past het best in de interne notitie van een lead?",
+          "opties": [
+            "De klant wil de offerte voor eind maart.",
+            "Beste klant, hartelijk dank voor uw bestelling.",
+            "Uw factuur is vervallen.",
+            "Uw pakket is onderweg."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een notitie is informatie voor collega's. De andere zinnen zijn berichten aan de klant."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een uitnodiging voor een evenement kan een manier zijn om een lead op te volgen.",
+          "antwoord": true,
+          "uitleg": "Bijvoorbeeld een opendeurdag of een demonstratie van een nieuw product."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met een lead die in de fase Voorstel staat en waarvoor de klant de offerte ondertekent?",
+          "opties": [
+            "je zet ze op gewonnen",
+            "je zet ze terug op nieuw",
+            "je zet ze op verloren",
+            "je laat ze zo staan"
+          ],
+          "antwoord": 0,
+          "uitleg": "De verkoop is binnen: de lead is gewonnen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een lead met een verwachte omzet van 5 000 euro en een kans van 10 % weegt in de prognose voor 500 euro.",
+          "antwoord": true,
+          "uitleg": "5 000 · 0,10 = 500 euro."
+        }
+      ]
+    },
+    {
+      "titel": "Debiteurenbeheer, klachten en dienst na verkoop — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is debiteurenbeheer?",
+          "opties": [
+            "opvolgen of klanten op tijd betalen",
+            "de eigen leveranciers op tijd betalen",
+            "de voorraad in het magazijn tellen",
+            "nieuwe leads aanmaken voor de verkopers"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een debiteur is een klant die nog moet betalen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een openstaande vordering?",
+          "opties": [
+            "een factuur die de klant nog niet betaalde",
+            "een offerte die nog niet verstuurd werd",
+            "een product dat nog niet geleverd werd",
+            "een klacht die nog niet beantwoord werd"
+          ],
+          "antwoord": 0,
+          "uitleg": "De onderneming heeft dat geld nog tegoed."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer is een factuur vervallen?",
+          "opties": [
+            "als de vervaldag voorbij is zonder betaling",
+            "als de klant ze meteen na ontvangst betaalt",
+            "als ze in Odoo nog een concept is",
+            "als de klant er een handelskorting op krijgt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Vanaf dan stuur je een herinnering."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een factuur is gedateerd op 10 maart, met een betalingstermijn van 30 dagen. Op welke dag in april vervalt ze? Schrijf enkel het getal.",
+          "antwoord": [
+            "9"
+          ],
+          "uitleg": "Maart heeft 31 dagen: 21 dagen in maart + 9 dagen in april = 30 dagen. De vervaldag is 9 april."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Voor je een aanmaning stuurt, controleer je de afspraken in het contract.",
+          "antwoord": true,
+          "uitleg": "Misschien kreeg de klant een langere betalingstermijn of een afbetalingsplan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke volgorde volg je een klant op die niet betaalt?",
+          "opties": [
+            "aanmaning, herinnering, dossier naar de juridische dienst",
+            "herinnering, aanmaning, dossier naar de juridische dienst",
+            "dossier naar de juridische dienst, herinnering, aanmaning",
+            "aanmaning, dossier naar de juridische dienst, herinnering"
+          ],
+          "antwoord": 1,
+          "uitleg": "Eerst vriendelijk herinneren, dan strenger aanmanen. Betaalt de klant nog altijd niet, dan gaat het dossier naar de bevoegde dienst."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een eerste betalingsherinnering aan een consument moet gratis zijn.",
+          "antwoord": true,
+          "uitleg": "Sinds 1 september 2023 (boek XIX van het Wetboek van economisch recht) mag de eerste herinnering aan een consument niets kosten, en krijgt hij minstens 14 dagen om te betalen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een slechte betaler mag je onmiddellijk extra kosten aanrekenen, zonder eerst te herinneren, ook als hij een consument is.",
+          "antwoord": false,
+          "uitleg": "Bij een consument moet eerst een gratis herinnering komen met een termijn van minstens 14 dagen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met een klant die na de herinneringen en aanmaningen nog altijd niet betaalt?",
+          "opties": [
+            "het dossier overmaken aan de bevoegde dienst",
+            "hem een extra korting geven zodat hij betaalt",
+            "zijn factuur wissen en een nieuwe maken",
+            "hem als gewonnen lead registreren in het CRM"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld de juridische dienst, een incassobureau of een advocaat, volgens de procedure van het bedrijf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is goed debiteurenbeheer belangrijk?",
+          "opties": [
+            "zonder ontvangsten komt het bedrijf geld tekort",
+            "omdat de klanten dan automatisch meer bestellen",
+            "omdat de btw dan voor iedereen daalt",
+            "omdat er dan minder leads in de pijplijn staan"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een onderneming moet haar eigen leveranciers en personeel kunnen betalen. Dat lukt niet als klanten te laat betalen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is dienst na verkoop?",
+          "opties": [
+            "de hulp die een klant na de aankoop krijgt",
+            "de verkoop van producten aan een groothandel",
+            "het maken van een offerte",
+            "het tellen van de voorraad"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld uitleg bij de ingebruikname, herstellingen en klachtenbehandeling."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant weet niet hoe hij zijn nieuwe koffiemachine moet ontkalken. Wat doe je?",
+          "opties": [
+            "de bediening uitleggen of de handleiding sturen",
+            "hem een creditnota sturen voor de koffiemachine",
+            "hem op verloren zetten in het CRM",
+            "hem een aanmaning sturen voor de factuur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Informatie bij de ingebruikname en de bediening hoort bij de service na verkoop."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een klacht volg je de bedrijfsprocedures en het verkoopbeleid van de onderneming.",
+          "antwoord": true,
+          "uitleg": "Zo behandel je elke klant correct en op dezelfde manier."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant klaagt dat zijn nieuwe gsm na twee maanden niet meer oplaadt. Wat controleer je eerst?",
+          "opties": [
+            "of het defect onder de garantie valt",
+            "of de klant nog open leads in het CRM heeft",
+            "hoeveel de concurrent vraagt voor dezelfde gsm",
+            "of er een interne notitie op zijn klantenfiche staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Valt het onder de garantie, dan wordt het toestel hersteld of vervangen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een klacht is altijd negatief en je kan er als onderneming niets uit leren.",
+          "antwoord": false,
+          "uitleg": "Een klacht toont waar het beter kan. Een goed afgehandelde klacht kan een klant zelfs trouwer maken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke oplossing kan je voorstellen bij een terechte klacht? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "het product inwisselen",
+            "het geld terugbetalen",
+            "de klacht negeren tot hij opnieuw belt",
+            "de klant uit het klantenbestand wissen"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Ook herstellen kan. Welke oplossing je kiest, hangt af van de ruil-, retour- en garantievoorwaarden."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet een klant die nog een factuur moet betalen?",
+          "antwoord": [
+            "debiteur",
+            "een debiteur",
+            "debiteuren"
+          ],
+          "uitleg": "Een debiteur. De vordering staat op de rekening Handelsdebiteuren."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een overzicht van openstaande facturen per vervaldatum helpt om te zien welke klanten je eerst opvolgt.",
+          "antwoord": true,
+          "uitleg": "Hoe langer een factuur open staat, hoe dringender."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe reageer je op een boze klant aan de telefoon?",
+          "opties": [
+            "rustig luisteren en een oplossing voorstellen",
+            "even luid terugpraten zodat hij zwijgt",
+            "meteen ophangen en later terugbellen",
+            "zeggen dat het probleem niet bij jou ligt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Blijf beleefd en professioneel. Laat de klant uitspreken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een herinnering is strenger dan een aanmaning.",
+          "antwoord": false,
+          "uitleg": "Omgekeerd: een herinnering is vriendelijk. Een aanmaning dringt aan en noemt de gevolgen als de klant niet betaalt."
+        }
+      ]
+    },
+    {
+      "titel": "Debiteurenbeheer, klachten en dienst na verkoop — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "invultekst",
+          "vraag": "Een klant moet 1 210 euro betalen. Hij betaalt 1 000 euro. Hoeveel euro staat er nog open?",
+          "antwoord": [
+            "210",
+            "210 euro"
+          ],
+          "uitleg": "1 210 − 1 000 = 210 euro."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een factuur is gedateerd op 1 juni, met een betalingstermijn van 30 dagen. Op welke dag in juli vervalt ze? Schrijf enkel het getal.",
+          "antwoord": [
+            "1"
+          ],
+          "uitleg": "Juni heeft 30 dagen. 1 juni + 30 dagen = 1 juli."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekst past het best in een eerste betalingsherinnering?",
+          "opties": [
+            "Wellicht is het u ontgaan dat factuur 2027/045 nog openstaat. Graag betaling binnen 14 dagen.",
+            "U bent een slechte betaler. Wij stappen vandaag nog naar de rechter en rekenen alle kosten aan.",
+            "Betaal nu meteen, of u krijgt nooit meer iets van ons geleverd, ook niet uw lopende bestelling.",
+            "Hallo, u moet nog betalen hoor, doe dat maar snel want we wachten al heel lang!!"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een eerste herinnering is beleefd en duidelijk: welke factuur, welk bedrag, welke termijn."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een aanmaning vermeld je het factuurnummer, het bedrag en de vervaldag.",
+          "antwoord": true,
+          "uitleg": "Zo weet de klant precies welke betaling ontbreekt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant zegt dat hij al betaald heeft. Wat doe je?",
+          "opties": [
+            "de ontvangsten en rekeninguittreksels nakijken",
+            "hem meteen een tweede, strengere aanmaning sturen",
+            "de factuur wissen zodat ze niet meer openstaat",
+            "hem gelijk geven zonder iets na te kijken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Misschien is de betaling binnen maar nog niet gekoppeld aan de factuur."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een betaling die binnenkomt, koppel je in Odoo aan de juiste factuur.",
+          "antwoord": true,
+          "uitleg": "Dan krijgt de factuur de status betaald en stuur je geen onnodige herinnering."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen ruilen en terugbetalen?",
+          "opties": [
+            "bij ruilen krijgt de klant een ander product, bij terugbetalen zijn geld",
+            "bij ruilen krijgt de klant zijn geld, bij terugbetalen een ander product",
+            "er is geen verschil",
+            "ruilen mag nooit, terugbetalen altijd"
+          ],
+          "antwoord": 0,
+          "uitleg": "De onderneming beslist in haar verkoopbeleid wat kan, binnen de wet."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een klant die een product online kocht, mag het meestal binnen 14 dagen terugsturen zonder reden.",
+          "antwoord": true,
+          "uitleg": "Dat is het herroepingsrecht bij verkoop op afstand."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een fysieke winkel heeft een klant altijd het wettelijke recht om een product te ruilen.",
+          "antwoord": false,
+          "uitleg": "In een winkel is ruilen een gunst van de verkoper, tenzij het product defect is. De winkel beslist dat in haar ruilbepalingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke informatie geef je bij de ingebruikname van een product?",
+          "opties": [
+            "hoe je het installeert, gebruikt en onderhoudt",
+            "hoeveel de concurrent vraagt voor hetzelfde product",
+            "het btw-nummer van de klant en zijn contactpersoon",
+            "het aantal leads dat nog in de pijplijn staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dat hoort bij de service na verkoop."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant krijgt een defect product. De klacht is terecht. Wat doe je in Odoo na de terugname?",
+          "opties": [
+            "een retour, met een creditnota of vervangproduct",
+            "een nieuwe lead aanmaken voor dezelfde klant",
+            "een aanmaning sturen voor de oude factuur",
+            "de productfiche van het defecte product wissen"
+          ],
+          "antwoord": 0,
+          "uitleg": "De retour past de voorraad aan. De creditnota zorgt dat de klant niet te veel betaalt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een klacht die je goed en snel oplost, kan van een ontevreden klant een trouwe klant maken.",
+          "antwoord": true,
+          "uitleg": "De klant voelt dat hij serieus genomen wordt."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een klant betaalde 250 euro voor een product. Hij stuurt het terug en krijgt alles terug. Voor hoeveel euro maak je de creditnota?",
+          "antwoord": [
+            "250",
+            "250 euro"
+          ],
+          "uitleg": "De creditnota is voor het volledige bedrag."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort niet bij de service na verkoop?",
+          "opties": [
+            "een offerte voor een nieuwe klant",
+            "een herstelling onder garantie",
+            "uitleg over de bediening",
+            "een klachtenbehandeling"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een offerte voor een nieuwe klant hoort bij de verkoop zelf, niet bij de service erna."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een onderhoudscontract heeft niets te maken met service na verkoop.",
+          "antwoord": false,
+          "uitleg": "Een onderhoudscontract is net een vorm van service na verkoop: het toestel wordt regelmatig nagekeken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Na een klacht hoef je de klant niet meer te laten weten wat er met zijn klacht gebeurd is.",
+          "antwoord": false,
+          "uitleg": "Je houdt de klant op de hoogte tot de klacht opgelost is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie is een slechte betaler?",
+          "opties": [
+            "wie herhaaldelijk te laat of niet betaalt",
+            "een klant die altijd contant aan de kassa betaalt",
+            "een klant die een handelskorting krijgt op elke factuur",
+            "een klant die een offerte vraagt maar nog niet bestelt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij slechte betalers kan de onderneming strengere voorwaarden opleggen, zoals vooraf betalen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een onderneming mag aan een slechte betaler vragen om voortaan vooraf te betalen.",
+          "antwoord": true,
+          "uitleg": "Dat staat dan in de betalingsvoorwaarden voor die klant."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat noteer je bij een klacht in het systeem?",
+          "opties": [
+            "het probleem, de datum en de voorgestelde oplossing",
+            "enkel de naam van de klant, verder niets",
+            "de lonen van de collega's van de klantendienst",
+            "niets, want een klacht hoef je niet te noteren"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo kan elke collega de klacht verder opvolgen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een slechte betaler mag je meteen het dossier naar een advocaat sturen, zonder dat je de afspraken in het contract bekijkt.",
+          "antwoord": false,
+          "uitleg": "Je controleert eerst de afspraken en volgt de stappen: herinnering, aanmaning, dan de bevoegde dienst."
+        }
+      ]
+    },
+    {
+      "titel": "Klanttevredenheid meten en communicatiekanalen opvolgen — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom meet een onderneming de klanttevredenheid?",
+          "opties": [
+            "om te weten wat goed gaat en wat beter kan",
+            "om de prijzen te kunnen verhogen",
+            "omdat de wet het elke maand verplicht",
+            "om minder klanten te hebben"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tevreden klanten komen terug en raden je aan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat meet de CSAT?",
+          "opties": [
+            "hoe tevreden klanten zijn over een aankoop",
+            "hoeveel moeite een klant moest doen voor hulp",
+            "hoeveel procent van de klanten je behoudt",
+            "hoeveel klanten je onderneming aanraden"
+          ],
+          "antwoord": 0,
+          "uitleg": "CSAT staat voor customer satisfaction score, de klanttevredenheidsscore."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "200 klanten vulden een enquête in op een schaal van 1 tot 5. 150 klanten gaven 4 of 5. Hoeveel procent is de CSAT? Schrijf enkel het getal.",
+          "antwoord": [
+            "75",
+            "75 %"
+          ],
+          "uitleg": "150 / 200 · 100 = 75 %."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "80 klanten antwoordden. 60 gaven 4 of 5 op 5. Hoeveel procent is de CSAT? Schrijf enkel het getal.",
+          "antwoord": [
+            "75",
+            "75 %"
+          ],
+          "uitleg": "60 / 80 · 100 = 75 %."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat meet de NPS?",
+          "opties": [
+            "hoeveel klanten je zouden aanraden",
+            "hoe snel een klant zijn facturen betaalt",
+            "hoeveel producten een klant gemiddeld koopt",
+            "hoeveel moeite een klant moest doen bij een vraag"
+          ],
+          "antwoord": 0,
+          "uitleg": "De vraag luidt: hoe waarschijnlijk is het dat u ons aanraadt aan vrienden of collega's, op een schaal van 0 tot 10?"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie is bij de NPS een promotor?",
+          "opties": [
+            "een klant die 9 of 10 geeft",
+            "een klant die 7 of 8 geeft",
+            "een klant die 0 tot 6 geeft",
+            "een klant die niet antwoordt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Promotors zijn enthousiast en raden je aan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wie is bij de NPS een criticaster?",
+          "opties": [
+            "een klant die 9 of 10 geeft",
+            "een klant die 7 of 8 geeft",
+            "een klant die 0 tot 6 geeft",
+            "een klant die 10 geeft"
+          ],
+          "antwoord": 2,
+          "uitleg": "Criticasters (detractors) zijn ontevreden en kunnen negatief over je praten."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij de NPS tellen de passieven (7 of 8) niet mee in de berekening.",
+          "antwoord": true,
+          "uitleg": "NPS = % promotors − % criticasters. De passieven tellen wel mee in het totaal aantal antwoorden."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Van 100 klanten geven 50 een 9 of 10, 30 een 7 of 8 en 20 een score van 0 tot 6. Hoeveel is de NPS? Schrijf enkel het getal.",
+          "antwoord": [
+            "30",
+            "+30"
+          ],
+          "uitleg": "50 % − 20 % = 30."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De NPS kan negatief zijn.",
+          "antwoord": true,
+          "uitleg": "Als er meer criticasters dan promotors zijn. De NPS ligt tussen −100 en +100."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat meet de CES?",
+          "opties": [
+            "hoeveel moeite een klant moest doen",
+            "hoeveel klanten je onderneming aanraden",
+            "hoeveel procent van de klanten trouw blijft",
+            "hoeveel omzet één klant per jaar oplevert"
+          ],
+          "antwoord": 0,
+          "uitleg": "CES staat voor customer effort score. Hoe minder moeite de klant moet doen, hoe beter."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vijf klanten geven een CES-score op een schaal van 1 (heel weinig moeite) tot 7 (heel veel moeite): 2, 3, 1, 4 en 5. Hoeveel is de CES?",
+          "antwoord": [
+            "3"
+          ],
+          "uitleg": "(2 + 3 + 1 + 4 + 5) / 5 = 15 / 5 = 3."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Op een CES-schaal van 1 (heel weinig moeite) tot 7 (heel veel moeite) is een hoge score goed nieuws.",
+          "antwoord": false,
+          "uitleg": "Een hoge score betekent dat de klant veel moeite moest doen. Kijk altijd naar de schaal die bij de vraag staat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat meet het klantenbehoudpercentage (KBP)?",
+          "opties": [
+            "hoeveel procent van de klanten trouw blijft",
+            "hoeveel procent van de klanten klaagt",
+            "hoeveel procent korting klanten krijgen",
+            "hoeveel procent van de facturen te laat betaald wordt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je vergelijkt de klanten bij het begin met die op het einde, zonder de nieuwe klanten."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Begin van het jaar: 400 klanten. Einde van het jaar: 420 klanten, waarvan 60 nieuwe. Hoeveel procent is het KBP? Schrijf enkel het getal.",
+          "antwoord": [
+            "90",
+            "90 %"
+          ],
+          "uitleg": "(420 − 60) / 400 · 100 = 360 / 400 · 100 = 90 %."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij het KBP tel je de nieuwe klanten mee als behouden klanten.",
+          "antwoord": false,
+          "uitleg": "Nieuwe klanten trek je eerst af. Je wil weten hoeveel van de bestaande klanten bleven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke methode gebruik je om ook de redenen van tevredenheid te kennen?",
+          "opties": [
+            "een enquête met open vragen",
+            "enkel de omzet bekijken",
+            "het aantal leveringen tellen",
+            "de balans lezen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een enquête met open vragen vertelt waarom klanten tevreden of ontevreden zijn."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "CSAT, NPS, CES en KBP zijn methoden om de klanttevredenheid te meten.",
+          "antwoord": true,
+          "uitleg": "Elk meet een ander aspect: tevredenheid, aanbeveling, moeite en trouw."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een CSAT van 40 % betekent dat de meeste klanten tevreden zijn.",
+          "antwoord": false,
+          "uitleg": "Maar 40 % gaf een 4 of 5. De meeste klanten zijn dus niet tevreden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bij welke vraag hoort de NPS?",
+          "opties": [
+            "Hoe waarschijnlijk is het dat u ons aanraadt aan anderen?",
+            "Hoe tevreden bent u over uw aankoop?",
+            "Hoeveel moeite moest u doen om uw probleem op te lossen?",
+            "Wanneer hebt u uw factuur betaald?"
+          ],
+          "antwoord": 0,
+          "uitleg": "De andere vragen horen bij de CSAT en de CES."
+        }
+      ]
+    },
+    {
+      "titel": "Klanttevredenheid meten en communicatiekanalen opvolgen — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke communicatiekanalen zijn digitaal? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "de website",
+            "de webshop",
+            "een prijslijst op papier",
+            "een folder"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Ook sociale media zijn digitaal. Een folder, een flyer en een prijslijst op papier zijn niet-digitale kanalen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat controleer je als je de commerciële informatie op de webshop opvolgt?",
+          "opties": [
+            "of de prijs, de levertermijn en de promoties kloppen",
+            "of de lonen van het personeel juist uitbetaald zijn",
+            "of de balans van de onderneming in evenwicht is",
+            "of de klanten hun btw op tijd betaald hebben"
+          ],
+          "antwoord": 0,
+          "uitleg": "Klopt de informatie niet, dan geef je een voorstel tot wijziging door."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een promotie die al voorbij is maar nog op de website staat, meld je zodat ze aangepast wordt.",
+          "antwoord": true,
+          "uitleg": "Anders verwacht een klant een korting die hij niet krijgt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Op een negatieve review op sociale media reageer je best niet.",
+          "antwoord": false,
+          "uitleg": "Reageer kort, beleefd en zakelijk, en bied een oplossing aan. Andere lezers zien hoe je met klachten omgaat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke reactie op een klacht op sociale media is zakelijk en duidelijk?",
+          "opties": [
+            "Sorry dat uw pakket te laat kwam. Stuur ons uw bestelnummer privé, dan zoeken we het uit.",
+            "Dat is uw eigen schuld, u had het pakket gewoon zelf moeten ophalen in de winkel.",
+            "lol, gebeurt wel eens, pakketten komen soms gewoon later, niks aan te doen",
+            "Wij antwoorden niet op klachten via sociale media, stuurt u maar een brief naar onze zetel."
+          ],
+          "antwoord": 0,
+          "uitleg": "Je erkent het probleem, blijft beleefd en stelt een volgende stap voor."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "De prijs in de folder is 49 euro, op de webshop 59 euro. Wat doe je?",
+          "opties": [
+            "je meldt het verschil en stelt voor het gelijk te zetten",
+            "je laat het zo, want bijna niemand merkt dat verschil",
+            "je laat de webshop offline halen tot het opgelost is",
+            "je verhoogt de prijs in de folder zonder het te melden"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je vergelijkt de commerciële informatie op de verschillende kanalen en geeft wijzigingen door."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Reacties van klanten op flyers of in de winkel volg je ook op, niet enkel reacties online.",
+          "antwoord": true,
+          "uitleg": "Je volgt reacties op via digitale en niet-digitale kanalen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe formuleer je een voorstel om commerciële informatie aan te passen?",
+          "opties": [
+            "De website vermeldt 2 dagen levertijd voor de bureaustoel, het ERP 5. Voorstel: 5 dagen vermelden.",
+            "De website is echt slecht gemaakt en iemand zou daar dringend eens iets aan moeten doen, vind ik.",
+            "Iemand moet echt iets doen aan de webshop, want er klopt van alles niet en klanten klagen erover.",
+            "Bijna niets op de website klopt nog, het is veel beter om alles opnieuw te maken vanaf het begin."
+          ],
+          "antwoord": 0,
+          "uitleg": "Duidelijk en zakelijk: wat staat er, wat klopt niet, wat stel je voor."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Begin van het jaar 250 klanten, einde 260, waarvan 35 nieuwe. Hoeveel procent is het KBP? Schrijf enkel het getal.",
+          "antwoord": [
+            "90",
+            "90 %"
+          ],
+          "uitleg": "(260 − 35) / 250 · 100 = 225 / 250 · 100 = 90 %."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Van 200 klanten zijn 100 promotors, 40 passieven en 60 criticasters. Hoeveel is de NPS? Schrijf enkel het getal.",
+          "antwoord": [
+            "20",
+            "+20"
+          ],
+          "uitleg": "50 % − 30 % = 20."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Van 50 klanten zijn 10 promotors, 15 passieven en 25 criticasters. Hoeveel is de NPS? Schrijf enkel het getal.",
+          "antwoord": [
+            "-30",
+            "−30"
+          ],
+          "uitleg": "20 % − 50 % = −30."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "120 klanten antwoordden. 90 gaven 4 of 5 op 5. Hoeveel procent is de CSAT? Schrijf enkel het getal.",
+          "antwoord": [
+            "75",
+            "75 %"
+          ],
+          "uitleg": "90 / 120 · 100 = 75 %."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een NPS van +50 betekent dat 50 % van de klanten promotor is.",
+          "antwoord": false,
+          "uitleg": "+50 is het verschil tussen promotors en criticasters. Bijvoorbeeld 60 % promotors en 10 % criticasters."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke maatstaf daalt als veel bestaande klanten naar de concurrent gaan?",
+          "opties": [
+            "het KBP",
+            "het btw-percentage",
+            "de leveringskosten",
+            "het aantal modules in Odoo"
+          ],
+          "antwoord": 0,
+          "uitleg": "Minder bestaande klanten blijven: het klantenbehoudpercentage daalt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een hoge CES-score op een schaal van 1 (heel weinig moeite) tot 7 (heel veel moeite) betekent dat klanten het moeilijk hadden.",
+          "antwoord": true,
+          "uitleg": "Je zoekt dan waar het proces eenvoudiger kan, bijvoorbeeld een duidelijkere webshop."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een voordeel van een korte enquête meteen na een contact met de klantendienst?",
+          "opties": [
+            "de klant herinnert zich het contact nog goed",
+            "de klant moet dan meer betalen",
+            "je hoeft de resultaten niet te bekijken",
+            "de klant krijgt dan geen factuur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een korte vraag op het juiste moment geeft betrouwbare antwoorden."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een prijslijst op papier is een niet-digitaal communicatiekanaal.",
+          "antwoord": true,
+          "uitleg": "Net als flyers en folders."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Commerciële informatie op sociale media hoef je nooit te vergelijken met die in de folder.",
+          "antwoord": false,
+          "uitleg": "Je vergelijkt alle kanalen, zodat de klant overal dezelfde prijzen en promoties ziet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant schrijft onder een post: 'Is dit product ook in het blauw te krijgen?' Wat doe je?",
+          "opties": [
+            "kort en vriendelijk antwoorden met de juiste informatie",
+            "de reactie verwijderen zodat niemand ze nog ziet",
+            "pas na een maand antwoorden als het rustiger is",
+            "de klant een aanmaning sturen voor zijn laatste factuur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een snelle, duidelijke reactie helpt de klant en andere lezers."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met een fout die je vindt in een folder die al gedrukt is?",
+          "opties": [
+            "melden en een correctie voorstellen, zoals op de website",
+            "niets zeggen, want de folder is toch al gedrukt",
+            "alle folders weggooien zonder met iemand te overleggen",
+            "de prijs in Odoo aanpassen zonder iemand te verwittigen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je geeft wijzigingen door volgens de procedure van het bedrijf."
+        }
+      ]
+    },
+    {
+      "titel": "Tekstverwerking met Word — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen tekenopmaak en alineaopmaak?",
+          "opties": [
+            "tekenopmaak werkt op de geselecteerde letters, alineaopmaak op de hele alinea",
+            "tekenopmaak werkt op de hele alinea, alineaopmaak op de letters",
+            "tekenopmaak geldt voor het hele document, alineaopmaak enkel voor één enkele alinea",
+            "er is geen verschil"
+          ],
+          "antwoord": 0,
+          "uitleg": "Daarom hoef je voor regelafstand niets te selecteren: je cursor in de alinea volstaat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze is tekenopmaak?",
+          "opties": [
+            "cursief",
+            "regelafstand",
+            "inspringen",
+            "uitlijning"
+          ],
+          "antwoord": 0,
+          "uitleg": "De andere drie werken op de alinea, niet op de letters."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze is alineaopmaak?",
+          "opties": [
+            "regelafstand",
+            "tekstkleur",
+            "vet",
+            "doorhalen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Regelafstand geldt voor de hele alinea. De andere drie zijn tekenopmaak."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is superscript?",
+          "opties": [
+            "kleine tekens iets boven de regel, zoals bij m2",
+            "kleine tekens iets onder de regel, zoals bij H2O",
+            "tekst die doorstreept is",
+            "tekst met een gekleurde achtergrond"
+          ],
+          "antwoord": 0,
+          "uitleg": "Subscript staat onder de regel, superscript erboven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is subscript?",
+          "opties": [
+            "kleine tekens iets onder de regel, zoals bij H2O",
+            "kleine tekens iets boven de regel, zoals bij m2",
+            "tekst in een kleinere lettergrootte",
+            "tekst in een lichtere kleur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het tegenovergestelde van superscript."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet markeren in Word?",
+          "opties": [
+            "een gekleurde achtergrond achter de tekst zetten, als met een fluostift",
+            "de letters zelf een andere kleur geven zonder de achtergrond te raken",
+            "een streep door de tekst zetten zodat ze geschrapt lijkt",
+            "de tekstkleur van de hele alinea in een keer veranderen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tekstkleur verft de letters, markeren verft de achtergrond."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet doorhalen?",
+          "opties": [
+            "een streep door de tekst zetten terwijl ze leesbaar blijft",
+            "de tekst volledig uit het document verwijderen, zonder spoor",
+            "een streepje onder de tekst zetten over de hele regel",
+            "de tekst grijs maken zodat ze veel minder opvalt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Handig om te tonen wat geschrapt is zonder het weg te gooien."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is uitvullen als uitlijning?",
+          "opties": [
+            "de tekst sluit links én rechts netjes aan",
+            "de tekst staat netjes tegen de linkerkant",
+            "de tekst staat in het midden",
+            "de tekst staat tegen de rechterkant"
+          ],
+          "antwoord": 0,
+          "uitleg": "Word rekt de spaties op zodat beide kanten recht zijn. Links, gecentreerd en rechts zijn de drie andere."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet inspringen?",
+          "opties": [
+            "de alinea verder van de marge laten beginnen",
+            "de regelafstand groter maken",
+            "een lege regel invoegen",
+            "de tekst centreren"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je kan links, rechts of enkel op de eerste regel laten inspringen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat regelt de afstand tussen alinea's?",
+          "opties": [
+            "de witruimte boven en onder een alinea",
+            "de ruimte tussen de regels binnen een alinea",
+            "de breedte van de marges",
+            "de grootte van de letters"
+          ],
+          "antwoord": 0,
+          "uitleg": "De ruimte binnen de alinea is de regelafstand, die ertussen is iets anders."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Voor regelafstand volstaat het dat je cursor in de alinea staat.",
+          "antwoord": true,
+          "uitleg": "Regelafstand is alineaopmaak, en die geldt voor de hele alinea waar je cursor in staat."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Markeren en tekstkleur veranderen doen hetzelfde.",
+          "antwoord": false,
+          "uitleg": "Markeren kleurt de achtergrond, tekstkleur kleurt de letters."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Superscript staat boven de regel en subscript eronder.",
+          "antwoord": true,
+          "uitleg": "Denk aan m2 tegenover H2O."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een opsomming kan je achteraf niet meer wijzigen.",
+          "antwoord": false,
+          "uitleg": "Je moet juist een opsomming kunnen invoegen of wijzigen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze horen bij de tekenopmaak?",
+          "opties": [
+            "vet",
+            "tekstkleur",
+            "doorhalen",
+            "regelafstand"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Regelafstand is alineaopmaak. Ook cursief, onderstrepen, markeren, lettertype, tekengrootte en super- en subscript zijn tekenopmaak."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze horen bij de alineaopmaak?",
+          "opties": [
+            "uitlijning",
+            "inspringen",
+            "de afstand tussen alinea's",
+            "de tekengrootte"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "De tekengrootte is tekenopmaak. Regelafstand en tekstdoorloop horen wel bij de alinea."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de opmaak die de letters iets boven de regel zet, zoals bij m2?",
+          "antwoord": [
+            "superscript",
+            "superscript opmaak"
+          ],
+          "uitleg": "Onder de regel heet het subscript."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de ruimte tussen de regels binnen één alinea?",
+          "antwoord": [
+            "regelafstand",
+            "de regelafstand"
+          ],
+          "uitleg": "De ruimte tussen twee alinea's is de afstand tussen alinea's."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke uitlijning laat de tekst zowel links als rechts netjes aansluiten?",
+          "antwoord": [
+            "uitvullen",
+            "uitgevuld",
+            "uitvullend"
+          ],
+          "uitleg": "De andere drie zijn links, gecentreerd en rechts."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil dat één woord midden in een zin vet staat. Wat doe je?",
+          "opties": [
+            "dat woord selecteren en op vet klikken",
+            "je cursor in de alinea zetten en op vet klikken",
+            "de hele alinea selecteren en op vet klikken",
+            "de alineaopmaak aanpassen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Vet is tekenopmaak, dus het werkt enkel op wat je selecteert."
+        }
+      ]
+    },
+    {
+      "titel": "Tekstverwerking met Word — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat regel je met de marges?",
+          "opties": [
+            "de witte rand rond de tekst op een blad",
+            "de ruimte tussen de alinea's van de tekst",
+            "de breedte van een tabel",
+            "de grootte van de letters"
+          ],
+          "antwoord": 0,
+          "uitleg": "Marges horen bij de paginaopmaak, samen met de afdrukstand en het formaat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt Word met de afdrukstand?",
+          "opties": [
+            "of het blad staand of liggend staat",
+            "of je in kleur of in zwart-wit afdrukt",
+            "of je enkel- of dubbelzijdig afdrukt",
+            "in welke volgorde de bladen uit de printer komen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Staand heet ook portret, liggend ook landschap."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het formaat in de paginaopmaak?",
+          "opties": [
+            "de bladgrootte, bijvoorbeeld A4 of A5",
+            "het bestandstype waarin je opslaat",
+            "de opmaak van de tekst",
+            "het aantal kolommen op een blad"
+          ],
+          "antwoord": 0,
+          "uitleg": "Marges, afdrukstand en formaat zijn samen de paginaopmaak."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvoor dient een kop- en voettekst?",
+          "opties": [
+            "tekst die bovenaan of onderaan op elke bladzijde terugkomt",
+            "de titel van het document, in een groot lettertype bovenaan",
+            "de eerste en de laatste alinea van een document",
+            "de inhoudstafel van een document"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ideaal voor een paginanummer of de naam van het document."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom gebruik je automatische paginanummering?",
+          "opties": [
+            "de nummers passen zich aan als het document langer of korter wordt",
+            "de nummers staan dan altijd netjes in het midden van de voettekst",
+            "je document wordt er sneller door bij het openen en opslaan",
+            "je kan dan geen kop- of voettekst meer gebruiken in het document"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zelf nummers typen betekent alles hertypen zodra er een bladzijde bijkomt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is arcering in een tabel?",
+          "opties": [
+            "een kleur of patroon als achtergrond van een cel",
+            "de lijn of de rand rond een cel of rond de hele tabel",
+            "de uitlijning van de tekst in een cel",
+            "de breedte van een kolom"
+          ],
+          "antwoord": 0,
+          "uitleg": "Randen zijn de lijnen, arcering is de vulling."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat gebeurt er als je twee cellen in een tabel samenvoegt?",
+          "opties": [
+            "ze worden één grotere cel",
+            "de inhoud van de tweede verdwijnt altijd",
+            "er komt een extra rij bij",
+            "de tabel wordt breder"
+          ],
+          "antwoord": 0,
+          "uitleg": "Handig voor een titel die over meerdere kolommen loopt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je hebt een tabel met vier rijen en wil er een vijfde onderaan. Wat doe je?",
+          "opties": [
+            "een rij toevoegen onder de laatste rij",
+            "een kolom toevoegen",
+            "de cellen van de laatste rij samenvoegen",
+            "de hele tabel opnieuw tekenen met vijf rijen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Rijen en kolommen toevoegen of verwijderen hoort bij de tabelindeling."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan je instellen bij het afdrukken?",
+          "opties": [
+            "de sortering, enkel- of dubbelzijdig, en kleur",
+            "de regelafstand tussen de lijnen van de alinea groter maken",
+            "het lettertype en de tekengrootte van de tekst",
+            "de marges en de kop- en voettekst van de pagina"
+          ],
+          "antwoord": 0,
+          "uitleg": "De andere drie zijn opmaak, geen afdrukinstellingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom sla je een document op als PDF?",
+          "opties": [
+            "zodat de opmaak overal hetzelfde blijft en niemand het zomaar wijzigt",
+            "zodat het bestand altijd kleiner wordt dan in elk ander bestandsformaat",
+            "zodat je het nadien makkelijker kan bewerken in een ander programma",
+            "zodat het bij het openen automatisch afgedrukt wordt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Daarom is PDF het formaat waarin je iets doorstuurt of laat drukken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een kop- en voettekst komt op elke bladzijde terug.",
+          "antwoord": true,
+          "uitleg": "Daarom zet je er een paginanummer of de documentnaam in."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een PDF kan je in Word even makkelijk bewerken als een gewoon document.",
+          "antwoord": false,
+          "uitleg": "PDF is net bedoeld om de opmaak vast te zetten."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Marges, afdrukstand en formaat horen samen bij de paginaopmaak.",
+          "antwoord": true,
+          "uitleg": "Zo is het."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Cellen splitsen en cellen samenvoegen zijn hetzelfde.",
+          "antwoord": false,
+          "uitleg": "Splitsen maakt van één cel meerdere, samenvoegen maakt van meerdere één."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort bij het tabelontwerp en de tabelindeling?",
+          "opties": [
+            "randen en arcering",
+            "rijen en kolommen toevoegen of verwijderen",
+            "cellen samenvoegen of splitsen",
+            "de marges van het blad"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "De marges horen bij de paginaopmaak, niet bij de tabel."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de witte rand rond de tekst op een blad?",
+          "antwoord": [
+            "marge",
+            "marges",
+            "de marges"
+          ],
+          "uitleg": "Marges horen bij de paginaopmaak."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "In welk bestandstype sla je op zodat de opmaak overal hetzelfde blijft? Antwoord met de afkorting.",
+          "antwoord": [
+            "PDF",
+            "pdf"
+          ],
+          "uitleg": "Je moet een document als PDF kunnen opslaan."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de kleur of het patroon als achtergrond van een cel in een tabel?",
+          "antwoord": [
+            "arcering",
+            "de arcering"
+          ],
+          "uitleg": "De lijnen rond de cel heten randen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil een titel over de drie kolommen van je tabel laten lopen. Wat doe je?",
+          "opties": [
+            "de drie cellen van de bovenste rij samenvoegen",
+            "een rij toevoegen",
+            "de randen van de bovenste rij verwijderen",
+            "de kolombreedte van de eerste kolom vergroten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Samenvoegen maakt van die drie cellen één brede cel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je document telt twaalf bladzijden en je voegt er vooraan een toe. Wat gebeurt er met automatische paginanummering?",
+          "opties": [
+            "alle nummers schuiven vanzelf op",
+            "je moet alle nummers opnieuw typen",
+            "de nummering begint opnieuw bij één op elke bladzijde",
+            "de nummers verdwijnen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dat is precies waarvoor automatische nummering dient."
+        }
+      ]
+    },
+    {
+      "titel": "Word voor gevorderden: secties, inhoudsopgave, noten en samenvoegen — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil dat één bladzijde van je document liggend staat en de rest staand. Wat voeg je in?",
+          "opties": [
+            "sectie-einden voor en na die bladzijde",
+            "een linkse tabstop bovenaan de bladzijde",
+            "een voetnoot onderaan die bladzijde",
+            "een bijschrift onder de titel van die bladzijde"
+          ],
+          "antwoord": 0,
+          "uitleg": "Elke sectie kan een eigen afdrukstand, marges en kop- en voettekst hebben."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet een doorlopend sectie-einde?",
+          "opties": [
+            "het begint een nieuwe sectie op dezelfde pagina",
+            "het begint een nieuwe sectie op een nieuwe pagina",
+            "het wist de vorige sectie",
+            "het maakt een inhoudsopgave"
+          ],
+          "antwoord": 0,
+          "uitleg": "Handig als je bijvoorbeeld halfweg een pagina van één naar twee kolommen gaat."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een pagina-einde en een sectie-einde zijn hetzelfde.",
+          "antwoord": false,
+          "uitleg": "Een pagina-einde begint alleen een nieuwe pagina. Een sectie-einde begint een nieuwe sectie met eigen instellingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat moet je uitzetten om in een nieuwe sectie een andere koptekst te maken?",
+          "opties": [
+            "Koppeling naar vorige",
+            "Spellingcontrole",
+            "Wijzigingen bijhouden",
+            "Automatisch opslaan"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zolang de koppeling aan staat, neemt de sectie de koptekst van de vorige sectie over."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil op de eerste pagina geen koptekst. Wat vink je aan?",
+          "opties": [
+            "Eerste pagina afwijkend",
+            "Even en oneven pagina's verschillend",
+            "Kolommen",
+            "Klein kapitaal"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo heeft het voorblad geen kop- en voettekst, de rest wel."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een automatische inhoudsopgave gebruikt de kopstijlen, zoals Kop 1 en Kop 2.",
+          "antwoord": true,
+          "uitleg": "Daarom geef je titels een kopstijl in plaats van ze enkel vet en groter te maken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je hebt titels toegevoegd na het maken van de inhoudsopgave. Wat doe je?",
+          "opties": [
+            "de inhoudsopgave bijwerken",
+            "een nieuwe sectie invoegen",
+            "een voetnoot invoegen",
+            "het document opnieuw typen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met Tabel bijwerken neemt Word de nieuwe titels en paginanummers op."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar komt een voetnoot terecht?",
+          "opties": [
+            "onderaan dezelfde pagina",
+            "op het einde van het document",
+            "in de koptekst",
+            "in een apart bestand"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een eindnoot komt op het einde van het document of van de sectie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar komt een eindnoot terecht?",
+          "opties": [
+            "onderaan dezelfde pagina als de verwijzing",
+            "achteraan het document of de sectie",
+            "in de inhoudsopgave vooraan het document",
+            "in de koptekst van de volgende pagina"
+          ],
+          "antwoord": 1,
+          "uitleg": "Een voetnoot staat onderaan de pagina, een eindnoot achteraan."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Voetnoten moet je in Word zelf nummeren.",
+          "antwoord": false,
+          "uitleg": "Word nummert voetnoten automatisch. Voeg je er een tussen, dan schuiven de nummers vanzelf op."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een bijschrift?",
+          "opties": [
+            "een genummerde tekst bij een figuur, zoals 'Figuur 1'",
+            "een tekst die bovenaan elke pagina in de koptekst staat",
+            "een voetnoot die enkel op de eerste pagina staat",
+            "de titel die op het voorblad van het document staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Word nummert bijschriften automatisch."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat moet je eerst doen voor je een index kan invoegen?",
+          "opties": [
+            "de woorden voor de index markeren",
+            "een watermerk invoegen op elke pagina",
+            "alle tekst eerst in klein kapitaal zetten",
+            "het hele document eerst liggend zetten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met Item markeren duid je de woorden aan. Daarna voeg je de index in."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een index staat meestal vooraan in een document, voor de inhoudsopgave.",
+          "antwoord": false,
+          "uitleg": "Een index staat achteraan: een alfabetische lijst van begrippen met de pagina's waar ze staan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke opmaak gebruik je voor de 2 in m²?",
+          "opties": [
+            "superscript",
+            "subscript",
+            "klein kapitaal",
+            "dubbel doorhalen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Superscript zet tekens kleiner en hoger. Subscript gebruik je bijvoorbeeld voor de 2 in H₂O."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke opmaak gebruik je voor de 2 in H₂O?",
+          "opties": [
+            "superscript",
+            "subscript",
+            "hoofdletters",
+            "markeren"
+          ],
+          "antwoord": 1,
+          "uitleg": "Subscript zet tekens kleiner en lager."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvoor dient een watermerk?",
+          "opties": [
+            "een vage tekst zoals CONCEPT achter de tekst tonen",
+            "de pagina's automatisch onderaan laten nummeren",
+            "een tabel met randen en arcering maken",
+            "een voetnoot met een verwijzing toevoegen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een watermerk staat op elke pagina achter de gewone tekst."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Met tabs met opvulteken maak je een lijn puntjes tussen een tekst en een getal, zoals in een prijslijst.",
+          "antwoord": true,
+          "uitleg": "Bijvoorbeeld: Koffie .......... 2,50 euro, met een rechtse of decimale tab."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tab gebruik je om bedragen netjes op de komma uit te lijnen?",
+          "opties": [
+            "een decimale tab",
+            "een linkse tab",
+            "een gecentreerde tab",
+            "een balktab"
+          ],
+          "antwoord": 0,
+          "uitleg": "De decimale tab zet alle komma's onder elkaar."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke bestandsextensie heeft een Word-sjabloon? Schrijf ze met het punt.",
+          "antwoord": [
+            ".dotx",
+            "dotx"
+          ],
+          "uitleg": "Een gewoon document is .docx, een sjabloon .dotx."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een sjabloon gebruik je als basis voor nieuwe documenten, zoals een vaste offertebrief in de huisstijl.",
+          "antwoord": true,
+          "uitleg": "Zo heeft elk document dezelfde opmaak en hoef je niet opnieuw te beginnen."
+        }
+      ]
+    },
+    {
+      "titel": "Word voor gevorderden: secties, inhoudsopgave, noten en samenvoegen — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat heb je nodig om met Afdruk samenvoegen 200 gepersonaliseerde brieven te maken?",
+          "opties": [
+            "een hoofddocument en een gegevensbron met adressen",
+            "200 aparte Word-bestanden, één voor elke klant",
+            "een PowerPoint-presentatie met één dia per klant",
+            "een inhoudsopgave met de namen van alle klanten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Word vult de gegevens uit de lijst in op de plaats van de samenvoegvelden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een samenvoegveld?",
+          "opties": [
+            "een plek waar Word een gegeven uit de lijst invult",
+            "een cel in een tabel met randen en arcering",
+            "een sectie-einde tussen twee opeenvolgende brieven",
+            "een voetnoot onderaan de brief aan elke klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "In het hoofddocument zie je het als «Voornaam» of «Adres»."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan je allemaal maken met Afdruk samenvoegen? Duid alle juiste antwoorden aan.",
+          "opties": [
+            "brieven",
+            "etiketten",
+            "bulkmails",
+            "draaitabellen",
+            "enveloppen"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "uitleg": "Een draaitabel maak je in Excel."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Voor je de samenvoeging voltooit, bekijk je best een voorbeeld van de resultaten.",
+          "antwoord": true,
+          "uitleg": "Zo zie je fouten, zoals een lege naam of een verkeerd veld, voor je 200 brieven afdrukt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij samenvoegen moet je de adressen in het hoofddocument zelf intypen.",
+          "antwoord": false,
+          "uitleg": "De adressen staan in de gegevensbron. In het hoofddocument staan enkel de samenvoegvelden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk bestand is een geschikte gegevensbron voor samenvoegen?",
+          "opties": [
+            "een rekenblad met een kolom per gegeven",
+            "een foto van het klantenbestand op papier",
+            "een pdf van de laatste factuur van elke klant",
+            "een presentatie met één dia voor elke klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "De eerste rij bevat de kolomnamen, zoals Naam, Straat, Postcode."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil een tabel omzetten naar gewone tekst met tabs. Wat gebruik je?",
+          "opties": [
+            "Converteren naar tekst",
+            "Cellen splitsen",
+            "Cellen samenvoegen",
+            "Tekstrichting"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je kiest welk teken de kolommen scheidt, bijvoorbeeld tabs."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet Cellen samenvoegen in een tabel?",
+          "opties": [
+            "het maakt van meerdere cellen één cel",
+            "het maakt van één cel meerdere cellen",
+            "het wist de tabel",
+            "het sorteert de tabel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Cellen splitsen doet het omgekeerde."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een tabel in Word kan je de tekstrichting in een cel draaien.",
+          "antwoord": true,
+          "uitleg": "Handig voor smalle kolommen met een lange kop."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een stijl in Word?",
+          "opties": [
+            "vaste opmaak die je met één klik toepast",
+            "een afbeelding die in de koptekst staat",
+            "een soort sectie-einde tussen twee pagina's",
+            "een samenvoegveld zoals de naam van de klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "Pas je de stijl aan, dan verandert alle tekst met die stijl mee."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Als je de stijl Kop 1 wijzigt, veranderen alle titels met Kop 1 mee.",
+          "antwoord": true,
+          "uitleg": "Daarom werk je met stijlen in plaats van elke titel apart op te maken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een voorblad?",
+          "opties": [
+            "de eerste pagina met titel, auteur en datum",
+            "de laatste pagina met de index van het document",
+            "een pagina waarop enkel de voetnoten staan",
+            "een pagina zonder tekst tussen twee hoofdstukken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Word heeft kant-en-klare voorbladen die je kan aanpassen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil de bladzijden laten nummeren vanaf de tweede pagina, na het voorblad. Wat gebruik je?",
+          "opties": [
+            "Eerste pagina afwijkend of een sectie-einde",
+            "een watermerk met het paginanummer erin",
+            "een decimale tabstop in de voettekst",
+            "Cellen splitsen in de tabel op het voorblad"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met een sectie-einde kan je de nummering in de volgende sectie ook opnieuw bij 1 laten beginnen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een veld in een kop- of voettekst?",
+          "opties": [
+            "een gegeven dat Word zelf invult, zoals het paginanummer",
+            "een tekstvak met een kader rond de tekst van de koptekst",
+            "een stijl die je gebruikt voor de titels in de voettekst",
+            "een cel in een tabel die in de kop- of voettekst staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ook de datum of de auteur uit de documenteigenschappen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een document met twee kolommen loopt de tekst van onderaan de linkerkolom door naar bovenaan de rechterkolom.",
+          "antwoord": true,
+          "uitleg": "Zoals in een krant. Met een kolomeinde dwing je de tekst naar de volgende kolom."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Klein kapitaal zet alle letters in grote hoofdletters van gewone hoogte.",
+          "antwoord": false,
+          "uitleg": "Klein kapitaal gebruikt hoofdletters ter hoogte van kleine letters. Enkel de echte hoofdletters blijven groot."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent milieubewust afdrukken?",
+          "opties": [
+            "dubbelzijdig en enkel wat nodig is",
+            "alles in kleur en enkel op één zijde",
+            "elk document drie keer afdrukken voor de zekerheid",
+            "altijd op dik fotopapier afdrukken voor de kwaliteit"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bekijk eerst een afdrukvoorbeeld en druk enkel af wat je echt op papier nodig hebt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een goede bestandsnaam zegt wat er in het bestand staat, bijvoorbeeld 2027-03-15_offerte_BakkerijSmet.docx.",
+          "antwoord": true,
+          "uitleg": "Zo vind je het later snel terug. Volg ook de afspraken van het bedrijf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekenopmaak gebruik je om een oude prijs door te strepen met twee lijnen?",
+          "opties": [
+            "dubbel doorhalen",
+            "superscript",
+            "markeren",
+            "klein kapitaal"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dubbel doorhalen zet twee lijnen door de tekst."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een lijst met meerdere niveaus is hetzelfde als een tabel.",
+          "antwoord": false,
+          "uitleg": "Een lijst met meerdere niveaus is een opsomming met subpunten, zoals 1, 1.1 en 1.2."
+        }
+      ]
+    },
+    {
+      "titel": "Het rekenblad Excel — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een cel in Excel?",
+          "opties": [
+            "het vakje waar een rij en een kolom elkaar kruisen",
+            "een volledige rij met gegevens, van links naar rechts",
+            "een blad binnen een bestand",
+            "een groep vakjes die je samen selecteert"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een groep vakjes samen heet een bereik, een blad een werkblad."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een celadres?",
+          "opties": [
+            "de kolomletter en het rijnummer samen, zoals B7",
+            "de naam van het werkblad onderaan in het bestand",
+            "de plaats waar het bestand opgeslagen staat",
+            "het aantal tekens in een cel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Eerst de letter van de kolom, dan het nummer van de rij."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een bereik?",
+          "opties": [
+            "een groep cellen samen, zoals A1 tot en met A10",
+            "één enkele cel",
+            "een volledig werkblad",
+            "het verschil tussen het grootste en het kleinste getal"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je noteert het met een dubbelpunt: A1:A10."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen een werkblad en een werkmap?",
+          "opties": [
+            "een werkmap is het bestand, een werkblad is één tabblad erin",
+            "een werkblad is het bestand, een werkmap is één tabblad erin",
+            "ze betekenen hetzelfde",
+            "een werkmap is een map op je computer"
+          ],
+          "antwoord": 0,
+          "uitleg": "Eén werkmap kan veel werkbladen bevatten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvoor dient de vulgreep?",
+          "opties": [
+            "snel gegevens of formules doortrekken naar andere cellen",
+            "de kolom breder maken tot de inhoud er volledig in past",
+            "een cel of een hele rij met een achtergrondkleur opvullen",
+            "een grafiek vergroten door aan de hoek ervan te trekken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het vierkantje rechtsonder in de selectie, waarmee je sleept."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke getalnotatie gebruik je voor een bedrag in euro?",
+          "opties": [
+            "valuta",
+            "percentage",
+            "datum",
+            "tekst"
+          ],
+          "antwoord": 0,
+          "uitleg": "De valutanotatie zet het muntteken erbij en lijnt de bedragen netjes uit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je typt 0,25 in een cel met percentagenotatie. Wat zie je?",
+          "opties": [
+            "25%",
+            "0,25%",
+            "2,5%",
+            "250%"
+          ],
+          "antwoord": 0,
+          "uitleg": "De percentagenotatie toont het getal maal honderd met een procentteken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet voorwaardelijke opmaak?",
+          "opties": [
+            "een cel automatisch opmaken als de inhoud aan een voorwaarde voldoet",
+            "de cel automatisch opmaken zoals de cel ernaast, met dezelfde kleur en rand",
+            "een formule enkel uitvoeren onder een voorwaarde",
+            "de opmaak van het hele werkblad vastzetten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld elk getal onder nul vanzelf in het rood."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet samenvoegen en centreren?",
+          "opties": [
+            "van meerdere cellen één cel maken met de tekst in het midden",
+            "twee werkbladen van hetzelfde bestand tot één blad samenvoegen",
+            "de getallen in een kolom optellen en de som eronder zetten",
+            "de breedte van de geselecteerde kolommen aan elkaar gelijk maken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Handig voor een titel boven een tabel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de tekststand in de celopmaak?",
+          "opties": [
+            "de hoek waaronder de tekst in de cel staat",
+            "de plaats van de tekst links of rechts in de cel",
+            "het lettertype van de tekst",
+            "of de tekst vet staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo kan je een smalle kolomtitel schuin of verticaal zetten."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een werkmap kan meerdere werkbladen bevatten.",
+          "antwoord": true,
+          "uitleg": "De werkmap is het bestand, elk tabblad is een werkblad."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een bereik noteer je met een puntkomma tussen de twee celadressen.",
+          "antwoord": false,
+          "uitleg": "Met een dubbelpunt: A1:A10. De puntkomma scheidt losse argumenten."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Met de vulgreep kan je ook formules doortrekken.",
+          "antwoord": true,
+          "uitleg": "De relatieve adressen schuiven dan mee op."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Voorwaardelijke opmaak verandert de waarde in de cel.",
+          "antwoord": false,
+          "uitleg": "Ze verandert enkel het uitzicht, niet de inhoud."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn structuurelementen van een rekenblad?",
+          "opties": [
+            "de cel en het celadres",
+            "het bereik",
+            "het werkblad en de werkmap",
+            "de grafiek"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Een grafiek is geen structuurelement. Rij en kolom horen er ook bij."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn getalnotaties?",
+          "opties": [
+            "valuta",
+            "percentage",
+            "datum en tijd",
+            "formule"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Een formule is geen notatie. Het aantal decimalen hoort er wel bij."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noteer je het bereik van cel C2 tot en met C9? Antwoord zoals Excel het schrijft.",
+          "antwoord": [
+            "C2:C9",
+            "c2:c9"
+          ],
+          "uitleg": "Een dubbelpunt tussen de eerste en de laatste cel."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet het vierkantje rechtsonder in een selectie waarmee je gegevens doortrekt?",
+          "antwoord": [
+            "vulgreep",
+            "de vulgreep"
+          ],
+          "uitleg": "Sleep eraan en Excel vult de volgende cellen aan."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de opmaak die een cel vanzelf kleurt als de inhoud aan een regel voldoet? Vul aan: ... opmaak.",
+          "antwoord": [
+            "voorwaardelijke",
+            "voorwaardelijk"
+          ],
+          "uitleg": "Bijvoorbeeld alle negatieve getallen in het rood."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil tussen rij 4 en rij 5 een nieuwe rij. Wat doe je?",
+          "opties": [
+            "rij 5 selecteren en een rij invoegen",
+            "rij 4 wissen en alles daarna opnieuw typen",
+            "de kolombreedte aanpassen",
+            "de cellen samenvoegen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een nieuwe rij komt boven de geselecteerde rij te staan."
+        }
+      ]
+    },
+    {
+      "titel": "Het rekenblad Excel — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarmee begint elke formule in Excel?",
+          "opties": [
+            "met een isgelijkteken",
+            "met een plusteken",
+            "met een haakje",
+            "met het woord formule"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zonder dat teken ziet Excel enkel tekst en rekent het niets uit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke operatoren gebruik je in formules?",
+          "opties": [
+            "maal, min, plus, gedeeld door en haakjes",
+            "enkel plus en min, de rest doe je met functies",
+            "machtsverheffen en worteltrekken",
+            "groter dan en kleiner dan"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je schrijft ze als *, -, +, / en ()."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet de functie SOM?",
+          "opties": [
+            "alle getallen in een bereik optellen",
+            "het gemiddelde van een bereik berekenen",
+            "het grootste getal zoeken",
+            "het aantal cellen tellen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld =SOM(B2:B10)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet de functie GEMIDDELDE?",
+          "opties": [
+            "de getallen optellen en delen door hun aantal",
+            "het middelste getal van een reeks zoeken",
+            "het verschil tussen het grootste en het kleinste getal geven",
+            "het meest voorkomende getal zoeken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het middelste getal is de mediaan, en dat is een andere functie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doen MIN en MAX?",
+          "opties": [
+            "het kleinste en het grootste getal uit een bereik geven",
+            "het eerste en het laatste getal uit een bereik geven",
+            "de minimale en maximale kolombreedte instellen",
+            "het bereik verkleinen of vergroten"
+          ],
+          "antwoord": 0,
+          "uitleg": "MIN is de kleinste waarde, MAX de grootste."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen A1 en $A$1 in een formule?",
+          "opties": [
+            "A1 schuift mee als je de formule kopieert, $A$1 blijft staan",
+            "$A$1 schuift mee als je kopieert, A1 blijft altijd op dezelfde cel staan",
+            "$A$1 betekent dat de cel een bedrag bevat",
+            "er is geen verschil"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het dollarteken zet vast wat erachter komt: de kolom, de rij of allebei."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je hebt in C1 het btw-percentage staan en wil in kolom C de btw van elke prijs berekenen. Welke verwijzing gebruik je naar C1?",
+          "opties": [
+            "een absolute verwijzing met dollartekens",
+            "een relatieve verwijzing zonder dollartekens",
+            "een verwijzing naar een ander werkblad",
+            "een bereik"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zonder dollartekens zou C1 mee opschuiven naar C2, C3 en zo verder."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet de functie ALS?",
+          "opties": [
+            "een ander resultaat geven naargelang een voorwaarde waar is of niet",
+            "een cel enkel opmaken als de inhoud aan een bepaalde voorwaarde voldoet",
+            "een rij verbergen als ze leeg is",
+            "een formule stoppen bij een fout"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld geslaagd of niet geslaagd, naargelang het punt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet de functie VERT.ZOEKEN?",
+          "opties": [
+            "een waarde opzoeken in de eerste kolom en iets uit dezelfde rij teruggeven",
+            "een waarde opzoeken in de eerste rij van een tabel en de hele kolom eronder tonen",
+            "een kolom verticaal sorteren",
+            "alle lege cellen in een kolom zoeken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Vert staat voor verticaal: het zoekt naar beneden in een kolom."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke grafiek past het best om het aandeel van elk deel in een geheel te tonen?",
+          "opties": [
+            "een cirkeldiagram",
+            "een lijngrafiek",
+            "een spreidingsdiagram",
+            "een kolomgrafiek"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een cirkel toont delen van een geheel, samen honderd procent."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een formule in Excel hoeft niet met een isgelijkteken te beginnen.",
+          "antwoord": false,
+          "uitleg": "Zonder dat teken blijft het gewoon tekst in de cel."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij $A$1 blijft de verwijzing naar dezelfde cel wijzen als je de formule kopieert.",
+          "antwoord": true,
+          "uitleg": "Dat is wat absoluut adresseren betekent."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een lijngrafiek past goed om een evolutie in de tijd te tonen.",
+          "antwoord": true,
+          "uitleg": "De lijn laat zien hoe iets stijgt of daalt over de maanden of jaren."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "GEMIDDELDE en MIN geven altijd hetzelfde resultaat.",
+          "antwoord": false,
+          "uitleg": "Alleen als alle getallen gelijk zijn vallen ze samen. Anders geeft MIN het kleinste getal en GEMIDDELDE het gemiddelde."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn functies in Excel?",
+          "opties": [
+            "SOM",
+            "GEMIDDELDE",
+            "VERT.ZOEKEN",
+            "AFRONDEN"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "AFRONDEN hoort hier niet bij. MIN, MAX en ALS wel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn grafiektypes?",
+          "opties": [
+            "de kolomgrafiek",
+            "de lijngrafiek",
+            "het cirkeldiagram",
+            "de stamboom"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Een stamboom is geen grafiek. De kolomgrafiek, de lijngrafiek en het cirkeldiagram wel; ook de staafgrafiek en de spreidingsgrafiek horen erbij."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke functie telt alle getallen in een bereik op? Antwoord met de Nederlandse naam.",
+          "antwoord": [
+            "SOM",
+            "som"
+          ],
+          "uitleg": "Bijvoorbeeld =SOM(A1:A20)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk teken zet je voor een kolomletter of een rijnummer om de verwijzing vast te zetten?",
+          "antwoord": [
+            "$",
+            "dollarteken",
+            "het dollarteken"
+          ],
+          "uitleg": "$A$1 blijft staan, A1 schuift mee."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke functie geeft een ander resultaat naargelang een voorwaarde klopt? Antwoord met de Nederlandse naam.",
+          "antwoord": [
+            "ALS",
+            "als"
+          ],
+          "uitleg": "Bijvoorbeeld =ALS(B2>=50;\"geslaagd\";\"niet geslaagd\")."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In B2 staat =SOM(A1:A3) en je sleept die formule naar B3. Wat staat er dan?",
+          "opties": [
+            "=SOM(A2:A4)",
+            "=SOM(A1:A3)",
+            "=SOM(B1:B3)",
+            "=SOM(A1:A4)"
+          ],
+          "antwoord": 0,
+          "uitleg": "De verwijzingen zijn relatief, dus ze schuiven één rij mee naar beneden."
+        }
+      ]
+    },
+    {
+      "titel": "Excel voor gevorderden: functies, validatie en draaitabellen — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat telt =AANTAL(A1:A10)?",
+          "opties": [
+            "de cellen met een getal",
+            "alle cellen die niet leeg zijn",
+            "de lege cellen",
+            "de som van de getallen"
+          ],
+          "antwoord": 0,
+          "uitleg": "AANTALARG telt alle cellen die niet leeg zijn, ook met tekst."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat telt =AANTALARG(A1:A10)?",
+          "opties": [
+            "enkel de cellen met een getal",
+            "alle cellen die niet leeg zijn",
+            "enkel de lege cellen",
+            "het gemiddelde"
+          ],
+          "antwoord": 1,
+          "uitleg": "Ook cellen met tekst tellen mee."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat berekent =AANTAL.ALS(B2:B50;\"Gent\")?",
+          "opties": [
+            "hoeveel cellen in B2:B50 'Gent' bevatten",
+            "de som van alle bedragen van klanten uit Gent",
+            "het gemiddelde van B2:B50",
+            "de eerste cel met 'Gent'"
+          ],
+          "antwoord": 0,
+          "uitleg": "AANTAL.ALS telt de cellen die aan een voorwaarde voldoen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat berekent =SOM.ALS(B2:B50;\"Gent\";C2:C50)?",
+          "opties": [
+            "de som van C waarvoor in B 'Gent' staat",
+            "het aantal klanten uit Gent in kolom B",
+            "het grootste bedrag uit Gent in kolom C",
+            "de som van alle bedragen in kolom C"
+          ],
+          "antwoord": 0,
+          "uitleg": "SOM.ALS telt enkel de waarden op waarvan de rij aan de voorwaarde voldoet."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "In A1 staat 3,456. Wat geeft =AFRONDEN(A1;2)?",
+          "antwoord": [
+            "3,46"
+          ],
+          "uitleg": "Afronden op 2 decimalen: 3,456 wordt 3,46."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Wat geeft =PRODUCT(4;5;2)?",
+          "antwoord": [
+            "40"
+          ],
+          "uitleg": "4 · 5 · 2 = 40."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat geeft =VANDAAG()?",
+          "opties": [
+            "de datum van vandaag",
+            "de datum en het uur van nu",
+            "het weeknummer",
+            "het aantal dagen in de maand"
+          ],
+          "antwoord": 0,
+          "uitleg": "=NU() geeft de datum én het uur."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "=VANDAAG() geeft ook het uur van dit moment.",
+          "antwoord": false,
+          "uitleg": "=VANDAAG() geeft enkel de datum. =NU() geeft de datum en het tijdstip."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "In A1 staat de datum 1-3-2027, in B1 de datum 31-3-2027. Hoeveel geeft =B1-A1?",
+          "antwoord": [
+            "30"
+          ],
+          "uitleg": "Excel bewaart datums als getallen. Het verschil is het aantal dagen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke functie geeft het jaartal uit een datum?",
+          "opties": [
+            "JAAR",
+            "DAG",
+            "UUR",
+            "VANDAAG"
+          ],
+          "antwoord": 0,
+          "uitleg": "=JAAR(A1) geeft bijvoorbeeld 2027."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "In A1 staat 15-6-2027. Wat geeft =MAAND(A1)?",
+          "antwoord": [
+            "6"
+          ],
+          "uitleg": "Juni is de zesde maand."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet =WEEKNUMMER(A1)?",
+          "opties": [
+            "het weeknummer van de datum in A1",
+            "het aantal weken tussen twee datums in A1",
+            "de dag van de week in letters uit A1",
+            "de datum van vandaag in de cel naast A1"
+          ],
+          "antwoord": 0,
+          "uitleg": "Handig om leveringen per week te plannen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet =ALS(B2>=500;\"gratis levering\";\"10 euro\")?",
+          "opties": [
+            "'gratis levering' als B2 minstens 500 is, anders '10 euro'",
+            "het aantal bestellingen boven 500 euro in kolom B",
+            "de som van alle bedragen boven 500 euro in kolom B",
+            "B2 afgerond op 500 euro met de tekst '10 euro' erachter"
+          ],
+          "antwoord": 0,
+          "uitleg": "ALS(voorwaarde;waarde als waar;waarde als onwaar)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen VERT.ZOEKEN en HORIZ.ZOEKEN?",
+          "opties": [
+            "VERT.ZOEKEN zoekt in de eerste kolom, HORIZ.ZOEKEN in de eerste rij",
+            "VERT.ZOEKEN zoekt in de eerste rij, HORIZ.ZOEKEN in de eerste kolom",
+            "er is geen verschil",
+            "HORIZ.ZOEKEN telt, VERT.ZOEKEN zoekt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Staan de zoekwaarden onder elkaar, dan gebruik je VERT.ZOEKEN. Staan ze naast elkaar, dan HORIZ.ZOEKEN."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Met ONWAAR als laatste argument zoekt VERT.ZOEKEN een exacte overeenkomst.",
+          "antwoord": true,
+          "uitleg": "Bijvoorbeeld =VERT.ZOEKEN(A2;Producten!A:C;3;ONWAAR) zoekt precies dat productnummer."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent $A$1 in een formule?",
+          "opties": [
+            "een absolute verwijzing die bij kopiëren gelijk blijft",
+            "een relatieve verwijzing die bij kopiëren meeschuift",
+            "een bedrag in dollar in plaats van in euro",
+            "een cel die een foutmelding bevat na een berekening"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met F4 wissel je tussen relatief, absoluut en gemengd."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is $A1?",
+          "opties": [
+            "een gemengde verwijzing: de kolom blijft vast, de rij verandert",
+            "een gemengde verwijzing: de rij blijft vast, de kolom verandert",
+            "een absolute verwijzing",
+            "een relatieve verwijzing"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij A$1 is het omgekeerd: de rij blijft vast."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe verwijs je in een formule naar cel B3 van het werkblad Prijzen? Schrijf zonder isgelijkteken.",
+          "antwoord": [
+            "Prijzen!B3"
+          ],
+          "uitleg": "Werkbladnaam, uitroepteken, celadres."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een geneste functie is een functie in een andere functie, zoals =AFRONDEN(GEMIDDELDE(B2:B10);1).",
+          "antwoord": true,
+          "uitleg": "Excel berekent eerst de binnenste functie."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "=AANTAL telt ook cellen waarin enkel tekst staat.",
+          "antwoord": false,
+          "uitleg": "AANTAL telt enkel getallen. Voor alle gevulde cellen gebruik je AANTALARG."
+        }
+      ]
+    },
+    {
+      "titel": "Excel voor gevorderden: functies, validatie en draaitabellen — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een draaitabel?",
+          "opties": [
+            "een tabel die veel gegevens snel samenvat",
+            "een tabel die je ondersteboven kan draaien",
+            "een grafiek die je in een Word-document maakt",
+            "een werkblad dat beveiligd is met een wachtwoord"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld de omzet per verkoper en per maand, uit een lijst van duizenden verkopen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welk vak van een draaitabel sleep je het veld Omzet om de som te berekenen?",
+          "opties": [
+            "Waarden",
+            "Rijen",
+            "Kolommen",
+            "Filters"
+          ],
+          "antwoord": 0,
+          "uitleg": "Rijen en Kolommen bepalen de indeling, Waarden de berekening."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In de waardeveldinstellingen kan je kiezen tussen onder meer som, aantal en gemiddelde.",
+          "antwoord": true,
+          "uitleg": "Standaard kiest Excel som voor getallen en aantal voor tekst."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil de verkopen per maand zien in plaats van per dag. Wat doe je in de draaitabel?",
+          "opties": [
+            "de datums groeperen per maand",
+            "de gegevens beveiligen per maand",
+            "een watermerk per maand invoegen",
+            "de cellen per maand samenvoegen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met Groeperen kan je datums samennemen per maand, kwartaal of jaar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een slicer?",
+          "opties": [
+            "knoppen om een draaitabel snel te filteren",
+            "een functie die getallen afrondt op twee cijfers",
+            "een soort sectie-einde in een lange tabel",
+            "een tabstop die je in Word en Excel gebruikt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Klik je op een knop, bijvoorbeeld een regio, dan toont de draaitabel enkel die regio."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een draaigrafiek past zich aan als je de draaitabel filtert.",
+          "antwoord": true,
+          "uitleg": "Draaitabel en draaigrafiek tonen dezelfde gegevens."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Als de brongegevens van een draaitabel veranderen, past de draaitabel zich altijd meteen vanzelf aan.",
+          "antwoord": false,
+          "uitleg": "Je moet de draaitabel vernieuwen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je met gegevensvalidatie?",
+          "opties": [
+            "bepalen welke waarden iemand mag invullen",
+            "de spelling in alle cellen laten controleren",
+            "een draaitabel maken van een lange lijst",
+            "het werkblad afdrukken op één pagina"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld enkel een getal tussen 1 en 100, of een datum na vandaag."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe maak je een keuzelijst in een cel?",
+          "opties": [
+            "gegevensvalidatie, toestaan: Lijst",
+            "voorwaardelijke opmaak met kleurschalen",
+            "een draaitabel met een slicer erbij",
+            "de functie AANTAL.ALS met een criterium"
+          ],
+          "antwoord": 0,
+          "uitleg": "De gebruiker kiest dan uit een lijst, bijvoorbeeld de namen van de verkopers."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Voor je een werkblad beveiligt, ontgrendel je de cellen die nog ingevuld mogen worden.",
+          "antwoord": true,
+          "uitleg": "Standaard zijn alle cellen geblokkeerd zodra het blad beveiligd is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet Titels blokkeren?",
+          "opties": [
+            "de bovenste rij blijft zichtbaar als je scrolt",
+            "het werkblad krijgt een wachtwoord tegen wijzigingen",
+            "de titels worden vet en groter gezet",
+            "de titels verdwijnen als je het blad afdrukt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo zie je de kolomkoppen altijd, ook in een lange lijst."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet Transponeren bij het plakken?",
+          "opties": [
+            "rijen worden kolommen en omgekeerd",
+            "de gegevens worden alfabetisch gesorteerd",
+            "de getallen worden afgerond op een geheel getal",
+            "de opmaak van de cellen wordt helemaal gewist"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je vindt het bij Plakken speciaal."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom geef je een bereik een naam, zoals btw_tarief?",
+          "opties": [
+            "formules worden leesbaarder, zoals =B2*btw_tarief",
+            "het bereik wordt dan beveiligd met een wachtwoord",
+            "het bereik wordt dan verborgen voor de gebruiker",
+            "het bereik wordt dan automatisch een draaitabel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een naam werkt ook als een absolute verwijzing."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Met voorwaardelijke opmaak kleur je bijvoorbeeld automatisch alle facturen rood die meer dan 30 dagen openstaan.",
+          "antwoord": true,
+          "uitleg": "De opmaak hangt af van de waarde in de cel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil sorteren op regio en daarbinnen op omzet. Wat gebruik je?",
+          "opties": [
+            "sorteren met meerdere niveaus",
+            "een slicer op regio en omzet",
+            "gegevensvalidatie op twee kolommen",
+            "Transponeren van regio en omzet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Eerste niveau regio, tweede niveau omzet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke instelling zorgt dat de kolomkoppen op elke afgedrukte pagina herhaald worden?",
+          "opties": [
+            "Titels afdrukken",
+            "Titels blokkeren",
+            "Cellen samenvoegen",
+            "Terugloop"
+          ],
+          "antwoord": 0,
+          "uitleg": "Titels blokkeren werkt op het scherm, Titels afdrukken op papier."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De vulgreep is een knop om een werkblad te beveiligen.",
+          "antwoord": false,
+          "uitleg": "De vulgreep is het vierkantje rechtsonder een geselecteerde cel. Daarmee sleep je een reeks zoals jan, feb, mrt verder."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen koppelen en insluiten van een Excel-grafiek in Word?",
+          "opties": [
+            "gekoppeld past zich aan het rekenblad aan, ingesloten niet",
+            "ingesloten past zich aan het rekenblad aan, gekoppeld niet",
+            "er is geen verschil, beide woorden betekenen hetzelfde",
+            "koppelen kan enkel met PowerPoint, niet met Word of Excel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij insluiten zit een kopie in het document, los van het oorspronkelijke rekenblad."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een rij verbergen wist de gegevens in die rij.",
+          "antwoord": false,
+          "uitleg": "De rij is enkel onzichtbaar. Met Zichtbaar maken komt ze terug."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke functie telt de cellen die aan één voorwaarde voldoen? Schrijf de naam zoals in Excel.",
+          "antwoord": [
+            "AANTAL.ALS",
+            "aantal.als"
+          ],
+          "uitleg": "Bijvoorbeeld =AANTAL.ALS(C2:C100;\"betaald\")."
+        }
+      ]
+    },
+    {
+      "titel": "Presenteren met PowerPoint — deel 1",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een dia in PowerPoint?",
+          "opties": [
+            "één bladzijde van je presentatie, die je straks op het scherm toont",
+            "een afbeelding die je in een tekstvak van je presentatie plakt",
+            "het effect bij het wisselen van de ene bladzijde naar de volgende",
+            "het venster waarin je je presentatie op je computer bewaart"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een presentatie is een reeks dia's die je na elkaar toont."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is de indeling van een dia?",
+          "opties": [
+            "het vaste patroon van vakken voor een titel, tekst en beeld op die dia",
+            "de plaats van die dia in de volgorde van de hele presentatie, van begin tot einde",
+            "de achtergrondkleur die onder alle dia's van de reeks ligt",
+            "de tijd die je tijdens het presenteren aan die dia besteedt"
+          ],
+          "antwoord": 0,
+          "uitleg": "PowerPoint noemt dat de indeling of lay-out. Je kiest ze per dia en je kan ze achteraf nog wijzigen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet dupliceren van een dia?",
+          "opties": [
+            "er een exacte kopie van bij zetten, met dezelfde inhoud en opmaak",
+            "de dia naar het einde van de presentatie verplaatsen, na de laatste dia",
+            "de dia verwijderen en de volgende naar voren halen",
+            "de inhoud van twee dia's tot één enkele dia samenvoegen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Handig als je een dia wil die bijna hetzelfde is: dupliceren en dan aanpassen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een diaovergang?",
+          "opties": [
+            "het effect dat je ziet bij het wisselen naar de volgende dia",
+            "het effect waarmee tekst op een dia verschijnt of verdwijnt",
+            "de volgorde waarin je de dia's na elkaar wil laten zien",
+            "de knop waarmee je de diavoorstelling start en stopt"
+          ],
+          "antwoord": 0,
+          "uitleg": "De overgang zit tussen twee dia's. Het effect op de dia zelf heet een animatie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen een diaovergang en een animatie?",
+          "opties": [
+            "een overgang werkt tussen twee dia's, een animatie op de dia zelf",
+            "een overgang werkt op de dia zelf, een animatie tussen twee dia's",
+            "een overgang geldt altijd voor de hele presentatie, een animatie nooit",
+            "er is geen verschil, het zijn twee namen voor hetzelfde effect"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dit is het verschil waarop in schermafdrukken het vaakst getoetst wordt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvoor dient een tekstvak op een dia?",
+          "opties": [
+            "een kader waarin je tekst zet en dat je op de dia kan verplaatsen",
+            "een kader waarin je enkel een afbeelding of een vorm kan zetten",
+            "een kader dat op elke dia van de presentatie tegelijk verschijnt",
+            "een kader waarin je de notities voor jezelf als spreker tikt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zonder tekstvak kan je op een dia geen tekst zetten. Je kan het slepen en groter maken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn basisbewerkingen op dia's? Er zijn meerdere juiste antwoorden.",
+          "opties": [
+            "een nieuwe dia invoegen",
+            "de indeling en de opmaak van een dia aanpassen",
+            "een dia verwijderen of dupliceren",
+            "een dia in een ander bestand omzetten naar een tabel"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Ook diaovergangen aanpassen en animaties toevoegen horen bij het rijtje. Een dia naar een tabel omzetten staat er niet in."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je verwijdert dia 3 uit een presentatie van tien dia's. Wat gebeurt er?",
+          "opties": [
+            "de volgende dia's schuiven op, dia 4 wordt dia 3 en zo verder",
+            "er blijft een lege dia 3 staan die je zelf nog moet opvullen",
+            "de presentatie houdt tien dia's, want de nummering staat vast",
+            "alle animaties van de hele presentatie gaan daardoor verloren"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je houdt negen dia's. De nummering past zich aan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil op elke dia dezelfde achtergrond en hetzelfde lettertype. Wat gebruik je?",
+          "opties": [
+            "een thema of ontwerp dat voor de hele presentatie geldt",
+            "een animatie die je op elke dia afzonderlijk instelt",
+            "een hyperlink van de eerste dia naar alle andere dia's",
+            "een actieknop die de opmaak bij een klik overneemt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo blijft je presentatie één geheel en moet je het niet per dia doen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarvoor voeg je een vorm op een dia in?",
+          "opties": [
+            "om met een pijl, kader of cirkel iets op de dia aan te duiden",
+            "om de tekst van de dia in een opsomming te laten verschijnen",
+            "om de dia bij het presenteren langer op het scherm te houden",
+            "om de dia als een afzonderlijk bestand te kunnen bewaren"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een pijl naar het belangrijkste cijfer doet meer dan een zin erbij."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een dia staat volgeschreven in kleine letters. Wat is de beste aanpassing?",
+          "opties": [
+            "de tekst over meerdere dia's verdelen en groter laten staan",
+            "de regelafstand kleiner zetten zodat er nog meer op past",
+            "een animatie toevoegen zodat de tekst traag binnenkomt",
+            "de dia dupliceren zodat het publiek ze twee keer ziet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een dia is geen blad papier: wat je voorleest hoort niet voluit op het scherm."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een animatie werkt op iets wat op de dia staat, zoals een tekstvak of een vorm.",
+          "antwoord": true,
+          "uitleg": "Daarom kan je op één dia verschillende animaties na elkaar laten lopen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een dia dupliceren is hetzelfde als een dia verwijderen.",
+          "antwoord": false,
+          "uitleg": "Dupliceren zet er een kopie bij, verwijderen haalt de dia weg."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De indeling van een dia kan je achteraf nog veranderen.",
+          "antwoord": true,
+          "uitleg": "Het hoort bij de basisbewerkingen: de indeling en de opmaak aanpassen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een diaovergang kan je enkel voor alle dia's tegelijk instellen.",
+          "antwoord": false,
+          "uitleg": "Je kan ze per dia kiezen, of met één knop op alle dia's toepassen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet het effect bij het wisselen van de ene dia naar de volgende?",
+          "antwoord": [
+            "diaovergang",
+            "overgang"
+          ],
+          "uitleg": "Een diaovergang. Het effect op de dia zelf heet een animatie."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet het kader waarin je tekst op een dia zet?",
+          "antwoord": [
+            "tekstvak",
+            "een tekstvak"
+          ],
+          "uitleg": "Een tekstvak. Je kan het verplaatsen, vergroten en opmaken."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk woord gebruikt PowerPoint voor een exacte kopie van een dia bij zetten?",
+          "antwoord": [
+            "dupliceren",
+            "een dia dupliceren"
+          ],
+          "uitleg": "Dupliceren. De kopie komt meteen onder de oorspronkelijke dia."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet het vaste patroon van vakken op een dia?",
+          "antwoord": [
+            "indeling",
+            "de indeling",
+            "lay-out"
+          ],
+          "uitleg": "De indeling, in het Engels de lay-out."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Wat voeg je toe als je wil dat de tekst op een dia één regel per keer verschijnt?",
+          "antwoord": [
+            "animatie",
+            "een animatie",
+            "animaties"
+          ],
+          "uitleg": "Een animatie. Ze werkt op iets wat op de dia staat, niet tussen twee dia's."
+        }
+      ]
+    },
+    {
+      "titel": "Presenteren met PowerPoint — deel 2",
+      "niveau": "beyond-dubbele-finaliteit",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet een hyperlink op een dia?",
+          "opties": [
+            "je klikt erop en komt op een website of op een andere dia uit",
+            "je klikt erop en de dia wordt als afbeelding op je computer bewaard",
+            "je klikt erop en de hele diavoorstelling begint weer van vooraf",
+            "je klikt erop en de tekst eronder verschijnt regel per regel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een hyperlink kan naar buiten verwijzen, maar ook naar een dia in dezelfde presentatie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een actieknop?",
+          "opties": [
+            "een knop op de dia die bij een klik iets doet, zoals verder gaan",
+            "een knop in de werkbalk waarmee je de presentatie laat starten",
+            "een knop op je toetsenbord waarmee je naar de volgende dia gaat",
+            "een knop die het geluid van de hele presentatie uitschakelt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je zet hem zelf op de dia. Hij kan naar de volgende dia, naar een andere dia of naar een bestand gaan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een notitiepagina als afdruk?",
+          "opties": [
+            "een blad met één dia erop en jouw notities eronder, voor de spreker",
+            "een blad met meerdere dia's naast elkaar, bedoeld voor het publiek",
+            "een blad met enkel de titels van alle dia's in de juiste volgorde",
+            "een blad met de instellingen van de overgangen en de animaties"
+          ],
+          "antwoord": 0,
+          "uitleg": "De notitiepagina is voor jou als spreker. Met meerdere dia's per blad heet het een hand-out."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een hand-out?",
+          "opties": [
+            "een afdruk met meerdere dia's op één blad, voor het publiek",
+            "een afdruk met één dia per blad en jouw notities eronder",
+            "een afdruk van enkel de tekst van de dia's, zonder beelden",
+            "een afdruk van de presentatie in de vorm van een tabel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo kan je publiek meelezen en zelf iets bijschrijven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat krijg je als je een presentatie als overzicht afdrukt?",
+          "opties": [
+            "enkel de tekst van de dia's, zonder de beelden en de opmaak",
+            "elke dia op een eigen blad, met de beelden en de opmaak erbij",
+            "zes dia's per blad met lijntjes ernaast om op te schrijven",
+            "een blad per dia met jouw notities voor de spreker eronder"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een overzicht is de tekststructuur van je presentatie, handig om je verhaal na te lezen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is het verschil tussen een pptx en een ppsm?",
+          "opties": [
+            "een pptx opent om te bewerken, een ppsm start als voorstelling",
+            "een pptx start als voorstelling, een ppsm opent om te bewerken",
+            "een pptx kan beelden bevatten en een ppsm enkel tekst en vormen",
+            "een pptx is voor Windows en een ppsm werkt enkel op een tablet"
+          ],
+          "antwoord": 0,
+          "uitleg": "De s staat voor show: een ppsm begint bij het openen meteen op volle schermgrootte. De m erachter staat voor macro's."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn soorten afdrukken van een presentatie? Er zijn meerdere juiste antwoorden.",
+          "opties": [
+            "hand-outs",
+            "overzichten",
+            "notitiepagina's",
+            "adresetiketten"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Hand-outs, overzichten en notitiepagina's. Etiketten horen bij een tekstverwerker, niet bij een presentatie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil tijdens het presenteren je eigen notities zien, maar het publiek niet. Wat gebruik je?",
+          "opties": [
+            "de presentatorweergave, met je notities op jouw eigen scherm",
+            "de diasorteerder, met alle dia's als miniaturen naast elkaar",
+            "een hand-out die je voor jezelf op papier hebt afgedrukt",
+            "een extra dia achteraan waarop je je notities hebt gezet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het publiek ziet de dia op de projector, jij ziet de dia met je notities erbij."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil tijdens het presenteren met één klik naar een dia achteraan kunnen springen. Wat zet je klaar?",
+          "opties": [
+            "een hyperlink of een actieknop naar die dia op je dia zetten",
+            "die dia dupliceren en de kopie vooraan in de reeks zetten",
+            "een animatie op die dia zetten zodat ze sneller verschijnt",
+            "de diaovergang van alle dia's tussenin op nul zetten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo moet je niet door alle dia's ertussen klikken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke weergave gebruik je om de volgorde van je dia's te veranderen?",
+          "opties": [
+            "de diasorteerder, waar alle dia's als miniaturen naast elkaar staan",
+            "de presentatorweergave, met je notities naast de huidige dia",
+            "de leesweergave, waarin je de presentatie in een venster bekijkt",
+            "de afdrukweergave, waarin je de dia's op een blad ziet staan"
+          ],
+          "antwoord": 0,
+          "uitleg": "In de diasorteerder sleep je een dia naar zijn nieuwe plaats."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom bewaart iemand een presentatie als ppsm in plaats van als pptx?",
+          "opties": [
+            "zodat ze bij het openen meteen als diavoorstelling begint",
+            "zodat het bestand veel kleiner wordt dan in elke andere indeling",
+            "zodat niemand de tekst van de dia's nog kan selecteren of kopiëren",
+            "zodat de presentatie ook zonder PowerPoint te bewerken valt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Handig op een beurs of in een wachtzaal: dubbelklikken en het loopt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een hyperlink op een dia kan ook naar een andere dia in dezelfde presentatie verwijzen.",
+          "antwoord": true,
+          "uitleg": "Niet alleen naar een website dus. Zo bouw je een presentatie waarin je zelf kan kiezen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een hand-out en een notitiepagina zijn twee namen voor dezelfde afdruk.",
+          "antwoord": false,
+          "uitleg": "De hand-out is voor het publiek, de notitiepagina voor de spreker."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een diavoorstelling kan je starten vanaf de eerste dia of vanaf de dia waar je staat.",
+          "antwoord": true,
+          "uitleg": "Handig bij het nakijken: je hoeft niet elke keer van vooraf te beginnen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een presentatie kan je enkel als pptx bewaren.",
+          "antwoord": false,
+          "uitleg": "Er zijn verschillende bestandsindelingen, zoals pptx en ppsm."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet een afdruk met meerdere dia's op één blad, bedoeld voor het publiek?",
+          "antwoord": [
+            "hand-out",
+            "handout",
+            "hand-outs"
+          ],
+          "uitleg": "Een hand-out. Met jouw notities eronder heet het een notitiepagina."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke bestandsindeling start bij het openen meteen als diavoorstelling?",
+          "antwoord": [
+            "ppsm",
+            "een ppsm"
+          ],
+          "uitleg": "Een ppsm. De s staat voor show."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de verwijzing op een dia waarop je klikt om naar een website te gaan?",
+          "antwoord": [
+            "hyperlink",
+            "een hyperlink"
+          ],
+          "uitleg": "Een hyperlink. Hij kan ook naar een andere dia wijzen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de knop die je zelf op een dia zet en die bij een klik iets uitvoert?",
+          "antwoord": [
+            "actieknop",
+            "een actieknop"
+          ],
+          "uitleg": "Een actieknop. Je kiest zelf wat hij doet."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welke afdruk zet één dia op een blad met jouw notities eronder?",
+          "antwoord": [
+            "notitiepagina",
+            "een notitiepagina",
+            "notitiepaginas"
+          ],
+          "uitleg": "De notitiepagina, de afdruk voor de spreker."
+        }
+      ]
+    }
+  ]
+}

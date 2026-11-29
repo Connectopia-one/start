@@ -63,19 +63,55 @@ function bundelVak(vakSlug: string, niveau: string): string {
 }
 
 /*
-  Bedrijfseconomie (economie-wiskunde) heeft dezelfde leerdoelen als
-  bedrijfswetenschappen en recht, op één eigen hoofdstuk na. De gekopieerde
-  hoofdstukken vinden hun klikbare bundel dus bij bedrijfswetenschappen en
-  recht (Kim, 29 november 2026).
+  Sommige vakken delen hoofdstukken met een ander vak of een ander niveau,
+  omdat de vakfiche dezelfde leerdoelen heeft. Die hoofdstukken vinden hun
+  klikbare bundel dan daar (Kim, 29 november 2026):
+  - bedrijfseconomie (economie-wiskunde) leent van bedrijfswetenschappen en
+    recht, op één eigen hoofdstuk na;
+  - samenleving en economie heeft in beyond doorstroom en dubbele finaliteit
+    dezelfde vakfiche (3DODU).
+  De sleutel is <niveau>/<vak>, de waarde het niveau en vak waar de bundels staan.
 */
-const LEENT_BUNDELS: Record<string, string> = {
-  bedrijfseconomie: "bedrijfswetenschappen-en-recht",
+const LEENT_BUNDELS: Record<string, [string, string][]> = {
+  "beyond-doorstroom/bedrijfseconomie": [["beyond-doorstroom", "bedrijfswetenschappen-en-recht"]],
+  "beyond-dubbele-finaliteit/samenleving-en-economie": [["beyond-doorstroom", "samenleving-en-economie"]],
+  "beyond-dubbele-finaliteit/economie": [["beyond-doorstroom", "economie"]],
+  "beyond-dubbele-finaliteit/commercieel-project": [["beyond-doorstroom", "samenleving-en-economie"]],
+  "beyond-dubbele-finaliteit/bedrijfseconomie-en-boekhouden": [
+    ["beyond-doorstroom", "bedrijfswetenschappen-en-recht"],
+    ["beyond-doorstroom", "bedrijfseconomie"],
+  ],
+};
+
+/*
+  Algemene economie in dubbele finaliteit is lichter dan in doorstroom. Vier
+  hoofdstukken kregen daarom een kortere titel; hun bundel staat onder de
+  titel van doorstroom. Die bundel bevat iets meer dan nodig (bijvoorbeeld de
+  speltheorie of de betalingsbalans), de vragen niet.
+*/
+const ANDERE_TITEL: Record<string, string> = {
+  "De aanbodcurve en de elasticiteit van het aanbod":
+    "Inkomenselasticiteit, de aanbodcurve en de elasticiteit van het aanbod",
+  "Monopolistische concurrentie en oligopolie":
+    "Monopolistische concurrentie, oligopolie en speltheorie",
+  "De conjunctuur en conjunctuurindicatoren":
+    "De conjunctuur, conjunctuurindicatoren en de begroting",
+  "De wisselkoers en de wisselmarkt": "De wisselmarkt en de betalingsbalans",
+  // Bedrijfseconomie en boekhouden: zonder de lonen en het ondernemingsplan.
+  "Investeringen, leningen en btw boeken": "Investeringen, leningen, lonen en btw boeken",
+  "SWOT, stakeholders, missie en visie": "SWOT, stakeholders en het ondernemingsplan",
 };
 
 function zoekBundel(vakSlug: string, hoofdstukTitel: string, niveau: string) {
   const eigen = KLIKBARE_BUNDELS[bundelSleutel(vakSlug, hoofdstukTitel, niveau)];
-  if (eigen || !LEENT_BUNDELS[vakSlug]) return eigen;
-  return KLIKBARE_BUNDELS[bundelSleutel(LEENT_BUNDELS[vakSlug], hoofdstukTitel, niveau)];
+  const leen = LEENT_BUNDELS[`${niveau}/${vakSlug}`];
+  if (eigen || !leen) return eigen;
+  const kaal = hoofdstukTitel.replace(PITTIG, "").replace(DEEL, "");
+  for (const [n, v] of leen) {
+    const b = KLIKBARE_BUNDELS[bundelSleutel(v, ANDERE_TITEL[kaal] ?? hoofdstukTitel, n)];
+    if (b) return b;
+  }
+  return undefined;
 }
 
 export function bundelSleutel(

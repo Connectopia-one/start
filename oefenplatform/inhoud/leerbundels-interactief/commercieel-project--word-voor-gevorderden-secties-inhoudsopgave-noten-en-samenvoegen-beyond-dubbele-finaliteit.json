@@ -1,0 +1,52 @@
+{
+ "vak": "Commercieel project",
+ "titel": "Word voor gevorderden: secties, inhoudsopgave, noten en samenvoegen",
+ "onder": "Wat je bovenop de basis van Word moet kunnen voor commerciële documenten.",
+ "secties": [
+  {
+   "kop": "Secties en kop- en voetteksten",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">einde</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">pagina-einde</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nieuwe pagina, verder alles hetzelfde</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sectie-einde (volgende pagina)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nieuwe sectie op een nieuwe pagina, met eigen afdrukstand, marges en kop- en voettekst</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sectie-einde (doorlopend)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nieuwe sectie op dezelfde pagina, bijvoorbeeld voor kolommen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kolomeinde</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de tekst gaat verder in de volgende kolom</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Zet <strong>Koppeling naar vorige</strong> uit om per sectie een andere kop- of voettekst te maken. Met <strong>Eerste pagina afwijkend</strong> heeft het voorblad geen kop- of voettekst. Velden zoals het paginanummer of de bestandsnaam vult Word zelf in."
+    }
+   ]
+  },
+  {
+   "kop": "Inhoudsopgave, noten, bijschriften en index",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">functie</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">hoe</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">automatische inhoudsopgave</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">titels opmaken met Kop 1, Kop 2 … en achteraf bijwerken</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">voetnoot / eindnoot</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderaan de pagina / achteraan het document of de sectie, automatisch genummerd</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bijschrift</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">'Figuur 1' of 'Tabel 2' bij een afbeelding of tabel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">index</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eerst items markeren, dan de index achteraan invoegen</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Werk met <strong>stijlen</strong>: wijzig je een stijl, dan verandert alle tekst met die stijl mee. Een <strong>sjabloon</strong> (.dotx) is de basis voor nieuwe documenten in de huisstijl."
+    }
+   ]
+  },
+  {
+   "kop": "Afdruk samenvoegen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Voor brieven, bulkmails, etiketten of enveloppen met gegevens uit een lijst: kies het soort document, selecteer de gegevensbron (bijvoorbeeld een rekenblad met kolomnamen in de eerste rij), voeg samenvoegvelden zoals «Naam» in, bekijk een voorbeeld en voltooi de samenvoeging. Je kan de lijst filteren."
+    },
+    {
+     "soort": "weetje",
+     "html": "Werk nauwkeurig en milieubewust: duidelijke bestandsnamen volgens de afspraken van het bedrijf, en dubbelzijdig afdrukken met weinig inkt."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Andere afdrukstand of koptekst? Sectie-einde.",
+  "Inhoudsopgave leest de kopstijlen; bijwerken na wijzigingen.",
+  "Voetnoot onderaan de pagina, eindnoot achteraan.",
+  "Samenvoegen: hoofddocument + gegevensbron + samenvoegvelden."
+ ]
+}

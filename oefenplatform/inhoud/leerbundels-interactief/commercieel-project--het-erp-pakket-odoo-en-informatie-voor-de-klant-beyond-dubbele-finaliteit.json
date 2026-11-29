@@ -1,0 +1,51 @@
+{
+ "vak": "Commercieel project",
+ "titel": "Het ERP-pakket Odoo en informatie voor de klant",
+ "onder": "Wat een ERP-systeem is, en hoe je in Odoo de informatie vindt die een klant vraagt.",
+ "secties": [
+  {
+   "kop": "Wat is een ERP?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "ERP staat voor <strong>enterprise resource planning</strong>. Een ERP-systeem is één softwarepakket dat alle bedrijfsprocessen verbindt: verkoop, aankoop, voorraad, boekhouding en klantenrelaties. Alle afdelingen werken met <strong>één gemeenschappelijke databank</strong>."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voordelen</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">nadelen</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gegevens maar één keer invoeren, minder tikfouten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de invoering kost veel geld en tijd</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">alle afdelingen zien dezelfde, actuele gegevens</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het personeel heeft opleiding nodig</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">snelle rapporten en overzichten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de onderneming wordt afhankelijk van één leverancier</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Odoo</strong> is een ERP-pakket met modules die je naar behoefte aanzet, zoals Contacten, Verkoop, CRM, Voorraad en Facturatie."
+    }
+   ]
+  },
+  {
+   "kop": "Informatie voor de klant",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">technische informatie</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">commerciële informatie</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">modellen, afmetingen, gewicht</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">prijs</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">materiaal</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">levertermijn en beschikbaarheid</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">werking en gebruik</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ruil-, retour- en garantiebepalingen</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">de klant vraagt …</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">je kijkt in …</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hoe groot, hoe zwaar, waaruit gemaakt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de productfiche</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">of het op voorraad is</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de module Voorraad of de productfiche</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">of zijn bestelling al vertrokken is</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de levering bij zijn verkooporder</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">welk adres jullie van hem hebben</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de klantenfiche</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Een <strong>prospect</strong> is een mogelijke klant die nog niets kocht. Met juiste en volledige informatie win je klanten en houd je ze."
+    },
+    {
+     "soort": "weetje",
+     "html": "Oefen ook in Odoo zelf. Op odoo.com kan je gratis een proefversie starten. Probeer de stappen uit deze bundel daar uit."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "ERP = één pakket, één databank, alle afdelingen.",
+  "Voordeel: één keer invoeren. Nadeel: duur en afhankelijk van één leverancier.",
+  "Technisch = het product zelf. Commercieel = de afspraken bij de verkoop.",
+  "Vraag eerst waarvoor de klant het product nodig heeft, zoek dan op."
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "vak": "Bedrijfseconomie en boekhouden",
+ "titel": "Prijsstrategieën, distributie en detailhandel",
+ "onder": "Welke prijs vraag je, en langs welke weg komt je product bij de klant?",
+ "secties": [
+  {
+   "kop": "Prijsstrategieën",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">strategie</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">afroomprijs</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eerst hoog voor wie het meteen wil, later lager</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nieuwe spelconsole</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">penetratieprijs</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">laag starten om snel veel klanten te winnen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nieuwe streamingdienst</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">cost-plus pricing</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kostprijs plus een opslag</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kostprijs 40 euro + 50 % = 60 euro</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">consumer-based pricing</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wat de klant wil betalen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">prijs na een klantenbevraging</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">competitor-based pricing</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">volgens de prijs van de concurrent</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">net onder de kapper in de straat</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">premium pricing</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bewust hoog voor een exclusief imago</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">luxemerk</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Bij <strong>prijsdifferentiatie</strong> verkoop je hetzelfde product aan verschillende prijzen aan verschillende groepen of op verschillende momenten, met een duidelijke reden: studentenkorting, daltarief, goedkoper op woensdag. Bij <strong>prijsdiscriminatie</strong> hangt de prijs enkel af van wat elke klant bereid is te betalen, zonder verschil in kosten."
+    }
+   ]
+  },
+  {
+   "kop": "Distributiekanalen",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">kanaal</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">schakels</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">soort</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">producent → consument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geen tussenpersoon</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">direct en kort</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">producent → kleinhandel → consument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">één tussenpersoon</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">indirect en kort</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">producent → groothandel → kleinhandel → consument</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">twee tussenpersonen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">indirect en lang</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">intensiteit</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">wat</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">intensief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zo veel mogelijk verkooppunten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kauwgom, frisdrank, batterijen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">selectief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een beperkt aantal geschikte verkooppunten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">fietsmerk bij gespecialiseerde fietsenwinkels</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">exclusief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">heel weinig verkooppunten, soms één per regio</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sportwagens, maatpakken</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Detailhandel en e-commerce",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "De <strong>breedte</strong> van een assortiment is het aantal productgroepen, de <strong>diepte</strong> de keuze binnen één groep."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">soort</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">assortiment</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">supermarkt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">breed, minder diep: voeding en dagelijkse producten, zelfbediening</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">speciaalzaak</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">smal maar diep: één soort product met veel keuze</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">warenhuis</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">breed en vrij diep: veel afdelingen onder één dak</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">buurtwinkel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">smal en ondiep: dagelijkse producten dichtbij</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>E-commerce</strong> is verkopen via internet: een webshop, een app of een platform. Een producent kan zo rechtstreeks aan consumenten verkopen."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Afroomprijs start hoog, penetratieprijs start laag.",
+  "Cost-plus = kosten + opslag; consumer-based = wat de klant wil betalen; competitor-based = volgens de concurrent; premium = bewust hoog.",
+  "Direct = geen tussenpersoon; lang = veel tussenschakels.",
+  "Intensief, selectief, exclusief: van veel naar weinig verkooppunten.",
+  "Breedte = aantal productgroepen, diepte = keuze per groep."
+ ]
+}

@@ -654,6 +654,68 @@ const DATA = {
       ["primaire sleutel", "Veld dat elke rij in een tabel uniek maakt.", "Een klantnummer."],
       ["query", "Een vraag aan de databank om gegevens op te zoeken.", "Bijvoorbeeld in SQL."]
     ]}
+  ]},
+  // Commercieel project, Beyond dubbele finaliteit (commerciële organisatie), 29/11/2026.
+  commercieel: { label: "BEYOND DF · commerciële organisatie", chapters: [
+    { id: "c-odoo", title: "Odoo en verkoopdocumenten", terms: [
+      ["ERP", "Eén softwarepakket dat alle bedrijfsprocessen met één databank verbindt.", "Enterprise resource planning."],
+      ["module", "Onderdeel van Odoo voor één soort taak.", "Verkoop, CRM, Voorraad, Facturatie."],
+      ["prospect", "Een mogelijke klant die nog niets kocht.", "Je probeert hem klant te maken."],
+      ["klantenfiche", "Alle gegevens van één klant op één plaats.", "Adres, btw-nummer, betalingscondities."],
+      ["productfiche", "Alle gegevens van één product.", "Prijs, afmetingen, omschrijving."],
+      ["offerte", "Een prijsvoorstel aan de klant.", "Wordt na bevestiging een verkooporder."],
+      ["verkooporder", "Een bevestigde bestelling.", "Odoo maakt dan de levering aan."],
+      ["leveringsbon", "Document dat met de goederen meegaat.", "Toont wat er echt geleverd is."],
+      ["creditnota", "Document dat een factuur geheel of deels terugdraait.", "Bij een retour of een fout."],
+      ["backorder", "Het deel van een levering dat later volgt.", "Niet alles was op voorraad."],
+      ["handelskorting", "Korting voor de klant of de hoeveelheid.", "10 % voor 50 stuks."],
+      ["betalingskorting", "Korting als de klant snel betaalt.", "2 % binnen 8 dagen."],
+      ["cross-selling", "Een aanvullend product aanbieden.", "Een hoes bij een laptop."],
+      ["upselling", "Een duurder of beter model aanbieden.", "Meer geheugen, meer opties."]
+    ]},
+    { id: "c-crm", title: "CRM en leads", terms: [
+      ["CRM", "Het beheer van de relatie met klanten en prospecten.", "Customer relationship management."],
+      ["lead", "Een mogelijke verkoop die je opvolgt.", "Ook verkoopkans genoemd."],
+      ["pijplijn", "Overzicht van de leads per fase.", "Nieuw, Gekwalificeerd, Voorstel, Gewonnen."],
+      ["verwachte omzet", "Wat een lead kan opbrengen als hij gewonnen wordt.", "Aantal maal prijs."],
+      ["kans", "Hoe waarschijnlijk het is dat de verkoop doorgaat.", "In procent."],
+      ["gewogen omzet", "Verwachte omzet maal de kans.", "Voor de prognose."],
+      ["prioriteit", "Hoe dringend een lead is.", "Sterren in Odoo."],
+      ["activiteit", "Een geplande taak bij een lead.", "Belafspraak, mail, herinnering."],
+      ["chatter", "Plaats om te communiceren over een lead of document.", "Bericht aan de klant of interne notitie."],
+      ["verloren lead", "Een verkoopkans die niet doorgaat.", "Altijd met een reden; herstellen kan."],
+      ["direct marketing", "Klanten persoonlijk aanspreken.", "Een gerichte mail of brief."]
+    ]},
+    { id: "c-klant", title: "Debiteuren en klanttevredenheid", terms: [
+      ["debiteur", "Een klant die nog moet betalen.", "Rekening Handelsdebiteuren."],
+      ["vervaldag", "De laatste dag om een factuur te betalen.", "Factuurdatum plus de betalingstermijn."],
+      ["herinnering", "Vriendelijke vraag om een vervallen factuur te betalen.", "Bij een consument de eerste keer gratis."],
+      ["aanmaning", "Dringende vraag om te betalen, met de gevolgen.", "Volgt na de herinnering."],
+      ["dienst na verkoop", "Hulp aan de klant na de aankoop.", "Uitleg, herstelling, klachten."],
+      ["herroepingsrecht", "14 dagen om een online aankoop zonder reden terug te sturen.", "Verkoop op afstand."],
+      ["CSAT", "Percentage tevreden antwoorden.", "4 of 5 op 5."],
+      ["NPS", "Percentage promotors min percentage criticasters.", "Tussen −100 en +100."],
+      ["promotor", "Klant die 9 of 10 geeft bij de NPS.", "Raadt je aan."],
+      ["criticaster", "Klant die 0 tot 6 geeft bij de NPS.", "Kan negatief over je praten."],
+      ["CES", "Hoeveel moeite een klant moest doen.", "Gemiddelde score; kijk naar de schaal."],
+      ["KBP", "Klantenbehoudpercentage.", "(einde − nieuwe) / begin · 100."]
+    ]},
+    { id: "c-office", title: "Word en Excel voor gevorderden", terms: [
+      ["sectie-einde", "Begint een deel met eigen pagina-instellingen.", "Bijvoorbeeld één liggende pagina."],
+      ["inhoudsopgave", "Lijst van titels met paginanummers.", "Leest de kopstijlen."],
+      ["voetnoot", "Noot onderaan dezelfde pagina.", "Automatisch genummerd."],
+      ["eindnoot", "Noot achteraan het document of de sectie.", "Het tegenovergestelde van een voetnoot."],
+      ["index", "Alfabetische lijst van begrippen achteraan.", "Eerst items markeren."],
+      ["samenvoegveld", "Plaats waar Word een gegeven uit een lijst invult.", "«Naam», «Adres»."],
+      ["sjabloon", "Basis voor nieuwe documenten in de huisstijl.", "Extensie .dotx."],
+      ["AANTAL.ALS", "Telt cellen die aan een voorwaarde voldoen.", "=AANTAL.ALS(D:D;\"open\")"],
+      ["SOM.ALS", "Telt waarden op als de rij aan een voorwaarde voldoet.", "Voorwaardebereik; voorwaarde; optelbereik."],
+      ["VERT.ZOEKEN", "Zoekt een waarde in de eerste kolom van een tabel.", "Met ONWAAR exact."],
+      ["absolute verwijzing", "Celverwijzing die niet verandert bij kopiëren.", "$B$1, met F4."],
+      ["gegevensvalidatie", "Bepaalt welke waarden je in een cel mag invullen.", "Ook voor een keuzelijst."],
+      ["draaitabel", "Tabel die een grote lijst snel samenvat.", "Rijen, Kolommen, Waarden, Filters."],
+      ["slicer", "Knoppen om een draaitabel snel te filteren.", "Eén klik per regio."]
+    ]}
   ]}
 };
 

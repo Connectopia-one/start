@@ -1,0 +1,75 @@
+{
+ "vak": "Bedrijfseconomie en boekhouden",
+ "titel": "Verkoopstrategie, klantenbinding en KPI's",
+ "onder": "Hoe een onderneming klanten wint, houdt en meet of haar aanpak werkt.",
+ "secties": [
+  {
+   "kop": "Marketingstrategie en verkoopstrategie",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "De <strong>marketingstrategie</strong> bepaalt wie je wil bereiken en met welke marketingmix. De <strong>verkoopstrategie</strong> zet dat om in echte verkopen en vaste klanten. Vijf thema's verbinden ze: klantbeleving, klantenbinding, klantenwerving, marketingacties en duurzame marketing."
+    }
+   ]
+  },
+  {
+   "kop": "Klantbeleving en klantenbinding",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<strong>Klantbeleving</strong> is het geheel van ervaringen van een klant met de onderneming, bij elk touchpoint. Succesfactoren: vriendelijk en deskundig personeel, een vlotte aankoop, snelle hulp bij problemen, een goed afgehandelde klacht."
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Klantenbinding</strong> houdt bestaande klanten trouw. Dat is meestal goedkoper dan nieuwe klanten werven. Strategieën: klantenkaart en spaarpunten, persoonlijke aandacht, nazorg, een nieuwsbrief met voordelen."
+    }
+   ]
+  },
+  {
+   "kop": "Klantenwerving",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">techniek</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeelden</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">fysiek</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">stand op een beurs, persoonlijke verkoop, bedrijfsbezoek</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">online</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sociale media, zoekmachines, e-mail met welkomstcode</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">multichannel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">winkel, webshop en app naast elkaar, bijvoorbeeld online bestellen en in de winkel ophalen</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Marketingacties en duurzame marketing",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een succesvolle <strong>marketingactie</strong> heeft een duidelijk doel en een duidelijke doelgroep, één samenhangende boodschap, en wordt achteraf gemeten. Soorten: tijdelijke korting, wedstrijd, gratis staaltje, actie met een goed doel."
+    },
+    {
+     "soort": "tekst",
+     "html": "<strong>Duurzame marketing</strong> houdt rekening met mens en milieu en communiceert daar eerlijk over. Een product groen noemen zonder bewijs is <strong>greenwashing</strong>."
+    }
+   ]
+  },
+  {
+   "kop": "KPI's",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een <strong>KPI</strong> (kritische prestatie-indicator) is een meetbaar cijfer dat toont of een doel bereikt wordt. Zo kan je bijsturen."
+    },
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">afdeling</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeelden van KPI's</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verkoop</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">omzet, aantal verkochte stuks, gemiddeld bedrag per bestelling, conversieratio</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">marketing</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">klikratio, bereik van een post, nieuwe abonnees op de nieuwsbrief</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">klantenservice</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">antwoordtijd, aantal opgeloste vragen, klanttevredenheid</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">productie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">percentage afgekeurde stukken, aantal stuks per uur</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Conversieratio = bestellingen / bezoekers · 100. Klikratio = klikken / vertoningen · 100."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Marketing trekt klanten aan, de verkoopstrategie zet dat om in verkopen en trouwe klanten.",
+  "Werving = nieuwe klanten, binding = bestaande klanten houden.",
+  "Multichannel = meerdere kanalen naast elkaar.",
+  "Duurzame marketing is eerlijk; greenwashing misleidt.",
+  "Een KPI is meetbaar en dient om bij te sturen."
+ ]
+}

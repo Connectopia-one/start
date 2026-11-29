@@ -1,0 +1,48 @@
+{
+ "vak": "Commercieel project",
+ "titel": "Excel voor gevorderden: functies, validatie en draaitabellen",
+ "onder": "De functies, instellingen en draaitabellen die je bovenop de basis van Excel nodig hebt.",
+ "secties": [
+  {
+   "kop": "Functies",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">functie</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">doet</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">AANTAL / AANTALARG</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">cellen met een getal / alle niet-lege cellen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=AANTALARG(B2:B50)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">AANTAL.ALS</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">telt cellen die aan een voorwaarde voldoen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=AANTAL.ALS(D2:D101;\"open\")</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">SOM.ALS</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">telt waarden op als de rij aan een voorwaarde voldoet</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=SOM.ALS(D2:D101;\"open\";C2:C101)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ALS</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">toont iets anders naargelang een voorwaarde</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=ALS(B2>=500;\"gratis\";\"10 euro\")</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">AFRONDEN, PRODUCT</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">afronden op decimalen, vermenigvuldigen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=AFRONDEN(A1;2)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">VANDAAG, NU</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">datum van vandaag, datum en tijd</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=VANDAAG()-A2 = dagen sinds A2</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">DAG, MAAND, JAAR, UUR, WEEKNUMMER</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">deel van een datum of tijd</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=MAAND(A2)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">VERT.ZOEKEN / HORIZ.ZOEKEN</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">opzoeken in de eerste kolom / de eerste rij</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">=VERT.ZOEKEN(A5;Producten!A:C;3;ONWAAR)</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Adressering: B2 is relatief, $B$2 absoluut, $B2 en B$2 gemengd. Met F4 wissel je. Naar een ander werkblad verwijs je met Werkblad!Cel, zoals Prijzen!B3. Een bereik kan een naam krijgen, zoals btw_tarief."
+    }
+   ]
+  },
+  {
+   "kop": "Invoer, beveiliging en afdrukken",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">functie</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">waarvoor</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gegevensvalidatie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">enkel bepaalde waarden toelaten, of een keuzelijst (toestaan: Lijst)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">blad beveiligen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eerst invulcellen ontgrendelen, dan het blad beveiligen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">titels blokkeren</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kolomkoppen blijven zichtbaar bij scrollen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">titels afdrukken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kolomkoppen op elke afgedrukte pagina</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">transponeren</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rijen worden kolommen (Plakken speciaal)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sorteren op meerdere niveaus</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bijvoorbeeld eerst regio, dan omzet</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Draaitabellen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een <strong>draaitabel</strong> vat een grote lijst snel samen. Sleep velden naar Rijen, Kolommen, Waarden en Filters. In de waardeveldinstellingen kies je som, aantal of gemiddelde. Datums kan je groeperen per maand, kwartaal of jaar. Met een <strong>slicer</strong> filter je met één klik. Een draaigrafiek toont dezelfde gegevens. Verandert de bronlijst, dan vernieuw je de draaitabel."
+    },
+    {
+     "soort": "tekst",
+     "html": "Een gekoppelde grafiek in Word of PowerPoint volgt het rekenblad; een ingesloten grafiek is een vaste kopie."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "AANTAL telt getallen, AANTALARG alle gevulde cellen.",
+  "SOM.ALS(voorwaardebereik;voorwaarde;optelbereik).",
+  "VERT.ZOEKEN met ONWAAR = exact.",
+  "Draaitabel: Rijen, Kolommen, Waarden, Filters; vernieuwen na wijzigingen."
+ ]
+}
