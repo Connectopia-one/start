@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "30 november 2026",
+    titel: "Wiskunde Beyond: twee hoofdstukken examentraining",
+    tekst:
+      "Bij wiskunde in Beyond doorstroom staan twee nieuwe pittige hoofdstukken met elk dertig vragen in de vormen van het examen. Examentraining analyse oefent onder meer grafisch oplossen en afronden op het gevraagde aantal cijfers na de komma, het hoogste punt zoeken, een functie koppelen aan haar afgeleide, een sinus aflezen en oppervlaktes met integralen. Examentraining statistiek, algebra en ruimte oefent een kruistabel en een kansboom, de binomiale en de normale verdeling, een reeks getallen doorrekenen in het rekenblad, een hypothesetoets, complexe getallen, matrices, stelsels en vectoren. Alle grafieken zijn nieuw getekend.",
+    link: { tekst: "Naar Beyond doorstroom", href: "/niveaus/beyond-doorstroom" },
+  },
+  {
+    datum: "30 november 2026",
     titel: "Wiskunde basis Beyond: examentraining analyse en statistiek",
     tekst:
       "Bij wiskunde basis in Beyond doorstroom staat een nieuw pittig hoofdstuk: Examentraining analyse en statistiek. Je oefent er dertig vragen in de vormen die op het examen terugkomen: een vergelijking grafisch oplossen en afronden op het gevraagde aantal cijfers na de komma, het drukste moment zoeken met de rekenapp, een functie koppelen aan de grafiek van haar afgeleide, de getallen van een sinus aflezen, een kruistabel en een kansboom, de normale verdeling omgekeerd gebruiken, kiezen welk histogram normaal verdeeld is en een reeks getallen doorrekenen in het rekenblad. Alle grafieken zijn nieuw getekend.",

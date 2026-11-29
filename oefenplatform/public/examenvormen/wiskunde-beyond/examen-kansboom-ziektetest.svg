@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Arial, sans-serif">
+<rect width="1000" height="640" fill="#fffdf7"/>
+<text x="500.0" y="36.0" font-size="22" text-anchor="middle" fill="#24331b" font-weight="bold">Een test op een zeldzame ziekte</text>
+<circle cx="90" cy="320" r="9" fill="#2f4a22"/>
+<line x1="99.0" y1="320.0" x2="275.0" y2="170.0" stroke="#2f4a22" stroke-width="3"/>
+<text x="179.0" y="231.0" font-size="20" text-anchor="middle" fill="#7a4b8c" font-weight="bold">0,02</text>
+<line x1="385.0" y1="170.0" x2="625.0" y2="95.0" stroke="#2f4a22" stroke-width="3"/>
+<text x="497.0" y="118.5" font-size="20" text-anchor="middle" fill="#7a4b8c" font-weight="bold">0,95</text>
+<line x1="385.0" y1="170.0" x2="625.0" y2="245.0" stroke="#2f4a22" stroke-width="3"/>
+<text x="497.0" y="237.5" font-size="20" text-anchor="middle" fill="#7a4b8c" font-weight="bold">0,05</text>
+<line x1="99.0" y1="320.0" x2="275.0" y2="470.0" stroke="#2f4a22" stroke-width="3"/>
+<text x="179.0" y="425.0" font-size="20" text-anchor="middle" fill="#7a4b8c" font-weight="bold">0,98</text>
+<line x1="385.0" y1="470.0" x2="625.0" y2="395.0" stroke="#2f4a22" stroke-width="3"/>
+<text x="497.0" y="418.5" font-size="20" text-anchor="middle" fill="#7a4b8c" font-weight="bold">0,10</text>
+<line x1="385.0" y1="470.0" x2="625.0" y2="545.0" stroke="#2f4a22" stroke-width="3"/>
+<text x="497.0" y="537.5" font-size="20" text-anchor="middle" fill="#7a4b8c" font-weight="bold">0,90</text>
+<rect x="275.0" y="148.0" width="110.0" height="44.0" rx="12" fill="#eef3e6" stroke="#2f4a22" stroke-width="2"/><text x="330.0" y="177.0" font-size="19" text-anchor="middle" fill="#24331b" font-weight="bold">ziek</text>
+<rect x="625.0" y="73.0" width="110.0" height="44.0" rx="12" fill="#eef3e6" stroke="#2f4a22" stroke-width="2"/><text x="680.0" y="102.0" font-size="19" text-anchor="middle" fill="#24331b" font-weight="bold">positief</text>
+<rect x="625.0" y="223.0" width="110.0" height="44.0" rx="12" fill="#eef3e6" stroke="#2f4a22" stroke-width="2"/><text x="680.0" y="252.0" font-size="19" text-anchor="middle" fill="#24331b" font-weight="bold">negatief</text>
+<rect x="275.0" y="448.0" width="110.0" height="44.0" rx="12" fill="#eef3e6" stroke="#2f4a22" stroke-width="2"/><text x="330.0" y="477.0" font-size="19" text-anchor="middle" fill="#24331b" font-weight="bold">niet ziek</text>
+<rect x="625.0" y="373.0" width="110.0" height="44.0" rx="12" fill="#eef3e6" stroke="#2f4a22" stroke-width="2"/><text x="680.0" y="402.0" font-size="19" text-anchor="middle" fill="#24331b" font-weight="bold">positief</text>
+<rect x="625.0" y="523.0" width="110.0" height="44.0" rx="12" fill="#eef3e6" stroke="#2f4a22" stroke-width="2"/><text x="680.0" y="552.0" font-size="19" text-anchor="middle" fill="#24331b" font-weight="bold">negatief</text>
+</svg>

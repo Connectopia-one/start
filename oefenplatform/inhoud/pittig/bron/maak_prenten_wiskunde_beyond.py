@@ -28,6 +28,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from beyond_wiskunde_themas import prentmaat as pm  # noqa: E402
 import beyond_wiskunde as basis  # noqa: E402
+import beyond_wiskunde_examen as examen  # noqa: E402
 
 UIT = pathlib.Path(__file__).resolve().parents[3] / "public" / "examenvormen" / "wiskunde-beyond"
 GROEN, DONKER, ACHTER, LIJN, RASTER = "#2f4a22", "#24331b", "#fffdf7", "#b9b29c", "#e7e2d2"
@@ -179,7 +180,7 @@ def teken(g):
 def main():
     UIT.mkdir(parents=True, exist_ok=True)
     n = 0
-    for naam, _ in basis.THEMAS:
+    for naam, _ in basis.THEMAS + examen.THEMAS:
         mod = importlib.import_module(f"beyond_wiskunde_themas.{naam}")
         for g in getattr(mod, "GRAFIEKEN", []):
             teken(g)

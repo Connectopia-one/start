@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Arial, sans-serif">
+<rect width="1000" height="640" fill="#fffdf7"/>
+<text x="500.0" y="30.0" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">Drie histogrammen</text>
+<rect x="25" y="70" width="300" height="520" rx="10" fill="#ffffff" stroke="#b9b29c" stroke-width="2"/>
+<line x1="51.4" y1="104" x2="51.4" y2="576" stroke="#e7e2d2"/>
+<line x1="76.1" y1="104" x2="76.1" y2="576" stroke="#e7e2d2"/>
+<line x1="100.8" y1="104" x2="100.8" y2="576" stroke="#e7e2d2"/>
+<line x1="125.5" y1="104" x2="125.5" y2="576" stroke="#e7e2d2"/>
+<line x1="150.3" y1="104" x2="150.3" y2="576" stroke="#e7e2d2"/>
+<line x1="175.0" y1="104" x2="175.0" y2="576" stroke="#e7e2d2"/>
+<line x1="199.7" y1="104" x2="199.7" y2="576" stroke="#e7e2d2"/>
+<line x1="224.5" y1="104" x2="224.5" y2="576" stroke="#e7e2d2"/>
+<line x1="249.2" y1="104" x2="249.2" y2="576" stroke="#e7e2d2"/>
+<line x1="273.9" y1="104" x2="273.9" y2="576" stroke="#e7e2d2"/>
+<line x1="298.6" y1="104" x2="298.6" y2="576" stroke="#e7e2d2"/>
+<line x1="39" y1="576.0" x2="311" y2="576.0" stroke="#e7e2d2"/>
+<line x1="39" y1="523.6" x2="311" y2="523.6" stroke="#e7e2d2"/>
+<line x1="39" y1="471.1" x2="311" y2="471.1" stroke="#e7e2d2"/>
+<line x1="39" y1="418.7" x2="311" y2="418.7" stroke="#e7e2d2"/>
+<line x1="39" y1="366.2" x2="311" y2="366.2" stroke="#e7e2d2"/>
+<line x1="39" y1="313.8" x2="311" y2="313.8" stroke="#e7e2d2"/>
+<line x1="39" y1="261.3" x2="311" y2="261.3" stroke="#e7e2d2"/>
+<line x1="39" y1="208.9" x2="311" y2="208.9" stroke="#e7e2d2"/>
+<line x1="39" y1="156.4" x2="311" y2="156.4" stroke="#e7e2d2"/>
+<line x1="39" y1="104.0" x2="311" y2="104.0" stroke="#e7e2d2"/>
+<rect x="51.4" y="549.8" width="24.7" height="26.2" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="76.1" y="502.6" width="24.7" height="73.4" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="100.8" y="408.2" width="24.7" height="167.8" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="125.5" y="271.8" width="24.7" height="304.2" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="150.3" y="151.2" width="24.7" height="424.8" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="175.0" y="161.7" width="24.7" height="414.3" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="199.7" y="282.3" width="24.7" height="293.7" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="224.5" y="418.7" width="24.7" height="157.3" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="249.2" y="507.8" width="24.7" height="68.2" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="273.9" y="555.0" width="24.7" height="21.0" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<line x1="39" y1="576.0" x2="311" y2="576.0" stroke="#24331b" stroke-width="2"/>
+<circle cx="47" cy="90" r="15" fill="#b5651d"/>
+<text x="47.0" y="96.0" font-size="17" text-anchor="middle" fill="#fff" font-weight="bold">A</text>
+<text x="187.0" y="96.0" font-size="15" text-anchor="middle" fill="#24331b">Gewicht van 500 broden</text>
+<rect x="350" y="70" width="300" height="520" rx="10" fill="#ffffff" stroke="#b9b29c" stroke-width="2"/>
+<line x1="376.4" y1="104" x2="376.4" y2="576" stroke="#e7e2d2"/>
+<line x1="401.1" y1="104" x2="401.1" y2="576" stroke="#e7e2d2"/>
+<line x1="425.8" y1="104" x2="425.8" y2="576" stroke="#e7e2d2"/>
+<line x1="450.5" y1="104" x2="450.5" y2="576" stroke="#e7e2d2"/>
+<line x1="475.3" y1="104" x2="475.3" y2="576" stroke="#e7e2d2"/>
+<line x1="500.0" y1="104" x2="500.0" y2="576" stroke="#e7e2d2"/>
+<line x1="524.7" y1="104" x2="524.7" y2="576" stroke="#e7e2d2"/>
+<line x1="549.5" y1="104" x2="549.5" y2="576" stroke="#e7e2d2"/>
+<line x1="574.2" y1="104" x2="574.2" y2="576" stroke="#e7e2d2"/>
+<line x1="598.9" y1="104" x2="598.9" y2="576" stroke="#e7e2d2"/>
+<line x1="623.6" y1="104" x2="623.6" y2="576" stroke="#e7e2d2"/>
+<line x1="364" y1="576.0" x2="636" y2="576.0" stroke="#e7e2d2"/>
+<line x1="364" y1="523.6" x2="636" y2="523.6" stroke="#e7e2d2"/>
+<line x1="364" y1="471.1" x2="636" y2="471.1" stroke="#e7e2d2"/>
+<line x1="364" y1="418.7" x2="636" y2="418.7" stroke="#e7e2d2"/>
+<line x1="364" y1="366.2" x2="636" y2="366.2" stroke="#e7e2d2"/>
+<line x1="364" y1="313.8" x2="636" y2="313.8" stroke="#e7e2d2"/>
+<line x1="364" y1="261.3" x2="636" y2="261.3" stroke="#e7e2d2"/>
+<line x1="364" y1="208.9" x2="636" y2="208.9" stroke="#e7e2d2"/>
+<line x1="364" y1="156.4" x2="636" y2="156.4" stroke="#e7e2d2"/>
+<line x1="364" y1="104.0" x2="636" y2="104.0" stroke="#e7e2d2"/>
+<rect x="376.4" y="313.8" width="24.7" height="262.2" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="401.1" y="292.8" width="24.7" height="283.2" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="425.8" y="324.3" width="24.7" height="251.7" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="450.5" y="303.3" width="24.7" height="272.7" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="475.3" y="308.5" width="24.7" height="267.5" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="500.0" y="319.0" width="24.7" height="257.0" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="524.7" y="298.0" width="24.7" height="278.0" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="549.5" y="313.8" width="24.7" height="262.2" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="574.2" y="329.5" width="24.7" height="246.5" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="598.9" y="303.3" width="24.7" height="272.7" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<line x1="364" y1="576.0" x2="636" y2="576.0" stroke="#24331b" stroke-width="2"/>
+<circle cx="372" cy="90" r="15" fill="#b5651d"/>
+<text x="372.0" y="96.0" font-size="17" text-anchor="middle" fill="#fff" font-weight="bold">B</text>
+<text x="512.0" y="96.0" font-size="15" text-anchor="middle" fill="#24331b">Laatste cijfer van een gsm-nummer</text>
+<rect x="675" y="70" width="300" height="520" rx="10" fill="#ffffff" stroke="#b9b29c" stroke-width="2"/>
+<line x1="701.4" y1="104" x2="701.4" y2="576" stroke="#e7e2d2"/>
+<line x1="726.1" y1="104" x2="726.1" y2="576" stroke="#e7e2d2"/>
+<line x1="750.8" y1="104" x2="750.8" y2="576" stroke="#e7e2d2"/>
+<line x1="775.5" y1="104" x2="775.5" y2="576" stroke="#e7e2d2"/>
+<line x1="800.3" y1="104" x2="800.3" y2="576" stroke="#e7e2d2"/>
+<line x1="825.0" y1="104" x2="825.0" y2="576" stroke="#e7e2d2"/>
+<line x1="849.7" y1="104" x2="849.7" y2="576" stroke="#e7e2d2"/>
+<line x1="874.5" y1="104" x2="874.5" y2="576" stroke="#e7e2d2"/>
+<line x1="899.2" y1="104" x2="899.2" y2="576" stroke="#e7e2d2"/>
+<line x1="923.9" y1="104" x2="923.9" y2="576" stroke="#e7e2d2"/>
+<line x1="948.6" y1="104" x2="948.6" y2="576" stroke="#e7e2d2"/>
+<line x1="689" y1="576.0" x2="961" y2="576.0" stroke="#e7e2d2"/>
+<line x1="689" y1="523.6" x2="961" y2="523.6" stroke="#e7e2d2"/>
+<line x1="689" y1="471.1" x2="961" y2="471.1" stroke="#e7e2d2"/>
+<line x1="689" y1="418.7" x2="961" y2="418.7" stroke="#e7e2d2"/>
+<line x1="689" y1="366.2" x2="961" y2="366.2" stroke="#e7e2d2"/>
+<line x1="689" y1="313.8" x2="961" y2="313.8" stroke="#e7e2d2"/>
+<line x1="689" y1="261.3" x2="961" y2="261.3" stroke="#e7e2d2"/>
+<line x1="689" y1="208.9" x2="961" y2="208.9" stroke="#e7e2d2"/>
+<line x1="689" y1="156.4" x2="961" y2="156.4" stroke="#e7e2d2"/>
+<line x1="689" y1="104.0" x2="961" y2="104.0" stroke="#e7e2d2"/>
+<rect x="701.4" y="555.0" width="24.7" height="21.0" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="726.1" y="534.0" width="24.7" height="42.0" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="750.8" y="513.1" width="24.7" height="62.9" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="775.5" y="481.6" width="24.7" height="94.4" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="800.3" y="439.6" width="24.7" height="136.4" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="825.0" y="387.2" width="24.7" height="188.8" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="849.7" y="313.8" width="24.7" height="262.2" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="874.5" y="229.9" width="24.7" height="346.1" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="899.2" y="135.5" width="24.7" height="440.5" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<rect x="923.9" y="261.3" width="24.7" height="314.7" fill="#cfe0c3" stroke="#2f4a22" stroke-width="2"/>
+<line x1="689" y1="576.0" x2="961" y2="576.0" stroke="#24331b" stroke-width="2"/>
+<circle cx="697" cy="90" r="15" fill="#b5651d"/>
+<text x="697.0" y="96.0" font-size="17" text-anchor="middle" fill="#fff" font-weight="bold">C</text>
+<text x="837.0" y="96.0" font-size="15" text-anchor="middle" fill="#24331b">Leeftijd bij overlijden</text>
+</svg>
