@@ -41,6 +41,14 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "29 november 2026",
+    titel: "Tekeningen en schilderijen bij vijf vakken van Boost doorstroom",
+    tekst:
+      "Ook economie, wiskunde, wiskunde basis, kunstbeschouwing en filosofie, en sociale en gedragswetenschappen in Boost doorstroom krijgen nu bij een paar vragen een tekening of een schilderij. Je ziet bijvoorbeeld een factuur, een T-rekening, een grafiek met vraag en aanbod, een ladder tegen een muur, een venndiagram, een kerk met luchtbogen, een kleurcirkel of een schilderij van Rubens. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",
+    opVraag: true,
+    link: { tekst: "Naar Boost doorstroom", href: "/niveaus/boost-doorstroom" },
+  },
+  {
+    datum: "29 november 2026",
     titel: "Beyond dubbele finaliteit: alle vakken van commerciële organisatie",
     tekst:
       "Wie commerciële organisatie volgt, vindt nu ook de vier richtingsvakken in Beyond dubbele finaliteit. Samenleving en economie is hetzelfde als in doorstroom. Economie (algemene economie) is een lichtere versie van doorstroom, met een nieuw hoofdstuk over handelsbelemmeringen. Bedrijfseconomie en boekhouden bevat boekhouden, belastingen, strategie, kerncijfers en vier nieuwe hoofdstukken over marktonderzoek, verkoop, prijs, distributie, promotie en de regels voor handelaars. Commercieel project oefent wat je nodig hebt voor het praktijkexamen: het ERP-pakket Odoo, offertes en facturen, leads in het CRM, betalingen opvolgen, klachten, klanttevredenheid, Word en Excel. Elk vak heeft pittige vragen, een uitdaging, bundels om af te drukken en een niveau in de begrippenarena. Bij commercieel project lees je ook hoe je Odoo gratis zelf uitprobeert.",

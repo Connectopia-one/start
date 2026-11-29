@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<path d="M100,380 L100,150 L180,150 M260,150 L380,150 M460,150 L580,150 M640,150 L700,150 L700,380 L100,380" fill="none" stroke="#24331b" stroke-width="5" stroke-linejoin="round" />
+<circle cx="180" cy="150" r="7" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<circle cx="260" cy="150" r="7" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<line x1="180" y1="150" x2="250" y2="114" stroke="#24331b" stroke-width="5" stroke-linecap="round"/>
+<text x="220" y="192" font-size="22" text-anchor="middle" fill="#24331b" font-weight="bold">hoofdschakelaar</text>
+<circle cx="380" cy="150" r="7" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<circle cx="460" cy="150" r="7" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<line x1="380" y1="150" x2="450" y2="114" stroke="#24331b" stroke-width="5" stroke-linecap="round"/>
+<text x="420" y="192" font-size="22" text-anchor="middle" fill="#24331b" font-weight="bold">wandschakelaar</text>
+<circle cx="610" cy="150" r="34" fill="#fff7c2" stroke="#24331b" stroke-width="4" />
+<line x1="586" y1="126" x2="634" y2="174" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="586" y1="174" x2="634" y2="126" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<rect x="330" y="355" width="140" height="50" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<line x1="370" y1="345" x2="370" y2="415" stroke="#24331b" stroke-width="5" stroke-linecap="round"/>
+<line x1="400" y1="360" x2="400" y2="400" stroke="#24331b" stroke-width="9" stroke-linecap="round"/>
+<text x="610" y="260" font-size="52" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

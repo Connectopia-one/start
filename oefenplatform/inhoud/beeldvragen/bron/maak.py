@@ -33,6 +33,10 @@ VAKKEN = [  # module, importbestand (vanaf inhoud/)
     ("ak_start", "start/aardrijkskunde.json"),
     ("gs_start", "start/geschiedenis.json"),
     ("wt_start", "start/wetenschap-en-techniek.json"),
+    ("ec_boost", "boost-doorstroom/economie.json"),
+    ("wi_boost", "boost-doorstroom/wiskunde-gevorderd.json"),
+    ("kf_boost", "boost-doorstroom/kunstbeschouwing-en-filosofie.json"),
+    ("sgw_boost", "boost-doorstroom/sociale-en-gedragswetenschappen.json"),
 ]
 
 

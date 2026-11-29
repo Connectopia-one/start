@@ -998,3 +998,165 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
   - bron: Thomas Heins, CC BY 4.0, verkleind, https://commons.wikimedia.org/wiki/File:Dandelion_seeds_on_a_black.jpg
   - vraag: Hoe verspreiden planten hun zaden?
 
+## boost-doorstroom/economie.json
+
+- De economische kringloop — deel 1, vraag 11: `kringloop-leeg.svg` — Gezinnen en bedrijven met twee stromen die rondlopen, zonder uitleg bij de pijlen
+  - vraag: Waarom heet het een kringloop en geen rechte lijn?
+- De economische kringloop — deel 2, vraag 14: `inkomen-verdelen.svg` — Een balk van 2 500 euro loon, met stukken voor belasting en sparen en een vraagteken voor wat overblijft
+  - vraag: Een gezin krijgt 2 500 euro loon, betaalt 600 euro belasting en spaart 300 euro. Hoeveel blijft er over om te besteden?
+- Productie, toegevoegde waarde en het bbp — deel 1, vraag 14: `haven-winkel.svg` — Een vrachtwagen rijdt goederen van een haven met containers naar een winkel
+  - vraag: Een transportbedrijf dat goederen van de haven naar een winkel brengt, voegt waarde toe.
+- Productie, toegevoegde waarde en het bbp — deel 2, vraag 5: `bbp-per-inwoner.svg` — Een land met 600 miljard euro productie en 12 miljoen inwoners, en een vraagteken per inwoner
+  - vraag: Een land heeft een bbp van 600 miljard euro en 12 miljoen inwoners. Hoe groot is het bbp per capita?
+- Economische groei, welvaart en welzijn — deel 1, vraag 20: `twee-landen-groei.svg` — Twee staven: land A met 40 000 euro per inwoner, land B met 4 000 euro, en bij allebei +3 %
+  - vraag: Twee landen groeien allebei met 3 %. Land A heeft een bbp per capita van 40 000 euro, land B van 4 000 euro. Wat kan je zeggen?
+- Nut, preferentie en de indifferentiecurve — deel 2, vraag 7: `indifferentie-A-B.svg` — Twee bolle indifferentiecurven; punt A ligt op de hoogste, punt B op de laagste
+  - vraag: Punt A ligt op een hogere indifferentiecurve dan punt B. Wat betekent dat?
+- De budgetlijn en de optimale goederencombinatie — deel 1, vraag 12: `budgetlijn-snijpunt.svg` — Een budgetlijn: 100 euro, x kost 10 euro, y kost 20 euro; vraagteken waar de lijn de y-as snijdt
+  - vraag: Een consument heeft 100 euro, goed x kost 10 euro en goed y 20 euro. Waar snijdt de budgetlijn de verticale as van y?
+- De budgetlijn en de optimale goederencombinatie — deel 2, vraag 8: `budget-raakpunt.svg` — Een budgetlijn die een indifferentiecurve in één punt raakt; bij dat punt staat een vraagteken
+  - vraag: Hoe noem je het punt waar de budgetlijn de hoogst bereikbare indifferentiecurve raakt? Schrijf één woord.
+- Productiefactoren, productiefunctie en meeropbrengsten — deel 2, vraag 20: `schaal-verdubbelen.svg` — Links een serre met één machine en twee werkers, rechts twee machines en vier werkers; de opbrengst is een vraagteken
+  - vraag: Een tuinbedrijf verdubbelt op lange termijn zijn machines én zijn personeel, en de productie stijgt met meer dan het dubbele. Hoe heet dat?
+- De kosten- en de opbrengstencurven — deel 1, vraag 5: `kosten-blokken.svg` — Constante kosten 2 000 euro, 6 euro per stuk, 500 stuks; de totale kosten zijn een vraagteken
+  - vraag: Een bedrijf heeft 2 000 euro constante kosten en 6 euro variabele kost per stuk. Hoe groot zijn TK bij 500 stuks?
+- De kosten- en de opbrengstencurven — deel 2, vraag 19: `kosten-opbrengsten-assen.svg` — Eén grafiek met een stijgende rechte en een bolle kostencurve door elkaar, zonder namen
+  - vraag: Waarom tekent men de kosten- en de opbrengstencurven in dezelfde grafiek?
+- De optimale productiegrootte en winstmaximalisatie — deel 1, vraag 8: `tabel-mk.svg` — Een tabel met de marginale kost bij 5, 6 en 7 stuks, en de prijs van 10 euro
+  - vraag: Een tabel: bij 5 stuks is MK 8 euro, bij 6 stuks 10 euro, bij 7 stuks 13 euro. De prijs is 10 euro. Wat is de optimale hoeveelheid?
+- De optimale productiegrootte en winstmaximalisatie — deel 2, vraag 14: `winst-rechthoek.svg` — Een grafiek met de prijs 15 euro, de gemiddelde kost 13 euro en 2 000 stuks; de winst is een vraagteken
+  - vraag: Een bedrijf maakt 2 000 stuks, de prijs is 15 euro en GK is 13 euro. Hoe groot is de totale winst?
+- De markt met volkomen concurrentie en de overheid — deel 1, vraag 4: `vraag-aanbod-kruis.svg` — Een dalende vraagcurve en een stijgende aanbodcurve die elkaar snijden; bij de prijs staat een vraagteken
+  - vraag: De vraag is Qv = 200 − 4P en het aanbod Qa = 20 + 2P. Wat is de evenwichtsprijs?
+- De markt met volkomen concurrentie en de overheid — deel 2, vraag 13: `maximumprijs.svg` — Vraag en aanbod snijden bij 10 euro; een rode lijn op 7 euro is de maximumprijs
+  - vraag: Het evenwicht ligt bij 10 euro. De overheid legt een maximumprijs van 7 euro op. Wat gebeurt er?
+- Internationale handel en handelsbelemmeringen — deel 1, vraag 13: `handelsbalans.svg` — Een land met een pijl uitvoer van 320 miljard euro en een pijl invoer van 290 miljard euro
+  - vraag: Een land voerde voor 320 miljard euro uit en voor 290 miljard euro in. Wat is de handelsbalans?
+- Internationale handel en handelsbelemmeringen — deel 1, vraag 14: `aardrijkskunde-boost/foto-haven.webp` (hergebruikt uit een ander vak)
+  - vraag: België is een kleine open economie: de uitvoer is groot in verhouding tot het bbp.
+- De balans en de resultatenrekening — deel 1, vraag 9: `balans-leeg.svg` — Een lege balans met een linker- en een rechterkant; een lening op tien jaar met een vraagteken
+  - vraag: Waar staat een lening op tien jaar op de balans?
+- De balans en de resultatenrekening — deel 2, vraag 8: `bedrijfsresultaat.svg` — Twee staven: bedrijfsopbrengsten 500 000 euro en bedrijfskosten 440 000 euro, met een vraagteken ertussen
+  - vraag: Een bedrijf heeft 500 000 euro bedrijfsopbrengsten en 440 000 euro bedrijfskosten. Wat is het bedrijfsresultaat?
+- Dubbel boekhouden: redeneerschema, journaal en grootboek — deel 1, vraag 14: `t-rekening-vraag.svg` — Een lege T-rekening met D en C, voor de aankoop van handelsgoederen op factuur
+  - vraag: Een bedrijf koopt handelsgoederen op factuur. Welke rekening komt in het debet?
+- Dubbel boekhouden: redeneerschema, journaal en grootboek — deel 2, vraag 13: `factuur-btw.svg` — Een factuur met 2 000 euro goederen en 21 % btw; het totaal is een vraagteken
+  - vraag: Je verkoopt voor 2 000 euro goederen met 21 procent btw. Wat is het factuurtotaal?
+- Facturen, kortingen en btw — deel 1, vraag 20: `factuur-kortingen.svg` — Een factuur met brutoprijs, handelskorting en financiële korting; de maatstaf van heffing is een vraagteken
+  - vraag: De brutoprijs is 1 000 euro, met 10 procent handelskorting en daarna 2 procent financiële korting. Wat is de maatstaf van heffing?
+- Facturen, kortingen en btw — deel 2, vraag 17: `factuur-verpakking.svg` — Een factuur met 500 euro goederen, 21 % btw en 60 euro terugstuurbare verpakking; het totaal is een vraagteken
+  - vraag: Een factuur vermeldt 500 euro goederen, 21 procent btw en 60 euro terugstuurbare verpakking. Wat is het totaal?
+- Bedrijfsstrategie: missie, visie, SWOT en stakeholders — deel 2, vraag 8: `swot-leeg.svg` — Een leeg SWOT-raster met vier vakken S, W, O en T; een bakker met een geheim recept
+  - vraag: Een bakker heeft een recept dat niemand anders heeft. Wat is dat in een SWOT?
+- Marktonderzoek, doelgroep en de marketingmix — deel 1, vraag 20: `enquete-cijfer.svg` — Een formulier waarop een klant de service een cijfer van 1 tot 10 geeft
+  - vraag: Een winkel vraagt vijftig klanten een cijfer van 1 tot 10 voor de service. Welk soort onderzoek is dat?
+- Producten, merken, prijsstrategie en distributie — deel 2, vraag 5: `levenscyclus.svg` — De curve van de verkoop van een product door de tijd, met vier fasen zonder namen; bij het steilste stuk staat een vraagteken
+  - vraag: Hoe noem je de fase van de productlevenscyclus waarin de verkoop het snelst stijgt?
+
+## boost-doorstroom/wiskunde-gevorderd.json
+
+- Een opgave aanpakken: van context naar wiskunde — deel 1, vraag 12: `ladder-muur.svg` — Een ladder staat schuin tegen een muur
+  - vraag: Een opgave geeft een tekening met een ladder tegen een muur. Wat doe je eerst?
+- Een opgave aanpakken: van context naar wiskunde — deel 2, vraag 7: `toren-kijkhoek.svg` — Iemand kijkt naar de top van een toren; de afstand en de kijkhoek zijn gegeven, de hoogte is een vraagteken
+  - vraag: Een opgave vraagt de hoogte van een toren uit de kijkhoek en de afstand. Welk plan past?
+- Logica: symbolen, waarheidstabellen en poorten — deel 2, vraag 7: `lamp-twee-schakelaars.svg` — Een lamp met twee schakelaars na elkaar in dezelfde kring
+  - vraag: Een lamp brandt alleen als de hoofdschakelaar én de wandschakelaar aan staan. Welke poort past?
+- Logica: symbolen, waarheidstabellen en poorten — deel 2, vraag 8: `alarm-deur-raam.svg` — Een huis met een deur en een raam die allebei met een alarmbel verbonden zijn
+  - vraag: Een alarm gaat af als de deur opengaat of als het raam opengaat. Welke poort past?
+- Ordenen, afronden, intervallen en wetenschappelijke notatie — deel 1, vraag 13: `weegschaal-2-5.svg` — Een digitale weegschaal die 2,5 kg toont
+  - vraag: Een weegschaal geeft \(2{,}5\) kilogram en rondt af op honderd gram. Tussen welke waarden ligt het echte gewicht?
+- Ordenen, afronden, intervallen en wetenschappelijke notatie — deel 2, vraag 11: `aarde-zon.svg` — De zon en de aarde met een pijl ertussen van 1,5 · 10¹¹ meter; in kilometer is een vraagteken
+  - vraag: De afstand aarde-zon is ongeveer \(1{,}5 \cdot 10^{11}\) meter. Hoeveel kilometer is dat?
+- Rechten, vlakken en gelijkvormigheid — deel 1, vraag 13: `balk.svg` — Een balk in perspectief, met de verborgen ribben in stippellijn
+  - vraag: Hoeveel ribben heeft een balk?
+- Rechten, vlakken en gelijkvormigheid — deel 2, vraag 5: `kaart-8cm.svg` — Een stukje landkaart met schaal 1 : 25 000; een weg meet 8 cm op de kaart
+  - vraag: Op een kaart met schaal \(1 : 25\,000\) meet een weg \(8\) centimeter. Hoe lang is die weg in het echt?
+- Pythagoras en de rechthoekige driehoek — deel 1, vraag 6: `ladder-5-3.svg` — Een ladder van 5 m tegen een muur, de voet 3 m van de muur; de hoogte is een vraagteken
+  - vraag: Een ladder van \(5\) meter staat met de voet \(3\) meter van de muur. Hoe hoog reikt hij?
+- Pythagoras en de rechthoekige driehoek — deel 2, vraag 4: `boom-kijkhoek.svg` — Iemand kijkt onder een hoek naar de top van een boom; de afstand tot de boom is gekend
+  - vraag: Je kent de kijkhoek naar de top van een boom en je afstand tot de boom. Welk goniometrisch getal gebruik je?
+- Sinusregel, cosinusregel en vectoren — deel 1, vraag 11: `landmeters-boom.svg` — Twee landmeters staan 200 m uit elkaar en meten elk een hoek naar dezelfde boom aan de overkant van een rivier
+  - vraag: Twee landmeters staan \(200\) meter uit elkaar en meten elk de hoek naar dezelfde boom. Wat kunnen ze berekenen?
+- Sinusregel, cosinusregel en vectoren — deel 2, vraag 9: `vector-a-b.svg` — Een rooster met de punten A(1, 2) en B(4, 7) en een pijl van A naar B
+  - vraag: A ligt op \((1, 2)\) en B op \((4, 7)\). Wat zijn de coördinaten van de vector van A naar B?
+- Stelsels en tweedegraadsvergelijkingen — deel 1, vraag 19: `evenwijdige-rechten.svg` — Twee evenwijdige rechten in een assenstelsel
+  - vraag: Twee evenwijdige rechten die niet samenvallen: hoe noem je dat stelsel?
+- Stelsels en tweedegraadsvergelijkingen — deel 2, vraag 20: `rechthoek-40.svg` — Een rechthoek met oppervlakte 40 m²; de lengte is 3 m meer dan de breedte, de breedte is een vraagteken
+  - vraag: Een rechthoek is \(3\) m langer dan breed en heeft \(40\) m² oppervlakte. Hoe breed is hij in meter?
+- Functies en de rechte — deel 1, vraag 11: `tabel-4-7-10.svg` — Een tabel met x = 1, 2, 3 en de waarden 4, 7, 10
+  - vraag: Een tabel geeft bij \(x = 1, 2, 3\) de waarden \(4\), \(7\), \(10\). Wat voor groei is dat?
+- Functies en de rechte — deel 2, vraag 9: `fietser-5km.svg` — Een fietser die al 5 km ver is en aan 18 km per uur verder rijdt
+  - vraag: Een fietser rijdt aan \(18\) kilometer per uur en is al \(5\) kilometer ver. Welk voorschrift hoort bij de afgelegde weg?
+- De parabool, transformaties en functiekenmerken — deel 1, vraag 12: `parabool-nulwaarden.svg` — Een parabool die de x-as snijdt in -2 en 6; bij de symmetrieas staat een vraagteken
+  - vraag: Een parabool heeft nulwaarden \(-2\) en \(6\). Waar ligt haar symmetrieas?
+- Telproblemen met boom- en venndiagram — deel 1, vraag 10: `menu-3-4-2.svg` — Een menukaart met 3 voorgerechten, 4 hoofdgerechten en 2 desserts
+  - vraag: Een menu heeft 3 voorgerechten, 4 hoofdgerechten en 2 desserts. Hoeveel menu's kan je samenstellen?
+- Telproblemen met boom- en venndiagram — deel 2, vraag 5: `venn-25-sport.svg` — Een venndiagram voor een klas van 25: 14 voetbal, 11 zwemmen, 5 allebei
+  - vraag: In een klas van 25 doen er 14 aan voetbal en 11 aan zwemmen; 5 doen allebei. Hoeveel doen er minstens één van de twee?
+- Statistiek: voorstellingen, centrum en spreiding — deel 1, vraag 4: `wiskunde-spark/klas-fiets.svg` (hergebruikt uit een ander vak)
+  - vraag: Van 25 leerlingen komen er 10 met de fiets. Wat is de relatieve frequentie?
+- Misleiding met cijfers, en verbanden in een puntenwolk — deel 1, vraag 7: `staven-2023-weg.svg` — Een staafdiagram van de verkoop met 2022 en 2024 vlak naast elkaar, zonder 2023
+  - vraag: Een grafiek toont de verkoop van 2022 tot 2024 en laat 2023 weg. Waarom is dat misleidend?
+- Misleiding met cijfers, en verbanden in een puntenwolk — deel 2, vraag 10: `trendlijn-voorspellen.svg` — Een puntenwolk met een trendlijn die ver voorbij de laatste meting doorgetrokken is
+  - vraag: Waarom is het riskant om met een trendlijn ver buiten de gemeten waarden te voorspellen?
+- Getallen ordenen, afronden en intervallen — deel 2, vraag 19: `korting-vanaf-50.svg` — Een prijskaartje: korting vanaf 50 euro
+  - vraag: Een korting geldt vanaf \(50\) euro. Welk interval hoort bij het bedrag?
+- Logica: bewerkingen en waarheidstabellen — deel 2, vraag 13: `lamp-twee-schakelaars.svg` — Een lamp met twee schakelaars na elkaar in dezelfde kring
+  - vraag: Een lamp brandt enkel als twee schakelaars samen aan staan. Welke poort?
+- Ruimtefiguren, vlakke voorstellingen en vectoren — deel 1, vraag 14: `wiskunde-start/kubus-ribben.svg` (hergebruikt uit een ander vak)
+  - vraag: Hoeveel ribben heeft een kubus?
+- Ruimtefiguren, vlakke voorstellingen en vectoren — deel 2, vraag 20: `boot-stroming.svg` — Een boot vaart naar het noorden terwijl de stroming naar het oosten duwt
+  - vraag: Een boot vaart naar het noorden, de stroming duwt naar het oosten. Hoe vind je de werkelijke koers?
+- Schaalverandering en gelijkvormige figuren — deel 1, vraag 11: `kaart-4cm.svg` — Een stukje landkaart met schaal 1 : 25 000 en een lijntje van 4 cm
+  - vraag: Een kaart op schaal \(1 : 25\,000\). Hoeveel is \(4\) cm in het echt?
+- Schaalverandering en gelijkvormige figuren — deel 2, vraag 13: `stok-boom-schaduw.svg` — Een stok van 1 m met 1,5 m schaduw en een boom met 12 m schaduw; de hoogte van de boom is een vraagteken
+  - vraag: Een stok van \(1\) m geeft een schaduw van \(1{,}5\) m, een boom een schaduw van \(12\) m. Hoe hoog is de boom?
+- Pythagoras en de goniometrische verhoudingen — deel 1, vraag 15: `ladder-5-3.svg` — Een ladder van 5 m tegen een muur, de voet 3 m van de muur; de hoogte is een vraagteken
+  - vraag: Een ladder van \(5\) m staat met de voet \(3\) m van de muur. Hoe hoog reikt hij?
+- Pythagoras en de goniometrische verhoudingen — deel 2, vraag 17: `boom-45.svg` — Iemand staat 20 m van een boom en kijkt onder 45° naar de top
+  - vraag: Je staat \(20\) m van een boom en kijkt onder \(45^{\circ}\) naar de top. Hoe hoog is hij ongeveer?
+- Formules omvormen — deel 1, vraag 13: `driehoek-hoogte.svg` — Een driehoek met basis 6 en oppervlakte 12; de hoogte is een vraagteken
+  - vraag: Een driehoek heeft \(A = 12\) en \(b = 6\). Wat is \(h\)? Een getal.
+- Tweedegraadsvergelijkingen — deel 2, vraag 16: `rechthoek-40.svg` — Een rechthoek met oppervlakte 40 m²; de lengte is 3 m meer dan de breedte, de breedte is een vraagteken
+  - vraag: Een rechthoek heeft \(A = 40\) en de lengte is \(3\) meer dan de breedte. Hoe groot is de breedte? Een getal.
+- Het functiebegrip en de eerstegraadsfunctie — deel 2, vraag 10: `rechte-0-1-2-7.svg` — Een rechte door de punten (0, 1) en (2, 7) in een rooster
+  - vraag: Wat is \(a\) van de rechte door \((0, 1)\) en \((2, 7)\)?
+- Telproblemen en problemen oplossen — deel 1, vraag 18: `pincode.svg` — Een toetsenbord met de cijfers 0 tot 9 en een scherm met vier lege plaatsen
+  - vraag: Hoeveel pincodes van \(4\) cijfers bestaan er?
+- Gegevens weergeven en samenvatten — deel 1, vraag 17: `bus-20-50.svg` — Een bus, en een balk van 50 leerlingen waarvan er 20 met de bus komen
+  - vraag: \(20\) van de \(50\) leerlingen komen met de bus. Wat is de relatieve frequentie?
+- Verbanden tussen twee grootheden — deel 1, vraag 18: `lengte-schoenmaat.svg` — Een spreidingsdiagram van lengte en schoenmaat waarin de punten stijgen
+  - vraag: In een spreidingsdiagram van lengte en schoenmaat stijgen de punten. Wat betekent dat?
+
+## boost-doorstroom/kunstbeschouwing-en-filosofie.json
+
+- Kunst als deel van een cultuur — deel 2, vraag 11: `urinoir-museum.svg` — Een wit urinoir op een sokkel in een museumzaal, met een bordje en twee kijkers
+  - vraag: Een urinoir in een museum. Welk criterium is hier het sterkste argument?
+- De oorsprong van de westerse filosofie — deel 2, vraag 20: `snaren-lengte.svg` — Twee gespannen snaren: een hele snaar en een snaar die half zo lang is, met een muzieknootje bij elk
+  - vraag: Iemand verklaart muziek uit verhoudingen van snaarlengtes. Bij wie sluit hij aan?
+- Kunst van de prehistorie tot de middeleeuwen — deel 2, vraag 18: `kerk-luchtbogen.svg` — Doorsnede van een hoge kerk met spitse vensters en schuine steunbogen aan de buitenkant
+  - vraag: Hoe breng je een kerk met spitsbogen en luchtbogen thuis?
+- Richtvragen en de middelen van vormgeving — deel 2, vraag 17: `gevel-zuilen.svg` — Gevel in één kleur, streng symmetrisch, met een driehoekig fronton en zes zuilen
+  - vraag: Een gevel in één kleur, streng symmetrisch, met zuilen. Welke middelen benoem je?
+- Richtvragen en de middelen van vormgeving — deel 1, vraag 5: `kleurcirkel.svg` — Een kleurcirkel met twaalf vakken, zonder namen
+  - vraag: Welke kleuren noemt men primair? Noem er één.
+- Kunststromingen van de renaissance tot vandaag — deel 1, vraag 12: `foto-kruisoprichting.webp` (foto) — Peter Paul Rubens, De kruisoprichting (kathedraal van Antwerpen)
+  - bron: Peter Paul Rubens, Publiek domein, Wikimedia Commons (zelfde foto als bij geschiedenis Boost)
+  - vraag: De barok werd ook door de kerk gebruikt om te overtuigen.
+- Kunststromingen van de renaissance tot vandaag — deel 2, vraag 7: `foto-arenleesters.webp` (foto) — Jean-François Millet, De arenleesters
+  - bron: Jean-François Millet, Publiek domein (PD-Art), https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg
+  - vraag: Een schilderij van zware veldarbeid zonder opsmuk. Welke stroming?
+
+## boost-doorstroom/sociale-en-gedragswetenschappen.json
+
+- De cognitieve ontwikkeling volgens Piaget — deel 2, vraag 4: `an-bo-cis.svg` — Drie kinderen naast elkaar: An is groter dan Bo, Bo is groter dan Cis
+  - vraag: An is groter dan Bo, Bo is groter dan Cis. Een kind weet nu dat An groter is dan Cis. Wat is dat?
+- Sociale groepen en de typologie van Merton — deel 1, vraag 4: `bedrijf-200.svg` — Een groot bedrijfsgebouw met een bord '200 werknemers' en een rij mensen die binnengaan
+  - vraag: Een bedrijf met tweehonderd werknemers. Welke groep is dat?
+- Sociale groepen en de typologie van Merton — deel 1, vraag 17: `buren-feest.svg` — Een straat met huizen, een slinger met vlaggetjes en buren die samen tafels klaarzetten
+  - vraag: Een groep buren die samen een feest organiseert zonder statuten. Hoe deel je die in?
+- Cultuur en cultuuruitingen — deel 1, vraag 6: `vlag-logo.svg` — Links een vlag aan een mast, rechts een logo van een sportclub
+  - vraag: Een vlag of een logo. Welke cultuuruiting is dat?
+- Het zelfconcept: zelfbeeld en zelfwaardering — deel 1, vraag 6: `toets-9-op-10.svg` — Een rekentoets met 9 op 10 en een leerling die zegt: ik kan niks van rekenen
+  - vraag: Iemand kan goed rekenen maar zegt dat hij er niets van kan. Welk zelfbeeld is dat?
+

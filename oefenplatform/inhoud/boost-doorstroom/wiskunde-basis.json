@@ -902,7 +902,8 @@
             "\\(\\left]-\\infty, 50\\right[\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Vanaf \\(50\\) betekent dat \\(50\\) zelf meedoet. Vanaf méér dan \\(50\\) zou open zijn."
+          "uitleg": "Vanaf \\(50\\) betekent dat \\(50\\) zelf meedoet. Vanaf méér dan \\(50\\) zou open zijn.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/korting-vanaf-50.svg"
         },
         {
           "type": "meerkeuze",
@@ -1293,7 +1294,8 @@
             "geen poort"
           ],
           "antwoord": 0,
-          "uitleg": "Beide moeten \\(1\\) zijn. Dat is de en-poort, dus de conjunctie \\(\\wedge\\)."
+          "uitleg": "Beide moeten \\(1\\) zijn. Dat is de en-poort, dus de conjunctie \\(\\wedge\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/lamp-twee-schakelaars.svg"
         },
         {
           "type": "waarofniet",
@@ -1981,7 +1983,8 @@
             "\\(4\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(12\\) ribben, \\(6\\) zijvlakken en \\(8\\) hoekpunten."
+          "uitleg": "\\(12\\) ribben, \\(6\\) zijvlakken en \\(8\\) hoekpunten.",
+          "afbeelding_url": "/beeldvragen/wiskunde-start/kubus-ribben.svg"
         },
         {
           "type": "invultekst",
@@ -2275,7 +2278,8 @@
             "deel hun lengtes"
           ],
           "antwoord": 0,
-          "uitleg": "De somvector loopt schuin naar het noordoosten. Dat is de koers die de boot echt vaart."
+          "uitleg": "De somvector loopt schuin naar het noordoosten. Dat is de koers die de boot echt vaart.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/boot-stroming.svg"
         }
       ]
     },
@@ -2399,7 +2403,8 @@
             "\\(25\\) km"
           ],
           "antwoord": 0,
-          "uitleg": "\\(4 \\cdot 25\\,000 = 100\\,000\\) cm, en dat is \\(1\\,000\\) m of \\(1\\) km."
+          "uitleg": "\\(4 \\cdot 25\\,000 = 100\\,000\\) cm, en dat is \\(1\\,000\\) m of \\(1\\) km.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/kaart-4cm.svg"
         },
         {
           "type": "invultekst",
@@ -2649,7 +2654,8 @@
             "\\(6\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "De driehoeken zijn gelijkvormig: \\(\\frac{12}{1{,}5} = 8\\) en \\(1 \\cdot 8 = 8\\) m."
+          "uitleg": "De driehoeken zijn gelijkvormig: \\(\\frac{12}{1{,}5} = 8\\) en \\(1 \\cdot 8 = 8\\) m.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/stok-boom-schaduw.svg"
         },
         {
           "type": "meerkeuze",
@@ -2894,7 +2900,8 @@
             "\\(6\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "\\(25 - 9 = 16\\) en \\(\\sqrt{16} = 4\\)."
+          "uitleg": "\\(25 - 9 = 16\\) en \\(\\sqrt{16} = 4\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/ladder-5-3.svg"
         },
         {
           "type": "waarofniet",
@@ -3149,7 +3156,8 @@
             "\\(45\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\tan 45^{\\circ} = 1\\), dus de hoogte is gelijk aan de afstand. Je ooghoogte komt er nog bij."
+          "uitleg": "\\(\\tan 45^{\\circ} = 1\\), dus de hoogte is gelijk aan de afstand. Je ooghoogte komt er nog bij.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/boom-45.svg"
         },
         {
           "type": "meerkeuze",
@@ -3329,7 +3337,8 @@
             "4",
             "vier"
           ],
-          "uitleg": "\\(h = \\frac{2 \\cdot 12}{6} = 4\\)."
+          "uitleg": "\\(h = \\frac{2 \\cdot 12}{6} = 4\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/driehoek-hoogte.svg"
         },
         {
           "type": "waarofniet",
@@ -4928,7 +4937,8 @@
             "vijf",
             "5 cm"
           ],
-          "uitleg": "\\(b(b + 3) = 40\\) geeft \\(5 \\cdot 8 = 40\\). De andere oplossing is \\(-8\\) en die valt weg."
+          "uitleg": "\\(b(b + 3) = 40\\) geeft \\(5 \\cdot 8 = 40\\). De andere oplossing is \\(-8\\) en die valt weg.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/rechthoek-40.svg"
         },
         {
           "type": "meerkeuze",
@@ -5319,7 +5329,8 @@
             "\\(0{,}5\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\frac{7 - 1}{2 - 0} = \\frac{6}{2} = 3\\)."
+          "uitleg": "\\(\\frac{7 - 1}{2 - 0} = \\frac{6}{2} = 3\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/rechte-0-1-2-7.svg"
         },
         {
           "type": "meerkeuze",
@@ -6091,7 +6102,8 @@
             "\\(1\\,000\\) in totaal"
           ],
           "antwoord": 0,
-          "uitleg": "\\(10^{4} = 10\\,000\\). Elk cijfer mag opnieuw gebruikt worden."
+          "uitleg": "\\(10^{4} = 10\\,000\\). Elk cijfer mag opnieuw gebruikt worden.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/pincode.svg"
         },
         {
           "type": "meerkeuze",
@@ -6530,7 +6542,8 @@
             "\\(50\\,\\%\\) ervan"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\frac{20}{50} = 0{,}4\\), dus \\(40\\,\\%\\)."
+          "uitleg": "\\(\\frac{20}{50} = 0{,}4\\), dus \\(40\\,\\%\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/bus-20-50.svg"
         },
         {
           "type": "meerkeuze",
@@ -6998,7 +7011,8 @@
             "de meting is verkeerd gebeurd"
           ],
           "antwoord": 0,
-          "uitleg": "Een positief verband, en hier ook een dat je logisch kan verklaren."
+          "uitleg": "Een positief verband, en hier ook een dat je logisch kan verklaren.",
+          "afbeelding_url": "/beeldvragen/wiskunde-boost/lengte-schoenmaat.svg"
         },
         {
           "type": "meerkeuze",

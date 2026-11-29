@@ -893,5 +893,231 @@
       "6": "/beeldvragen/wetenschap-start/foto-aardbeiplant.webp",
       "8": "/beeldvragen/wetenschap-start/foto-stek-in-water.webp"
     }
+  },
+  "boost-doorstroom/economie.json": {
+    "De economische kringloop — deel 1": {
+      "10": "/beeldvragen/economie-boost/kringloop-leeg.svg"
+    },
+    "De economische kringloop — deel 2": {
+      "13": "/beeldvragen/economie-boost/inkomen-verdelen.svg"
+    },
+    "Productie, toegevoegde waarde en het bbp — deel 1": {
+      "13": "/beeldvragen/economie-boost/haven-winkel.svg"
+    },
+    "Productie, toegevoegde waarde en het bbp — deel 2": {
+      "4": "/beeldvragen/economie-boost/bbp-per-inwoner.svg"
+    },
+    "Economische groei, welvaart en welzijn — deel 1": {
+      "19": "/beeldvragen/economie-boost/twee-landen-groei.svg"
+    },
+    "Nut, preferentie en de indifferentiecurve — deel 2": {
+      "6": "/beeldvragen/economie-boost/indifferentie-A-B.svg"
+    },
+    "De budgetlijn en de optimale goederencombinatie — deel 1": {
+      "11": "/beeldvragen/economie-boost/budgetlijn-snijpunt.svg"
+    },
+    "De budgetlijn en de optimale goederencombinatie — deel 2": {
+      "7": "/beeldvragen/economie-boost/budget-raakpunt.svg"
+    },
+    "Productiefactoren, productiefunctie en meeropbrengsten — deel 2": {
+      "19": "/beeldvragen/economie-boost/schaal-verdubbelen.svg"
+    },
+    "De kosten- en de opbrengstencurven — deel 1": {
+      "4": "/beeldvragen/economie-boost/kosten-blokken.svg"
+    },
+    "De kosten- en de opbrengstencurven — deel 2": {
+      "18": "/beeldvragen/economie-boost/kosten-opbrengsten-assen.svg"
+    },
+    "De optimale productiegrootte en winstmaximalisatie — deel 1": {
+      "7": "/beeldvragen/economie-boost/tabel-mk.svg"
+    },
+    "De optimale productiegrootte en winstmaximalisatie — deel 2": {
+      "13": "/beeldvragen/economie-boost/winst-rechthoek.svg"
+    },
+    "De markt met volkomen concurrentie en de overheid — deel 1": {
+      "3": "/beeldvragen/economie-boost/vraag-aanbod-kruis.svg"
+    },
+    "De markt met volkomen concurrentie en de overheid — deel 2": {
+      "12": "/beeldvragen/economie-boost/maximumprijs.svg"
+    },
+    "Internationale handel en handelsbelemmeringen — deel 1": {
+      "12": "/beeldvragen/economie-boost/handelsbalans.svg",
+      "13": "/beeldvragen/aardrijkskunde-boost/foto-haven.webp"
+    },
+    "De balans en de resultatenrekening — deel 1": {
+      "8": "/beeldvragen/economie-boost/balans-leeg.svg"
+    },
+    "De balans en de resultatenrekening — deel 2": {
+      "7": "/beeldvragen/economie-boost/bedrijfsresultaat.svg"
+    },
+    "Dubbel boekhouden: redeneerschema, journaal en grootboek — deel 1": {
+      "13": "/beeldvragen/economie-boost/t-rekening-vraag.svg"
+    },
+    "Dubbel boekhouden: redeneerschema, journaal en grootboek — deel 2": {
+      "12": "/beeldvragen/economie-boost/factuur-btw.svg"
+    },
+    "Facturen, kortingen en btw — deel 1": {
+      "19": "/beeldvragen/economie-boost/factuur-kortingen.svg"
+    },
+    "Facturen, kortingen en btw — deel 2": {
+      "16": "/beeldvragen/economie-boost/factuur-verpakking.svg"
+    },
+    "Bedrijfsstrategie: missie, visie, SWOT en stakeholders — deel 2": {
+      "7": "/beeldvragen/economie-boost/swot-leeg.svg"
+    },
+    "Marktonderzoek, doelgroep en de marketingmix — deel 1": {
+      "19": "/beeldvragen/economie-boost/enquete-cijfer.svg"
+    },
+    "Producten, merken, prijsstrategie en distributie — deel 2": {
+      "4": "/beeldvragen/economie-boost/levenscyclus.svg"
+    }
+  },
+  "boost-doorstroom/wiskunde-gevorderd.json": {
+    "Een opgave aanpakken: van context naar wiskunde — deel 1": {
+      "11": "/beeldvragen/wiskunde-boost/ladder-muur.svg"
+    },
+    "Een opgave aanpakken: van context naar wiskunde — deel 2": {
+      "6": "/beeldvragen/wiskunde-boost/toren-kijkhoek.svg"
+    },
+    "Logica: symbolen, waarheidstabellen en poorten — deel 2": {
+      "6": "/beeldvragen/wiskunde-boost/lamp-twee-schakelaars.svg",
+      "7": "/beeldvragen/wiskunde-boost/alarm-deur-raam.svg"
+    },
+    "Ordenen, afronden, intervallen en wetenschappelijke notatie — deel 1": {
+      "12": "/beeldvragen/wiskunde-boost/weegschaal-2-5.svg"
+    },
+    "Ordenen, afronden, intervallen en wetenschappelijke notatie — deel 2": {
+      "10": "/beeldvragen/wiskunde-boost/aarde-zon.svg"
+    },
+    "Rechten, vlakken en gelijkvormigheid — deel 1": {
+      "12": "/beeldvragen/wiskunde-boost/balk.svg"
+    },
+    "Rechten, vlakken en gelijkvormigheid — deel 2": {
+      "4": "/beeldvragen/wiskunde-boost/kaart-8cm.svg"
+    },
+    "Pythagoras en de rechthoekige driehoek — deel 1": {
+      "5": "/beeldvragen/wiskunde-boost/ladder-5-3.svg"
+    },
+    "Pythagoras en de rechthoekige driehoek — deel 2": {
+      "3": "/beeldvragen/wiskunde-boost/boom-kijkhoek.svg"
+    },
+    "Sinusregel, cosinusregel en vectoren — deel 1": {
+      "10": "/beeldvragen/wiskunde-boost/landmeters-boom.svg"
+    },
+    "Sinusregel, cosinusregel en vectoren — deel 2": {
+      "8": "/beeldvragen/wiskunde-boost/vector-a-b.svg"
+    },
+    "Stelsels en tweedegraadsvergelijkingen — deel 1": {
+      "18": "/beeldvragen/wiskunde-boost/evenwijdige-rechten.svg"
+    },
+    "Stelsels en tweedegraadsvergelijkingen — deel 2": {
+      "19": "/beeldvragen/wiskunde-boost/rechthoek-40.svg"
+    },
+    "Functies en de rechte — deel 1": {
+      "10": "/beeldvragen/wiskunde-boost/tabel-4-7-10.svg"
+    },
+    "Functies en de rechte — deel 2": {
+      "8": "/beeldvragen/wiskunde-boost/fietser-5km.svg"
+    },
+    "De parabool, transformaties en functiekenmerken — deel 1": {
+      "11": "/beeldvragen/wiskunde-boost/parabool-nulwaarden.svg"
+    },
+    "Telproblemen met boom- en venndiagram — deel 1": {
+      "9": "/beeldvragen/wiskunde-boost/menu-3-4-2.svg"
+    },
+    "Telproblemen met boom- en venndiagram — deel 2": {
+      "4": "/beeldvragen/wiskunde-boost/venn-25-sport.svg"
+    },
+    "Statistiek: voorstellingen, centrum en spreiding — deel 1": {
+      "3": "/beeldvragen/wiskunde-spark/klas-fiets.svg"
+    },
+    "Misleiding met cijfers, en verbanden in een puntenwolk — deel 1": {
+      "6": "/beeldvragen/wiskunde-boost/staven-2023-weg.svg"
+    },
+    "Misleiding met cijfers, en verbanden in een puntenwolk — deel 2": {
+      "9": "/beeldvragen/wiskunde-boost/trendlijn-voorspellen.svg"
+    }
+  },
+  "boost-doorstroom/wiskunde-basis.json": {
+    "Getallen ordenen, afronden en intervallen — deel 2": {
+      "18": "/beeldvragen/wiskunde-boost/korting-vanaf-50.svg"
+    },
+    "Logica: bewerkingen en waarheidstabellen — deel 2": {
+      "12": "/beeldvragen/wiskunde-boost/lamp-twee-schakelaars.svg"
+    },
+    "Ruimtefiguren, vlakke voorstellingen en vectoren — deel 1": {
+      "13": "/beeldvragen/wiskunde-start/kubus-ribben.svg"
+    },
+    "Ruimtefiguren, vlakke voorstellingen en vectoren — deel 2": {
+      "19": "/beeldvragen/wiskunde-boost/boot-stroming.svg"
+    },
+    "Schaalverandering en gelijkvormige figuren — deel 1": {
+      "10": "/beeldvragen/wiskunde-boost/kaart-4cm.svg"
+    },
+    "Schaalverandering en gelijkvormige figuren — deel 2": {
+      "12": "/beeldvragen/wiskunde-boost/stok-boom-schaduw.svg"
+    },
+    "Pythagoras en de goniometrische verhoudingen — deel 1": {
+      "14": "/beeldvragen/wiskunde-boost/ladder-5-3.svg"
+    },
+    "Pythagoras en de goniometrische verhoudingen — deel 2": {
+      "16": "/beeldvragen/wiskunde-boost/boom-45.svg"
+    },
+    "Formules omvormen — deel 1": {
+      "12": "/beeldvragen/wiskunde-boost/driehoek-hoogte.svg"
+    },
+    "Tweedegraadsvergelijkingen — deel 2": {
+      "15": "/beeldvragen/wiskunde-boost/rechthoek-40.svg"
+    },
+    "Het functiebegrip en de eerstegraadsfunctie — deel 2": {
+      "9": "/beeldvragen/wiskunde-boost/rechte-0-1-2-7.svg"
+    },
+    "Telproblemen en problemen oplossen — deel 1": {
+      "17": "/beeldvragen/wiskunde-boost/pincode.svg"
+    },
+    "Gegevens weergeven en samenvatten — deel 1": {
+      "16": "/beeldvragen/wiskunde-boost/bus-20-50.svg"
+    },
+    "Verbanden tussen twee grootheden — deel 1": {
+      "17": "/beeldvragen/wiskunde-boost/lengte-schoenmaat.svg"
+    }
+  },
+  "boost-doorstroom/kunstbeschouwing-en-filosofie.json": {
+    "Kunst als deel van een cultuur — deel 2": {
+      "10": "/beeldvragen/kunst-boost/urinoir-museum.svg"
+    },
+    "De oorsprong van de westerse filosofie — deel 2": {
+      "19": "/beeldvragen/kunst-boost/snaren-lengte.svg"
+    },
+    "Kunst van de prehistorie tot de middeleeuwen — deel 2": {
+      "17": "/beeldvragen/kunst-boost/kerk-luchtbogen.svg"
+    },
+    "Richtvragen en de middelen van vormgeving — deel 2": {
+      "16": "/beeldvragen/kunst-boost/gevel-zuilen.svg"
+    },
+    "Richtvragen en de middelen van vormgeving — deel 1": {
+      "4": "/beeldvragen/kunst-boost/kleurcirkel.svg"
+    },
+    "Kunststromingen van de renaissance tot vandaag — deel 1": {
+      "11": "/beeldvragen/kunst-boost/foto-kruisoprichting.webp"
+    },
+    "Kunststromingen van de renaissance tot vandaag — deel 2": {
+      "6": "/beeldvragen/kunst-boost/foto-arenleesters.webp"
+    }
+  },
+  "boost-doorstroom/sociale-en-gedragswetenschappen.json": {
+    "De cognitieve ontwikkeling volgens Piaget — deel 2": {
+      "3": "/beeldvragen/sgw-boost/an-bo-cis.svg"
+    },
+    "Sociale groepen en de typologie van Merton — deel 1": {
+      "3": "/beeldvragen/sgw-boost/bedrijf-200.svg",
+      "16": "/beeldvragen/sgw-boost/buren-feest.svg"
+    },
+    "Cultuur en cultuuruitingen — deel 1": {
+      "5": "/beeldvragen/sgw-boost/vlag-logo.svg"
+    },
+    "Het zelfconcept: zelfbeeld en zelfwaardering — deel 1": {
+      "5": "/beeldvragen/sgw-boost/toets-9-op-10.svg"
+    }
   }
 }

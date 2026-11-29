@@ -131,7 +131,8 @@
             "Omdat de gezinnen evenveel verdienen als wat zij in een jaar uitgeven"
           ],
           "antwoord": 0,
-          "uitleg": "De uitgave van de ene is het inkomen van de andere. Het loon dat een bedrijf uitbetaalt, komt via de aankopen van het gezin weer bij de bedrijven terecht: zo sluit de kring."
+          "uitleg": "De uitgave van de ene is het inkomen van de andere. Het loon dat een bedrijf uitbetaalt, komt via de aankopen van het gezin weer bij de bedrijven terecht: zo sluit de kring.",
+          "afbeelding_url": "/beeldvragen/economie-boost/kringloop-leeg.svg"
         },
         {
           "type": "invultekst",
@@ -383,7 +384,8 @@
             "1 300 euro"
           ],
           "antwoord": 0,
-          "uitleg": "2 500 min 600 belasting is 1 900 beschikbaar inkomen, min 300 sparen blijft 1 600 euro voor consumptie."
+          "uitleg": "2 500 min 600 belasting is 1 900 beschikbaar inkomen, min 300 sparen blijft 1 600 euro voor consumptie.",
+          "afbeelding_url": "/beeldvragen/economie-boost/inkomen-verdelen.svg"
         },
         {
           "type": "meerkeuze",
@@ -608,7 +610,8 @@
           "type": "waarofniet",
           "vraag": "Een transportbedrijf dat goederen van de haven naar een winkel brengt, voegt waarde toe.",
           "antwoord": true,
-          "uitleg": "Diensten zijn ook productie. Een goed dat in de winkel ligt, is meer waard dan hetzelfde goed in de haven: dat verschil is de toegevoegde waarde van het transport."
+          "uitleg": "Diensten zijn ook productie. Een goed dat in de winkel ligt, is meer waard dan hetzelfde goed in de haven: dat verschil is de toegevoegde waarde van het transport.",
+          "afbeelding_url": "/beeldvragen/economie-boost/haven-winkel.svg"
         },
         {
           "type": "waarofniet",
@@ -734,7 +737,8 @@
             "500 000 euro"
           ],
           "antwoord": 0,
-          "uitleg": "600 miljard gedeeld door 12 miljoen is 50 000 euro per inwoner."
+          "uitleg": "600 miljard gedeeld door 12 miljoen is 50 000 euro per inwoner.",
+          "afbeelding_url": "/beeldvragen/economie-boost/bbp-per-inwoner.svg"
         },
         {
           "type": "meerkeuze",
@@ -1116,7 +1120,8 @@
             "De twee landen zijn even rijk geworden dat jaar"
           ],
           "antwoord": 0,
-          "uitleg": "3 % van 40 000 is 1 200 euro, 3 % van 4 000 is 120 euro. Een gelijk groeipercentage betekent dus niet dat de kloof kleiner wordt."
+          "uitleg": "3 % van 40 000 is 1 200 euro, 3 % van 4 000 is 120 euro. Een gelijk groeipercentage betekent dus niet dat de kloof kleiner wordt.",
+          "afbeelding_url": "/beeldvragen/economie-boost/twee-landen-groei.svg"
         }
       ]
     },
@@ -2109,7 +2114,8 @@
             "A is goedkoper dan B"
           ],
           "antwoord": 0,
-          "uitleg": "Hoger in de map betekent meer nut. De prijs zegt de map niet: daarvoor heb je de budgetlijn nodig."
+          "uitleg": "Hoger in de map betekent meer nut. De prijs zegt de map niet: daarvoor heb je de budgetlijn nodig.",
+          "afbeelding_url": "/beeldvragen/economie-boost/indifferentie-A-B.svg"
         },
         {
           "type": "meerkeuze",
@@ -2394,7 +2400,8 @@
             "Bij 100"
           ],
           "antwoord": 0,
-          "uitleg": "Als hij alles aan y besteedt: 100 gedeeld door 20 is 5 stuks."
+          "uitleg": "Als hij alles aan y besteedt: 100 gedeeld door 20 is 5 stuks.",
+          "afbeelding_url": "/beeldvragen/economie-boost/budgetlijn-snijpunt.svg"
         },
         {
           "type": "invultekst",
@@ -2586,7 +2593,8 @@
             "optimum",
             "evenwicht"
           ],
-          "uitleg": "Dat raakpunt is het consumentenoptimum: de beste combinatie die binnen het budget past."
+          "uitleg": "Dat raakpunt is het consumentenoptimum: de beste combinatie die binnen het budget past.",
+          "afbeelding_url": "/beeldvragen/economie-boost/budget-raakpunt.svg"
         },
         {
           "type": "waarofniet",
@@ -3179,7 +3187,8 @@
             "Een negatieve marginale productie"
           ],
           "antwoord": 0,
-          "uitleg": "Als álle factoren mee groeien, spreek je van schaalvoordelen. Meeropbrengsten gaan net over één factor die stijgt terwijl de rest vastligt."
+          "uitleg": "Als álle factoren mee groeien, spreek je van schaalvoordelen. Meeropbrengsten gaan net over één factor die stijgt terwijl de rest vastligt.",
+          "afbeelding_url": "/beeldvragen/economie-boost/schaal-verdubbelen.svg"
         }
       ]
     },
@@ -3255,7 +3264,8 @@
             "8 000 euro"
           ],
           "antwoord": 0,
-          "uitleg": "500 maal 6 is 3 000 euro variabele kosten, plus 2 000 euro constante kosten is 5 000 euro."
+          "uitleg": "500 maal 6 is 3 000 euro variabele kosten, plus 2 000 euro constante kosten is 5 000 euro.",
+          "afbeelding_url": "/beeldvragen/economie-boost/kosten-blokken.svg"
         },
         {
           "type": "invultekst",
@@ -3629,7 +3639,8 @@
             "Omdat de overheid dat zo voorschrijft"
           ],
           "antwoord": 0,
-          "uitleg": "Het verschil tussen de twee is de winst. Door ze samen te zetten, zie je meteen bij welke hoeveelheid dat verschil het grootst is."
+          "uitleg": "Het verschil tussen de twee is de winst. Door ze samen te zetten, zie je meteen bij welke hoeveelheid dat verschil het grootst is.",
+          "afbeelding_url": "/beeldvragen/economie-boost/kosten-opbrengsten-assen.svg"
         },
         {
           "type": "waarofniet",
@@ -3738,7 +3749,8 @@
             "10 stuks"
           ],
           "antwoord": 0,
-          "uitleg": "Bij 6 stuks is MK precies gelijk aan de prijs van 10 euro. Het zevende stuk kost 13 euro en brengt maar 10 euro op."
+          "uitleg": "Bij 6 stuks is MK precies gelijk aan de prijs van 10 euro. Het zevende stuk kost 13 euro en brengt maar 10 euro op.",
+          "afbeelding_url": "/beeldvragen/economie-boost/tabel-mk.svg"
         },
         {
           "type": "waarofniet",
@@ -4035,7 +4047,8 @@
             "26 000 euro"
           ],
           "antwoord": 0,
-          "uitleg": "Per stuk 15 min 13 is 2 euro winst, maal 2 000 stuks is 4 000 euro."
+          "uitleg": "Per stuk 15 min 13 is 2 euro winst, maal 2 000 stuks is 4 000 euro.",
+          "afbeelding_url": "/beeldvragen/economie-boost/winst-rechthoek.svg"
         },
         {
           "type": "waarofniet",
@@ -4151,7 +4164,8 @@
             "60"
           ],
           "antwoord": 0,
-          "uitleg": "200 min 4P is gelijk aan 20 plus 2P geeft 180 is 6P, dus P is 30."
+          "uitleg": "200 min 4P is gelijk aan 20 plus 2P geeft 180 is 6P, dus P is 30.",
+          "afbeelding_url": "/beeldvragen/economie-boost/vraag-aanbod-kruis.svg"
         },
         {
           "type": "meerkeuze",
@@ -4476,7 +4490,8 @@
             "De vraag daalt tot nul"
           ],
           "antwoord": 0,
-          "uitleg": "Bij 7 euro willen meer mensen kopen en minder bedrijven aanbieden dan bij 10 euro. Dat verschil is een tekort dat niet vanzelf verdwijnt."
+          "uitleg": "Bij 7 euro willen meer mensen kopen en minder bedrijven aanbieden dan bij 10 euro. Dat verschil is een tekort dat niet vanzelf verdwijnt.",
+          "afbeelding_url": "/beeldvragen/economie-boost/maximumprijs.svg"
         },
         {
           "type": "meerkeuze",
@@ -5163,13 +5178,15 @@
             "Een tekort van 610 miljard euro"
           ],
           "antwoord": 0,
-          "uitleg": "De handelsbalans is de uitvoer min de invoer: 320 − 290 = 30 miljard euro. De uitvoer is groter, dus is het een overschot."
+          "uitleg": "De handelsbalans is de uitvoer min de invoer: 320 − 290 = 30 miljard euro. De uitvoer is groter, dus is het een overschot.",
+          "afbeelding_url": "/beeldvragen/economie-boost/handelsbalans.svg"
         },
         {
           "type": "waarofniet",
           "vraag": "België is een kleine open economie: de uitvoer is groot in verhouding tot het bbp.",
           "antwoord": true,
-          "uitleg": "België heeft een kleine binnenlandse markt en een grote buitenlandse handel. Daardoor voelt onze economie het snel als het in de buurlanden minder goed gaat."
+          "uitleg": "België heeft een kleine binnenlandse markt en een grote buitenlandse handel. Daardoor voelt onze economie het snel als het in de buurlanden minder goed gaat.",
+          "afbeelding_url": "/beeldvragen/aardrijkskunde-boost/foto-haven.webp"
         },
         {
           "type": "waarofniet",
@@ -6062,7 +6079,8 @@
             "Bij de schulden op ten hoogste één jaar"
           ],
           "antwoord": 0,
-          "uitleg": "Het passief splitst de schulden volgens looptijd. Wat pas na meer dan een jaar moet terugbetaald worden, staat bij de schulden op meer dan één jaar."
+          "uitleg": "Het passief splitst de schulden volgens looptijd. Wat pas na meer dan een jaar moet terugbetaald worden, staat bij de schulden op meer dan één jaar.",
+          "afbeelding_url": "/beeldvragen/economie-boost/balans-leeg.svg"
         },
         {
           "type": "waarofniet",
@@ -6286,7 +6304,8 @@
             "440 000 euro, gelijk aan de kosten"
           ],
           "antwoord": 0,
-          "uitleg": "500 000 − 440 000 = 60 000 euro. De opbrengsten zijn hoger dan de kosten, dus is het een winst."
+          "uitleg": "500 000 − 440 000 = 60 000 euro. De opbrengsten zijn hoger dan de kosten, dus is het een winst.",
+          "afbeelding_url": "/beeldvragen/economie-boost/bedrijfsresultaat.svg"
         },
         {
           "type": "meerkeuze",
@@ -6580,7 +6599,8 @@
             "Handelsvorderingen op klanten van de zaak"
           ],
           "antwoord": 0,
-          "uitleg": "De aankoop is een kost en komt in het debet. De schuld aan de leverancier staat in het credit."
+          "uitleg": "De aankoop is een kost en komt in het debet. De schuld aan de leverancier staat in het credit.",
+          "afbeelding_url": "/beeldvragen/economie-boost/t-rekening-vraag.svg"
         },
         {
           "type": "invultekst",
@@ -6801,7 +6821,8 @@
             "1 580 euro, de goederen min de btw erop"
           ],
           "antwoord": 0,
-          "uitleg": "21 procent van 2 000 euro is 420 euro. Het totaal is 2 000 + 420 = 2 420 euro, en dat is wat de klant moet betalen."
+          "uitleg": "21 procent van 2 000 euro is 420 euro. Het totaal is 2 000 + 420 = 2 420 euro, en dat is wat de klant moet betalen.",
+          "afbeelding_url": "/beeldvragen/economie-boost/factuur-btw.svg"
         },
         {
           "type": "meerkeuze",
@@ -7125,7 +7146,8 @@
             "1 000 euro, kortingen tellen niet mee"
           ],
           "antwoord": 0,
-          "uitleg": "1 000 − 100 = 900 euro, en daarvan 2 procent is 18 euro. 900 − 18 = 882 euro. Let op: de tweede korting reken je op 900, niet op 1 000."
+          "uitleg": "1 000 − 100 = 900 euro, en daarvan 2 procent is 18 euro. 900 − 18 = 882 euro. Let op: de tweede korting reken je op 900, niet op 1 000.",
+          "afbeelding_url": "/beeldvragen/economie-boost/factuur-kortingen.svg"
         }
       ]
     },
@@ -7318,7 +7340,8 @@
             "560 euro, de btw komt later"
           ],
           "antwoord": 0,
-          "uitleg": "De btw is 21 procent van 500 euro, dus 105 euro. Daarna komt de verpakking erbij: 500 + 105 + 60 = 665 euro."
+          "uitleg": "De btw is 21 procent van 500 euro, dus 105 euro. Daarna komt de verpakking erbij: 500 + 105 + 60 = 665 euro.",
+          "afbeelding_url": "/beeldvragen/economie-boost/factuur-verpakking.svg"
         },
         {
           "type": "meerkeuze",
@@ -7688,7 +7711,8 @@
             "Een bedreiging van buitenaf gezien"
           ],
           "antwoord": 0,
-          "uitleg": "Het zit in de zaak zelf en het helpt: dus een sterkte. Daarop kan hij zijn strategie bouwen."
+          "uitleg": "Het zit in de zaak zelf en het helpt: dus een sterkte. Daarop kan hij zijn strategie bouwen.",
+          "afbeelding_url": "/beeldvragen/economie-boost/swot-leeg.svg"
         },
         {
           "type": "meerkeuze",
@@ -8060,7 +8084,8 @@
             "Geen onderzoek, want vijftig mensen is te weinig"
           ],
           "antwoord": 0,
-          "uitleg": "Er komen cijfers uit die je kan samenvatten in een gemiddelde, dus is het kwantitatief. En omdat de winkel ze zelf ophaalt, is het ook primair."
+          "uitleg": "Er komen cijfers uit die je kan samenvatten in een gemiddelde, dus is het kwantitatief. En omdat de winkel ze zelf ophaalt, is het ook primair.",
+          "afbeelding_url": "/beeldvragen/economie-boost/enquete-cijfer.svg"
         }
       ]
     },
@@ -8581,7 +8606,8 @@
             "de groeifase",
             "groei"
           ],
-          "uitleg": "Dat is de groeifase. Ze volgt op de introductie en gaat over in de volwassenheidsfase."
+          "uitleg": "Dat is de groeifase. Ze volgt op de introductie en gaat over in de volwassenheidsfase.",
+          "afbeelding_url": "/beeldvragen/economie-boost/levenscyclus.svg"
         },
         {
           "type": "meerkeuze",

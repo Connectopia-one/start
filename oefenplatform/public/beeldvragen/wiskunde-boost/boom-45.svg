@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="440" width="800" height="60" rx="0" fill="#d7e8c4" stroke="none" stroke-width="0" />
+<rect x="590" y="296.0" width="20" height="144.0" rx="0" fill="#7a5230" stroke="#24331b" stroke-width="3" />
+<ellipse cx="600" cy="206.0" rx="100.80000000000001" ry="136.8" fill="#7fb069" stroke="#2f4a22" stroke-width="3" />
+<circle cx="160" cy="366.4" r="14.4" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="160" y1="380.8" x2="160" y2="414.4" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="160" y1="414.4" x2="147.2" y2="440" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="160" y1="414.4" x2="172.8" y2="440" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="142.4" y1="392.0" x2="177.6" y2="392.0" stroke="#24331b" stroke-width="6.4" stroke-linecap="round"/>
+<line x1="160" y1="365" x2="600" y2="80" stroke="#8a8470" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<line x1="160" y1="365" x2="600" y2="365" stroke="#8a8470" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<path d="M230.0,365.0 A70,70 0 0 0 218.7,326.9" fill="none" stroke="#b03a2e" stroke-width="4" stroke-linejoin="round" />
+<text x="275" y="352" font-size="28" text-anchor="middle" fill="#b03a2e" font-weight="bold">45°</text>
+<line x1="170" y1="475" x2="578.8" y2="475.0" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="590,475 577.4,481.1 577.4,468.9" fill="#24331b"/>
+<line x1="590" y1="475" x2="181.2" y2="475.0" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="170,475 182.6,468.9 182.6,481.1" fill="#24331b"/>
+<text x="380" y="467" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">20 m</text>
+<text x="720" y="250" font-size="52" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

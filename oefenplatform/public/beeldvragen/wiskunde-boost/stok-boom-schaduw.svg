@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="400" width="800" height="100" rx="0" fill="#d7e8c4" stroke="none" stroke-width="0" />
+<line x1="120" y1="400" x2="120" y2="320" stroke="#7a5230" stroke-width="8" stroke-linecap="round"/>
+<line x1="120" y1="320" x2="240" y2="400" stroke="#8a8470" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<rect x="120" y="396" width="120" height="10" rx="0" fill="#555555" stroke="none" stroke-width="0" />
+<text x="95" y="365" font-size="24" text-anchor="end" fill="#24331b" font-weight="bold">1 m</text>
+<text x="180" y="440" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">1,5 m</text>
+<rect x="350" y="280.0" width="20" height="120.0" rx="0" fill="#7a5230" stroke="#24331b" stroke-width="3" />
+<ellipse cx="360" cy="205.0" rx="84.00000000000001" ry="114.0" fill="#7fb069" stroke="#2f4a22" stroke-width="3" />
+<line x1="360" y1="100" x2="760" y2="400" stroke="#8a8470" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 8"/>
+<rect x="360" y="396" width="400" height="10" rx="0" fill="#555555" stroke="none" stroke-width="0" />
+<text x="560" y="440" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">12 m</text>
+<text x="240" y="230" font-size="52" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<ellipse cx="400" cy="260" rx="150" ry="120" fill="#eef3e6" stroke="#2f4a22" stroke-width="4" />
+<text x="400" y="270" font-size="32" text-anchor="middle" fill="#24331b" font-weight="bold">land</text>
+<line x1="560" y1="200" x2="738.5446912110463" y2="146.43659263668613" stroke="#2f4a22" stroke-width="8" stroke-linecap="round"/>
+<polygon points="760,140 739.4,158.9 732.4,135.6" fill="#2f4a22"/>
+<text x="660" y="120" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">uitvoer</text>
+<text x="660" y="230" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">320 miljard</text>
+<line x1="40" y1="380" x2="228.46186357284557" y2="326.15375326490124" stroke="#3b6fa0" stroke-width="8" stroke-linecap="round"/>
+<polygon points="250,320 229.1,338.6 222.4,315.2" fill="#3b6fa0"/>
+<text x="130" y="300" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">invoer</text>
+<text x="150" y="430" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">290 miljard</text>
+<text x="400" y="470" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">handelsbalans:</text>
+<text x="540" y="476" font-size="46" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

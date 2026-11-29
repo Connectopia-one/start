@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<line x1="80" y1="430" x2="720" y2="430" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<circle cx="220" cy="292.0" r="27.0" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<line x1="220" y1="319.0" x2="220" y2="382.0" stroke="#3b6fa0" stroke-width="12.0" stroke-linecap="round"/>
+<line x1="220" y1="382.0" x2="196.0" y2="430" stroke="#3b6fa0" stroke-width="12.0" stroke-linecap="round"/>
+<line x1="220" y1="382.0" x2="244.0" y2="430" stroke="#3b6fa0" stroke-width="12.0" stroke-linecap="round"/>
+<line x1="187.0" y1="340.0" x2="253.0" y2="340.0" stroke="#3b6fa0" stroke-width="12.0" stroke-linecap="round"/>
+<text x="220" y="475" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">An</text>
+<circle cx="400" cy="315.0" r="22.5" fill="#2f4a22" stroke="#2f4a22" stroke-width="1" />
+<line x1="400" y1="337.5" x2="400" y2="390.0" stroke="#2f4a22" stroke-width="10.0" stroke-linecap="round"/>
+<line x1="400" y1="390.0" x2="380.0" y2="430" stroke="#2f4a22" stroke-width="10.0" stroke-linecap="round"/>
+<line x1="400" y1="390.0" x2="420.0" y2="430" stroke="#2f4a22" stroke-width="10.0" stroke-linecap="round"/>
+<line x1="372.5" y1="355.0" x2="427.5" y2="355.0" stroke="#2f4a22" stroke-width="10.0" stroke-linecap="round"/>
+<text x="400" y="475" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">Bo</text>
+<circle cx="580" cy="338.0" r="18.0" fill="#b5651d" stroke="#b5651d" stroke-width="1" />
+<line x1="580" y1="356.0" x2="580" y2="398.0" stroke="#b5651d" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="580" y1="398.0" x2="564.0" y2="430" stroke="#b5651d" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="580" y1="398.0" x2="596.0" y2="430" stroke="#b5651d" stroke-width="8.0" stroke-linecap="round"/>
+<line x1="558.0" y1="370.0" x2="602.0" y2="370.0" stroke="#b5651d" stroke-width="8.0" stroke-linecap="round"/>
+<text x="580" y="475" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">Cis</text>
+<text x="310" y="390" font-size="56" text-anchor="middle" fill="#b03a2e" font-weight="bold">&gt;</text>
+<text x="490" y="390" font-size="56" text-anchor="middle" fill="#b03a2e" font-weight="bold">&gt;</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="170" y="60" width="460" height="170" rx="24" fill="#e8c547" stroke="#24331b" stroke-width="4" />
+<rect x="200" y="90" width="64" height="60" rx="6" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<rect x="282" y="90" width="64" height="60" rx="6" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<rect x="364" y="90" width="64" height="60" rx="6" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<rect x="446" y="90" width="64" height="60" rx="6" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<rect x="528" y="90" width="64" height="60" rx="6" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<circle cx="260" cy="235" r="30" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<circle cx="540" cy="235" r="30" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<text x="400" y="205" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">BUS</text>
+<circle cx="110" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="134" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="158" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="182" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="206" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="230" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="254" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="278" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="302" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="326" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="350" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="374" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="398" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="422" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="446" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="470" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="494" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="518" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="542" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="566" cy="320" r="9" fill="#e8c547" stroke="#24331b" stroke-width="2" />
+<circle cx="590" cy="320" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="614" cy="320" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="638" cy="320" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="662" cy="320" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="686" cy="320" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="110" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="134" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="158" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="182" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="206" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="230" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="254" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="278" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="302" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="326" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="350" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="374" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="398" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="422" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="446" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="470" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="494" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="518" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="542" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="566" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="590" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="614" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="638" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="662" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<circle cx="686" cy="370" r="9" fill="#dddddd" stroke="#24331b" stroke-width="2" />
+<text x="400" y="450" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">20 van de 50</text>
+<text x="680" y="120" font-size="52" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

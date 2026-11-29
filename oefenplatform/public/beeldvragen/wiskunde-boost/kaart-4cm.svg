@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="80" y="40" width="640" height="330" rx="10" fill="#f1f5e6" stroke="#24331b" stroke-width="3" />
+<ellipse cx="220" cy="120" rx="80" ry="40" fill="#bcd6ee" stroke="#3b6fa0" stroke-width="2" />
+<rect x="520" y="225.0" width="50" height="35.0" rx="0" fill="#f3e3c3" stroke="#24331b" stroke-width="2" />
+<polygon points="515,225.0 545.0,200.0 575,225.0" fill="#b03a2e" stroke="#24331b" stroke-width="2" stroke-linejoin="round"/>
+<rect x="600" y="237.8" width="46" height="32.199999999999996" rx="0" fill="#f3e3c3" stroke="#24331b" stroke-width="2" />
+<polygon points="595,237.8 623.0,214.8 651,237.8" fill="#b03a2e" stroke="#24331b" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="300" cy="280" r="9" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" />
+<circle cx="500" cy="280" r="9" fill="#b03a2e" stroke="#b03a2e" stroke-width="0" />
+<line x1="300" y1="280" x2="500" y2="280" stroke="#b03a2e" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 8"/>
+<text x="700" y="355" font-size="26" text-anchor="end" fill="#24331b" font-weight="bold">1 : 25 000</text>
+<text x="400" y="420" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">4 cm op de kaart</text>
+<text x="400" y="470" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">in het echt:</text>
+<text x="530" y="476" font-size="48" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

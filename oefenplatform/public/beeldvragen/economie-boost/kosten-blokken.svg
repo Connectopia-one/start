@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="40" y="120" width="220" height="130" rx="14" fill="#f3e3c3" stroke="#24331b" stroke-width="3" />
+<text x="150.0" y="162.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">constante</text>
+<text x="150.0" y="194.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">kosten</text>
+<text x="150.0" y="226.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">2 000 euro</text>
+<text x="290" y="200" font-size="48" text-anchor="middle" fill="#24331b" font-weight="bold">+</text>
+<rect x="320" y="120" width="220" height="130" rx="14" fill="#dbe8f5" stroke="#24331b" stroke-width="3" />
+<text x="430.0" y="162.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">6 euro</text>
+<text x="430.0" y="194.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">per stuk</text>
+<text x="430.0" y="226.0" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">× 500 stuks</text>
+<text x="570" y="200" font-size="48" text-anchor="middle" fill="#24331b" font-weight="bold">=</text>
+<rect x="600" y="120" width="160" height="130" rx="14" fill="#eef3e6" stroke="#24331b" stroke-width="3" />
+<text x="680.0" y="194.0" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">TK</text>
+<text x="680" y="330" font-size="60" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

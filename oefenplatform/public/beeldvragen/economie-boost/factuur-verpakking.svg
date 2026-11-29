@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="110" y="30" width="580" height="278" rx="10" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<rect x="110" y="30" width="580" height="56" rx="10" fill="#eef3e6" stroke="#24331b" stroke-width="3" />
+<text x="134" y="68" font-size="28" text-anchor="start" fill="#2f4a22" font-weight="bold">FACTUUR</text>
+<text x="134" y="130" font-size="25" text-anchor="start" fill="#24331b">goederen</text>
+<text x="666" y="130" font-size="25" text-anchor="end" fill="#24331b">500 euro</text>
+<text x="134" y="182" font-size="25" text-anchor="start" fill="#24331b">btw 21 %</text>
+<text x="666" y="182" font-size="25" text-anchor="end" fill="#24331b"></text>
+<text x="134" y="234" font-size="25" text-anchor="start" fill="#24331b">verpakking (terug te sturen)</text>
+<text x="666" y="234" font-size="25" text-anchor="end" fill="#24331b">60 euro</text>
+<line x1="130" y1="252" x2="670" y2="252" stroke="#24331b" stroke-width="2" stroke-linecap="round"/>
+<text x="134" y="286" font-size="25" text-anchor="start" fill="#24331b" font-weight="bold">Totaal</text>
+<text x="650" y="290" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>
