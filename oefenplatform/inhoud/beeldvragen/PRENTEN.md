@@ -1583,3 +1583,32 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Gesteenten, mineralen en datering — deel 2, vraag 3: `magmagang-aardlagen.svg` — Een doorsnede met horizontale aardlagen en een gang van gestold magma die er schuin dwars doorheen snijdt
   - vraag: Een gang magma snijdt dwars door een reeks aardlagen. Wat weet je dan?
 
+## beyond/wiskunde-gevorderd.json
+
+- Een functie aflezen van haar grafiek — deel 1, vraag 8: `sinus-3.svg` — De grafiek van een sinusfunctie die schommelt tussen −3 en 3
+  - vraag: Een sinusgrafiek schommelt tussen \(-3\) en \(3\), rond de \(x\)-as. Wat is haar amplitude? Schrijf het getal.
+- Een functie aflezen van haar grafiek — deel 1, vraag 12: `periode-4.svg` — Een grafiek die zich telkens herhaalt: een zaagtand over het x-interval van 0 tot 12
+  - vraag: Een grafiek herhaalt zich precies om de vier eenheden. Wat is haar periode? Schrijf het getal.
+- Tweedegraadsfuncties en transformaties — deel 1, vraag 11: `dalparabool-top.svg` — Een dalparabool met top in (3, −4)
+  - vraag: Een dalparabool heeft als top \((3,-4)\). Wat is haar bereik?
+- Afgeleiden en het verloop van een functie — deel 1, vraag 15: `raaklijn-x2-3.svg` — De parabool y = x² met het punt in x = 3 en de raaklijn in dat punt
+  - vraag: Je stelt de raaklijn op aan \(f(x) = x^{2}\) in \(x = 3\). Welke vergelijking krijg je?
+- Exponentiële en logaritmische functies — deel 2, vraag 1: `spaarpot-3-procent.svg` — Een spaarpot met een kaartje: +3 % per jaar
+  - vraag: Een bedrag groeit met \(3\%\) per jaar. Wat is de groeifactor per jaar?
+- Goniometrische functies en goniometrie — deel 1, vraag 13: `driehoek-twee-zijden-hoek.svg` — Een driehoek waarvan twee zijden en de hoek ertussen gegeven zijn; de derde zijde is een vraagteken
+  - vraag: Je kent twee zijden van een driehoek en de hoek ertussen. Welke regel gebruik je?
+- Telproblemen en het binomium — deel 1, vraag 19: `jury-3-uit-12.svg` — Twaalf kandidaten op een rij; drie stoelen voor de jury zijn nog leeg
+  - vraag: Je kiest een jury van drie mensen uit twaalf kandidaten. Welk telprobleem is dat?
+- Kansrekenen en kansverdelingen — deel 1, vraag 6: `twee-munten.svg` — Twee keer met een munt gooien
+  - vraag: Je gooit twee keer met een munt. Hoe groot is de kans op twee keer kop?
+- Kansrekenen en kansverdelingen — deel 1, vraag 12: `kaartspel-52.svg` — Een spel van 52 kaarten, gewaaierd; één kaart wordt getrokken met de achterkant naar boven
+  - vraag: Je trekt één kaart uit een spel van \(52\). Hoe groot is \(P(\text{harten})\)? Schrijf ze als breuk.
+- Kansrekenen en kansverdelingen — deel 1, vraag 18: `klas-25-sport-voetbal.svg` — Een klas van 25 leerlingen: 10 doen aan sport, en 4 van die 10 spelen voetbal
+  - vraag: In een klas van \(25\) leerlingen doen er \(10\) aan sport, en \(4\) van die tien spelen voetbal. Bereken \(P(\text{voetbal} \mid \text{sport})\). Schrijf ze als breuk.
+- Statistiek: normale verdeling en hypothesetoets — deel 1, vraag 19: `twee-gausskrommen.svg` — Twee normale verdelingen met hetzelfde gemiddelde μ; de ene is smaller en hoger dan de andere
+  - vraag: Twee Gausskrommen hebben hetzelfde \(\mu\), maar de ene is smaller. Wat betekent dat?
+- Statistiek: normale verdeling en hypothesetoets — deel 2, vraag 6: `online-stemming.svg` — Een krantensite met een online stemming: lezers klikken ja of nee
+  - vraag: Een krant laat lezers online stemmen over een stelling. Welk probleem is dat?
+- Punten, vectoren en afstanden in de ruimte — deel 2, vraag 19: `drone-3-oost-4-noord.svg` — Een drone vliegt 3 m naar het oosten en dan 4 m naar het noorden; de verplaatsing is een vraagteken
+  - vraag: Een drone vliegt eerst \(3\) meter naar het oosten en dan \(4\) meter naar het noorden. Hoe vind je zijn verplaatsing?
+

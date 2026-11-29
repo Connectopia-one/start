@@ -1285,7 +1285,8 @@
             "3",
             "drie"
           ],
-          "uitleg": "De amplitude is de afstand van de evenwichtslijn tot de top, dus \\(\\tfrac{3-(-3)}{2}=3\\)."
+          "uitleg": "De amplitude is de afstand van de evenwichtslijn tot de top, dus \\(\\tfrac{3-(-3)}{2}=3\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/sinus-3.svg"
         },
         {
           "type": "meerkeuze",
@@ -1324,7 +1325,8 @@
             "4",
             "vier"
           ],
-          "uitleg": "De periode is de kleinste \\(p>0\\) waarvoor \\(f(x+p)=f(x)\\) voor elke \\(x\\)."
+          "uitleg": "De periode is de kleinste \\(p>0\\) waarvoor \\(f(x+p)=f(x)\\) voor elke \\(x\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/periode-4.svg"
         },
         {
           "type": "meerkeuze",
@@ -1729,7 +1731,8 @@
             "\\(\\mathbb{R}\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Bij een dalparabool is de top het laagste punt, dus \\(-4\\) is de kleinste functiewaarde en alles erboven komt voor."
+          "uitleg": "Bij een dalparabool is de top het laagste punt, dus \\(-4\\) is de kleinste functiewaarde en alles erboven komt voor.",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/dalparabool-top.svg"
         },
         {
           "type": "invultekst",
@@ -2250,7 +2253,8 @@
             "\\(1{,}3\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Bij een toename van \\(p\\%\\) is de groeifactor \\(1+\\tfrac{p}{100}\\)."
+          "uitleg": "Bij een toename van \\(p\\%\\) is de groeifactor \\(1+\\tfrac{p}{100}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/spaarpot-3-procent.svg"
         },
         {
           "type": "meerkeuze",
@@ -2571,7 +2575,8 @@
             "de som van de hoeken"
           ],
           "antwoord": 0,
-          "uitleg": "Er is geen zijde met haar overstaande hoek bekend, dus de sinusregel kan niet. De cosinusregel wel."
+          "uitleg": "Er is geen zijde met haar overstaande hoek bekend, dus de sinusregel kan niet. De cosinusregel wel.",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/driehoek-twee-zijden-hoek.svg"
         },
         {
           "type": "waarofniet",
@@ -3409,7 +3414,8 @@
             "\\(y = 9x - 6\\)"
           ],
           "antwoord": 0,
-          "uitleg": "De helling is \\(f'(3) = 6\\) en het raakpunt is \\((3,\\ 9)\\). Invullen geeft \\(9 = 18 + q\\), dus \\(q = -9\\)."
+          "uitleg": "De helling is \\(f'(3) = 6\\) en het raakpunt is \\((3,\\ 9)\\). Invullen geeft \\(9 = 18 + q\\), dus \\(q = -9\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/raaklijn-x2-3.svg"
         },
         {
           "type": "meerkeuze",
@@ -5494,7 +5500,8 @@
             "een herhalingsvariatie, want iemand kan twee keer meedoen"
           ],
           "antwoord": 0,
-          "uitleg": "Dus \\(\\binom{12}{3}\\). Zou je een voorzitter, een secretaris en een penningmeester kiezen, dan was het wel een variatie."
+          "uitleg": "Dus \\(\\binom{12}{3}\\). Zou je een voorzitter, een secretaris en een penningmeester kiezen, dan was het wel een variatie.",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/jury-3-uit-12.svg"
         },
         {
           "type": "meerkeuze",
@@ -5780,7 +5787,8 @@
             "\\(\\tfrac{1}{8}\\)"
           ],
           "antwoord": 0,
-          "uitleg": "De twee worpen zijn onafhankelijk, dus \\(\\tfrac{1}{2} \\cdot \\tfrac{1}{2} = \\tfrac{1}{4}\\)."
+          "uitleg": "De twee worpen zijn onafhankelijk, dus \\(\\tfrac{1}{2} \\cdot \\tfrac{1}{2} = \\tfrac{1}{4}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/twee-munten.svg"
         },
         {
           "type": "waarofniet",
@@ -5833,7 +5841,8 @@
           "antwoord": [
             "1/4"
           ],
-          "uitleg": "Dertien harten op tweeënvijftig kaarten, dus \\(\\tfrac{13}{52} = \\tfrac{1}{4}\\)."
+          "uitleg": "Dertien harten op tweeënvijftig kaarten, dus \\(\\tfrac{13}{52} = \\tfrac{1}{4}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/kaartspel-52.svg"
         },
         {
           "type": "meerkeuze",
@@ -5892,7 +5901,8 @@
             "0,4",
             "0.4"
           ],
-          "uitleg": "Je deelt door het aantal sporters, niet door \\(25\\): \\(\\dfrac{4}{10} = \\tfrac{2}{5}\\)."
+          "uitleg": "Je deelt door het aantal sporters, niet door \\(25\\): \\(\\dfrac{4}{10} = \\tfrac{2}{5}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/klas-25-sport-voetbal.svg"
         },
         {
           "type": "meerkeuze",
@@ -6316,7 +6326,8 @@
             "de smalle heeft een kleinere totale oppervlakte"
           ],
           "antwoord": 0,
-          "uitleg": "Smaller betekent een kleinere \\(\\sigma\\), dus minder spreiding. De oppervlakte blijft bij allebei \\(1\\)."
+          "uitleg": "Smaller betekent een kleinere \\(\\sigma\\), dus minder spreiding. De oppervlakte blijft bij allebei \\(1\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/twee-gausskrommen.svg"
         },
         {
           "type": "meerkeuze",
@@ -6398,7 +6409,8 @@
             "er is geen probleem, want iedereen kon meedoen"
           ],
           "antwoord": 0,
-          "uitleg": "De groep die antwoordt, is niet toevallig samengesteld. Dat is een niet-steekproeffout, en meer stemmen lost dat niet op."
+          "uitleg": "De groep die antwoordt, is niet toevallig samengesteld. Dat is een niet-steekproeffout, en meer stemmen lost dat niet op.",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/online-stemming.svg"
         },
         {
           "type": "waarofniet",
@@ -8168,7 +8180,8 @@
             "als het scalair product van de twee richtingen"
           ],
           "antwoord": 0,
-          "uitleg": "De verplaatsing is \\(\\sqrt{9 + 16} = 5\\) meter, niet \\(7\\). De afgelegde weg is wel \\(7\\) meter."
+          "uitleg": "De verplaatsing is \\(\\sqrt{9 + 16} = 5\\) meter, niet \\(7\\). De afgelegde weg is wel \\(7\\) meter.",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/drone-3-oost-4-noord.svg"
         },
         {
           "type": "meerkeuze",
