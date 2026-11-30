@@ -20,6 +20,8 @@ import { vindNiveau } from "@/lib/niveaus";
 import { isTaalvak } from "@/lib/taalvak";
 import { isRekenvak } from "@/lib/rekenvak";
 import { vindPrent } from "@/lib/prent";
+import { Bijlagen } from "@/components/Bijlagen";
+import { vindBijlagen } from "@/inhoud/bijlagen";
 import type { VraagContext } from "@/components/Quiz";
 import type { Woord } from "@/components/Leestekst";
 import { vakIcoon } from "@/lib/vakbeeld";
@@ -320,6 +322,13 @@ export default async function ExamenPage({
             </Link>
           </p>
         </div>
+
+        {/* De bijlagen van de Examencommissie bij dit vak, zie inhoud/bijlagen.ts. */}
+        {vragen.length > 0 && vindBijlagen(niveau.slug, vak.slug as string) && (
+          <div className="mt-8">
+            <Bijlagen set={vindBijlagen(niveau.slug, vak.slug as string)!} />
+          </div>
+        )}
 
         <div className="mt-8">
           {vragen.length === 0 ? (

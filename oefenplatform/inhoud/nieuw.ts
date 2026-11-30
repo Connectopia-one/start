@@ -41,6 +41,14 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "30 november 2026",
+    titel: "De bijlagen van de Examencommissie bij de vragen",
+    tekst:
+      "Sommige vragen verwijzen naar een bijlage, zoals \"welk middel uit bijlage 2?\". Die bijlagen kan je nu openklappen boven de vragen. Bij kunstbeschouwing en filosofie in Boost doorstroom staan de vier bijlagen: de middelen van vormgeving bij beeldende kunst en bij architectuur, de AUB-methode en het stappenplan om een filosofische tekst te analyseren. Bij statistiek in Beyond doorstroom staat het formularium dat je ook op het examen krijgt. Je vindt ze bij elk hoofdstuk van die vakken en bij het examen per vak.",
+    opVraag: true,
+    link: { tekst: "Naar Boost doorstroom", href: "/niveaus/boost-doorstroom" },
+  },
+  {
+    datum: "30 november 2026",
     titel: "Tekeningen en foto's bij nog meer vakken van Beyond",
     tekst:
       "Nu krijgen ook geschiedenis, statistiek, wiskunde basis, economie, bedrijfswetenschappen en recht, bedrijfseconomie, natuurwetenschappen, samenleving en economie, sociale en gedragswetenschappen, filosofie en recht, en kunstbeschouwing en filosofie in Beyond doorstroom bij een paar vragen een beeld. Bij geschiedenis zijn dat echte prenten en schilderijen uit die tijd, zoals een affiche, een spotprent, een kaart of een schilderij van Monet of Munch, telkens met de maker eronder. Bij de andere vakken staan nieuwe tekeningen, bijvoorbeeld een reuzenrad, een koersbord met wisselkoersen, een loonfiche, een ballon tegen een muur, een marktkraam, een grot met schaduwen of een ruiterbeeld op een plein. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",

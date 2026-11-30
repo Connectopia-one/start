@@ -20,6 +20,8 @@ import { Leerbundel, type LeerbundelBlok } from "@/components/Leerbundel";
 import { Leestekst, type Woord } from "@/components/Leestekst";
 import { Prent } from "@/components/Prent";
 import { vindPrent } from "@/lib/prent";
+import { Bijlagen } from "@/components/Bijlagen";
+import { vindBijlagen } from "@/inhoud/bijlagen";
 import { Leidraad } from "@/components/Leidraad";
 import { MeldingKnop } from "@/components/MeldingKnop";
 import { TerugNaarVak } from "@/components/TerugNaarVak";
@@ -57,6 +59,8 @@ export default async function HoofdstukPage({
   // Een hoofdstuk waarin je beschrijft wat je ziet, hangt zijn prent aan
   // zijn titel; zie lib/prent.ts. Staat er geen, dan is er niets te zien.
   const prent = vindPrent(vak.slug, hoofdstuk.titel);
+  // De bijlagen van de Examencommissie bij dit vak, zie inhoud/bijlagen.ts.
+  const bijlagen = vindBijlagen(hoofdstuk.niveau, vak.slug);
 
   const magVolledig = hoofdstukToegankelijk(
     hoofdstuk.gratis,
@@ -253,6 +257,12 @@ export default async function HoofdstukPage({
                       tekst={hoofdstuk.leestekst}
                       woorden={(hoofdstuk.woordenlijst as Woord[] | null) ?? []}
                     />
+                  </div>
+                )}
+                {/* Bijlagen zoals op het examen: klap open wat je nodig hebt. */}
+                {bijlagen && (
+                  <div className="mb-6">
+                    <Bijlagen set={bijlagen} />
                   </div>
                 )}
                 {dgWeg > 0 && (
