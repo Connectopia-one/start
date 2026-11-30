@@ -95,6 +95,7 @@ export const arenaPerVak: Record<string, Arena> = {
   "beyond-doorstroom/bedrijfswetenschappen-en-recht": a(ECO, "bedrijf"),
   "beyond-doorstroom/biologie": a(NAT, "beyond"),
   "beyond-doorstroom/chemie": a(NAT, "beyond"),
+  "beyond-doorstroom/duits": a(DE, "beyond"),
   "beyond-doorstroom/economie": a(ECO, "beyond"),
   "beyond-doorstroom/engels": a(EN, "beyond"),
   "beyond-doorstroom/filosofie-en-recht": a(MENS, "filorecht"),

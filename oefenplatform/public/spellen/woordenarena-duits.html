@@ -196,7 +196,7 @@ td.x { color: var(--muted); }
 
 <script>
 // Woorden per hoofdstuk: [Duits, Nederlands, tip]. Gehaald uit de woordvelden van Duits Boost van Connectopia
-// (Kim, 11/11/2026): Basis en Start samen, ✨ Spark, 🚀 Boost en 🌍 Beyond (doorstroom en dubbele finaliteit).
+// (Kim, 11/11/2026; 🌍 Beyond uit Duits Beyond, 30/11/2026): Basis en Start samen, ✨ Spark, 🚀 Boost en 🌍 Beyond (doorstroom en dubbele finaliteit).
 const DATA = {
   boost: { label: "BOOST · Duits, 2de graad", chapters: [
     { id: "d-ich", title: "Ik en mijn familie", terms: [
@@ -294,6 +294,110 @@ const DATA = {
       ["Silvester", "oudejaarsavond", "31 december."],
       ["halb acht", "half acht", "7.30 uur."],
       ["Viertel nach drei", "kwart over drie", "3.15 uur."]
+    ]},
+  ]},
+  beyond: { label: "BEYOND · Duits, 3de graad", chapters: [
+    { id: "b-tekst", title: "Teksten lezen en schrijven", terms: [
+      ["der Hauptgedanke", "de hoofdgedachte", "Wat de schrijver vooral wil zeggen."],
+      ["der Absatz", "de alinea", "Een tekst bestaat uit meerdere ..."],
+      ["die Überschrift", "de titel", "Staat boven een artikel."],
+      ["der Betreff", "het onderwerp van een mail", "Krankmeldung, Anfrage ..."],
+      ["die Anrede", "de aanhef", "Sehr geehrte Frau ..."],
+      ["die Meinung", "de mening", "Meiner ... nach."],
+      ["trotzdem", "toch", "Een tegenstelling."],
+      ["deshalb", "daarom", "Een gevolg."],
+      ["außerdem", "bovendien", "Je somt nog iets op."],
+      ["obwohl", "hoewel", "Een toegeving, persoonsvorm achteraan."],
+      ["also", "dus", "Vals vriendje: niet ook."],
+      ["zum Beispiel", "bijvoorbeeld", "Afgekort z. B."],
+      ["die Anzeige", "de advertentie", "Zoekertje in de krant."],
+      ["sich bewerben", "solliciteren", "Für eine Stelle."],
+      ["der Lebenslauf", "het cv", "Stuur je mee met je sollicitatie."]
+    ]},
+    { id: "b-kultur", title: "Cultuur en literatuur", terms: [
+      ["das Zeugnis", "het rapport", "1 is het beste cijfer."],
+      ["das Abitur", "het eindexamen", "Na het Gymnasium."],
+      ["die Grundschule", "de lagere school", "Tot ongeveer tien jaar."],
+      ["das Pfand", "het statiegeld", "Krijg je terug voor een lege fles."],
+      ["Heiligabend", "kerstavond", "24 december."],
+      ["der Advent", "de advent", "De vier weken voor Kerstmis."],
+      ["Fasching", "carnaval", "Zo zegt men in het zuiden."],
+      ["Grüezi", "goeiedag in Zwitserland", "Zwitserse groet."],
+      ["Grüß Gott", "goeiedag in Oostenrijk", "Ook in Beieren."],
+      ["das Gedicht", "het gedicht", "Met verzen en soms rijm."],
+      ["die Geschichte", "het verhaal", "Ook: de geschiedenis."],
+      ["die Hauptfigur", "het hoofdpersonage", "Rond wie het verhaal draait."],
+      ["berühren", "ontroeren", "Das Gedicht hat mich ..."],
+      ["nachdenklich", "nadenkend", "Der Text hat mich ... gemacht."],
+      ["spannend", "spannend", "Een goed boek is ..."]
+    ]},
+    { id: "b-mensch", title: "Mensen, gevoelens en gezondheid", terms: [
+      ["der Enkel", "het kleinkind", "Vals vriendje: niet je enkel."],
+      ["die Nichte", "de nicht", "De dochter van je zus."],
+      ["der Cousin", "de neef", "De zoon van je oom."],
+      ["die Staatsangehörigkeit", "de nationaliteit", "Op een formulier."],
+      ["der Notfall", "het noodgeval", "Dan bel je 112."],
+      ["stolz", "fier", "... auf etwas sein."],
+      ["enttäuscht", "ontgoocheld", "Het liep niet zoals je hoopte."],
+      ["eifersüchtig", "jaloers", "Je wil wat een ander heeft."],
+      ["wütend", "woedend", "Heel boos."],
+      ["die Erkältung", "de verkoudheid", "Met hoesten en niezen."],
+      ["das Rezept", "het voorschrift", "Ook: het recept om te koken."],
+      ["die Apotheke", "de apotheek", "Daar haal je medicijnen."],
+      ["der Knöchel", "de enkel", "Tussen je voet en je been."],
+      ["die Schulter", "de schouder", "Tussen je arm en je nek."],
+      ["anprobieren", "passen", "Een broek in de winkel."]
+    ]},
+    { id: "b-alltag", title: "Wonen, eten en winkelen", terms: [
+      ["die Miete", "de huur", "Betaal je elke maand voor je woning."],
+      ["der Aufzug", "de lift", "Dan hoef je de trap niet te nemen."],
+      ["die Spülmaschine", "de vaatwasser", "Wast de borden."],
+      ["der Herd", "het fornuis", "Om op te koken."],
+      ["der Staubsauger", "de stofzuiger", "Om te poetsen."],
+      ["das Handtuch", "de handdoek", "Vals vriendje: geen handtas."],
+      ["aufräumen", "opruimen", "Dein Zimmer ..."],
+      ["die Rechnung", "de rekening", "Na het eten in een restaurant."],
+      ["das Trinkgeld", "de fooi", "Stimmt so!"],
+      ["die Speisekarte", "de menukaart", "Daarop kies je je eten."],
+      ["das Sonderangebot", "de speciale aanbieding", "Goedkoper deze week."],
+      ["ausverkauft", "uitverkocht", "Niets meer te koop."],
+      ["umtauschen", "omruilen", "Te klein? Dan ga je ..."],
+      ["der Akku", "de batterij", "Van je gsm."],
+      ["herunterladen", "downloaden", "Eine App ..."]
+    ]},
+    { id: "b-welt", title: "School, werk, reizen en weer", terms: [
+      ["die Verspätung", "de vertraging", "De trein is te laat."],
+      ["umsteigen", "overstappen", "Van de ene trein naar de andere."],
+      ["das Gleis", "het spoor", "Der Zug fährt ab ... 4."],
+      ["die Fähre", "de veerboot", "Brengt je over het water."],
+      ["das Praktikum", "de stage", "Werkervaring tijdens je studie."],
+      ["zuverlässig", "betrouwbaar", "Je kan op die persoon rekenen."],
+      ["die Stelle", "de job", "Een vrije ... in een bedrijf."],
+      ["bellen", "blaffen", "Vals vriendje: wat een hond doet."],
+      ["reiten", "paardrijden", "Vals vriendje: niet rijden met de auto."],
+      ["das Gewitter", "het onweer", "Met donder en bliksem."],
+      ["bewölkt", "bewolkt", "Geen zon te zien."],
+      ["das Doppelzimmer", "de tweepersoonskamer", "In een hotel."],
+      ["der Campingplatz", "de camping", "Daar zet je je tent."],
+      ["ankreuzen", "aankruisen", "In een opdracht: kreuzen Sie an."],
+      ["die Note", "het cijfer", "Op je rapport."]
+    ]},
+    { id: "b-grammatik", title: "Grammaticawoorden", terms: [
+      ["jemand", "iemand", "Ist ... zu Hause?"],
+      ["niemand", "niemand", "Geen enkele persoon."],
+      ["etwas", "iets", "Niet niets."],
+      ["nichts", "niets", "Der Kühlschrank ist leer: ... mehr."],
+      ["doch", "jawel", "Antwoord op een ontkennende vraag."],
+      ["ob", "of (vraag)", "Ich weiß nicht, ... er kommt."],
+      ["wenn", "als (voorwaarde)", "... es regnet, bleiben wir zu Hause."],
+      ["als", "toen", "... ich klein war."],
+      ["dass", "dat", "Ich glaube, ... er krank ist."],
+      ["nie", "nooit", "Het tegenovergestelde van immer."],
+      ["hätte", "zou hebben", "Konjunktiv II van haben."],
+      ["wäre", "zou zijn", "Konjunktiv II van sein."],
+      ["könnte", "zou kunnen", "Beleefd: ... Sie mir helfen?"],
+      ["wurde", "werd", "Passief in de verleden tijd."],
+      ["am dritten", "op de derde", "Rangtelwoord: ... Mai."]
     ]},
   ]},
 };

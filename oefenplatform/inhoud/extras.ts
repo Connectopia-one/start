@@ -540,6 +540,13 @@ export const spelKaarten: SpelKaart[] = [
     tekst: `Vierentachtig Duitse woorden uit alle woordvelden, van familie en kleding tot reizen, het weer en de feesten. ${zevenSpellenDe}`,
   },
   {
+    spel: "woordenarena-duits",
+    school: "middelbaar",
+    niveau: "🌍 Beyond · Duits",
+    niveauInSpel: "beyond",
+    tekst: `Negentig Duitse woorden in zes hoofdstukken, van teksten lezen en schrijven en de cultuur van de Duitstalige landen tot werk, reizen en de kleine woordjes uit de grammatica. ${zevenSpellenDe}`,
+  },
+  {
     spel: "woordenarena-frans",
     school: "middelbaar",
     niveau: "🌍 Beyond · 3de graad, doorstroom en dubbele finaliteit",

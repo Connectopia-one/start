@@ -184,6 +184,12 @@ export const vaknoten: Record<string, string> = {
     "verder wil, kan daarna door naar Duits in Boost. Alles is schriftelijk: " +
     "lezen, schrijven, woorden en grammatica.",
 
+  "beyond-doorstroom/duits":
+    "Duits is voor wie moderne talen of Latijn-moderne talen volgt. Je " +
+    "oefent hier het schriftelijke deel van het examen: teksten lezen, " +
+    "schrijven, woordenschat, cultuur en grammatica. De hoofdstukken volgen " +
+    "de vakfiche van de Examencommissie. Spreken en luisteren oefen je het " +
+    "best samen met iemand.",
   "boost-doorstroom/frans": fransVolgorde,
 
   "boost-dubbele-finaliteit/frans": fransVolgorde,

@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "30 november 2026",
+    titel: "Nieuw vak: Duits in Beyond",
+    tekst:
+      "Wie in de derde graad moderne talen of Latijn-moderne talen volgt, kan nu ook Duits oefenen in Beyond doorstroom. Er zijn twaalf onderwerpen, elk in twee delen: een Duitse tekst lezen, tekstsoorten en signaalwoorden, de cultuur van de Duitstalige landen en literaire teksten, mails en berichten schrijven, drie keer woordenschat en vijf keer grammatica, tot de Konjunktiv en de lijdende vorm. Bij elk onderwerp horen een leerbundel, een oefenbundel en een uitlegblad om af te drukken, en een pittig hoofdstuk met dertig vragen in de vormen van het examen. Er is ook een uitdaging met veertig vragen door elkaar, en de woordenarena Duits kreeg een niveau Beyond. Alles is schriftelijk: lezen, schrijven, woordenschat en grammatica.",
+    link: { tekst: "Naar Duits in Beyond", href: "/niveaus/beyond-doorstroom/duits" },
+  },
+  {
+    datum: "30 november 2026",
     titel: "De bijlagen van de Examencommissie bij de vragen",
     tekst:
       "Sommige vragen verwijzen naar een bijlage, zoals \"welk middel uit bijlage 2?\". Die bijlagen kan je nu openklappen boven de vragen. Bij kunstbeschouwing en filosofie in Boost doorstroom staan de vier bijlagen: de middelen van vormgeving bij beeldende kunst en bij architectuur, de AUB-methode en het stappenplan om een filosofische tekst te analyseren. Bij statistiek in Beyond doorstroom staat het formularium dat je ook op het examen krijgt. Je vindt ze bij elk hoofdstuk van die vakken en bij het examen per vak.",

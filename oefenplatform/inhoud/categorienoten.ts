@@ -203,6 +203,8 @@ export const categorienoten: Record<string, Categorienoot> = {
     // hier ook niet. Tel dit na in plaats van de zin van de vorige keer over
     // te nemen. 29 november 2026: bedrijfseconomie staat erbij, dus er komt
     // niets meer bij en de regel "Nog in de maak" valt weg.
+    // 30 november 2026: Kim wou toch Duits in Beyond doorstroom (voor moderne
+    // talen en Latijn-moderne talen). Spaans en taalwetenschappen nog niet.
   },
 };
 
