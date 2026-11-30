@@ -1,0 +1,61 @@
+{
+ "vak": "Duits",
+ "titel": "Tekstsoorten, signaalwoorden en verwijswoorden",
+ "onder": "De zes soorten teksten, het communicatiemodel, signaalwoorden en verwijswoorden.",
+ "secties": [
+  {
+   "kop": "Zes soorten teksten",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Soort</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat doet de tekst?</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeelden</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">informatief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">geeft informatie over een onderwerp</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">krantenartikel, stukje uit een leerboek, mail aan een klant</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">persuasief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wil je overtuigen of beïnvloeden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">reclame, campagne tegen te snel rijden, flyer van een fitnesscentrum</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">opiniërend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iemand geeft zijn mening</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">recensie van een boek, hotelbeoordeling, reactie op sociale media</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">prescriptief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zegt wat of hoe je iets moet doen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">recept, instructiefilmpje, schoolreglement</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">narratief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vertelt feiten en gebeurtenissen als een verhaal</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vlog, reisverslag, podcast, getuigenis over een verblijf in het buitenland</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">literair</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">heeft een esthetische waarde en speelt in op gevoelens</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lied, gedicht, cartoon, strip, kortverhaal, fragment uit een roman</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Herken ze aan de taal.</strong> Een recept gebruikt de Imperativ (<em>Koche, Schneide</em>). Een reisverslag staat in de verleden tijd. Reclame spreekt je aan (<em>Komm vorbei!</em>). Een recensie geeft een oordeel (<em>enttäuschend, wunderschön</em>)."
+    }
+   ]
+  },
+  {
+   "kop": "Het communicatiemodel",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Stel drie vragen: <strong>van wie</strong> is de tekst, <strong>voor wie</strong> is hij bedoeld, en <strong>waarom</strong> is hij gemaakt? Een flyer met <em>Der erste Monat ist gratis!</em> wil nieuwe klanten. Een krantenbericht over een ticket wil informeren, zonder mening."
+    }
+   ]
+  },
+  {
+   "kop": "Signaalwoorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Verband</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Signaalwoorden</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">opsomming</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">und, auch, außerdem</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">en, ook, bovendien</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tegenstelling</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aber, doch, trotzdem, nicht ..., sondern ...</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">maar, toch, toch, niet ..., maar ...</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">toegeving</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">obwohl</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hoewel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">reden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">denn, weil</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">want, omdat</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gevolg</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">deshalb, also</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">daarom, dus</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tijd en volgorde</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zuerst, dann, danach, zum Schluss, inzwischen, am Anfang</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eerst, dan, daarna, tot slot, intussen, in het begin</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">voorbeeld</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zum Beispiel (z. B.)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bijvoorbeeld</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gevoel van de schrijver</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">leider, zum Glück</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">helaas, gelukkig</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Verwijswoorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Een verwijswoord verwijst naar iets wat al genoemd is. Het geslacht van dat woord bepaalt het voornaamwoord, ook bij dingen: <em>der Hund → er, die Stadt → sie, das Auto → es</em>. Plaatsen herhaal je met <em>dort</em> of <em>da</em>."
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Zin 1</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Zin 2</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Verwijst naar</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Für die Kinder war es am Anfang schwer.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><strong>Sie</strong> kannten niemanden.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de kinderen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Die Kinder haben Freunde gefunden.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Außerdem gefällt <strong>ihnen</strong> der Hafen.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de kinderen (datief)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Liebe Frau Schmitt, ...</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich wünsche <strong>Ihnen</strong> ein schönes Fest.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mevrouw Schmitt (beleefd)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Meine Schwester wohnt in Wien.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><strong>Dort</strong> studiert sie Medizin.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Wenen</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Lees de signaalwoorden uit de tabel hardop en maak met elk een korte zin.</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Zes tekstsoorten: informatief, persuasief, opiniërend, prescriptief, narratief en literair.",
+  "Communicatiemodel: van wie, voor wie, waarom?",
+  "Deshalb = gevolg, weil en denn = reden, trotzdem en aber = tegenstelling, obwohl = hoewel.",
+  "Een verwijswoord volgt het geslacht van het woord waarnaar het verwijst."
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "vak": "Duits",
+ "titel": "Cultuur van de Duitstalige landen en literaire teksten",
+ "onder": "Het leven in Duitsland, Oostenrijk, Zwitserland en Oost-België, en je eigen beleving bij een literaire tekst verwoorden.",
+ "secties": [
+  {
+   "kop": "Waar spreekt men Duits?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Duits is de moedertaal van de meeste mensen in de Europese Unie. Men spreekt het in Duitsland, Oostenrijk, een groot deel van Zwitserland, Liechtenstein en Luxemburg, en ook in <strong>België</strong>: in de Duitstalige Gemeenschap in het oosten van het land, rond <strong>Eupen</strong> en <strong>Sankt Vith</strong>, met ongeveer 80 000 inwoners en een eigen parlement."
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Land</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Typisch</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Oostenrijk, Beieren</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Grüß Gott!</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">goeiendag</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Oostenrijk</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Jänner</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">januari</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Zwitserland</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Grüezi! / die Strasse (geen ß)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">goeiendag / de straat</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Noord-Duitsland</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Moin!</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">goeiendag</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "School in Duitsland",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Kinderen gaan meestal vier jaar naar de <em>Grundschule</em>. Daarna kiezen ze een <em>weiterführende Schule</em>, bijvoorbeeld het <em>Gymnasium</em> of de <em>Realschule</em>. Het Gymnasium eindigt met het <strong>Abitur</strong>: daarmee mag je aan de universiteit studeren. Op het rapport (<em>das Zeugnis</em>) is <strong>1 het beste cijfer</strong> en 6 het slechtste."
+    }
+   ]
+  },
+  {
+   "kop": "Gewoontes en beleefdheid",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Gewoonte</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Uitleg</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">du of Sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Vroeger siezde men bijna alle volwassenen. Vandaag duzen veel collega's elkaar, en ook winkels en apps zeggen vaak du. Bij een arts, een overheidsdienst of in een sollicitatie blijft Sie de veilige keuze.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">stipt zijn</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Op tijd komen is belangrijk. Je begroet elkaar vaak met een handdruk.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Kaffee und Kuchen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Op zondagnamiddag koffie met taart. De warme maaltijd is meestal 's middags, 's avonds eet men vaak <em>Abendbrot</em>: brood met kaas of worst.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Sonntagsruhe</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Op zondag zijn de meeste winkels gesloten.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Pfand en Mülltrennung</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Op flessen betaal je statiegeld (vaak 25 cent) dat je terugkrijgt. Afval wordt nauwkeurig gesorteerd: papier, glas, verpakkingen, gft.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">feesten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Advent met Adventskranz, Heiligabend op 24 december (dan zijn de cadeaus), Silvester met <em>Guten Rutsch!</em>, Karneval of Fasching.</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Je beleving bij een literaire tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Bij een gedicht, een lied of een kortverhaal vraagt men soms wat de tekst met <strong>jou</strong> doet. Er is geen fout antwoord, zolang je uitlegt waarom. Stel jezelf deze vragen: spreekt de tekst me aan? Herken ik me in een personage? Heb ik zoiets al meegemaakt? Welk gevoel roept de tekst op? Hoe zou het verhaal kunnen aflopen?"
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Zo schrijf je het</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Das Gedicht gefällt mir, weil ...</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het gedicht bevalt me, omdat ...</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Der Text macht mich traurig / nachdenklich.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de tekst maakt me verdrietig / doet me nadenken</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich kann mich gut in die Hauptfigur hineinversetzen.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik kan me goed inleven in de hoofdfiguur</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">So etwas habe ich auch schon erlebt.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zoiets heb ik ook al meegemaakt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich würde genauso / anders handeln.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik zou net zo / anders handelen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Am Ende könnte ...</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">op het einde zou ... kunnen</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "Verhalen staan vaak in het <strong>Präteritum</strong>: <em>Es war schon dunkel, als Mia ankam.</em> Liedjes korten soms woorden in: <em>unsre</em> = unsere, <em>hab</em> = habe."
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Lees een kort gedicht hardop en zeg daarna in één Duitse zin wat het met je doet.</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "In België is Duits een officiële taal: Eupen en Sankt Vith.",
+  "Duitse cijfers: 1 is het beste, 6 het slechtste. Gymnasium eindigt met het Abitur.",
+  "Sie bij artsen, overheid en sollicitaties; du wint terrein.",
+  "Bij een literaire tekst: zeg wat de tekst met jou doet en waarom (weil ...)."
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "vak": "Duits",
+ "titel": "Schrijven en schriftelijke interactie",
+ "onder": "Sociale contacten, een formele en een informele mail, informatie vragen, je mening geven, vertellen en uitleggen.",
+ "secties": [
+  {
+   "kop": "Formeel of informeel?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\"></th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Formeel (Sie)</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Informeel (du)</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aanhef</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Sehr geehrte Frau Weber, / Sehr geehrter Herr Wagner, / Sehr geehrte Damen und Herren,</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Liebe Hanna, / Lieber Tom, / Hallo Lena,</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">voornaamwoorden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Sie, Ihnen, Ihr (met hoofdletter)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">du, dich, dir, dein</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">slotzin</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich freue mich auf Ihre Antwort.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Schreib mir bald!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">groet</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Mit freundlichen Grüßen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Viele Grüße / Liebe Grüße / Bis bald!</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "Na de komma van de aanhef begint de eerste zin met een <strong>kleine letter</strong>: <em>Sehr geehrte Frau Lang, ich schreibe Ihnen, weil ...</em> In de onderwerpregel (<em>Betreff</em>) zeg je kort waarover het gaat: <em>Anfrage: Ferienjob im Juli</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Sociale contacten",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Je wil ...</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Je schrijft</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">uitnodigen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hast du Lust, am Samstag zu meiner Party zu kommen?</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iets voorstellen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Wollen wir ...? / Wie wäre es mit ...? / Ich schlage vor, dass ...</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bedanken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Vielen Dank für ... / Ich danke Ihnen für ...</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">je verontschuldigen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Entschuldigung, dass ... / Es tut mir leid, ... / Sorry!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">reageren op een excuus</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Kein Problem, das macht nichts.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">medeleven tonen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Das tut mir leid für dich. / Gute Besserung!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">blij zijn</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich freue mich auf (iets wat komt) / über (iets wat er is) ...</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Informatie, mening, vertellen en uitleggen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Doel</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Zinnen</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">informatie vragen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Könnten Sie mir bitte sagen, wie viel man pro Stunde verdient? (persoonsvorm achteraan na het vraagwoord)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">solliciteren</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich möchte mich für den Job als Kellner bewerben. Ich würde gern in Ihrem Team arbeiten.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">je mening geven</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich finde, dass ... / Meiner Meinung nach ist ... / Ich bin der Meinung, dass ...</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">iemands mening vragen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Was hältst du von ...? / Was meinst du?</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">beleefd tegenspreken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Da bin ich anderer Meinung, weil ...</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vertellen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Letzten Sommer bin ich nach Italien gefahren. Wir haben jeden Tag am Strand gelegen. (Perfekt of Präteritum)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">uitleggen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Zuerst ..., dann ..., danach ..., zum Schluss ... / Gehen Sie geradeaus und dann die zweite Straße links.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een tip geven</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Iss jeden Tag Obst! / Du solltest mehr Wasser trinken.</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Opbouw:</strong> inleiding (waarom schrijf je?), midden (je vragen, je verhaal of je uitleg), slot (een slotzin en de groet). Lees je tekst na: is hij volledig, duidelijk en beleefd? Weet je een woord niet? Zeg het met woorden die je wel kent."
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Lees een van je eigen mails hardop voor alsof je ze inspreekt als spraakbericht.</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Formeel: Sehr geehrte(r) ..., Sie, Mit freundlichen Grüßen.",
+  "Informeel: Liebe(r) ..., du, Viele Grüße.",
+  "Mening: Ich finde, dass ... (persoonsvorm achteraan).",
+  "Verslag in het Perfekt of Präteritum, uitleg met zuerst, dann, zum Schluss."
+ ]
+}

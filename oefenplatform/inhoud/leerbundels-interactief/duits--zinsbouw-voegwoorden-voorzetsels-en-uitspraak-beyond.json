@@ -1,0 +1,73 @@
+{
+ "vak": "Duits",
+ "titel": "Zinsbouw, voegwoorden, voorzetsels en uitspraak",
+ "onder": "Soorten zinnen, zinsdelen, Satzklammer, neven- en onderschikking, voorzetsels, bijwoorden, telwoorden, uitspraak en spelling.",
+ "secties": [
+  {
+   "kop": "Zinnen en zinsdelen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Soort zin</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mededelend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Morgen fahren wir nach Hamburg.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vragend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Kommst du mit? / Wann kommst du?</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bevelend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Mach bitte das Licht aus!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">uitroepend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Was für ein schöner Tag!</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ontkennend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich habe keinen Hunger. Er kommt heute nicht.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bevestigend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ja, gern. / Doch! (op een ontkennende vraag)</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Zinsdelen: <strong>onderwerp</strong> (Nom.), <strong>persoonsvorm</strong>, <strong>lijdend voorwerp</strong> (Akk.), <strong>meewerkend voorwerp</strong> (Dat.), <strong>bijwoordelijke bepaling</strong> (wanneer? waar? hoe?) en het <strong>gezegde</strong>. <em>Ich schenke meiner Mutter (MV) Blumen (LV).</em>"
+    }
+   ]
+  },
+  {
+   "kop": "Woordvolgorde",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Regel</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">persoonsvorm op plaats 2</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Morgen <strong>fahren</strong> wir nach Hamburg.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Satzklammer: tweede deel achteraan</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich <strong>rufe</strong> dich morgen <strong>an</strong>. Er <strong>ist</strong> gestern <strong>angekommen</strong>.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">nevenschikkend: und, oder, aber, denn, sondern</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich komme nicht, denn ich <strong>habe</strong> keine Zeit.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderschikkend: weil, dass, wenn, ob, obwohl, als</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich komme nicht, weil ich keine Zeit <strong>habe</strong>.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bijzin vooraan: persoonsvorm meteen daarna</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Wenn es regnet, <strong>bleiben</strong> wir zu Hause.</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<em>Nicht ..., sondern ...</em>: niet ..., maar wel. <em>Ob</em>: of (bij een ja-neevraag). <em>Als</em> + verleden: één keer of één periode (<em>Als ich klein war ...</em>)."
+    }
+   ]
+  },
+  {
+   "kop": "Voorzetsels, bijwoorden en telwoorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Altijd Akkusativ</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Altijd Dativ</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wechselpräpositionen</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">für, ohne, durch, gegen, um</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mit, bei, von, zu, aus, nach, seit</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in, an, auf, über, unter, vor, hinter, neben, zwischen</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Wechselpräpositionen: <strong>waar?</strong> → Dativ (<em>Das Buch liegt auf dem Tisch</em>), <strong>waarheen?</strong> → Akkusativ (<em>Ich lege das Buch auf den Tisch</em>). Samentrekkingen: <em>im, ins, am, zum, zur</em>. Naar een stad: <em>nach Berlin</em>; wonen: <em>in Gent</em>. <em>Wegen</em> + Genitiv: <em>wegen des Regens</em>."
+    },
+    {
+     "soort": "tekst",
+     "html": "Bijwoorden: <em>immer, oft, manchmal, selten, nie</em> (altijd, vaak, soms, zelden, nooit); <em>viel, sehr, gern</em>. Rangtelwoorden: <em>am dritten Mai</em> (am 3. Mai), <em>im zweiten Stock</em> (2. Stock)."
+    }
+   ]
+  },
+  {
+   "kop": "Uitspraak en spelling",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Schrijf je</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Klinkt als</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ei</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aai</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mein, Wein</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Liebe, Wien</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eu, äu</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">oi</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">heute, Häuser</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ö / ü</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eu / uu</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">schön, müde</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ch na a, o, u</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zoals ch in lach</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Buch, machen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ch na i, e, l</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zachter, bijna sj</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich, Milch</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">z</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ts</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Zeit</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">v</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">f</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Vater</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "Hoofdletter bij elk zelfstandig naamwoord. <em>ß</em> na een lange klinker of tweeklank (<em>Straße, heißen</em>), <em>ss</em> na een korte (<em>dass, essen</em>). Klemtoon op het scheidbare voorvoegsel: <em>ANrufen, AUFstehen</em>."
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Lees de voorbeeldwoorden uit de klankentabel hardop. Let op het verschil tussen Wein en Wien.</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Persoonsvorm op plaats 2; bij weil, dass, wenn, ob, obwohl achteraan.",
+  "Denn = want (gewone volgorde), weil = omdat (werkwoord achteraan).",
+  "Waar? Dativ. Waarheen? Akkusativ.",
+  "Ei = aai, ie = ie. ß na een lange klinker."
+ ]
+}

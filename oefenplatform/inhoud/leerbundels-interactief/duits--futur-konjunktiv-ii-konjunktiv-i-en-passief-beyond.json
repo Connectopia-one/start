@@ -1,0 +1,69 @@
+{
+ "vak": "Duits",
+ "titel": "Futur, Konjunktiv II, Konjunktiv I en passief",
+ "onder": "De toekomende tijd, beleefd vragen en wensen met de Konjunktiv II, en de Konjunktiv I en de lijdende vorm herkennen.",
+ "secties": [
+  {
+   "kop": "Futur I",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<strong>werden + infinitief achteraan.</strong> <em>Nächstes Jahr werde ich in Berlin studieren.</em> Ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."
+    },
+    {
+     "soort": "kader",
+     "html": "Zonder infinitief is <em>werden</em> gewoon <em>worden</em>: <em>Ich werde Lehrer.</em> Met een tijdsbepaling volstaat vaak het Präsens: <em>Morgen fahre ich nach Berlin.</em>"
+    }
+   ]
+  },
+  {
+   "kop": "Konjunktiv II: beleefd, wensen en raad",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Werkwoord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Konjunktiv II</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Gebruik</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">haben</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich hätte</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich hätte gern einen Kaffee.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sein</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich wäre</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich wäre gern Pilot.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">können</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich könnte</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Könnte ich bitte ein Glas Wasser haben?</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dürfen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich dürfte</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Dürfte ich kurz Ihr Telefon benutzen?</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">müssen / sollen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich müsste / ich sollte</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Du solltest mehr Wasser trinken.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">andere werkwoorden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">würde + infinitief</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Würden Sie mir bitte helfen? Ich würde gern nach Island fahren.</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "Onwerkelijk: <em>Wenn ich mehr Zeit hätte, würde ich mehr lesen.</em> Raad: <em>An deiner Stelle würde ich ...</em> De Umlaut maakt het verschil: <em>hatte, war, konnte</em> (verleden) tegenover <em>hätte, wäre, könnte</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Konjunktiv I herkennen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Kranten en het nieuws geven met de Konjunktiv I weer <strong>wat iemand anders gezegd heeft</strong> (indirecte rede). Je moet die vormen enkel herkennen en begrijpen."
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Gewoon</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Konjunktiv I</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er ist</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er sei</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Der Sprecher sagte, der Unfall sei gegen 22 Uhr passiert.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er hat</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er habe</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Er sagte, er habe keine Zeit. (= Ich habe keine Zeit.)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er kommt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er komme</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Der Präsident sagte, er komme morgen.</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "De lijdende vorm herkennen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<strong>werden + voltooid deelwoord.</strong> Wie de handeling doet, staat na <em>von</em>. Ook dit moet je enkel herkennen en begrijpen."
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Das Museum wird renoviert.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het museum wordt gerenoveerd</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Beide Männer wurden gerettet.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">beide mannen werden gered</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Sie wurden von einem Hubschrauber gefunden.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ze werden door een helikopter gevonden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Hier wird nicht geraucht.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hier wordt niet gerookt</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Bestel in een café beleefd drie dingen met Ich hätte gern ... en Könnte ich ...?</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Futur: werden + infinitief achteraan.",
+  "Beleefd: hätte, wäre, könnte, würde + infinitief.",
+  "Konjunktiv I (sei, habe): iemand anders zegt het.",
+  "Passief: werden + deelwoord, von = door."
+ ]
+}

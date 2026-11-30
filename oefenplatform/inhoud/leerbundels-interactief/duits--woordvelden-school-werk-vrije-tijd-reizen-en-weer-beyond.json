@@ -1,0 +1,65 @@
+{
+ "vak": "Duits",
+ "titel": "Woordvelden: school, werk, vrije tijd, reizen en weer",
+ "onder": "School en instructietaal, beroepen, de tijd, feesten, sport, vervoer, reizen, het weer en valse vrienden.",
+ "secties": [
+  {
+   "kop": "School en instructietaal",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Opdracht</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat moet je doen?</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">School</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Kreuzen Sie an.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aankruisen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Stundenplan</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het lessenrooster</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ergänzen Sie.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aanvullen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Hausaufgaben</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het huiswerk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Beantworten Sie die Fragen.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de vragen beantwoorden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Zeugnis</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het rapport</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ordnen Sie zu.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">koppelen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eine Prüfung bestehen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">slagen voor een examen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Unterstreichen Sie.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderstrepen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">durchfallen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">niet slagen</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Beroepen en werk",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Beroep</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Beroep</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Koch, die Köchin</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kok</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Krankenpfleger, die Krankenpflegerin</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verpleger, verpleegster</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Bäcker, die Bäckerin</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bakker</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Rechtsanwalt, die Rechtsanwältin</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">advocaat</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Elektriker</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">elektricien</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Hausmeister</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">conciërge</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<em>das Praktikum</em> is een stage, <em>die Bewerbung</em> een sollicitatie, <em>der Lebenslauf</em> een cv."
+    }
+   ]
+  },
+  {
+   "kop": "De tijd en feesten",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Uur</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Viertel nach acht</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">8.15</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">im Mai, im Sommer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in mei, in de zomer</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Viertel vor acht</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">7.45</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">am Montag, am Wochenende</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">op maandag, in het weekend</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">halb zehn</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">9.30</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">übermorgen / vorgestern</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">overmorgen / eergisteren</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Feesten: <em>Heiligabend</em> (24 december), <em>Silvester</em> (31 december: <em>Guten Rutsch!</em>), <em>Ostern</em> (<em>Frohe Ostern!</em>). <em>Der Feiertag</em> is een feestdag, <em>der Werktag</em> een werkdag."
+    }
+   ]
+  },
+  {
+   "kop": "Vrije tijd, reizen en weer",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Reizen</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Weer</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Fahrkarte nach Köln</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het treinticket naar Keulen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Es ist bewölkt.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het is bewolkt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Gleis, der Bahnsteig</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het spoor, het perron</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Es schneit. Es friert.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het sneeuwt, het vriest</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">einsteigen, aussteigen, umsteigen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">instappen, uitstappen, overstappen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Es ist glatt.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het is glad</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Flughafen, der Hafen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de luchthaven, de haven</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Es ist schwül.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het is drukkend warm</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Einzelzimmer, die Halbpension</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eenpersoonskamer, half pension</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Gewitter</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het onweer</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Koffer, der Kofferraum</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de koffer, de koffer van een auto</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Die Sonne scheint.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de zon schijnt</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Valse vrienden:</strong> <em>bellen</em> = blaffen (opbellen is <em>anrufen</em>); <em>fahren</em> = rijden én varen; <em>reiten</em> = paardrijden; <em>wandern</em> = een trektocht maken (een korte wandeling is <em>spazieren gehen</em>). <em>Die Ferien</em> en <em>der Urlaub</em> zijn allebei vakantie. Sporten doe je vaak in een <em>Verein</em> (club)."
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Vertel in vijf Duitse zinnen hoe je naar school gaat en wat je in het weekend doet.</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Kreuzen Sie an = aankruisen, ergänzen = aanvullen, zuordnen = koppelen.",
+  "Halb zehn = 9.30. Im + maand, am + dag.",
+  "Bellen = blaffen, fahren = rijden of varen, reiten = paardrijden.",
+  "Einsteigen, aussteigen, umsteigen."
+ ]
+}

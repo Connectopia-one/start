@@ -1,0 +1,61 @@
+{
+ "vak": "Duits",
+ "titel": "Een Duitse tekst lezen: onderwerp, hoofdgedachte en hoofdpunten",
+ "onder": "Onderwerp, hoofdgedachte en hoofdpunten van een B1-tekst, gericht informatie zoeken en leesstrategieën.",
+ "secties": [
+  {
+   "kop": "Vier vragen bij elke tekst",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat zoek je?</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Hoe zeg je het?</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld (tweedehands kopen)</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het onderwerp</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in één of enkele woorden: waarover gaat het?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tweedehands kleding kopen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de hoofdgedachte</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in één zin: wat is de belangrijkste boodschap?</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tweedehands kopen is pas zinvol als je ook minder koopt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de hoofdpunten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">alles wat de hoofdgedachte ondersteunt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tweedehands is ecologisch; veel kopen is niet ecologisch</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de informatie die je nodig hebt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een gegeven dat je zoekt: een uur, een prijs, een plaats</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">waar je tweedehandse kleding kan kopen</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Hoofdzaak of bijzaak?</strong> Een voorbeeld of een detail (een getal, een naam) licht een hoofdpunt toe, maar is zelf geen hoofdzaak. De hoofdgedachte staat vaak in de eerste of de laatste zin, of net na een woord als <em>doch</em> of <em>aber</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Lezen met een plan",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<ol><li><strong>Voorspel.</strong> Wat weet je al over het onderwerp? Kijk naar de titel, de tussentitels, vetgedrukte woorden en de foto. <em>Mein Jahr in Kanada</em> met een foto vol sneeuw: een verhaal over een verblijf in het buitenland.</li><li><strong>Gebruik het communicatiemodel.</strong> Van wie is de tekst, voor wie is hij bedoeld en waarom is hij geschreven?</li><li><strong>Lees de vraag</strong>, zoek dan de plaats in de tekst en lees die grondig.</li><li><strong>Let op kleine woorden</strong>: <em>nicht ..., sondern ...</em> (niet ..., maar ...), <em>nur</em> (alleen), <em>über 3000</em> (meer dan 3000), <em>kein Muss</em> (niet verplicht), <em>unter 6 Jahren</em> (jonger dan zes).</li></ol>"
+    }
+   ]
+  },
+  {
+   "kop": "Een woord afleiden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Bepaal eerst of een onbekend woord belangrijk is. Op het examen mag je een online woordenboek gebruiken, maar je hebt geen tijd om alles op te zoeken. Vaak helpt de zin of de vorm van het woord:"
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Je leest</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Zo kom je erachter</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Fahrradhelm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Fahrrad + Helm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de fietshelm</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Schulweg</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Schule + Weg</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de weg naar school</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Forscher erklären, warum ...</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">forschen = onderzoeken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onderzoekers</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Bitte bringen Sie Ihren <strong>Lebenslauf</strong> mit</em> (bij een sollicitatie)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">context</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het cv</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><em>Am Bahnhof steht ein <strong>Parkhaus</strong> nur für Fahrräder</em></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Park + Haus</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de parkeergarage</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Woorden die je vaak leest",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gebraucht</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tweedehands</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Umwelt</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het milieu</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">trotzdem</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">toch</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">deshalb</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">daarom</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Öffnungszeiten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de openingsuren</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ausleihen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">lenen (uit een bib)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sich bewerben</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">solliciteren</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">stattdessen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">in plaats daarvan</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Stoßzeit</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de spits</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">erlaubt / verboten</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">toegestaan / verboden</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Pubertät</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de puberteit</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wach</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wakker</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Lees een tekstje van deze bundel hardop voor. Vertel daarna in het Duits in één zin waarover het gaat: <em>Der Text handelt von ...</em></p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Onderwerp: enkele woorden. Hoofdgedachte: één zin.",
+  "Hoofdpunten ondersteunen de hoofdgedachte; details zijn bijzaken.",
+  "Voorspel met titel en beeld, lees dan de vraag en zoek gericht.",
+  "Leid een woord af uit de context of de delen van het woord voor je het opzoekt."
+ ]
+}

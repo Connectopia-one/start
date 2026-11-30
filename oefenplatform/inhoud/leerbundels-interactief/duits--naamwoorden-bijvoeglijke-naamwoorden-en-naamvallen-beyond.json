@@ -1,0 +1,60 @@
+{
+ "vak": "Duits",
+ "titel": "Naamwoorden, bijvoeglijke naamwoorden en naamvallen",
+ "onder": "Woordgeslacht en meervoud, bepaald en onbepaald lidwoord in vier naamvallen, bijvoeglijke naamwoorden en de trappen van vergelijking.",
+ "secties": [
+  {
+   "kop": "Geslacht en meervoud",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Regel</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">-chen, -lein: altijd das</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Mädchen, das Brötchen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">-ung, -heit, -keit, -schaft: altijd die</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Zeitung, die Freiheit, die Freundschaft</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vrouwelijke personen op -in: die</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Lehrerin, die Ärztin</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">meervoud met Umlaut en -er</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Buch – die Bücher, der Bruder – die Brüder</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">meervoud met -(e)n (vaak vrouwelijk)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Frau – die Frauen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">meervoud met -s (leenwoorden)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Handy – die Handys, das Auto – die Autos</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "De vier naamvallen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\"></th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">mannelijk</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">vrouwelijk</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">onzijdig</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">meervoud</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Nominativ (onderwerp)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der / ein</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die / eine</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das / ein</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die / –</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Akkusativ (lijdend voorwerp)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">den / einen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die / eine</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das / ein</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die / –</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Dativ (meewerkend voorwerp)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dem / einem</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der / einer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dem / einem</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">den / – (+ n)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Genitiv (bezit)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">des / eines (+ s)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der / einer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">des / eines (+ s)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der / –</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<em>Ich sehe <strong>den</strong> Hund</em> (Akk.). <em>Ich gebe <strong>der</strong> Frau das Buch</em> (Dat.). <em>Das Auto <strong>des</strong> Vaters</em> (Gen.). <em>Mit <strong>den</strong> Kindern</em> (Dat. mv., met -n). <em>Kein</em> verbuigt als <em>ein</em>: <em>Ich habe keine Zeit, kein Auto, keinen Hund.</em>"
+    }
+   ]
+  },
+  {
+   "kop": "Bijvoeglijke naamwoorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<strong>Predicatief</strong> (na <em>sein, werden, bleiben</em>): geen uitgang. <em>Das Wetter ist schön.</em><br><strong>Attributief</strong> (voor het zelfstandig naamwoord): met uitgang. Op het examen krijg je een tabel met de verbuigingen. Na <em>der/die/das</em> vaak -e of -en, na <em>ein</em> toont de uitgang het geslacht: <em>der schöne Tag – ein schöner Tag</em>."
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Zin</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Uitleg</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Wir haben heute schönes Wetter.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zonder lidwoord, onzijdig: -es</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich trinke einen heißen Tee.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mannelijk, accusatief na einen: -en</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich wohne in einem kleinen Dorf.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">datief na einem: -en</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Grondwoord</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Vergrotende trap</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Overtreffende trap</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">schnell</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">schneller (als)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">am schnellsten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">alt, groß</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">älter, größer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">am ältesten, am größten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gut</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">besser</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">am besten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">viel, gern</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mehr, lieber</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">am meisten, am liebsten</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hoch, teuer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">höher, teurer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">am höchsten, am teuersten</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "Gelijk: <em>so groß wie, genauso groß wie</em>. Ongelijk: <em>größer als</em>. <strong>Zwakke woorden</strong> (enkel herkennen): <em>der Kunde, der Student, der Junge, der Automat</em> krijgen -(e)n buiten de nominatief: <em>Gibt es hier einen Geldautomaten?</em> Gemengd: <em>der Name, des Namens</em>."
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Vergelijk twee vrienden of twee steden in vier zinnen met als en wie.</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "-chen = das, -ung/-heit/-keit = die.",
+  "Akk.: den/einen; Dat.: dem/einem, der/einer, den + n; Gen.: des + s.",
+  "Na sein geen uitgang: Das Haus ist groß.",
+  "Gut – besser – am besten. Größer als, so groß wie."
+ ]
+}

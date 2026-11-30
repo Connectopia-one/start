@@ -1,0 +1,69 @@
+{
+ "vak": "Duits",
+ "titel": "Woordvelden: wonen, eten, winkels, diensten en media",
+ "onder": "De woning en haar meubels, voorwerpen en dagelijkse bezigheden, kleuren en materialen, eten, winkels, maten en media.",
+ "secties": [
+  {
+   "kop": "Wonen",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Wohnung, der Stock</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het appartement, de verdieping</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Erdgeschoss</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het gelijkvloers</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Miete (warm / kalt)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de huur (met / zonder kosten)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Haustiere</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de huisdieren</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Bett, der Kleiderschrank, der Nachttisch</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">bed, kleerkast, nachtkastje</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Sofa / die Couch, der Sessel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de zetel, de fauteuil</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Kühlschrank, der Herd, der Backofen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">koelkast, fornuis, oven</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Spülmaschine, die Waschmaschine</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vaatwasser, wasmachine</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Treppe, der Balkon</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de trap, het balkon</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Badewanne, die Dusche</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het bad, de douche</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Bezigheid</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorwerp</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aufstehen (ich stehe ... auf)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">opstaan</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Schlüssel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de sleutel</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sich die Zähne putzen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">zijn tanden poetsen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Regenschirm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de paraplu</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">staubsaugen, die Wäsche waschen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">stofzuigen, de was doen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Handtuch</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de handdoek</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">den Tisch decken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de tafel dekken</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Handtasche</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de handtas</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<strong>Kleuren, vormen en materialen:</strong> <em>lila</em> (paars), <em>rosa</em> (roze), <em>hell / dunkel</em> (licht / donker); <em>rund, eckig, dreieckig</em>; <em>aus Holz, aus Glas, aus Metall, aus Leder, aus Kunststoff</em>."
+    }
+   ]
+  },
+  {
+   "kop": "Eten, winkels en diensten",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">In het restaurant</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Winkel of dienst</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Wat vind je er?</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ich hätte gern ...</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ik had graag ...</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Bäckerei</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">brood en broodjes (das Brötchen)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Speisekarte</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de menukaart</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Metzgerei</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vlees en worst</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Die Rechnung, bitte.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de rekening, alstublieft</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Apotheke</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">medicijnen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Guten Appetit!</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">smakelijk</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Post</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">pakjes en postzegels (die Briefmarke)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Saft, die Marmelade, das Müsli</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sap, confituur, muesli</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Friseur, die Reinigung</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">kapper, droogkuis</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<em>an der Kasse zahlen</em> (aan de kassa betalen), <em>im Angebot</em> (in promotie), <em>ausverkauft</em> (uitverkocht)."
+    }
+   ]
+  },
+  {
+   "kop": "Getallen, maten en hoeveelheden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Bij getallen tussen 21 en 99 komen <strong>eerst de eenheden</strong>: <em>fünfundvierzig</em> = 45. <em>Dreihundertzwanzig</em> = 320."
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Betekenis</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ein Kilo, ein halbes Kilo, 250 Gramm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">1000 gram, 500 gram, 250 gram</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ein Liter, ein halber Liter</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een liter, een halve liter</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ein Esslöffel, ein Teelöffel, eine Prise</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een eetlepel, een theelepel, een snuifje</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Zentimeter, der Meter, der Quadratmeter (m²)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">centimeter, meter, vierkante meter</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Communicatie en media",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Duits</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die Nachricht</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het bericht (mv.: ook het nieuws)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">anrufen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">opbellen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">herunterladen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">downloaden</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das Passwort</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het wachtwoord</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Bildschirm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">het scherm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Akku (aufladen)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de batterij (opladen)</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Beschrijf je kamer in vijf zinnen: wat staat er, welke kleur, waarvan is het gemaakt?</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Miete warm: met kosten; kalt: zonder.",
+  "Bestellen: Ich hätte gern ... Betalen: Die Rechnung, bitte.",
+  "Getallen: eerst de eenheden. Fünfundvierzig = 45.",
+  "Apotheke = medicijnen, Drogerie = zeep en shampoo, Metzgerei = vlees."
+ ]
+}

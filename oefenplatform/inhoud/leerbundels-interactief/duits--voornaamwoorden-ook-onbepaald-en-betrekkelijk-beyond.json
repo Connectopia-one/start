@@ -1,0 +1,69 @@
+{
+ "vak": "Duits",
+ "titel": "Voornaamwoorden: ook onbepaald en betrekkelijk",
+ "onder": "Persoonlijke, bezittelijke, aanwijzende, vragende, onbepaalde en betrekkelijke voornaamwoorden in de naamvallen.",
+ "secties": [
+  {
+   "kop": "Persoonlijke voornaamwoorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nominativ</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Akkusativ</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Dativ</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nominativ</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Akkusativ</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Dativ</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mich</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mir</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wir</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">uns</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">uns</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">du</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dich</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dir</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ihr</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">euch</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">euch</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ihn</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ihm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ihnen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ihr</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Sie (u)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ihnen</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">es</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">es</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ihm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"></td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"></td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "Ook dingen krijgen het voornaamwoord van hun geslacht: <em>Wo ist der Schlüssel? Ich finde <strong>ihn</strong> nicht.</em> Let op het werkwoord: <em>helfen, danken, gefallen, gehören</em> nemen de Dativ (<em>ich helfe dir</em>); <em>kennen, sehen, fragen</em> de Akkusativ (<em>ich frage sie</em>)."
+    }
+   ]
+  },
+  {
+   "kop": "Bezittelijke voornaamwoorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Bezitter</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Bezittelijk</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich / du</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mein / dein</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mein Fahrrad, mit meinem Fahrrad</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">er, es / sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sein / ihr</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Tom und seine Schwester, Lisa und ihre Großeltern</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wir / ihr</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">unser / euer</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">unser Haus, eure Hausaufgaben</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">sie (mv.) / Sie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ihr / Ihr</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Frau Müller, ist das Ihr Auto?</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "De uitgang volgt <em>ein</em>: <em>Ich rufe meinen Freund an</em> (Akk. mannelijk), <em>mit meiner Mutter</em> (Dat. vrouwelijk)."
+    }
+   ]
+  },
+  {
+   "kop": "Aanwijzend, vragend en onbepaald",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Soort</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Vormen</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aanwijzend</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dieser, diese, dieses (zoals der, die, das)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Dieses Buch ist spannend. Mit diesem Zug fahre ich.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vragend (personen)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">wer, wen, wem, wessen</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Wem gehört die Tasche? Wessen Buch ist das?</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vragend (keuze)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">welcher, welche, welches</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Welcher Pullover gefällt dir?</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">onbepaald</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">man, jemand, niemand, etwas, nichts, alle</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">In Deutschland spricht man Deutsch. Hat jemand einen Kuli?</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Betrekkelijke voornaamwoorden",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "Het betrekkelijk voornaamwoord neemt <strong>geslacht en getal</strong> over van het woord waarnaar het verwijst. De <strong>naamval</strong> hangt af van zijn rol in de bijzin. In de bijzin staat de persoonsvorm achteraan."
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\"></th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">mannelijk</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">vrouwelijk</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">onzijdig</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">meervoud</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Nominativ</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Akkusativ</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">den</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">das</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">die</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Dativ</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dem</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">dem</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">denen</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Zin</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Waarom?</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Das ist der Mann, <strong>der</strong> hier wohnt.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">der Mann wohnt: onderwerp, Nom.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Das ist der Film, <strong>den</strong> ich gesehen habe.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">ich habe den Film gesehen: Akk.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Die Freundin, mit <strong>der</strong> ich fahre, heißt Sara.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">mit + Dat., vrouwelijk</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Die Kinder, <strong>denen</strong> ich helfe, sind nett.</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">helfen + Dat., meervoud</td></tr></table>"
+    },
+    {
+     "soort": "kader",
+     "html": "<p><strong>Luidop oefenen.</strong> Beschrijf drie personen uit je klas met een betrekkelijke bijzin: Das ist die Person, die ...</p>"
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Helfen, danken, gefallen: Dativ (mir, dir, ihm, ihr).",
+  "Sein bij hij, ihr bij zij, Ihr met hoofdletter = uw.",
+  "Wer – wen – wem – wessen.",
+  "Betrekkelijk: geslacht van het woord, naamval uit de bijzin, werkwoord achteraan."
+ ]
+}
