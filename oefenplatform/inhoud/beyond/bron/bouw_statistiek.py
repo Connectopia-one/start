@@ -207,6 +207,11 @@ def main():
         f"\n{meerkeuze} meerkeuzevragen, {waarofniet} waar of niet waar, {invul} invulvragen."
     )
 
+    # Beelden bij een paar vragen per hoofdstuk (inhoud/beeldvragen/).
+    from beeldvragen.koppeling import voeg_beelden_toe
+    met_beeld = voeg_beelden_toe("beyond/statistiek.json", hoofdstukken)
+    print(f"{met_beeld} vragen met een beeld")
+
     DOEL.write_text(
         json.dumps({"hoofdstukken": hoofdstukken}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",

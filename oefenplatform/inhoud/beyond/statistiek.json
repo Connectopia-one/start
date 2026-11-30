@@ -435,7 +435,8 @@
             "dertig"
           ],
           "antwoord": 0,
-          "uitleg": "Vier maal zes is vierentwintig. Je kiest een voorgerecht én een hoofdgerecht, dus je vermenigvuldigt."
+          "uitleg": "Vier maal zes is vierentwintig. Je kiest een voorgerecht én een hoofdgerecht, dus je vermenigvuldigt.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/menukaart-4-6.svg"
         },
         {
           "type": "meerkeuze",
@@ -485,7 +486,8 @@
             "veertig"
           ],
           "antwoord": 0,
-          "uitleg": "\\(10^{4}\\) is tienduizend. Elke ring staat los van de andere."
+          "uitleg": "\\(10^{4}\\) is tienduizend. Elke ring staat los van de andere.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/fietsslot-4-ringen.svg"
         },
         {
           "type": "waarofniet",
@@ -543,7 +545,8 @@
             "twintig"
           ],
           "antwoord": 0,
-          "uitleg": "Tien maal tien is honderd. Mocht dezelfde smaak niet twee keer mogen, dan was het tien maal negen."
+          "uitleg": "Tien maal tien is honderd. Mocht dezelfde smaak niet twee keer mogen, dan was het tien maal negen.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/ijshoorn-10-smaken.svg"
         },
         {
           "type": "meerkeuze",
@@ -682,7 +685,8 @@
             "zesendertig"
           ],
           "antwoord": 0,
-          "uitleg": "Zesendertig worpen in totaal, vijfentwintig zonder zes. Zesendertig min vijfentwintig is elf."
+          "uitleg": "Zesendertig worpen in totaal, vijfentwintig zonder zes. Zesendertig min vijfentwintig is elf.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/twee-dobbelstenen-zes.svg"
         },
         {
           "type": "waarofniet",
@@ -769,7 +773,8 @@
             "drie"
           ],
           "antwoord": 0,
-          "uitleg": "Drie maal vier is twaalf: eerst het ene stuk kiezen, dan het andere."
+          "uitleg": "Drie maal vier is twaalf: eerst het ene stuk kiezen, dan het andere.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/routes-park-school.svg"
         },
         {
           "type": "invultekst",
@@ -943,7 +948,8 @@
             "\\(40\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(C(20, 2) = 20 \\cdot 19 / 2 = 190\\). Je deelt door twee omdat Ann met Bo hetzelfde paar is als Bo met Ann."
+          "uitleg": "\\(C(20, 2) = 20 \\cdot 19 / 2 = 190\\). Je deelt door twee omdat Ann met Bo hetzelfde paar is als Bo met Ann.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/bord-wissen-20.svg"
         },
         {
           "type": "waarofniet",
@@ -1083,7 +1089,8 @@
             "twintig"
           ],
           "antwoord": 0,
-          "uitleg": "\\(C(10, 2) = 45\\). Negentig zou je krijgen als elke ploeg ook een terugwedstrijd speelt."
+          "uitleg": "\\(C(10, 2) = 45\\). Negentig zou je krijgen als elke ploeg ook een terugwedstrijd speelt.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/toernooi-10-ploegen.svg"
         },
         {
           "type": "meerkeuze",
@@ -1592,7 +1599,8 @@
             "\\(B(5; 0{,}20)\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Het succes dat je telt, is hier het afgekeurde stuk, dus \\(p\\) is \\(0{,}05\\)."
+          "uitleg": "Het succes dat je telt, is hier het afgekeurde stuk, dus \\(p\\) is \\(0{,}05\\).",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/lopende-band-20-stukken.svg"
         },
         {
           "type": "waarofniet",
@@ -1771,7 +1779,8 @@
             "acht"
           ],
           "antwoord": 0,
-          "uitleg": "Vijftien maal \\(0{,}8\\) is twaalf."
+          "uitleg": "Vijftien maal \\(0{,}8\\) is twaalf.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/penalty-80.svg"
         },
         {
           "type": "waarofniet",
@@ -2254,7 +2263,8 @@
             "er is een rekenfout in het histogram gemaakt"
           ],
           "antwoord": 0,
-          "uitleg": "Een normale verdeling heeft juist één top. Twee toppen wijzen vaak op twee groepen in de data."
+          "uitleg": "Een normale verdeling heeft juist één top. Twee toppen wijzen vaak op twee groepen in de data.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/histogram-twee-toppen.svg"
         },
         {
           "type": "invultekst",
@@ -2953,7 +2963,8 @@
             "\\(\\mu > 500\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(H_{0}\\) is altijd de gelijkheid, de bestaande bewering. Het vermoeden van de controleur komt in \\(H_{1}\\) terecht."
+          "uitleg": "\\(H_{0}\\) is altijd de gelijkheid, de bestaande bewering. Het vermoeden van de controleur komt in \\(H_{1}\\) terecht.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/pak-500-gram.svg"
         },
         {
           "type": "meerkeuze",
@@ -3606,7 +3617,8 @@
             "een type II-fout, maar enkel als \\(\\alpha\\) klein is"
           ],
           "antwoord": 0,
-          "uitleg": "\\(H_{0}\\) wordt niet verworpen terwijl ze fout was. Je mist het effect."
+          "uitleg": "\\(H_{0}\\) wordt niet verworpen terwijl ze fout was. Je mist het effect.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/rookmelder-brand.svg"
         },
         {
           "type": "waarofniet",
@@ -4333,7 +4345,8 @@
             "een lineair verband met een negatieve richtingscoëfficiënt"
           ],
           "antwoord": 0,
-          "uitleg": "De remafstand hangt af van het kwadraat van de snelheid. Twee keer zo snel is vier keer zo ver."
+          "uitleg": "De remafstand hangt af van het kwadraat van de snelheid. Twee keer zo snel is vier keer zo ver.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/remafstand-auto.svg"
         },
         {
           "type": "meerkeuze",
@@ -4502,7 +4515,8 @@
             "er is geen correlatie, het onderzoek is verkeerd uitgevoerd"
           ],
           "antwoord": 0,
-          "uitleg": "Ook dit is een verborgen derde factor. Zoek bij een vreemde correlatie altijd eerst naar zo'n factor."
+          "uitleg": "Ook dit is een verborgen derde factor. Zoek bij een vreemde correlatie altijd eerst naar zo'n factor.",
+          "afbeelding_url": "/beeldvragen/statistiek-beyond/voeten-lezen.svg"
         },
         {
           "type": "meerkeuze",

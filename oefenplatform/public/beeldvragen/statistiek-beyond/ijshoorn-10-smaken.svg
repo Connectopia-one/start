@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="60" y="60" width="86" height="80" rx="6" fill="#f6d7e0" stroke="#24331b" stroke-width="3" />
+<text x="103" y="110" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">1</text>
+<rect x="160" y="60" width="86" height="80" rx="6" fill="#7a5230" stroke="#24331b" stroke-width="3" />
+<text x="203" y="110" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">2</text>
+<rect x="260" y="60" width="86" height="80" rx="6" fill="#fff3c4" stroke="#24331b" stroke-width="3" />
+<text x="303" y="110" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">3</text>
+<rect x="360" y="60" width="86" height="80" rx="6" fill="#c8e6a0" stroke="#24331b" stroke-width="3" />
+<text x="403" y="110" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">4</text>
+<rect x="460" y="60" width="86" height="80" rx="6" fill="#f4b183" stroke="#24331b" stroke-width="3" />
+<text x="503" y="110" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">5</text>
+<rect x="60" y="170" width="86" height="80" rx="6" fill="#e57373" stroke="#24331b" stroke-width="3" />
+<text x="103" y="220" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">6</text>
+<rect x="160" y="170" width="86" height="80" rx="6" fill="#d1c4e9" stroke="#24331b" stroke-width="3" />
+<text x="203" y="220" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">7</text>
+<rect x="260" y="170" width="86" height="80" rx="6" fill="#ffe082" stroke="#24331b" stroke-width="3" />
+<text x="303" y="220" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">8</text>
+<rect x="360" y="170" width="86" height="80" rx="6" fill="#a5d6a7" stroke="#24331b" stroke-width="3" />
+<text x="403" y="220" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">9</text>
+<rect x="460" y="170" width="86" height="80" rx="6" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<text x="503" y="220" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">10</text>
+<text x="270" y="290" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">10 smaken</text>
+<polygon points="640,470 590,330 690,330" fill="#e9d7a8" stroke="#7a5230" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="640" cy="290" r="48" fill="#ffffff" stroke="#24331b" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="640" y="302" font-size="32" text-anchor="middle" fill="#8a8470" font-weight="bold">1</text>
+<circle cx="640" cy="210" r="48" fill="#ffffff" stroke="#24331b" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="640" y="222" font-size="32" text-anchor="middle" fill="#8a8470" font-weight="bold">2</text>
+<text x="740" y="240" font-size="56" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

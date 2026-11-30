@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="250" y="300" width="300" height="160" rx="6" fill="#e8e2cf" stroke="#24331b" stroke-width="3" />
+<text x="400" y="390" font-size="28" text-anchor="middle" fill="#8a8470" font-weight="bold">pleintje</text>
+<circle cx="110" cy="359.6" r="21.599999999999998" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="110" y1="381.2" x2="110" y2="431.6" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="110" y1="431.6" x2="90.8" y2="470" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="110" y1="431.6" x2="129.2" y2="470" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="83.6" y1="398.0" x2="136.4" y2="398.0" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<circle cx="690" cy="359.6" r="21.599999999999998" fill="#8a8470" stroke="#8a8470" stroke-width="1" />
+<line x1="690" y1="381.2" x2="690" y2="431.6" stroke="#8a8470" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="690" y1="431.6" x2="670.8" y2="470" stroke="#8a8470" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="690" y1="431.6" x2="709.2" y2="470" stroke="#8a8470" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="663.6" y1="398.0" x2="716.4" y2="398.0" stroke="#8a8470" stroke-width="9.6" stroke-linecap="round"/>
+<ellipse cx="170" cy="140" rx="150" ry="100" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<path d="M110,180 L140,110 L170,180 M125,145 L155,145" fill="none" stroke="#b5651d" stroke-width="6" stroke-linejoin="round" />
+<line x1="200" y1="180" x2="240" y2="110" stroke="#3b6fa0" stroke-width="6" stroke-linecap="round"/>
+<circle cx="242" cy="108" r="10" fill="#3b6fa0" stroke="#3b6fa0" stroke-width="1" />
+<ellipse cx="630" cy="140" rx="150" ry="100" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<rect x="545" y="110" width="50" height="80" rx="0" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<rect x="605" y="110" width="50" height="80" rx="0" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<rect x="665" y="110" width="50" height="80" rx="0" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<text x="630" y="85" font-size="30" text-anchor="middle" fill="#3b6fa0" font-weight="bold">P</text>
+</svg>

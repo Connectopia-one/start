@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="60" y="80" width="240" height="60" rx="6" fill="#a8c98a" stroke="#24331b" stroke-width="3" />
+<text x="180" y="120" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">voorraad 60 d</text>
+<rect x="300" y="160" width="180" height="60" rx="6" fill="#bcd6ee" stroke="#24331b" stroke-width="3" />
+<text x="388" y="200" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">klant 45 d</text>
+<rect x="60" y="240" width="120" height="60" rx="6" fill="#f4c7c3" stroke="#24331b" stroke-width="3" />
+<text x="120" y="280" font-size="22" text-anchor="middle" fill="#24331b" font-weight="bold">lev. 30 d</text>
+<line x1="60" y1="40" x2="60" y2="330" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="400" y="410" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">netto te financieren periode:</text>
+<text x="400" y="470" font-size="50" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

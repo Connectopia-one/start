@@ -157,7 +157,8 @@
             "7",
             "zeven"
           ],
-          "uitleg": "De ribbe is \\(\\sqrt[3]{343} = 7\\) cm, want \\(7^{3} = 343\\)."
+          "uitleg": "De ribbe is \\(\\sqrt[3]{343} = 7\\) cm, want \\(7^{3} = 343\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/kubus-343.svg"
         },
         {
           "type": "meerkeuze",
@@ -723,7 +724,8 @@
             "\\(P(k) = 2(k + 4)\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Per kilometer \\(2\\) euro geeft \\(2k\\), en de instap van \\(4\\) euro komt er één keer bij."
+          "uitleg": "Per kilometer \\(2\\) euro geeft \\(2k\\), en de instap van \\(4\\) euro komt er één keer bij.",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/taxi-4-plus-2.svg"
         },
         {
           "type": "invultekst",
@@ -1149,7 +1151,8 @@
             "\\([0, 100]\\)"
           ],
           "antwoord": 0,
-          "uitleg": "De lengte is \\(20 - x\\). Breedte en lengte kunnen niet negatief zijn, dus \\(0 \\le x \\le 20\\)."
+          "uitleg": "De lengte is \\(20 - x\\). Breedte en lengte kunnen niet negatief zijn, dus \\(0 \\le x \\le 20\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/weide-40m-draad.svg"
         },
         {
           "type": "invultekst",
@@ -1547,7 +1550,8 @@
             "3",
             "drie"
           ],
-          "uitleg": "\\(5t^{2} = 45 \\iff t^{2} = 9 \\iff t = 3\\) (de negatieve tijd valt weg)."
+          "uitleg": "\\(5t^{2} = 45 \\iff t^{2} = 9 \\iff t = 3\\) (de negatieve tijd valt weg).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/brug-steen-45.svg"
         },
         {
           "type": "invultekst",
@@ -1568,7 +1572,8 @@
             "\\(x^{2} + 4 = 49\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Het pad ligt aan beide kanten, dus de zijde wordt \\(x + 2\\). Dan is \\(x + 2 = 7\\) en \\(x = 5\\)."
+          "uitleg": "Het pad ligt aan beide kanten, dus de zijde wordt \\(x + 2\\). Dan is \\(x + 2 = 7\\) en \\(x = 5\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/tuin-met-pad.svg"
         },
         {
           "type": "waarofniet",
@@ -1879,7 +1884,8 @@
             "\\(-0{,}15\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Bij een afname van \\(p\\%\\) is de groeifactor \\(1 - \\dfrac{p}{100} = 0{,}85\\)."
+          "uitleg": "Bij een afname van \\(p\\%\\) is de groeifactor \\(1 - \\dfrac{p}{100} = 0{,}85\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/auto-min-15.svg"
         },
         {
           "type": "invultekst",
@@ -2402,7 +2408,8 @@
             "\\(24\\pi\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(\\dfrac{2\\pi}{b} = 12 \\iff b = \\dfrac{2\\pi}{12} = \\dfrac{\\pi}{6}\\)."
+          "uitleg": "\\(\\dfrac{2\\pi}{b} = 12 \\iff b = \\dfrac{2\\pi}{12} = \\dfrac{\\pi}{6}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/haven-getij.svg"
         },
         {
           "type": "invultekst",
@@ -2423,7 +2430,8 @@
             "amplitude \\(22\\) m, evenwichtslijn \\(20\\) m, periode \\(5\\) min"
           ],
           "antwoord": 0,
-          "uitleg": "De straal \\(20\\) m is de amplitude, de as is de evenwichtslijn en één toer is één periode."
+          "uitleg": "De straal \\(20\\) m is de amplitude, de as is de evenwichtslijn en één toer is één periode.",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/reuzenrad-40-22.svg"
         },
         {
           "type": "invultekst",
@@ -2728,7 +2736,8 @@
             "\\(200\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(10 + 0{,}05x = 4 + 0{,}10x \\iff 6 = 0{,}05x \\iff x = 120\\). Grafisch: het snijpunt van twee rechten."
+          "uitleg": "\\(10 + 0{,}05x = 4 + 0{,}10x \\iff 6 = 0{,}05x \\iff x = 120\\). Grafisch: het snijpunt van twee rechten.",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/gsm-abonnement-a-b.svg"
         },
         {
           "type": "waarofniet",
@@ -2779,7 +2788,8 @@
             "enkel \\(5\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Je snijdt aan elke kant \\(x\\) cm weg, dus \\(x < 10\\). De oplossing \\(13{,}09\\) valt buiten het praktisch domein \\(]0, 10[\\)."
+          "uitleg": "Je snijdt aan elke kant \\(x\\) cm weg, dus \\(x < 10\\). De oplossing \\(13{,}09\\) valt buiten het praktisch domein \\(]0, 10[\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/doos-karton-20.svg"
         },
         {
           "type": "waarofniet",
@@ -2797,7 +2807,8 @@
             "\\(5 \\cdot 1{,}2 \\cdot t = 60\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Vol betekent een oppervlakte van \\(60\\) m²: \\(A(t) = 60\\)."
+          "uitleg": "Vol betekent een oppervlakte van \\(60\\) m²: \\(A(t) = 60\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/vijver-algen.svg"
         },
         {
           "type": "meerkeuze",
@@ -3432,7 +3443,8 @@
             "\\(27\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(u_{12} = 15 + 11 \\cdot 2 = 37\\). Wie \\(12 \\cdot 2\\) optelt, telt één stap te veel."
+          "uitleg": "\\(u_{12} = 15 + 11 \\cdot 2 = 37\\). Wie \\(12 \\cdot 2\\) optelt, telt één stap te veel.",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/zaal-stoelen-rijen.svg"
         },
         {
           "type": "invultekst",
@@ -3656,7 +3668,8 @@
             "\\(3\\) m"
           ],
           "antwoord": 0,
-          "uitleg": "\\(4 \\cdot 0{,}75^{3} = 4 \\cdot 0{,}421875 = 1{,}6875\\)."
+          "uitleg": "\\(4 \\cdot 0{,}75^{3} = 4 \\cdot 0{,}421875 = 1{,}6875\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/bal-bots-75.svg"
         },
         {
           "type": "meerkeuze",
@@ -3759,7 +3772,8 @@
             "\\(0{,}2\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(3\\) gunstige uit \\(10\\) mogelijke: \\(\\dfrac{3}{10} = 0{,}3\\)."
+          "uitleg": "\\(3\\) gunstige uit \\(10\\) mogelijke: \\(\\dfrac{3}{10} = 0{,}3\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/vaas-5-3-2.svg"
         },
         {
           "type": "meerkeuze",
@@ -3879,7 +3893,8 @@
             "1/13",
             "4/52"
           ],
-          "uitleg": "Er zijn \\(4\\) azen: \\(\\dfrac{4}{52} = \\dfrac{1}{13}\\)."
+          "uitleg": "Er zijn \\(4\\) azen: \\(\\dfrac{4}{52} = \\dfrac{1}{13}\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/kaartspel-52.svg"
         },
         {
           "type": "waarofniet",
@@ -3955,7 +3970,8 @@
             "\\(1\\)"
           ],
           "antwoord": 0,
-          "uitleg": "Twee paden: kop-munt en munt-kop, elk \\(0{,}25\\). Somregel: \\(0{,}25 + 0{,}25 = 0{,}5\\)."
+          "uitleg": "Twee paden: kop-munt en munt-kop, elk \\(0{,}25\\). Somregel: \\(0{,}25 + 0{,}25 = 0{,}5\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/twee-munten.svg"
         },
         {
           "type": "meerkeuze",
@@ -4184,7 +4200,8 @@
             "volledige telling"
           ],
           "antwoord": 0,
-          "uitleg": "Wie zelf kiest om te reageren, heeft vaak een uitgesproken mening. Zo'n steekproef is vertekend."
+          "uitleg": "Wie zelf kiest om te reageren, heeft vaak een uitgesproken mening. Zo'n steekproef is vertekend.",
+          "afbeelding_url": "/beeldvragen/wiskunde-beyond/online-stemming.svg"
         },
         {
           "type": "meerkeuze",
@@ -4871,7 +4888,8 @@
             "ongeveer \\(5\\%\\)"
           ],
           "antwoord": 0,
-          "uitleg": "\\(201 = 180 + 3 \\cdot 7\\). Buiten drie standaardafwijkingen ligt \\(0{,}3\\%\\), dus aan één kant ongeveer \\(0{,}15\\%\\)."
+          "uitleg": "\\(201 = 180 + 3 \\cdot 7\\). Buiten drie standaardafwijkingen ligt \\(0{,}3\\%\\), dus aan één kant ongeveer \\(0{,}15\\%\\).",
+          "afbeelding_url": "/beeldvragen/wiskunde-basis-beyond/deur-201.svg"
         },
         {
           "type": "meerkeuze",

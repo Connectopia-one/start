@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="40" y="180" width="720" height="70" rx="6" fill="#e8c547" stroke="#24331b" stroke-width="3" />
+<line x1="60" y1="180" x2="60" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="60" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">0</text>
+<line x1="94" y1="180" x2="94" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="128" y1="180" x2="128" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="128" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">2</text>
+<line x1="162" y1="180" x2="162" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="196" y1="180" x2="196" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="196" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">4</text>
+<line x1="230" y1="180" x2="230" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="264" y1="180" x2="264" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="264" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">6</text>
+<line x1="298" y1="180" x2="298" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="332" y1="180" x2="332" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="332" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">8</text>
+<line x1="366" y1="180" x2="366" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="400" y1="180" x2="400" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="400" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">10</text>
+<line x1="434" y1="180" x2="434" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="468" y1="180" x2="468" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="468" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">12</text>
+<line x1="502" y1="180" x2="502" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="536" y1="180" x2="536" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="536" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">14</text>
+<line x1="570" y1="180" x2="570" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="604" y1="180" x2="604" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="604" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">16</text>
+<line x1="638" y1="180" x2="638" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="672" y1="180" x2="672" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="672" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">18</text>
+<line x1="706" y1="180" x2="706" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<line x1="740" y1="180" x2="740" y2="215" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<text x="740" y="240" font-size="20" text-anchor="middle" fill="#24331b" font-weight="bold">20</text>
+<rect x="240" y="320" width="320" height="100" rx="6" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<text x="400" y="385" font-size="40" text-anchor="middle" fill="#3b6fa0" font-weight="bold">12,3456 cm</text>
+<line x1="400" y1="315" x2="459.6185146949294" y2="231.70942799973102" stroke="#24331b" stroke-width="3" stroke-linecap="round"/>
+<polygon points="468,220 464.9,237.7 452.2,228.6" fill="#24331b"/>
+</svg>

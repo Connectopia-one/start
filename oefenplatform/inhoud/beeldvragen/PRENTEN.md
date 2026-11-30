@@ -1612,3 +1612,344 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Punten, vectoren en afstanden in de ruimte — deel 2, vraag 19: `drone-3-oost-4-noord.svg` — Een drone vliegt 3 m naar het oosten en dan 4 m naar het noorden; de verplaatsing is een vraagteken
   - vraag: Een drone vliegt eerst \(3\) meter naar het oosten en dan \(4\) meter naar het noorden. Hoe vind je zijn verplaatsing?
 
+## beyond/geschiedenis.json
+
+- Het historisch referentiekader — deel 1, vraag 16: `foto-stalin-affiche.webp` (foto) — Sovjetaffiche met Stalin tussen arbeiders (Klutsis, 1935)
+  - bron: Gustav Klutsis, Publiek domein (PD-old-70), https://commons.wikimedia.org/wiki/File:Klucis,_%D0%9A%D0%B0%D0%B4%D1%80%D1%8B_%D1%80%D0%B5%D1%88%D0%B0%D1%8E%D1%82_%D0%B2%D1%81%D0%B5.jpg
+  - vraag: Een propaganda-affiche van Stalin kan je in meer dan één domein situeren. In welke?
+- Restauratie, revolutie en het ontstaan van België — deel 1, vraag 8: `foto-europa-1815.webp` (foto) — Kaart van Europa na 1815 met drie ingekleurde staten (A, B, C)
+  - bron: Wikimedia Commons, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Blank_map_of_Europe_1815.svg
+  - vraag: De vorsten in Wenen hielden bij het tekenen van de grenzen rekening met de taal en de wensen van de bevolking.
+- Restauratie, revolutie en het ontstaan van België — deel 2, vraag 6: `foto-septemberdagen.webp` (foto) — Schilderij van de straatgevechten op de Grote Markt van Brussel in 1830
+  - bron: Gustaf Wappers, Publiek domein, https://commons.wikimedia.org/wiki/File:Gustave_Wappers_-_Episode_of_the_September_Days_1830,_on_the_Grand_Place_of_Brussels_-_Google_Art_Project.jpg
+  - vraag: Welke stappen zette de Belgische revolutie na de septemberdagen van 1830?
+- Modern imperialisme, Congo en China — deel 2, vraag 4: `foto-rubber-spotprent.webp` (foto) — Britse spotprent uit 1906: een slang van rubber rond een Congolese man
+  - bron: Edward Linley Sambourne, Publiek domein, https://commons.wikimedia.org/wiki/File:Punch_congo_rubber_cartoon.jpg
+  - vraag: Hoe werkte het rubberregime in de Congo-Vrijstaat?
+- Redeneren met historische bronnen — deel 1, vraag 12: `foto-wervingsaffiche.webp` (foto) — Britse wervingsaffiche uit 1915
+  - bron: Parliamentary Recruiting Committee, Publiek domein, https://commons.wikimedia.org/wiki/File:Remember_Belgium-Enlist_to-day_LCCN2003662916.jpg
+  - vraag: Een affiche van een regering uit 1915 roept jonge mannen op om dienst te nemen. Wie is het doelpubliek?
+- Een nieuwe wereldorde: VN, Koude Oorlog en Europa — deel 1, vraag 17: `foto-koude-oorlog-kaart.webp` (foto) — Kaart van Europa tijdens de Koude Oorlog met NAVO en Warschaupact
+  - bron: San Jose, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Cold_war_europe_military_alliances_map_en.png
+  - vraag: In welk jaar werd de Berlijnse Muur gebouwd? Schrijf het jaartal.
+- De Tweede Wereldoorlog en de Holocaust — deel 2, vraag 11: `foto-kazerne.webp` (foto) — Een grote witte kazerne in Mechelen, van bovenaf gezien
+  - bron: Wasily, CC0, https://commons.wikimedia.org/wiki/File:Dossin_2.JPG
+  - vraag: Vanuit welke Belgische kazerne werden Joden en Roma naar Auschwitz gedeporteerd? Vul aan: de ...kazerne in Mechelen.
+- De Volksrepubliek China: van Mao tot Xi — deel 1, vraag 20: `foto-cr-affiche.webp` (foto) — Kleurrijke Chinese staatsaffiche uit 1968
+  - bron: anoniem, foto Daderot, Publiek domein / CC0, https://commons.wikimedia.org/wiki/File:Public_Proclamations_of_July_3_and_July_24_Are_Chairman_Mao%27s_Great_Strategic_Plans!,_People%27s_Republic_of_China,_1968,_lithograph_-_Jordan_Schnitzer_Museum_of_Art_-_Eugene,_Oregon_-_DSC09536.jpg
+  - vraag: Een staatsaffiche uit de Culturele Revolutie geeft een betrouwbaar beeld van het dagelijkse leven in die jaren.
+- De Israëlisch-Palestijnse kwestie — deel 1, vraag 10: `foto-verdelingsplan.webp` (foto) — Kaart van het VN-verdelingsplan voor Palestina (1947)
+  - bron: CIA, Publiek domein, https://commons.wikimedia.org/wiki/File:UN_Partition_Plan_For_Palestine_1947.svg
+  - vraag: Zowel de Joodse leiders als de Arabische landen aanvaardden het verdelingsplan van 1947.
+- De Israëlisch-Palestijnse kwestie — deel 2, vraag 5: `foto-oslo-1993.webp` (foto) — Rabin en Arafat schudden elkaar de hand bij het Witte Huis, Clinton in het midden
+  - bron: Vince Musi / The White House, Publiek domein, https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg
+  - vraag: Waarom liep het vredesproces van Oslo vast?
+- Denkstromingen en kunststromingen van de 19de en 20ste eeuw — deel 1, vraag 8: `foto-slavenschip.webp` (foto) — Bovenaanzicht van het slavenschip Brookes, vol getekende mensen
+  - bron: Society for Effecting the Abolition of the Slave Trade, Publiek domein, https://commons.wikimedia.org/wiki/File:Slaveshipposter.jpg
+  - vraag: In welk jaar verbood Groot-Brittannië de slavenhandel? Schrijf het jaartal.
+- Denkstromingen en kunststromingen van de 19de en 20ste eeuw — deel 1, vraag 19: `foto-eugenetica-logo.webp` (foto) — Logo van het eugeneticacongres van 1921: een boom met wortels
+  - bron: onbekend, Publiek domein, https://commons.wikimedia.org/wiki/File:Eugenics_congress_logo.png
+  - vraag: Hoe stelde de eugenetica zich voor op het logo van het congres van 1921?
+- Denkstromingen en kunststromingen van de 19de en 20ste eeuw — deel 2, vraag 3: `foto-friedrich.webp` (foto) — Schilderij van een wandelaar boven een zee van nevel
+  - bron: Caspar David Friedrich, Publiek domein, https://commons.wikimedia.org/wiki/File:Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg
+  - vraag: Het nationalisme van de 19de eeuw vond veel inspiratie in de romantiek.
+- Denkstromingen en kunststromingen van de 19de en 20ste eeuw — deel 2, vraag 8: `foto-monet.webp` (foto) — Schilderij van een haven bij zonsopgang in losse toetsen
+  - bron: Claude Monet, Publiek domein, https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg
+  - vraag: De naam impressionisme komt van een spotnaam van een criticus.
+- Denkstromingen en kunststromingen van de 19de en 20ste eeuw — deel 2, vraag 10: `foto-munch.webp` (foto) — Schilderij van een figuur met de handen tegen het hoofd onder een rode lucht
+  - bron: Edvard Munch, Publiek domein, https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Scream_-_NG.M.00939_-_National_Museum_of_Art,_Architecture_and_Design.jpg
+  - vraag: Impressionisme en expressionisme zijn twee namen voor dezelfde stroming.
+- Kunst en cultuur analyseren met het stappenplan — deel 2, vraag 4: `foto-delacroix.webp` (foto) — Delacroix, De Vrijheid leidt het volk
+  - bron: Eugène Delacroix, Publiek domein, https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Delacroix_-_La_libert%C3%A9_guidant_le_peuple.jpg
+  - vraag: In welke vorm staan de figuren bij Delacroix geschikt?
+- Kunst en cultuur analyseren met het stappenplan — deel 2, vraag 10: `foto-arenleesters.webp` (foto) — Millet, De arenleesters
+  - bron: Jean-François Millet, Publiek domein, https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project.jpg
+  - vraag: Wat maakt de schikking van De arenleesters duidelijk?
+- Kunst en cultuur analyseren met het stappenplan — deel 2, vraag 14: `foto-justitiepaleis.webp` (foto) — Het Justitiepaleis in Brussel
+  - bron: Romainberth, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Palais_justice_bruxelles_global.jpg
+  - vraag: Wat wilde de jonge Belgische staat tonen met het reusachtige Justitiepaleis?
+
+## beyond/statistiek.json
+
+- De telregels: product, som en complement — deel 1, vraag 2: `menukaart-4-6.svg` — Een menukaart met vier voorgerechten en zes hoofdgerechten
+  - vraag: Een menu heeft vier voorgerechten en zes hoofdgerechten. Hoeveel menu's van twee gangen zijn er?
+- De telregels: product, som en complement — deel 1, vraag 7: `fietsslot-4-ringen.svg` — Een cijferslot met vier draaiende ringen, op elke ring de cijfers 0 tot 9
+  - vraag: Een fietsslot heeft vier ringen met telkens de cijfers nul tot negen. Hoeveel standen zijn er?
+- De telregels: product, som en complement — deel 1, vraag 13: `ijshoorn-10-smaken.svg` — Een ijssalon met tien bakken ijs en een hoorntje met twee lege bollen (1 en 2)
+  - vraag: Een ijssalon heeft tien smaken. Je neemt een hoorntje met twee bollen, en de volgorde telt. Hoeveel mogelijkheden, als dezelfde smaak twee keer mag?
+- De telregels: product, som en complement — deel 2, vraag 15: `routes-park-school.svg` — Drie wegen van thuis naar het park, en vier wegen van het park naar school
+  - vraag: Een fietspad loopt via drie wegen naar het park en van daar via vier wegen naar school. Hoeveel routes?
+- De telregels: product, som en complement — deel 2, vraag 6: `twee-dobbelstenen-zes.svg` — Twee dobbelstenen, een rode en een blauwe, met de vraag naar minstens één zes
+  - vraag: Je gooit twee dobbelstenen. Hoeveel worpen geven minstens één zes?
+- Faculteit en combinaties — deel 2, vraag 5: `toernooi-10-ploegen.svg` — Tien ploegen in een kring, elke ploeg speelt één keer tegen elke andere
+  - vraag: In een toernooi met tien ploegen speelt elke ploeg één keer tegen elke andere. Hoeveel wedstrijden zijn dat?
+- Faculteit en combinaties — deel 1, vraag 11: `bord-wissen-20.svg` — Een klas van twintig leerlingen; twee van hen worden gekozen om het bord te wissen
+  - vraag: In een klas van twintig leerlingen kiest de leraar twee leerlingen om het bord te wissen. Hoeveel paren zijn er mogelijk?
+- Kansvariabelen en de binomiale verdeling — deel 2, vraag 14: `lopende-band-20-stukken.svg` — Een machine maakt stukken op een lopende band; twintig stukken worden nagekeken
+  - vraag: Een machine maakt \(5\) procent afgekeurde stukken. Je neemt twintig stukken. Welke verdeling hoort bij het aantal afgekeurde stukken?
+- Verwachtingswaarde, variantie en standaardafwijking — deel 1, vraag 11: `penalty-80.svg` — Een penaltyschutter voor een doel met een bal; hij scoort in 80 procent van de gevallen en neemt 15 penalty's
+  - vraag: Een penaltyschutter raakt in \(80\) procent van de gevallen. Hij neemt vijftien penalty's. Hoeveel doelpunten verwacht je?
+- De normale verdeling en standaardiseren — deel 1, vraag 18: `histogram-twee-toppen.svg` — Een histogram van examenscores met twee duidelijke toppen
+  - vraag: Een histogram van de examenscores heeft twee duidelijke toppen. Wat besluit je?
+- Hypothesen opstellen: H0, H1 en de richting — deel 1, vraag 4: `pak-500-gram.svg` — Een pak met het opschrift 500 g op een weegschaal; een controleur twijfelt
+  - vraag: Een fabrikant beweert dat zijn pakken gemiddeld vijfhonderd gram wegen. Een controleur vermoedt dat ze te licht zijn. Wat is \(H_{0}\)?
+- De p-waarde, het significantieniveau en de twee fouten — deel 2, vraag 6: `rookmelder-brand.svg` — Een rookmelder aan het plafond blijft stil terwijl er rook en vlammen in de kamer zijn
+  - vraag: Een rookmelder gaat niet af terwijl er brand is. Welke fout is dat?
+- Spreidingsdiagrammen, trendlijn en correlatie — deel 2, vraag 12: `voeten-lezen.svg` — Kinderen van verschillende grootte met een boek; grote voeten en kleine voeten naast elkaar
+  - vraag: Een onderzoek vindt dat kinderen met grotere voeten beter kunnen lezen. Wat is de verklaring?
+- Spreidingsdiagrammen, trendlijn en correlatie — deel 1, vraag 16: `remafstand-auto.svg` — Een auto remt; de snelheid en de remafstand tot hij stilstaat worden gemeten
+  - vraag: Je meet bij vijftig auto's de snelheid en de remafstand. De remafstand groeit sneller dan de snelheid. Welk verband past?
+
+## beyond/wiskunde-basis.json
+
+- Steekproeven, samenhang en causaliteit — deel 1, vraag 6: `wiskunde-beyond/online-stemming.svg` (hergebruikt uit een ander vak)
+  - vraag: Een krant vraagt lezers online te stemmen of ze voor een nieuw zwembad zijn. Welk soort steekproef is dat?
+- Kansrekenen met kansbomen en kruistabellen — deel 1, vraag 17: `wiskunde-beyond/kaartspel-52.svg` (hergebruikt uit een ander vak)
+  - vraag: Een kaart uit een spel van \(52\) kaarten. Wat is de kans op een aas? Schrijf als breuk, bijvoorbeeld 1/5.
+- Kansrekenen met kansbomen en kruistabellen — deel 2, vraag 4: `wiskunde-beyond/twee-munten.svg` (hergebruikt uit een ander vak)
+  - vraag: Je gooit twee keer met een munt. Wat is de kans op precies één keer kop?
+- Machtswortels, machten en logaritmen — deel 1, vraag 16: `kubus-343.svg` — Een kubus met inhoud 343 kubieke centimeter; de lengte van een ribbe is een vraagteken
+  - vraag: Een kubus heeft een inhoud van \(343\ \text{cm}^{3}\). Hoeveel centimeter is een ribbe? Schrijf het getal.
+- Grafisch onderzoek van een functie — deel 2, vraag 11: `taxi-4-plus-2.svg` — Een taxi met een bordje: instap 4 euro, per kilometer 2 euro
+  - vraag: Een taxi rekent \(4\) euro instap plus \(2\) euro per kilometer. Welk voorschrift past bij de prijs \(P\) voor \(k\) kilometer?
+- Tweedegraadsfuncties — deel 2, vraag 12: `weide-40m-draad.svg` — Een rechthoekige weide afgezet met 40 meter draad; de breedte heet x
+  - vraag: Een boer zet met \(40\) m draad een rechthoekige weide af. Is de breedte \(x\) meter, dan is de oppervlakte \(A(x) = x(20 - x)\). Wat is het praktisch domein?
+- Tweedegraadsvergelijkingen algebraïsch oplossen — deel 2, vraag 11: `brug-steen-45.svg` — Een steen valt van een brug 45 meter naar beneden in het water
+  - vraag: Een steen valt van een brug. Na \(t\) seconden is hij \(5t^{2}\) meter gevallen. Na hoeveel seconden is hij \(45\) m gevallen? Schrijf het getal.
+- Tweedegraadsvergelijkingen algebraïsch oplossen — deel 2, vraag 13: `tuin-met-pad.svg` — Een vierkant tuintje met zijde x, met rondom een pad van 1 meter breed
+  - vraag: Een vierkant tuintje krijgt rondom een pad van \(1\) m breed. Tuin en pad samen zijn \(49\ \text{m}^{2}\). Welke vergelijking past, met \(x\) de zijde van het tuintje?
+- Exponentiële functies en groeimodellen — deel 2, vraag 2: `auto-min-15.svg` — Een auto met een prijskaartje; elk jaar gaat er 15 procent van de waarde af
+  - vraag: Een auto verliest elk jaar \(15\%\) van zijn waarde. Wat is de groeifactor per jaar?
+- De sinusfunctie en de goniometrische cirkel — deel 2, vraag 14: `reuzenrad-40-22.svg` — Een reuzenrad met een diameter van 40 meter; de as staat op 22 meter hoogte
+  - vraag: Een reuzenrad heeft een diameter van \(40\) m. De as staat op \(22\) m hoogte. Eén toer duurt \(10\) minuten. Welke uitspraak is juist over de hoogte van een bakje?
+- De sinusfunctie en de goniometrische cirkel — deel 2, vraag 12: `haven-getij.svg` — Een kademuur met een peilschaal: hoogwater op 5 meter, laagwater op 1 meter
+  - vraag: Het water in een haven staat op zijn hoogst \(5\) m en op zijn laagst \(1\) m, met een periode van \(12\) uur. Wat is \(b\) in \(h(t) = a \sin b(t - c) + d\)?
+- Vergelijkingen grafisch oplossen — deel 2, vraag 4: `gsm-abonnement-a-b.svg` — Twee gsm-abonnementen: A kost 10 euro plus 5 cent per minuut, B kost 4 euro plus 10 cent per minuut
+  - vraag: Twee gsm-abonnementen: A kost \(10 + 0{,}05x\) euro en B kost \(4 + 0{,}10x\) euro voor \(x\) minuten. Bij hoeveel minuten kosten ze evenveel?
+- Vergelijkingen grafisch oplossen — deel 2, vraag 9: `doos-karton-20.svg` — Een vierkant karton van 20 bij 20 cm; in elke hoek wordt een vierkantje met zijde x weggeknipt
+  - vraag: Een doos zonder deksel uit een karton van \(20\) bij \(20\) cm heeft inhoud \(I(x) = x(20 - 2x)^{2}\). Een rekenapp geeft voor \(I(x) = 500\) de oplossingen \(x \approx 1{,}91\), \(x = 5\) en \(x \approx 13{,}09\). Welke oplossingen passen in de context?
+- Vergelijkingen grafisch oplossen — deel 2, vraag 11: `vijver-algen.svg` — Een vijver van 60 vierkante meter met een groene vlek algen die elke dag groter wordt
+  - vraag: Een vijver raakt vol algen: \(A(t) = 5 \cdot 1{,}2^{t}\) m² na \(t\) dagen. De vijver is \(60\) m². Welke vergelijking geeft het moment waarop hij vol is?
+- Rekenkundige en meetkundige rijen — deel 1, vraag 13: `zaal-stoelen-rijen.svg` — Een zaal met rijen stoelen: 15 stoelen op de eerste rij, telkens 2 meer op de volgende rij
+  - vraag: Een zaal heeft \(15\) stoelen op de eerste rij en telkens \(2\) stoelen meer op de volgende rij. Hoeveel stoelen staan er op rij \(12\)?
+- Rekenkundige en meetkundige rijen — deel 2, vraag 15: `bal-bots-75.svg` — Een bal valt van 4 meter en botst telkens terug tot 75 procent van de vorige hoogte
+  - vraag: Een bal valt van \(4\) m hoogte en botst telkens terug tot \(75\%\) van de vorige hoogte. Hoe hoog komt hij na de derde bots?
+- Kansrekenen met kansbomen en kruistabellen — deel 1, vraag 5: `vaas-5-3-2.svg` — Een vaas met 5 rode, 3 blauwe en 2 groene knikkers
+  - vraag: Een vaas bevat \(5\) rode, \(3\) blauwe en \(2\) groene knikkers. Je neemt er blindelings één. Wat is \(P(\text{blauw})\)?
+- De normale verdeling — deel 2, vraag 13: `deur-201.svg` — Een deur van 201 centimeter hoog, met een rij mannen van verschillende lengte ernaast
+  - vraag: De lengte van volwassen mannen is \(N(180, 7)\) cm. Een deur is \(201\) cm hoog. Wat is ongeveer het deel van de mannen dat groter is dan de deur?
+
+## beyond/economie.json
+
+- De economische kringloop en de macro-economische identiteiten — deel 1, vraag 5: `economie-boost/kringloop-leeg.svg` (hergebruikt uit een ander vak)
+  - vraag: Een gezin werkt bij een bedrijf en krijgt loon. Welke stromen horen daarbij?
+- De economische kringloop en de macro-economische identiteiten — deel 1, vraag 8: `gezin-50000.svg` — Het inkomen van een gezin als een balk: 50 000 euro, waarvan 15 000 belastingen en 30 000 consumptie; de rest is een vraagteken
+  - vraag: Een gezin verdient 50 000 euro, betaalt 15 000 euro belastingen en consumeert 30 000 euro. Hoeveel spaart het? Schrijf het bedrag in euro.
+- De economische kringloop en de macro-economische identiteiten — deel 2, vraag 17: `machine-uit-duitsland.svg` — Een vrachtwagen brengt een machine van een fabriek in Duitsland naar een Belgisch bedrijf
+  - vraag: Een Belgisch bedrijf koopt een machine in Duitsland. Hoe zie je dat in de kringloop van België?
+- Het bbp, economische groei en welvaartsindicatoren — deel 1, vraag 6: `bakker-brood-bloem.svg` — Een bakkerij: brood verkocht voor 50 000 euro, bloem en grondstoffen gekocht voor 20 000 euro
+  - vraag: Een bakker verkoopt brood voor 50 000 euro en kocht voor 20 000 euro bloem en andere grondstoffen. Hoeveel is zijn bruto toegevoegde waarde in euro?
+- De vraagcurve en de prijselasticiteit van de vraag — deel 1, vraag 4: `an-bram-charlotte.svg` — Drie kopers bij een prijs van 4 euro: An wil 3 stuks, Bram 5 en Charlotte 2
+  - vraag: Bij een prijs van 4 euro vraagt An 3 stuks, Bram 5 stuks en Charlotte 2 stuks. Hoeveel stuks is de collectieve vraag bij 4 euro?
+- Inkomenselasticiteit, de aanbodcurve en de elasticiteit van het aanbod — deel 2, vraag 17: `appels-vorst.svg` — Een appelboomgaard met bevroren bloesems en ijspegels na een strenge vorst
+  - vraag: Een strenge vorst vernielt een groot deel van de appeloogst. Wat gebeurt er met de aanbodcurve van appelen?
+- Consumenten- en producentensurplus en het welvaartsoptimum — deel 2, vraag 11: `concertticket-15-9.svg` — Een concertticket kost 9 euro; de koper had er tot 15 euro voor willen betalen
+  - vraag: Een consument wil maximaal 15 euro betalen voor een concertticket en betaalt 9 euro. Hoeveel is zijn consumentensurplus?
+- Monopolistische concurrentie, oligopolie en speltheorie — deel 1, vraag 3: `straat-restaurants.svg` — Een straat vol verschillende restaurants: pizza, sushi, frituur, Indisch en vegetarisch
+  - vraag: Een stad heeft honderden restaurants, elk met een eigen keuken en sfeer. Welke marktvorm?
+- Monopolistische concurrentie, oligopolie en speltheorie — deel 2, vraag 13: `twee-tankstations.svg` — Twee tankstations naast elkaar, elk met een prijsbord
+  - vraag: Twee tankstations staan naast elkaar. Als één de prijs verlaagt, volgt de ander meteen. Als één de prijs verhoogt, volgt de ander niet. Wat verklaart dit?
+- Monopolistische concurrentie, oligopolie en speltheorie — deel 2, vraag 4: `matrix-hoog-laag.svg` — Een tabel met de winst van bedrijf A en bedrijf B bij een hoge of lage prijs
+  - vraag: Twee bedrijven A en B kiezen een hoge of een lage prijs. Beide hoog: elk 10 winst. A hoog en B laag: A 2, B 15. A laag en B hoog: A 15, B 2. Beide laag: elk 5. Wat is de best-response van A als B een hoge prijs kiest?
+- Monopolistische concurrentie, oligopolie en speltheorie — deel 2, vraag 7: `matrix-hoog-laag.svg` — Een tabel met de winst van bedrijf A en bedrijf B bij een hoge of lage prijs
+  - vraag: Twee bedrijven A en B kiezen een hoge of een lage prijs. Beide hoog: elk 10 winst. A hoog en B laag: A 2, B 15. A laag en B hoog: A 15, B 2. Beide laag: elk 5. Wat is het Nash-evenwicht?
+- De arbeidsmarkt, werkloosheid en arbeidsmarktindicatoren — deel 2, vraag 1: `zelfscankassa.svg` — Een rij zelfscankassa's in een winkel; de gewone kassa is leeg en dicht
+  - vraag: Een fabriek vervangt kassiers door zelfscankassa's, en de kassiers worden werkloos. Welke werkloosheid?
+- Geld, monetaire aggregaten en geldschepping — deel 2, vraag 6: `geldautomaat-50.svg` — Iemand haalt een briefje van 50 euro uit een geldautomaat
+  - vraag: Je haalt 50 euro af aan de automaat. Wat is dat?
+- De wisselmarkt en de betalingsbalans — deel 2, vraag 5: `toerist-hotel-brugge.svg` — Een toerist met een koffer en een Nederlandse vlag betaalt aan de balie van een hotel in Brugge
+  - vraag: Een Nederlandse toerist betaalt een hotel in Brugge. Op welke deelrekening komt dat?
+- De wisselmarkt en de betalingsbalans — deel 2, vraag 16: `factuur-5500-dollar.svg` — Een factuur van 5 500 dollar en een koersbord: 1 euro = 1,10 dollar
+  - vraag: 1 euro = 1,10 dollar. Een Belgische importeur moet een factuur van 5 500 dollar betalen. Hoeveel euro is dat?
+- De wisselmarkt en de betalingsbalans — deel 1, vraag 4: `koersbord-eur-usd.svg` — Een koersbord: gisteren 1 euro = 1,10 dollar, vandaag 1 euro = 1,20 dollar
+  - vraag: De koers EUR/USD gaat van 1,10 naar 1,20. Wat is er met de euro gebeurd?
+- De arbeidsmarkt en de collectieve afspraken — deel 1, vraag 9: `autofabriek.svg` — Een autofabriek: arbeiders werken aan auto's op een lopende band
+  - vraag: De verkoop van auto's stijgt sterk. Wat gebeurt er op de arbeidsmarkt van de autosector?
+
+## beyond/bedrijfswetenschappen-en-recht.json
+
+- Aankopen boeken: facturen, kortingen, kosten en btw — deel 1, vraag 6: `factuur-handelskorting.svg` — Een aankoopfactuur: handelsgoederen 2 000 euro, handelskorting 10 procent, na korting een vraagteken
+  - vraag: Een aankoopfactuur: handelsgoederen 2 000 euro, handelskorting 10 %. Wat is het bedrag na handelskorting?
+- Aankopen boeken: facturen, kortingen, kosten en btw — deel 2, vraag 10: `bestelwagen-30000.svg` — Een nieuwe bestelwagen met een prijskaartje: 30 000 euro plus 21 procent btw, op krediet
+  - vraag: Een bedrijf koopt een bestelwagen van 30 000 euro, btw 21 %, op krediet. Welke bewering klopt? Duid alle juiste antwoorden aan.
+- Verkopen, betalingen en geldbewegingen boeken — deel 1, vraag 10: `kassa-1210.svg` — Een kassaticket met de dagontvangsten: 1 210 euro, btw inbegrepen
+  - vraag: Dagontvangsten van 1 210 euro, btw inbegrepen, tarief 21 %. Hoeveel is de verkoop zonder btw?
+- Investeringen, leningen, lonen en btw boeken — deel 2, vraag 1: `loonfiche-2500.svg` — Een loonfiche: brutoloon 2 500, RSZ werknemer 326,75, bedrijfsvoorheffing 400, nettoloon een vraagteken
+  - vraag: Brutoloon 2 500 euro, RSZ werknemer 326,75 euro, bedrijfsvoorheffing 400 euro. Wat is het nettoloon?
+- Eindejaarsverrichtingen en de saldibalans — deel 1, vraag 1: `machine-5-jaar.svg` — Een machine van 50 000 euro en een tijdlijn van vijf jaar
+  - vraag: Een machine kost 50 000 euro en wordt lineair afgeschreven over vijf jaar, zonder restwaarde. Hoeveel is de jaarlijkse afschrijving?
+- Kerncijfers: liquiditeit — deel 2, vraag 7: `dagen-voorraad-klant-leverancier.svg` — Drie balken: voorraad ligt 60 dagen, de klant betaalt na 45 dagen, de leverancier wil betaald worden na 30 dagen
+  - vraag: Omlooptijd voorraad 60 dagen, klantenkrediet 45 dagen, leverancierskrediet 30 dagen. Hoeveel is de netto te financieren periode?
+- Financieringsvormen — deel 2, vraag 1: `bakkerij-oven-40000.svg` — Een bakker naast een nieuwe grote oven van 40 000 euro
+  - vraag: Een bakkerij wil een nieuwe oven van 40 000 euro. Welke financiering past het best?
+- Investeringsprojecten beoordelen — deel 1, vraag 3: `robotarm.svg` — Een gele robotarm aan het werk bij een lopende band
+  - vraag: Een bedrijf koopt een robot die het werk goedkoper maakt. Welke soort investering?
+- SWOT, stakeholders en het ondernemingsplan — deel 1, vraag 3: `concurrent-zelfde-straat.svg` — Een winkelstraat: naast een bestaande winkel opent een nieuwe winkel van een concurrent
+  - vraag: Een nieuwe concurrent opent een winkel in dezelfde straat. Waar hoort dat in de SWOT?
+- SWOT, stakeholders en het ondernemingsplan — deel 2, vraag 2: `e-bikes.svg` — Een fietsenwinkel met gewone fietsen en elektrische fietsen; voor de e-bikes staat een rij klanten
+  - vraag: Een fietsenwinkel ziet dat e-bikes steeds populairder worden. Waar hoort dat in de SWOT?
+- Marketingstrategie en de marketingmix — deel 1, vraag 9: `drie-wasmachines.svg` — Drie wasmachines naast elkaar, elk met een ander merk en een ander prijskaartje
+  - vraag: Een nieuwe wasmachine waarvoor je prijzen en merken vergelijkt. Welk soort goed?
+- De arbeidsovereenkomst: begin, schorsing en einde — deel 1, vraag 16: `bouwwerf-vorst.svg` — Een bouwwerf in de winter: ijs, sneeuw en een thermometer op min 10 graden; de bouwvakkers staan stil
+  - vraag: Een bouwvakker kan niet werken door zware vorst. Welke schorsing?
+- Human-resources-management — deel 1, vraag 7: `personeel-200-20.svg` — Tweehonderd werknemers voorgesteld door kleine mannetjes; twintig ervan wandelen weg
+  - vraag: Een bedrijf heeft gemiddeld 200 werknemers. Dit jaar vertrekken er 20. Hoeveel procent is het personeelsverloop? Schrijf enkel het getal.
+
+## beyond/natuurwetenschappen.json
+
+- De cel: organellen, membranen en weefsels — deel 1, vraag 18: `biologie-beyond/cel-in-zuiver-water.svg` (hergebruikt uit een ander vak)
+  - vraag: Een plantencel ligt in zuiver water. Wat gebeurt er?
+- De cel: organellen, membranen en weefsels — deel 2, vraag 4: `biologie-boost/huidmondje.svg` (hergebruikt uit een ander vak)
+  - vraag: Wat is de functie van de huidmondjes op een blad?
+- Overerving van genetisch materiaal — deel 2, vraag 20: `biologie-beyond/ouders-ab-o.svg` (hergebruikt uit een ander vak)
+  - vraag: Een man met bloedgroep O en een vrouw met bloedgroep AB krijgen kinderen. Welke bloedgroepen zijn mogelijk?
+- Overerving van genetisch materiaal — deel 2, vraag 15: `biologie-beyond/stamboom-gezonde-ouders.svg` (hergebruikt uit een ander vak)
+  - vraag: In een stamboom hebben twee ouders zonder het kenmerk een dochter met dat kenmerk. Wat besluit je?
+- Chemisch evenwicht — deel 2, vraag 9: `chemie-beyond/spuit-gas-indrukken.svg` (hergebruikt uit een ander vak)
+  - vraag: Een gasevenwicht heeft links \(3\) mol gas en rechts \(2\) mol gas. Je perst het mengsel in een kleiner vat. Wat gebeurt er?
+- Chemisch evenwicht — deel 2, vraag 15: `chemie-beyond/evenwicht-koud-warm.svg` (hergebruikt uit een ander vak)
+  - vraag: In een evenwicht met een bruin gas en een kleurloos gas wordt het mengsel bleker als je het afkoelt. Wat besluit je?
+- Elektrostatica — deel 2, vraag 14: `fysica-beyond/drie-ladingen-lijn.svg` (hergebruikt uit een ander vak)
+  - vraag: Drie ladingen liggen op een rij. Hoe bepaal je de kracht op de middelste?
+- Elektromagnetisme en inductie — deel 2, vraag 12: `fysica-beyond/magneet-in-spoel.svg` (hergebruikt uit een ander vak)
+  - vraag: Je duwt een magneet sneller in dezelfde spoel. Wat gebeurt er met de inductiespanning?
+- Onderzoeksvaardigheden en ontwerpen — deel 1, vraag 19: `biologie-beyond/plant-zon-schaduw.svg` (hergebruikt uit een ander vak)
+  - vraag: Je wil onderzoeken of plantengroei van de hoeveelheid licht afhangt. Wat houd je gelijk?
+- Fotosynthese en celademhaling — deel 2, vraag 18: `gist-suikerwater.svg` — Een erlenmeyer met gist in suikerwater; er borrelen belletjes op en een slang leidt het gas naar een tweede buis
+  - vraag: Een gistcultuur in suikerwater laat belletjes opborrelen. Welk gas is dat?
+- Snelheid van een chemische reactie — deel 1, vraag 13: `kalk-brokjes-poeder.svg` — Twee bekers met evenveel zuur: in de ene gaan brokjes kalk, in de andere dezelfde hoeveelheid kalkpoeder
+  - vraag: Je laat eenzelfde hoeveelheid kalk reageren met zuur, één keer als brokjes en één keer als poeder. Wat zie je?
+- Elektrostatica — deel 1, vraag 20: `ballon-muur.svg` — Een ballon die in iemands haar gewreven werd, blijft aan een muur hangen
+  - vraag: Je wrijft een ballon in je haar en hij blijft daarna aan de muur hangen. Hoe komt dat?
+- Elektromagnetisme en inductie — deel 1, vraag 4: `magneet-gebroken.svg` — Een staafmagneet met N en Z wordt in twee gebroken; de nieuwe uiteinden zijn een vraagteken
+  - vraag: Je breekt een staafmagneet in twee. Wat heb je dan?
+- Elektromagnetisme en inductie — deel 2, vraag 19: `magneet-koperen-buis.svg` — Een magneet valt door een rechtopstaande koperen buis; een gewone steen valt ernaast
+  - vraag: Je laat een magneet door een koperen buis vallen en hij valt veel trager dan verwacht. Waarom?
+- Kracht en beweging — deel 2, vraag 4: `vrachtwagen-auto-kracht.svg` — Een vrachtwagen en een auto krijgen elk dezelfde duwkracht F
+  - vraag: Een vrachtwagen en een auto krijgen dezelfde kracht. Waarom versnelt de vrachtwagen minder?
+- Kracht en beweging — deel 2, vraag 17: `bus-remt.svg` — Een bus remt plots; de passagiers schuiven naar voren
+  - vraag: Een bus remt plots en de passagiers vallen naar voren. Welke wet verklaart dat?
+- Kracht en beweging — deel 2, vraag 20: `blok-4kg-12N.svg` — Een blok van 4 kg op een glad vlak met een resulterende kracht van 12 N
+  - vraag: Op een voorwerp van \(4\) kg werkt een resulterende kracht van \(12\) N. Hoe groot is de versnelling?
+- Trillingen, golven en geluid — deel 1, vraag 15: `golf-2m-5Hz.svg` — Een golf met een golflengte van 2 meter en een frequentie van 5 hertz
+  - vraag: Een golf heeft een golflengte van \(2\) meter en een frequentie van \(5\) hertz. Hoe snel gaat de golf?
+- Trillingen, golven en geluid — deel 2, vraag 14: `geluid-twee-afstanden.svg` — Een luidspreker; een persoon staat op afstand r, een tweede persoon op afstand 2r
+  - vraag: Je gaat twee keer zo ver van een geluidsbron staan. Hoeveel zakt het geluidsniveau?
+- Veilig en duurzaam werken, grootheden en eenheden — deel 1, vraag 20: `lintmeter-12-3456.svg` — Een lintmeter met centimeters; op een briefje staat 12,3456 cm
+  - vraag: Je meet met een lintmeter in centimeters en schrijft \(12{,}3456\) cm op. Wat is daar fout aan?
+
+## beyond/samenleving-en-economie.json
+
+- Samenleven in diversiteit — deel 1, vraag 6: `school-hellend-vlak.svg` — Een schoolingang met trappen en een nieuw hellend vlak; een leerling in een rolstoel rijdt naar binnen
+  - vraag: Een school bouwt een hellend vlak en past de lessen aan zodat een leerling in een rolstoel alles kan volgen. Welk begrip past hier?
+- Samenleven in diversiteit — deel 2, vraag 8: `pleintje-twee-wensen.svg` — Een leeg pleintje; de ene buur denkt aan een speeltuin, de andere aan parkeerplaatsen
+  - vraag: Twee buurtbewoners willen allebei iets anders met hetzelfde pleintje: de ene een speeltuin, de andere parkeerplaatsen. Welke uitdaging is dat?
+- Ongevallen herkennen en eerste hulp geven — deel 2, vraag 10: `auto-rijweg-gewonde.svg` — Een auto staat schuin midden op de rijweg; er zit een gewonde in en er komt verkeer aan
+  - vraag: Een auto staat midden op de rijweg met een gewonde erin. Wat doe je eerst?
+- Een hartstilstand, reanimatie en de AED — deel 1, vraag 9: `niet-reageert-gsm.svg` — Iemand ligt bewusteloos op de grond; jij bent alleen en hebt je gsm in de hand
+  - vraag: Je bent alleen bij iemand die niet reageert en niet normaal ademt. Wat doe je met je gsm?
+- Een hartstilstand, reanimatie en de AED — deel 2, vraag 19: `biologie-boost/aed-toestel.svg` (hergebruikt uit een ander vak)
+  - vraag: Iemand heeft gereanimeerd maar bleef tijdens het meten van de AED op de borstkas duwen. Wat liep er mis?
+- Vraag, aanbod en het marktevenwicht — deel 2, vraag 10: `marktkraam-kratten-over.svg` — Een marktkraam 's avonds: er staan nog veel volle kratten groenten
+  - vraag: Een marktkramer houdt elke avond kratten over. Wat zegt dat over zijn prijs?
+- Vraag, aanbod en het marktevenwicht — deel 2, vraag 20: `uitverkocht-10-uur.svg` — Een winkel met een bordje UITVERKOCHT, een klok op 10 uur en een rij klanten die weg moet
+  - vraag: Een winkel verkoopt al om tien uur 's ochtends uit en moet mensen wegsturen. Wat zegt dat over de prijs?
+- Verschuivingen op de markt en de overheid die ingrijpt — deel 1, vraag 20: `oogst-regen.svg` — Een groenteveld in de regen: de kroppen liggen in plassen water en rotten
+  - vraag: Een zomer met slecht weer bederft een groot deel van de oogst. Wat gebeurt er met de prijs van die groente?
+- De totale aankoopkost en het consumentenkrediet — deel 1, vraag 5: `fiets-800-korting.svg` — Een fiets met een prijskaartje: 800 euro, 10 procent korting, 25 euro leveringskost
+  - vraag: Een fiets kost 800 euro, met 10 procent korting en 25 euro leveringskost. Wat is de totale kostprijs?
+- De totale aankoopkost en het consumentenkrediet — deel 1, vraag 19: `printer-twee-winkels.svg` — Dezelfde printer in twee winkels: 180 euro met gratis levering, of 165 euro plus 20 euro levering
+  - vraag: Twee winkels verkopen dezelfde printer. De ene vraagt 180 euro met gratis levering, de andere 165 euro met 20 euro levering. Welke is voordeliger?
+- De totale aankoopkost en het consumentenkrediet — deel 2, vraag 8: `lening-36-maanden.svg` — Een lening van 3 000 euro, terug te betalen in 36 maandelijkse schijven van 95 euro
+  - vraag: Je leent 3.000 euro en betaalt 36 maanden lang 95 euro. Wat is de totale terugbetaling?
+- Welzijn op het werk en waar je met vragen terechtkan — deel 1, vraag 6: `machine-losse-kap.svg` — Een machine op het werk waarvan de beschermkap los hangt, zodat je bij de draaiende delen kan
+  - vraag: Een machine heeft een losse kap en iemand kan erbij. Wat doe je?
+
+## beyond/sociale-en-gedragswetenschappen.json
+
+- Ontwikkeling: de behavioristische en de cognitieve benadering — deel 1, vraag 6: `biologie-boost/foto-pavlov-hond.webp` (hergebruikt uit een ander vak)
+  - vraag: Voor het experiment begint, laat een belletje de hond van Pavlov volledig koud. Wat is dat belletje op dat moment?
+- Ontwikkeling: de behavioristische en de cognitieve benadering — deel 1, vraag 13: `boekentas-sticker.svg` — Een kind ruimt zijn boekentas op en krijgt een sticker met een ster op een kaart
+  - vraag: Sofie krijgt een sticker als ze haar boekentas opruimt, en ruimt sindsdien elke dag op. Wat is dit?
+- Ontwikkeling: de behavioristische en de cognitieve benadering — deel 2, vraag 9: `blokjes-en-letters.svg` — Links rekent een kind met echte blokjes 3 + 2; rechts staat de som a + b op een blad
+  - vraag: Een kind van negen kan heel goed rekenen met echte blokjes, maar loopt vast bij een som met letters in plaats van getallen. In welk stadium van Piaget zit het?
+- Ontwikkeling: de humanistische en de systemische benadering — deel 2, vraag 6: `vader-nachtdienst.svg` — Een vader vertrekt 's avonds naar zijn nachtdienst terwijl zijn zoon thuis aan tafel zit
+  - vraag: De vader van Tom krijgt op zijn werk nachtdienst, waardoor Tom hem minder ziet. Welk systeem van Bronfenbrenner is dit?
+- Cognitieve dissonantie en processen in een groep — deel 2, vraag 14: `pianist-publiek.svg` — Een pianist speelt op een podium voor een zaal vol publiek
+  - vraag: Een gevorderde pianist speelt beter voor publiek, een beginner net slechter. Welke twee begrippen zie je hier?
+- Sociale beïnvloeding: conformisme, inwilliging en gehoorzaamheid — deel 1, vraag 8: `rood-licht-oversteken.svg` — Een rood voetgangerslicht; iedereen steekt toch over en een toerist met een kaart twijfelt
+  - vraag: Je staat in een vreemde stad en ziet iedereen voor een rood voetgangerslicht toch oversteken. Je doet mee, want zij kennen de stad. Welk conformisme is dit?
+- Persoonlijkheid: wat ze is en hoe een brein reageert — deel 2, vraag 14: `twee-vrienden-na-fuif.svg` — Twee vrienden na dezelfde drukke fuif: de ene heeft een volle batterij, de andere een lege
+  - vraag: Twee vrienden komen van een drukke fuif. De ene is opgeladen, de andere volledig leeg. Welke verklaring geeft Eysenck?
+- Opvoeden: milieus, dimensies, stijlen en middelen — deel 2, vraag 13: `avondritueel-peuter.svg` — Elke avond dezelfde drie stappen: tanden poetsen, pyjama aan, voorlezen
+  - vraag: Een ouder laat een peuter elke avond in dezelfde orde tanden poetsen, pyjama aandoen en voorlezen. Welk opvoedingsmiddel is dit?
+- Prosociaal gedrag, antisociaal gedrag en sociale cognitie — deel 2, vraag 5: `auto-snijdt-af.svg` — Een auto snijdt een andere auto af op de autosnelweg
+  - vraag: Iemand rijdt je voorbij en snijdt je af. Je denkt meteen: wat een onbeschofte chauffeur. Welke attributie maak je?
+
+## beyond/filosofie-en-recht.json
+
+- Bronnen van kennis, rationalisme en empirisme — deel 1, vraag 11: `fysica-boost/stok-in-water.svg` (hergebruikt uit een ander vak)
+  - vraag: Een stok in het water lijkt geknikt en is het niet. Wat toont dat volgens Plato?
+- Bronnen van kennis, rationalisme en empirisme — deel 1, vraag 11: `fysica-boost/stok-in-water.svg` (hergebruikt uit een ander vak)
+  - vraag: Een stok in het water lijkt geknikt en is het niet. Wat toont dat volgens Plato?
+- Van natuurfilosofie naar wetenschap: falsificatie en demarcatie — deel 1, vraag 10: `witte-zwanen.svg` — Een rij witte zwanen op het water, en op het einde een lege plek met een vraagteken
+  - vraag: Je hebt duizend witte zwanen gezien. Wat bewijst dat over de uitspraak dat alle zwanen wit zijn?
+- Van natuurfilosofie naar wetenschap: falsificatie en demarcatie — deel 1, vraag 10: `witte-zwanen.svg` — Een rij witte zwanen op het water, en op het einde een lege plek met een vraagteken
+  - vraag: Je hebt duizend witte zwanen gezien. Wat bewijst dat over de uitspraak dat alle zwanen wit zijn?
+- Vrijheid en determinisme van de oudheid tot de 19de eeuw — deel 1, vraag 10: `bagage-kwijt.svg` — Een lege bagageband in een luchthaven; een reiziger kijkt of zijn koffer komt
+  - vraag: Een stoïcijn verliest zijn bagage op reis. Wat is de stoïcijnse reactie?
+- Vrijheid en determinisme van de oudheid tot de 19de eeuw — deel 1, vraag 10: `bagage-kwijt.svg` — Een lege bagageband in een luchthaven; een reiziger kijkt of zijn koffer komt
+  - vraag: Een stoïcijn verliest zijn bagage op reis. Wat is de stoïcijnse reactie?
+- Cultuur en natuur: mens, dier en machine — deel 1, vraag 8: `ballon-knal.svg` — Een ballon knapt met een harde knal; iemand schrikt
+  - vraag: Je schrikt van een harde knal, en je lacht als blijkt dat het een ballon was. Welke benadering verklaart dat omslaan het best?
+- Cultuur en natuur: mens, dier en machine — deel 1, vraag 8: `ballon-knal.svg` — Een ballon knapt met een harde knal; iemand schrikt
+  - vraag: Je schrikt van een harde knal, en je lacht als blijkt dat het een ballon was. Welke benadering verklaart dat omslaan het best?
+- Bronnen van kennis, rationalisme en empirisme — deel 1, vraag 10: `grot-schaduwen.svg` — Mensen zitten in een grot met de rug naar een vuur en kijken naar schaduwen op de wand; achteraan is de uitgang naar het licht
+  - vraag: Wat is volgens de grotallegorie het verschil tussen waarneming en kennis?
+- Bronnen van kennis, rationalisme en empirisme — deel 1, vraag 10: `grot-schaduwen.svg` — Mensen zitten in een grot met de rug naar een vuur en kijken naar schaduwen op de wand; achteraan is de uitgang naar het licht
+  - vraag: Wat is volgens de grotallegorie het verschil tussen waarneming en kennis?
+- Argumentatieleer: redeneervormen en drogredenen — deel 1, vraag 1: `regen-natte-straat.svg` — Het regent en de straat is nat, met plassen
+  - vraag: Wat is het antecedens in de uitspraak: als het regent, is de straat nat?
+- Argumentatieleer: redeneervormen en drogredenen — deel 1, vraag 1: `regen-natte-straat.svg` — Het regent en de straat is nat, met plassen
+  - vraag: Wat is het antecedens in de uitspraak: als het regent, is de straat nat?
+- Vrijheid en determinisme in de 20ste eeuw — deel 1, vraag 7: `kelner.svg` — Een kelner met een dienblad en een handdoek over de arm, heel stijf rechtop
+  - vraag: Een werknemer zegt: ik ben nu eenmaal een kelner, dus ik moet mij zo gedragen. Hoe zou Sartre dat lezen?
+- Vrijheid en determinisme in de 20ste eeuw — deel 1, vraag 7: `kelner.svg` — Een kelner met een dienblad en een handdoek over de arm, heel stijf rechtop
+  - vraag: Een werknemer zegt: ik ben nu eenmaal een kelner, dus ik moet mij zo gedragen. Hoe zou Sartre dat lezen?
+
+## beyond/kunstbeschouwing-en-filosofie.json
+
+- Kunst van de prehistorie tot de middeleeuwen — deel 1, vraag 6: `foto-grotschildering.webp` (foto) — Nagemaakte prent van een grotschildering met dieren
+  - bron: Connectopia, eigen beeld, zelfde prent als bij Spark geschiedenis (public/examenvormen/beeld/grotschildering.webp)
+  - vraag: Waarom weet men niet zeker waarvoor grotkunst diende?
+- Middeleeuwen, renaissance en barok — deel 1, vraag 18: `kunst-boost/kerk-luchtbogen.svg` (hergebruikt uit een ander vak)
+  - vraag: Je ziet een ongezien gebouw: hoge spitse torens, grote ronde rozetvensters, spitsbogen en luchtbogen aan de buitenkant. Welke stijl is dat?
+- Inhoud, functies en context van een kunstuiting — deel 1, vraag 5: `ruiterbeeld-plein.svg` — Een bronzen ruiterstandbeeld op een hoge sokkel midden op een plein
+  - vraag: Een vorst laat zichzelf afbeelden in een groot ruiterstandbeeld op het plein, om zijn macht te tonen. Welke functie staat voorop?
+- De kunstvormen — deel 2, vraag 1: `ruiterbeeld-plein.svg` — Een bronzen ruiterstandbeeld op een hoge sokkel midden op een plein
+  - vraag: Een bronzen ruiterbeeld op een plein. Welke kunstvorm?
+- Inhoud, functies en context van een kunstuiting — deel 1, vraag 3: `kerk-glasramen.svg` — Hoge, kleurige glasramen in een kerk; elk vakje toont een klein tafereel en er valt gekleurd licht binnen
+  - vraag: Een reeks glasramen in een kerk vertelt stap voor stap het leven van een heilige. Welke functie staat voorop?
+- Richtvragen en de middelen van vormgeving — deel 2, vraag 20: `kerk-glasramen.svg` — Hoge, kleurige glasramen in een kerk; elk vakje toont een klein tafereel en er valt gekleurd licht binnen
+  - vraag: Een kerk met veel licht door hoge glasramen. Welk middel uit bijlage 2?
+- Samenlevingen, inhoud en context van een kunstuiting — deel 2, vraag 19: `masker-vitrine.svg` — Een houten Afrikaans masker in een glazen vitrine van een museum, met een klein bordje
+  - vraag: Een Afrikaans masker in een Europees museum. Wat is er met de context gebeurd?
+- Kunst, cultuur en de kunstvormen — deel 1, vraag 8: `zaal-vol-stoelen.svg` — Een lege tentoonstellingszaal vol honderden oude stoelen, waartussen bezoekers lopen
+  - vraag: Een kunstenaar vult een lege zaal met honderden oude stoelen, waar de bezoekers tussen moeten lopen. Welke kunstvorm herken je?
+- Inhoud, functies en context van een kunstuiting — deel 1, vraag 6: `schedel-kaars.svg` — Een stilleven: een schedel naast een kaars die opbrandt, op een donkere tafel
+  - vraag: Een schilderij van een schedel naast een kaars die opbrandt, laat de kijker nadenken over de vergankelijkheid van het leven. Welke functie staat voorop?
+- Kunst van de prehistorie, Egypte en de klassieke oudheid — deel 1, vraag 6: `farao-relief.svg` — Een Egyptisch reliëf: een heel grote farao naast veel kleinere mensen
+  - vraag: Waarom is de farao op Egyptische reliëfs vaak veel groter afgebeeld dan de andere mensen?
+- Niet-westerse invloeden en kunsthistorische elementen — deel 2, vraag 17: `heilige-stralenkrans.svg` — Een geschilderde heilige met een gouden stralenkrans rond het hoofd
+  - vraag: Een schilderij toont een heilige met een stralenkrans boven het hoofd. Wat betekent die krans?
+

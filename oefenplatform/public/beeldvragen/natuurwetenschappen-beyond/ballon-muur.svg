@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="560" y="0" width="240" height="500" rx="0" fill="#efe9da" stroke="#24331b" stroke-width="4" />
+<ellipse cx="470" cy="210" rx="85" ry="105" fill="#b03a2e" stroke="#24331b" stroke-width="4" />
+<path d="M470,315 L460,330 L480,330 Z" fill="#b03a2e" stroke="#24331b" stroke-width="2" stroke-linejoin="round" />
+<path d="M470,330 Q440,400 480,460" fill="none" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<circle cx="170" cy="230" r="70" fill="#f3d3b5" stroke="#24331b" stroke-width="4" />
+<path d="M100,210 Q100,130 170,130 Q240,130 240,210 Q260,140 230,110 Q200,70 160,90 Q110,70 95,130 Q80,160 100,210" fill="#6b4423" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<line x1="170" y1="300" x2="170" y2="420" stroke="#24331b" stroke-width="8" stroke-linecap="round"/>
+<text x="330" y="460" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">eerst in het haar gewreven</text>
+<text x="680" y="250" font-size="26" text-anchor="middle" fill="#8a8470" font-weight="bold">muur</text>
+</svg>

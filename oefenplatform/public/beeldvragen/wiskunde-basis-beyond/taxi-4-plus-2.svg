@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="380" width="800" height="120" rx="0" fill="#9e9e9e" stroke="none" stroke-width="0" />
+<rect x="170" y="250" width="420" height="110" rx="24" fill="#e8c547" stroke="#24331b" stroke-width="4" />
+<path d="M250,250 L300,180 L470,180 L520,250 Z" fill="#fff3c4" stroke="#24331b" stroke-width="4" stroke-linejoin="round" />
+<rect x="330" y="150" width="100" height="32" rx="6" fill="#24331b" stroke="#24331b" stroke-width="2" />
+<text x="380" y="174" font-size="22" text-anchor="middle" fill="#e8c547" font-weight="bold">TAXI</text>
+<circle cx="260" cy="365" r="36" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<circle cx="500" cy="365" r="36" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<rect x="600" y="40" width="180" height="110" rx="10" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<text x="690" y="85" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">instap: 4 €</text>
+<text x="690" y="125" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">per km: 2 €</text>
+<text x="120" y="90" font-size="26" text-anchor="middle" fill="#24331b" font-weight="bold">prijs voor k km:</text>
+<text x="120" y="150" font-size="50" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

@@ -43,6 +43,16 @@ VAKKEN = [  # module, importbestand (vanaf inhoud/)
     ("fys_beyond", "beyond/fysica.json"),
     ("ak_beyond", "beyond/aardrijkskunde.json"),
     ("wi_beyond", "beyond/wiskunde-gevorderd.json"),
+    ("gs_beyond", "beyond/geschiedenis.json"),
+    ("st_beyond", "beyond/statistiek.json"),
+    ("wb_beyond", "beyond/wiskunde-basis.json"),
+    ("ec_beyond", "beyond/economie.json"),
+    ("bwr_beyond", "beyond/bedrijfswetenschappen-en-recht.json"),
+    ("nw_beyond", "beyond/natuurwetenschappen.json"),
+    ("se_beyond", "beyond/samenleving-en-economie.json"),
+    ("sgw_beyond", "beyond/sociale-en-gedragswetenschappen.json"),
+    ("filo_beyond", "beyond/filosofie-en-recht.json"),
+    ("kfb_beyond", "beyond/kunstbeschouwing-en-filosofie.json"),
 ]
 
 

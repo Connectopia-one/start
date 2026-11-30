@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<circle cx="90" cy="250" r="52" fill="#ffe9a8" stroke="#24331b" stroke-width="4" />
+<text x="90" y="258" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">thuis</text>
+<circle cx="400" cy="250" r="52" fill="#a8c98a" stroke="#24331b" stroke-width="4" />
+<text x="400" y="258" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">park</text>
+<circle cx="710" cy="250" r="52" fill="#ffe9a8" stroke="#24331b" stroke-width="4" />
+<text x="710" y="258" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">school</text>
+<path d="M142,250 Q271,70 348,250" fill="none" stroke="#b5651d" stroke-width="5" stroke-linejoin="round" />
+<path d="M142,250 Q271,250 348,250" fill="none" stroke="#b5651d" stroke-width="5" stroke-linejoin="round" />
+<path d="M142,250 Q271,430 348,250" fill="none" stroke="#b5651d" stroke-width="5" stroke-linejoin="round" />
+<path d="M452,250 Q555,58.0 658,250" fill="none" stroke="#3b6fa0" stroke-width="5" stroke-linejoin="round" />
+<path d="M452,250 Q555,186.0 658,250" fill="none" stroke="#3b6fa0" stroke-width="5" stroke-linejoin="round" />
+<path d="M452,250 Q555,314.0 658,250" fill="none" stroke="#3b6fa0" stroke-width="5" stroke-linejoin="round" />
+<path d="M452,250 Q555,442.0 658,250" fill="none" stroke="#3b6fa0" stroke-width="5" stroke-linejoin="round" />
+<text x="245" y="470" font-size="28" text-anchor="middle" fill="#b5651d" font-weight="bold">3 wegen</text>
+<text x="555" y="470" font-size="28" text-anchor="middle" fill="#3b6fa0" font-weight="bold">4 wegen</text>
+<text x="400" y="90" font-size="56" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

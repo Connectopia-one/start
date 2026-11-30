@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="#eef3f8" stroke="none" stroke-width="0" />
+<rect x="0" y="420" width="800" height="80" rx="0" fill="#ffffff" stroke="none" stroke-width="0" />
+<rect x="138" y="290" width="24" height="130" rx="0" fill="#7a5230" stroke="#24331b" stroke-width="3" />
+<circle cx="150" cy="230" r="100" fill="#8fb27a" stroke="#2f4a22" stroke-width="3" />
+<circle cx="100" cy="200" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="180" cy="170" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="190" cy="250" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="130" cy="270" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="210" cy="220" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<rect x="388" y="290" width="24" height="130" rx="0" fill="#7a5230" stroke="#24331b" stroke-width="3" />
+<circle cx="400" cy="230" r="100" fill="#8fb27a" stroke="#2f4a22" stroke-width="3" />
+<circle cx="350" cy="200" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="430" cy="170" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="440" cy="250" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="380" cy="270" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="460" cy="220" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<rect x="638" y="290" width="24" height="130" rx="0" fill="#7a5230" stroke="#24331b" stroke-width="3" />
+<circle cx="650" cy="230" r="100" fill="#8fb27a" stroke="#2f4a22" stroke-width="3" />
+<circle cx="600" cy="200" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="680" cy="170" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="690" cy="250" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="630" cy="270" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<circle cx="710" cy="220" r="9" fill="#ffffff" stroke="#bcd6ee" stroke-width="3" />
+<polygon points="40,0 52,0 46,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="110,0 122,0 116,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="180,0 192,0 186,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="250,0 262,0 256,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="320,0 332,0 326,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="390,0 402,0 396,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="460,0 472,0 466,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="530,0 542,0 536,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="600,0 612,0 606,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="670,0 682,0 676,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="740,0 752,0 746,40" fill="#d6ecff" stroke="#3b6fa0" stroke-width="2" stroke-linejoin="round"/>
+<text x="400" y="480" font-size="30" text-anchor="middle" fill="#3b6fa0" font-weight="bold">−8 °C</text>
+</svg>

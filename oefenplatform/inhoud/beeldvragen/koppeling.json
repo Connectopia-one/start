@@ -970,6 +970,9 @@
     },
     "Producten, merken, prijsstrategie en distributie — deel 2": {
       "4": "/beeldvragen/economie-boost/levenscyclus.svg"
+    },
+    "De arbeidsmarkt en de collectieve afspraken — deel 1": {
+      "8": "/beeldvragen/economie-beyond/autofabriek.svg"
     }
   },
   "boost-doorstroom/wiskunde-gevorderd.json": {
@@ -1093,7 +1096,8 @@
       "17": "/beeldvragen/kunst-boost/kerk-luchtbogen.svg"
     },
     "Richtvragen en de middelen van vormgeving — deel 2": {
-      "16": "/beeldvragen/kunst-boost/gevel-zuilen.svg"
+      "16": "/beeldvragen/kunst-boost/gevel-zuilen.svg",
+      "19": "/beeldvragen/kunst-beyond/kerk-glasramen.svg"
     },
     "Richtvragen en de middelen van vormgeving — deel 1": {
       "4": "/beeldvragen/kunst-boost/kleurcirkel.svg"
@@ -1103,6 +1107,15 @@
     },
     "Kunststromingen van de renaissance tot vandaag — deel 2": {
       "6": "/beeldvragen/kunst-boost/foto-arenleesters.webp"
+    },
+    "Kunst van de prehistorie tot de middeleeuwen — deel 1": {
+      "5": "/beeldvragen/kunst-beyond/foto-grotschildering.webp"
+    },
+    "De kunstvormen — deel 2": {
+      "0": "/beeldvragen/kunst-beyond/ruiterbeeld-plein.svg"
+    },
+    "Samenlevingen, inhoud en context van een kunstuiting — deel 2": {
+      "18": "/beeldvragen/kunst-beyond/masker-vitrine.svg"
     }
   },
   "boost-doorstroom/sociale-en-gedragswetenschappen.json": {
@@ -1661,6 +1674,391 @@
     },
     "Punten, vectoren en afstanden in de ruimte — deel 2": {
       "18": "/beeldvragen/wiskunde-beyond/drone-3-oost-4-noord.svg"
+    }
+  },
+  "beyond/geschiedenis.json": {
+    "Het historisch referentiekader — deel 1": {
+      "15": "/beeldvragen/geschiedenis-beyond/foto-stalin-affiche.webp"
+    },
+    "Restauratie, revolutie en het ontstaan van België — deel 1": {
+      "7": "/beeldvragen/geschiedenis-beyond/foto-europa-1815.webp"
+    },
+    "Restauratie, revolutie en het ontstaan van België — deel 2": {
+      "5": "/beeldvragen/geschiedenis-beyond/foto-septemberdagen.webp"
+    },
+    "Modern imperialisme, Congo en China — deel 2": {
+      "3": "/beeldvragen/geschiedenis-beyond/foto-rubber-spotprent.webp"
+    },
+    "Redeneren met historische bronnen — deel 1": {
+      "11": "/beeldvragen/geschiedenis-beyond/foto-wervingsaffiche.webp"
+    },
+    "Een nieuwe wereldorde: VN, Koude Oorlog en Europa — deel 1": {
+      "16": "/beeldvragen/geschiedenis-beyond/foto-koude-oorlog-kaart.webp"
+    },
+    "De Tweede Wereldoorlog en de Holocaust — deel 2": {
+      "10": "/beeldvragen/geschiedenis-beyond/foto-kazerne.webp"
+    },
+    "De Volksrepubliek China: van Mao tot Xi — deel 1": {
+      "19": "/beeldvragen/geschiedenis-beyond/foto-cr-affiche.webp"
+    },
+    "De Israëlisch-Palestijnse kwestie — deel 1": {
+      "9": "/beeldvragen/geschiedenis-beyond/foto-verdelingsplan.webp"
+    },
+    "De Israëlisch-Palestijnse kwestie — deel 2": {
+      "4": "/beeldvragen/geschiedenis-beyond/foto-oslo-1993.webp"
+    },
+    "Denkstromingen en kunststromingen van de 19de en 20ste eeuw — deel 1": {
+      "7": "/beeldvragen/geschiedenis-beyond/foto-slavenschip.webp",
+      "18": "/beeldvragen/geschiedenis-beyond/foto-eugenetica-logo.webp"
+    },
+    "Denkstromingen en kunststromingen van de 19de en 20ste eeuw — deel 2": {
+      "2": "/beeldvragen/geschiedenis-beyond/foto-friedrich.webp",
+      "7": "/beeldvragen/geschiedenis-beyond/foto-monet.webp",
+      "9": "/beeldvragen/geschiedenis-beyond/foto-munch.webp"
+    },
+    "Kunst en cultuur analyseren met het stappenplan — deel 2": {
+      "3": "/beeldvragen/geschiedenis-beyond/foto-delacroix.webp",
+      "9": "/beeldvragen/geschiedenis-beyond/foto-arenleesters.webp",
+      "13": "/beeldvragen/geschiedenis-beyond/foto-justitiepaleis.webp"
+    }
+  },
+  "beyond/statistiek.json": {
+    "De telregels: product, som en complement — deel 1": {
+      "1": "/beeldvragen/statistiek-beyond/menukaart-4-6.svg",
+      "6": "/beeldvragen/statistiek-beyond/fietsslot-4-ringen.svg",
+      "12": "/beeldvragen/statistiek-beyond/ijshoorn-10-smaken.svg"
+    },
+    "De telregels: product, som en complement — deel 2": {
+      "14": "/beeldvragen/statistiek-beyond/routes-park-school.svg",
+      "5": "/beeldvragen/statistiek-beyond/twee-dobbelstenen-zes.svg"
+    },
+    "Faculteit en combinaties — deel 2": {
+      "4": "/beeldvragen/statistiek-beyond/toernooi-10-ploegen.svg"
+    },
+    "Faculteit en combinaties — deel 1": {
+      "10": "/beeldvragen/statistiek-beyond/bord-wissen-20.svg"
+    },
+    "Kansvariabelen en de binomiale verdeling — deel 2": {
+      "13": "/beeldvragen/statistiek-beyond/lopende-band-20-stukken.svg"
+    },
+    "Verwachtingswaarde, variantie en standaardafwijking — deel 1": {
+      "10": "/beeldvragen/statistiek-beyond/penalty-80.svg"
+    },
+    "De normale verdeling en standaardiseren — deel 1": {
+      "17": "/beeldvragen/statistiek-beyond/histogram-twee-toppen.svg"
+    },
+    "Hypothesen opstellen: H0, H1 en de richting — deel 1": {
+      "3": "/beeldvragen/statistiek-beyond/pak-500-gram.svg"
+    },
+    "De p-waarde, het significantieniveau en de twee fouten — deel 2": {
+      "5": "/beeldvragen/statistiek-beyond/rookmelder-brand.svg"
+    },
+    "Spreidingsdiagrammen, trendlijn en correlatie — deel 2": {
+      "11": "/beeldvragen/statistiek-beyond/voeten-lezen.svg"
+    },
+    "Spreidingsdiagrammen, trendlijn en correlatie — deel 1": {
+      "15": "/beeldvragen/statistiek-beyond/remafstand-auto.svg"
+    }
+  },
+  "beyond/wiskunde-basis.json": {
+    "Steekproeven, samenhang en causaliteit — deel 1": {
+      "5": "/beeldvragen/wiskunde-beyond/online-stemming.svg"
+    },
+    "Kansrekenen met kansbomen en kruistabellen — deel 1": {
+      "16": "/beeldvragen/wiskunde-beyond/kaartspel-52.svg",
+      "4": "/beeldvragen/wiskunde-basis-beyond/vaas-5-3-2.svg"
+    },
+    "Kansrekenen met kansbomen en kruistabellen — deel 2": {
+      "3": "/beeldvragen/wiskunde-beyond/twee-munten.svg"
+    },
+    "Machtswortels, machten en logaritmen — deel 1": {
+      "15": "/beeldvragen/wiskunde-basis-beyond/kubus-343.svg"
+    },
+    "Grafisch onderzoek van een functie — deel 2": {
+      "10": "/beeldvragen/wiskunde-basis-beyond/taxi-4-plus-2.svg"
+    },
+    "Tweedegraadsfuncties — deel 2": {
+      "11": "/beeldvragen/wiskunde-basis-beyond/weide-40m-draad.svg"
+    },
+    "Tweedegraadsvergelijkingen algebraïsch oplossen — deel 2": {
+      "10": "/beeldvragen/wiskunde-basis-beyond/brug-steen-45.svg",
+      "12": "/beeldvragen/wiskunde-basis-beyond/tuin-met-pad.svg"
+    },
+    "Exponentiële functies en groeimodellen — deel 2": {
+      "1": "/beeldvragen/wiskunde-basis-beyond/auto-min-15.svg"
+    },
+    "De sinusfunctie en de goniometrische cirkel — deel 2": {
+      "13": "/beeldvragen/wiskunde-basis-beyond/reuzenrad-40-22.svg",
+      "11": "/beeldvragen/wiskunde-basis-beyond/haven-getij.svg"
+    },
+    "Vergelijkingen grafisch oplossen — deel 2": {
+      "3": "/beeldvragen/wiskunde-basis-beyond/gsm-abonnement-a-b.svg",
+      "8": "/beeldvragen/wiskunde-basis-beyond/doos-karton-20.svg",
+      "10": "/beeldvragen/wiskunde-basis-beyond/vijver-algen.svg"
+    },
+    "Rekenkundige en meetkundige rijen — deel 1": {
+      "12": "/beeldvragen/wiskunde-basis-beyond/zaal-stoelen-rijen.svg"
+    },
+    "Rekenkundige en meetkundige rijen — deel 2": {
+      "14": "/beeldvragen/wiskunde-basis-beyond/bal-bots-75.svg"
+    },
+    "De normale verdeling — deel 2": {
+      "12": "/beeldvragen/wiskunde-basis-beyond/deur-201.svg"
+    }
+  },
+  "beyond/economie.json": {
+    "De economische kringloop en de macro-economische identiteiten — deel 1": {
+      "4": "/beeldvragen/economie-boost/kringloop-leeg.svg",
+      "7": "/beeldvragen/economie-beyond/gezin-50000.svg"
+    },
+    "De economische kringloop en de macro-economische identiteiten — deel 2": {
+      "16": "/beeldvragen/economie-beyond/machine-uit-duitsland.svg"
+    },
+    "Het bbp, economische groei en welvaartsindicatoren — deel 1": {
+      "5": "/beeldvragen/economie-beyond/bakker-brood-bloem.svg"
+    },
+    "De vraagcurve en de prijselasticiteit van de vraag — deel 1": {
+      "3": "/beeldvragen/economie-beyond/an-bram-charlotte.svg"
+    },
+    "Inkomenselasticiteit, de aanbodcurve en de elasticiteit van het aanbod — deel 2": {
+      "16": "/beeldvragen/economie-beyond/appels-vorst.svg"
+    },
+    "Consumenten- en producentensurplus en het welvaartsoptimum — deel 2": {
+      "10": "/beeldvragen/economie-beyond/concertticket-15-9.svg"
+    },
+    "Monopolistische concurrentie, oligopolie en speltheorie — deel 1": {
+      "2": "/beeldvragen/economie-beyond/straat-restaurants.svg"
+    },
+    "Monopolistische concurrentie, oligopolie en speltheorie — deel 2": {
+      "12": "/beeldvragen/economie-beyond/twee-tankstations.svg",
+      "3": "/beeldvragen/economie-beyond/matrix-hoog-laag.svg",
+      "6": "/beeldvragen/economie-beyond/matrix-hoog-laag.svg"
+    },
+    "De arbeidsmarkt, werkloosheid en arbeidsmarktindicatoren — deel 2": {
+      "0": "/beeldvragen/economie-beyond/zelfscankassa.svg"
+    },
+    "Geld, monetaire aggregaten en geldschepping — deel 2": {
+      "5": "/beeldvragen/economie-beyond/geldautomaat-50.svg"
+    },
+    "De wisselmarkt en de betalingsbalans — deel 2": {
+      "4": "/beeldvragen/economie-beyond/toerist-hotel-brugge.svg",
+      "15": "/beeldvragen/economie-beyond/factuur-5500-dollar.svg"
+    },
+    "De wisselmarkt en de betalingsbalans — deel 1": {
+      "3": "/beeldvragen/economie-beyond/koersbord-eur-usd.svg"
+    }
+  },
+  "beyond/bedrijfswetenschappen-en-recht.json": {
+    "Aankopen boeken: facturen, kortingen, kosten en btw — deel 1": {
+      "5": "/beeldvragen/bwr-beyond/factuur-handelskorting.svg"
+    },
+    "Aankopen boeken: facturen, kortingen, kosten en btw — deel 2": {
+      "9": "/beeldvragen/bwr-beyond/bestelwagen-30000.svg"
+    },
+    "Verkopen, betalingen en geldbewegingen boeken — deel 1": {
+      "9": "/beeldvragen/bwr-beyond/kassa-1210.svg"
+    },
+    "Investeringen, leningen, lonen en btw boeken — deel 2": {
+      "0": "/beeldvragen/bwr-beyond/loonfiche-2500.svg"
+    },
+    "Eindejaarsverrichtingen en de saldibalans — deel 1": {
+      "0": "/beeldvragen/bwr-beyond/machine-5-jaar.svg"
+    },
+    "Kerncijfers: liquiditeit — deel 2": {
+      "6": "/beeldvragen/bwr-beyond/dagen-voorraad-klant-leverancier.svg"
+    },
+    "Financieringsvormen — deel 2": {
+      "0": "/beeldvragen/bwr-beyond/bakkerij-oven-40000.svg"
+    },
+    "Investeringsprojecten beoordelen — deel 1": {
+      "2": "/beeldvragen/bwr-beyond/robotarm.svg"
+    },
+    "SWOT, stakeholders en het ondernemingsplan — deel 1": {
+      "2": "/beeldvragen/bwr-beyond/concurrent-zelfde-straat.svg"
+    },
+    "SWOT, stakeholders en het ondernemingsplan — deel 2": {
+      "1": "/beeldvragen/bwr-beyond/e-bikes.svg"
+    },
+    "Marketingstrategie en de marketingmix — deel 1": {
+      "8": "/beeldvragen/bwr-beyond/drie-wasmachines.svg"
+    },
+    "De arbeidsovereenkomst: begin, schorsing en einde — deel 1": {
+      "15": "/beeldvragen/bwr-beyond/bouwwerf-vorst.svg"
+    },
+    "Human-resources-management — deel 1": {
+      "6": "/beeldvragen/bwr-beyond/personeel-200-20.svg"
+    }
+  },
+  "beyond/natuurwetenschappen.json": {
+    "De cel: organellen, membranen en weefsels — deel 1": {
+      "17": "/beeldvragen/biologie-beyond/cel-in-zuiver-water.svg"
+    },
+    "De cel: organellen, membranen en weefsels — deel 2": {
+      "3": "/beeldvragen/biologie-boost/huidmondje.svg"
+    },
+    "Overerving van genetisch materiaal — deel 2": {
+      "19": "/beeldvragen/biologie-beyond/ouders-ab-o.svg",
+      "14": "/beeldvragen/biologie-beyond/stamboom-gezonde-ouders.svg"
+    },
+    "Chemisch evenwicht — deel 2": {
+      "8": "/beeldvragen/chemie-beyond/spuit-gas-indrukken.svg",
+      "14": "/beeldvragen/chemie-beyond/evenwicht-koud-warm.svg"
+    },
+    "Elektrostatica — deel 2": {
+      "13": "/beeldvragen/fysica-beyond/drie-ladingen-lijn.svg"
+    },
+    "Elektromagnetisme en inductie — deel 2": {
+      "11": "/beeldvragen/fysica-beyond/magneet-in-spoel.svg",
+      "18": "/beeldvragen/natuurwetenschappen-beyond/magneet-koperen-buis.svg"
+    },
+    "Onderzoeksvaardigheden en ontwerpen — deel 1": {
+      "18": "/beeldvragen/biologie-beyond/plant-zon-schaduw.svg"
+    },
+    "Fotosynthese en celademhaling — deel 2": {
+      "17": "/beeldvragen/natuurwetenschappen-beyond/gist-suikerwater.svg"
+    },
+    "Snelheid van een chemische reactie — deel 1": {
+      "12": "/beeldvragen/natuurwetenschappen-beyond/kalk-brokjes-poeder.svg"
+    },
+    "Elektrostatica — deel 1": {
+      "19": "/beeldvragen/natuurwetenschappen-beyond/ballon-muur.svg"
+    },
+    "Elektromagnetisme en inductie — deel 1": {
+      "3": "/beeldvragen/natuurwetenschappen-beyond/magneet-gebroken.svg"
+    },
+    "Kracht en beweging — deel 2": {
+      "3": "/beeldvragen/natuurwetenschappen-beyond/vrachtwagen-auto-kracht.svg",
+      "16": "/beeldvragen/natuurwetenschappen-beyond/bus-remt.svg",
+      "19": "/beeldvragen/natuurwetenschappen-beyond/blok-4kg-12N.svg"
+    },
+    "Trillingen, golven en geluid — deel 1": {
+      "14": "/beeldvragen/natuurwetenschappen-beyond/golf-2m-5Hz.svg"
+    },
+    "Trillingen, golven en geluid — deel 2": {
+      "13": "/beeldvragen/natuurwetenschappen-beyond/geluid-twee-afstanden.svg"
+    },
+    "Veilig en duurzaam werken, grootheden en eenheden — deel 1": {
+      "19": "/beeldvragen/natuurwetenschappen-beyond/lintmeter-12-3456.svg"
+    }
+  },
+  "beyond/samenleving-en-economie.json": {
+    "Samenleven in diversiteit — deel 1": {
+      "5": "/beeldvragen/samenleving-beyond/school-hellend-vlak.svg"
+    },
+    "Samenleven in diversiteit — deel 2": {
+      "7": "/beeldvragen/samenleving-beyond/pleintje-twee-wensen.svg"
+    },
+    "Ongevallen herkennen en eerste hulp geven — deel 2": {
+      "9": "/beeldvragen/samenleving-beyond/auto-rijweg-gewonde.svg"
+    },
+    "Een hartstilstand, reanimatie en de AED — deel 1": {
+      "8": "/beeldvragen/samenleving-beyond/niet-reageert-gsm.svg"
+    },
+    "Een hartstilstand, reanimatie en de AED — deel 2": {
+      "18": "/beeldvragen/biologie-boost/aed-toestel.svg"
+    },
+    "Vraag, aanbod en het marktevenwicht — deel 2": {
+      "9": "/beeldvragen/samenleving-beyond/marktkraam-kratten-over.svg",
+      "19": "/beeldvragen/samenleving-beyond/uitverkocht-10-uur.svg"
+    },
+    "Verschuivingen op de markt en de overheid die ingrijpt — deel 1": {
+      "19": "/beeldvragen/samenleving-beyond/oogst-regen.svg"
+    },
+    "De totale aankoopkost en het consumentenkrediet — deel 1": {
+      "4": "/beeldvragen/samenleving-beyond/fiets-800-korting.svg",
+      "18": "/beeldvragen/samenleving-beyond/printer-twee-winkels.svg"
+    },
+    "De totale aankoopkost en het consumentenkrediet — deel 2": {
+      "7": "/beeldvragen/samenleving-beyond/lening-36-maanden.svg"
+    },
+    "Welzijn op het werk en waar je met vragen terechtkan — deel 1": {
+      "5": "/beeldvragen/samenleving-beyond/machine-losse-kap.svg"
+    }
+  },
+  "beyond/sociale-en-gedragswetenschappen.json": {
+    "Ontwikkeling: de behavioristische en de cognitieve benadering — deel 1": {
+      "5": "/beeldvragen/biologie-boost/foto-pavlov-hond.webp",
+      "12": "/beeldvragen/sgw-beyond/boekentas-sticker.svg"
+    },
+    "Ontwikkeling: de behavioristische en de cognitieve benadering — deel 2": {
+      "8": "/beeldvragen/sgw-beyond/blokjes-en-letters.svg"
+    },
+    "Ontwikkeling: de humanistische en de systemische benadering — deel 2": {
+      "5": "/beeldvragen/sgw-beyond/vader-nachtdienst.svg"
+    },
+    "Cognitieve dissonantie en processen in een groep — deel 2": {
+      "13": "/beeldvragen/sgw-beyond/pianist-publiek.svg"
+    },
+    "Sociale beïnvloeding: conformisme, inwilliging en gehoorzaamheid — deel 1": {
+      "7": "/beeldvragen/sgw-beyond/rood-licht-oversteken.svg"
+    },
+    "Persoonlijkheid: wat ze is en hoe een brein reageert — deel 2": {
+      "13": "/beeldvragen/sgw-beyond/twee-vrienden-na-fuif.svg"
+    },
+    "Opvoeden: milieus, dimensies, stijlen en middelen — deel 2": {
+      "12": "/beeldvragen/sgw-beyond/avondritueel-peuter.svg"
+    },
+    "Prosociaal gedrag, antisociaal gedrag en sociale cognitie — deel 2": {
+      "4": "/beeldvragen/sgw-beyond/auto-snijdt-af.svg"
+    }
+  },
+  "beyond/filosofie-en-recht.json": {
+    "Bronnen van kennis, rationalisme en empirisme — deel 1": {
+      "10": "/beeldvragen/fysica-boost/stok-in-water.svg",
+      "9": "/beeldvragen/filosofie-beyond/grot-schaduwen.svg"
+    },
+    "Van natuurfilosofie naar wetenschap: falsificatie en demarcatie — deel 1": {
+      "9": "/beeldvragen/filosofie-beyond/witte-zwanen.svg"
+    },
+    "Vrijheid en determinisme van de oudheid tot de 19de eeuw — deel 1": {
+      "9": "/beeldvragen/filosofie-beyond/bagage-kwijt.svg"
+    },
+    "Cultuur en natuur: mens, dier en machine — deel 1": {
+      "7": "/beeldvragen/filosofie-beyond/ballon-knal.svg"
+    },
+    "Argumentatieleer: redeneervormen en drogredenen — deel 1": {
+      "0": "/beeldvragen/filosofie-beyond/regen-natte-straat.svg"
+    },
+    "Vrijheid en determinisme in de 20ste eeuw — deel 1": {
+      "6": "/beeldvragen/filosofie-beyond/kelner.svg"
+    }
+  },
+  "beyond/kunstbeschouwing-en-filosofie.json": {
+    "Bronnen van kennis, rationalisme en empirisme — deel 1": {
+      "10": "/beeldvragen/fysica-boost/stok-in-water.svg",
+      "9": "/beeldvragen/filosofie-beyond/grot-schaduwen.svg"
+    },
+    "Van natuurfilosofie naar wetenschap: falsificatie en demarcatie — deel 1": {
+      "9": "/beeldvragen/filosofie-beyond/witte-zwanen.svg"
+    },
+    "Vrijheid en determinisme van de oudheid tot de 19de eeuw — deel 1": {
+      "9": "/beeldvragen/filosofie-beyond/bagage-kwijt.svg"
+    },
+    "Cultuur en natuur: mens, dier en machine — deel 1": {
+      "7": "/beeldvragen/filosofie-beyond/ballon-knal.svg"
+    },
+    "Argumentatieleer: redeneervormen en drogredenen — deel 1": {
+      "0": "/beeldvragen/filosofie-beyond/regen-natte-straat.svg"
+    },
+    "Vrijheid en determinisme in de 20ste eeuw — deel 1": {
+      "6": "/beeldvragen/filosofie-beyond/kelner.svg"
+    },
+    "Middeleeuwen, renaissance en barok — deel 1": {
+      "17": "/beeldvragen/kunst-boost/kerk-luchtbogen.svg"
+    },
+    "Inhoud, functies en context van een kunstuiting — deel 1": {
+      "4": "/beeldvragen/kunst-beyond/ruiterbeeld-plein.svg",
+      "2": "/beeldvragen/kunst-beyond/kerk-glasramen.svg",
+      "5": "/beeldvragen/kunst-beyond/schedel-kaars.svg"
+    },
+    "Kunst, cultuur en de kunstvormen — deel 1": {
+      "7": "/beeldvragen/kunst-beyond/zaal-vol-stoelen.svg"
+    },
+    "Kunst van de prehistorie, Egypte en de klassieke oudheid — deel 1": {
+      "5": "/beeldvragen/kunst-beyond/farao-relief.svg"
+    },
+    "Niet-westerse invloeden en kunsthistorische elementen — deel 2": {
+      "16": "/beeldvragen/kunst-beyond/heilige-stralenkrans.svg"
     }
   }
 }

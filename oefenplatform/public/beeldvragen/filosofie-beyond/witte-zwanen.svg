@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="300" width="800" height="200" rx="0" fill="#bcd6ee" stroke="none" stroke-width="0" />
+<ellipse cx="70" cy="300" rx="42" ry="22" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<path d="M100,295 Q120,240 100,220" fill="none" stroke="#24331b" stroke-width="8" stroke-linejoin="round" />
+<path d="M100,295 Q120,240 100,220" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+<polygon points="100,214 118,222 100,228" fill="#b5651d" stroke="#24331b" stroke-width="1" stroke-linejoin="round"/>
+<ellipse cx="175" cy="300" rx="42" ry="22" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<path d="M205,295 Q225,240 205,220" fill="none" stroke="#24331b" stroke-width="8" stroke-linejoin="round" />
+<path d="M205,295 Q225,240 205,220" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+<polygon points="205,214 223,222 205,228" fill="#b5651d" stroke="#24331b" stroke-width="1" stroke-linejoin="round"/>
+<ellipse cx="280" cy="300" rx="42" ry="22" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<path d="M310,295 Q330,240 310,220" fill="none" stroke="#24331b" stroke-width="8" stroke-linejoin="round" />
+<path d="M310,295 Q330,240 310,220" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+<polygon points="310,214 328,222 310,228" fill="#b5651d" stroke="#24331b" stroke-width="1" stroke-linejoin="round"/>
+<ellipse cx="385" cy="300" rx="42" ry="22" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<path d="M415,295 Q435,240 415,220" fill="none" stroke="#24331b" stroke-width="8" stroke-linejoin="round" />
+<path d="M415,295 Q435,240 415,220" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+<polygon points="415,214 433,222 415,228" fill="#b5651d" stroke="#24331b" stroke-width="1" stroke-linejoin="round"/>
+<ellipse cx="490" cy="300" rx="42" ry="22" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<path d="M520,295 Q540,240 520,220" fill="none" stroke="#24331b" stroke-width="8" stroke-linejoin="round" />
+<path d="M520,295 Q540,240 520,220" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+<polygon points="520,214 538,222 520,228" fill="#b5651d" stroke="#24331b" stroke-width="1" stroke-linejoin="round"/>
+<ellipse cx="595" cy="300" rx="42" ry="22" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<path d="M625,295 Q645,240 625,220" fill="none" stroke="#24331b" stroke-width="8" stroke-linejoin="round" />
+<path d="M625,295 Q645,240 625,220" fill="none" stroke="#ffffff" stroke-width="4" stroke-linejoin="round" />
+<polygon points="625,214 643,222 625,228" fill="#b5651d" stroke="#24331b" stroke-width="1" stroke-linejoin="round"/>
+<ellipse cx="720" cy="300" rx="42" ry="22" fill="none" stroke="#8a8470" stroke-width="3" />
+<text x="720" y="250" font-size="56" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+<text x="330" y="120" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">1 000 keer gezien: wit</text>
+</svg>

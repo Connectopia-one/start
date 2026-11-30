@@ -41,6 +41,14 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "30 november 2026",
+    titel: "Tekeningen en foto's bij nog meer vakken van Beyond",
+    tekst:
+      "Nu krijgen ook geschiedenis, statistiek, wiskunde basis, economie, bedrijfswetenschappen en recht, bedrijfseconomie, natuurwetenschappen, samenleving en economie, sociale en gedragswetenschappen, filosofie en recht, en kunstbeschouwing en filosofie in Beyond doorstroom bij een paar vragen een beeld. Bij geschiedenis zijn dat echte prenten en schilderijen uit die tijd, zoals een affiche, een spotprent, een kaart of een schilderij van Monet of Munch, telkens met de maker eronder. Bij de andere vakken staan nieuwe tekeningen, bijvoorbeeld een reuzenrad, een koersbord met wisselkoersen, een loonfiche, een ballon tegen een muur, een marktkraam, een grot met schaduwen of een ruiterbeeld op een plein. Het beeld helpt je zien waar de vraag over gaat, maar verklapt het antwoord niet. De vragen zelf bleven hetzelfde, en wat je al geoefend had, blijft meetellen.",
+    opVraag: true,
+    link: { tekst: "Naar Beyond doorstroom", href: "/niveaus/beyond-doorstroom" },
+  },
+  {
+    datum: "30 november 2026",
     titel: "Wiskunde Beyond: twee hoofdstukken examentraining",
     tekst:
       "Bij wiskunde in Beyond doorstroom staan twee nieuwe pittige hoofdstukken met elk dertig vragen in de vormen van het examen. Examentraining analyse oefent onder meer grafisch oplossen en afronden op het gevraagde aantal cijfers na de komma, het hoogste punt zoeken, een functie koppelen aan haar afgeleide, een sinus aflezen en oppervlaktes met integralen. Examentraining statistiek, algebra en ruimte oefent een kruistabel en een kansboom, de binomiale en de normale verdeling, een reeks getallen doorrekenen in het rekenblad, een hypothesetoets, complexe getallen, matrices, stelsels en vectoren. Alle grafieken zijn nieuw getekend.",

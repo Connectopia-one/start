@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="80" y="150" width="380" height="180" rx="14" fill="#fff3c4" stroke="#b5651d" stroke-width="4" />
+<text x="270" y="215" font-size="40" text-anchor="middle" fill="#b5651d" font-weight="bold">CONCERT</text>
+<text x="270" y="285" font-size="34" text-anchor="middle" fill="#24331b" font-weight="bold">prijs: 9 €</text>
+<circle cx="620" cy="302" r="27" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="620" y1="329" x2="620" y2="392" stroke="#24331b" stroke-width="12" stroke-linecap="round"/>
+<line x1="620" y1="392" x2="596" y2="440" stroke="#24331b" stroke-width="12" stroke-linecap="round"/>
+<line x1="620" y1="392" x2="644" y2="440" stroke="#24331b" stroke-width="12" stroke-linecap="round"/>
+<line x1="587" y1="350" x2="653" y2="350" stroke="#24331b" stroke-width="12" stroke-linecap="round"/>
+<ellipse cx="640" cy="110" rx="130" ry="60" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<text x="640" y="105" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">ik wou tot</text>
+<text x="640" y="138" font-size="24" text-anchor="middle" fill="#24331b" font-weight="bold">15 € betalen</text>
+<text x="270" y="420" font-size="28" text-anchor="middle" fill="#24331b" font-weight="bold">surplus:</text>
+<text x="380" y="425" font-size="48" text-anchor="middle" fill="#b03a2e" font-weight="bold">?</text>
+</svg>

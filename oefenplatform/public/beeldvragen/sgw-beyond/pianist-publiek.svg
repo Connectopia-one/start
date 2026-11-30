@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="330" width="800" height="30" rx="0" fill="#7a5230" stroke="#24331b" stroke-width="3" />
+<path d="M300,200 L560,200 Q600,200 600,240 L600,300 L300,300 Z" fill="#24331b" stroke="#24331b" stroke-width="3" stroke-linejoin="round" />
+<rect x="300" y="240" width="300" height="22" rx="0" fill="#ffffff" stroke="#24331b" stroke-width="2" />
+<rect x="305" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="321" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="337" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="353" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="369" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="385" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="401" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="417" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="433" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="449" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="465" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="481" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="497" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="513" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="529" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="545" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="561" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="577" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<rect x="593" y="240" width="8" height="13" rx="0" fill="#24331b" stroke="#24331b" stroke-width="0" />
+<line x1="320" y1="300" x2="320" y2="330" stroke="#24331b" stroke-width="6" stroke-linecap="round"/>
+<line x1="580" y1="300" x2="580" y2="330" stroke="#24331b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="250" cy="219.60000000000002" r="21.599999999999998" fill="#24331b" stroke="#24331b" stroke-width="1" />
+<line x1="250" y1="241.2" x2="250" y2="291.6" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="250" y1="291.6" x2="230.8" y2="330" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="250" y1="291.6" x2="269.2" y2="330" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<line x1="223.6" y1="258.0" x2="276.4" y2="258.0" stroke="#24331b" stroke-width="9.6" stroke-linecap="round"/>
+<circle cx="60" cy="410" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="135" cy="410" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="210" cy="410" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="285" cy="410" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="360" cy="410" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="435" cy="410" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="510" cy="410" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="585" cy="410" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="660" cy="410" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="735" cy="410" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="95" cy="460" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="170" cy="460" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="245" cy="460" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="320" cy="460" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="395" cy="460" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="470" cy="460" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="545" cy="460" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="620" cy="460" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<circle cx="695" cy="460" r="18" fill="#8a8470" stroke="#24331b" stroke-width="2" />
+<circle cx="770" cy="460" r="18" fill="#e6e2d6" stroke="#24331b" stroke-width="2" />
+<text x="400" y="80" font-size="34" text-anchor="middle" fill="#24331b" font-weight="bold">voor publiek</text>
+</svg>

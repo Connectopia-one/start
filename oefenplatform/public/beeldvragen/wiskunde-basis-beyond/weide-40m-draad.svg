@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="kop24331b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#24331b"/></marker><marker id="kop2f4a22" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f4a22"/></marker><marker id="kop3b6fa0" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3b6fa0"/></marker><marker id="kop7a4b8c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7a4b8c"/></marker><marker id="kop8a8470" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#8a8470"/></marker><marker id="kopb03a2e" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b03a2e"/></marker><marker id="kopb5651d" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#b5651d"/></marker></defs>
+<rect width="800" height="500" fill="#ffffff"/>
+<rect x="0" y="0" width="800" height="500" rx="0" fill="#eef6e4" stroke="none" stroke-width="0" />
+<rect x="170" y="110" width="460" height="260" rx="0" fill="#cfe5b4" stroke="#7a5230" stroke-width="6" />
+<rect x="166" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="166" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="212" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="212" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="258" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="258" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="304" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="304" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="350" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="350" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="396" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="396" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="442" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="442" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="488" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="488" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="534" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="534" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="580" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="580" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="626" y="100" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<rect x="626" y="360" width="8" height="22" rx="1" fill="#7a5230" stroke="#7a5230" stroke-width="1" />
+<text x="140" y="250" font-size="40" text-anchor="middle" fill="#b03a2e" font-weight="bold">x</text>
+<text x="400" y="440" font-size="30" text-anchor="middle" fill="#24331b" font-weight="bold">40 m draad in totaal</text>
+<ellipse cx="400" cy="230" rx="40" ry="24" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+<circle cx="445" cy="215" r="14" fill="#ffffff" stroke="#24331b" stroke-width="3" />
+</svg>
