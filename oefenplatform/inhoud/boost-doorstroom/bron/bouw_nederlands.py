@@ -51,6 +51,7 @@ THEMAS = [
     ("nl_betekenis", "Betekenis, beeldspraak en gevoelswaarde"),
     ("nl_verhaal", "Verhalen ontleden: verteller, tijd en ruimte"),
     ("nl_poezie", "Poëzie, drama en literaire stromingen"),
+    ("nl_taalinzicht", "Taalfamilies, taalhandelingen en literatuur in context"),
 ]
 
 

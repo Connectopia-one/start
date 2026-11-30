@@ -58,6 +58,7 @@ THEMAS = [
     ("fr_verleden", "Passé composé, imparfait en plus-que-parfait"),
     ("fr_toekomst", "Futur, conditionnel en subjonctif"),
     ("fr_zinsbouw", "Soorten zinnen, bijzinnen en si-zinnen"),
+    ("fr_literatuur", "Literaire teksten analyseren: genres en stijlfiguren"),
     # 27 november 2026, na de enquête van een tester die Frans geeft: meer
     # grammatica en meer leesopdrachten. Achteraan, zodat de hoofdstukken die al
     # in de databank staan hun plaats houden.

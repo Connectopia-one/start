@@ -5770,6 +5770,448 @@
       ]
     },
     {
+      "titel": "Literaire teksten analyseren: genres en stijlfiguren — deel 1",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is un conte?",
+          "opties": [
+            "een sprookje of fantasieverhaal",
+            "een lang gedicht over de natuur",
+            "een toneelstuk dat slecht afloopt",
+            "een krantenartikel met een mening"
+          ],
+          "antwoord": 0,
+          "uitleg": "Un conte de fées is een sprookje."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is une fable?",
+          "opties": [
+            "een kort verhaal met dieren en een les",
+            "een roman over een echte koning",
+            "een lied met een vast refrein",
+            "een opiniestuk in een tijdschrift"
+          ],
+          "antwoord": 0,
+          "uitleg": "In een fabel spreken dieren als mensen, en er volgt een moraal."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe zeg je 'toneelstuk' in het Frans?",
+          "antwoord": [
+            "pièce de théâtre",
+            "une pièce",
+            "pièce"
+          ],
+          "uitleg": "Une pièce de théâtre. Een tragédie of een comédie zijn twee soorten."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Une tragédie eindigt meestal goed voor de hoofdpersonages.",
+          "antwoord": false,
+          "uitleg": "Een tragedie loopt slecht af. Une comédie eindigt meestal goed."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze teksten is non-fictie?",
+          "opties": [
+            "un article d'opinion",
+            "un conte",
+            "une fable",
+            "un roman policier"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een opiniestuk gaat over de echte wereld. De andere teksten zijn verzonnen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is un roman policier?",
+          "opties": [
+            "een detectiveroman",
+            "een roman over de politiek",
+            "een liefdesgedicht",
+            "een stripverhaal voor kinderen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een speurder lost een misdaad op."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke woorden horen bij een gedicht?",
+          "opties": [
+            "un vers",
+            "une strophe",
+            "une scène",
+            "un chapitre"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Une scène hoort bij toneel, un chapitre bij een roman."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de Japanse dichtvorm van drie korte regels, ook in het Frans? Eén woord.",
+          "antwoord": [
+            "haïku",
+            "haiku",
+            "un haïku"
+          ],
+          "uitleg": "Un haïku: drie regels, meestal met een beeld uit de natuur."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Un sonnet telt veertien verzen.",
+          "antwoord": true,
+          "uitleg": "Twee strofen van vier en twee strofen van drie verzen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is le personnage principal?",
+          "opties": [
+            "het hoofdpersonage",
+            "een nevenpersonage",
+            "de verteller",
+            "de schrijver"
+          ],
+          "antwoord": 0,
+          "uitleg": "Rond het hoofdpersonage draait het verhaal."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Dix ans plus tôt, elle habitait encore à Lyon. » Wat gebruikt de schrijver hier?",
+          "opties": [
+            "een flashback",
+            "een flashforward",
+            "een refrein",
+            "een enjambement"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het verhaal gaat terug in de tijd: tien jaar eerder."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Le narrateur is altijd dezelfde persoon als l'auteur.",
+          "antwoord": false,
+          "uitleg": "De verteller is een stem in het verhaal. De auteur heeft het boek geschreven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Je suis entrée dans la classe et tout le monde s'est tu. » Welk vertelperspectief is dat?",
+          "opties": [
+            "een ik-verteller",
+            "een hij-verteller",
+            "een dialoog zonder verteller",
+            "een verteller in de jij-vorm"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je, de ik-figuur, vertelt zelf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is le thème van een verhaal?",
+          "opties": [
+            "waar het verhaal eigenlijk over gaat",
+            "de plaats waar alles gebeurt",
+            "de naam van het hoofdpersonage",
+            "het aantal hoofdstukken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld l'amitié, la jalousie of la liberté."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk Frans woord betekent een onverwachte wending in een verhaal? Eén woord.",
+          "antwoord": [
+            "rebondissement",
+            "un rebondissement"
+          ],
+          "uitleg": "Un rebondissement geeft het verhaal een nieuwe richting."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Une bande dessinée kan je analyseren met dezelfde begrippen als een roman: personages, tijd, ruimte en thema.",
+          "antwoord": true,
+          "uitleg": "Ook een strip, een graphic novel of een film is een literaire tekst."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze teksten zijn proza?",
+          "opties": [
+            "un roman",
+            "une nouvelle",
+            "un conte",
+            "un sonnet",
+            "un roman policier"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "uitleg": "Un sonnet is poëzie, in verzen. De andere zijn verhalen in proza."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is le cadre van een verhaal?",
+          "opties": [
+            "de tijd en plaats waarin het speelt",
+            "de kaft en de titel van het boek",
+            "de boodschap van de schrijver",
+            "de laatste zin van het verhaal"
+          ],
+          "antwoord": 0,
+          "uitleg": "Le cadre spatio-temporel: wanneer en waar."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Une comédie is een toneelstuk dat de toeschouwers vooral wil doen lachen.",
+          "antwoord": true,
+          "uitleg": "En het loopt meestal goed af."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In een verhaal staat een lawaaierige stad tegenover een stil dorp. Wat gebruikt de schrijver?",
+          "opties": [
+            "contrast",
+            "een flashback",
+            "een refrein",
+            "een eufemisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Twee tegengestelden naast elkaar maken beide sterker."
+        }
+      ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres en stijlfiguren — deel 2",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "« Ma mère est un soleil. » Welke stijlfiguur is dat?",
+          "opties": [
+            "een metafoor",
+            "een vergelijking",
+            "een eufemisme",
+            "een alliteratie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zonder 'comme': de moeder ís een zon."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Il est fort comme un lion. » Welke stijlfiguur is dat?",
+          "opties": [
+            "een vergelijking",
+            "een metafoor",
+            "een personificatie",
+            "een overdrijving"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met 'comme' is het une comparaison."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« La ville dort sous la neige. » Welke stijlfiguur is dat?",
+          "opties": [
+            "een personificatie",
+            "een vergelijking",
+            "een eufemisme",
+            "een alliteratie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een stad kan niet echt slapen. Ze krijgt iets menselijks."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« J'ai attendu mille ans ! » Welke stijlfiguur is dat?",
+          "opties": [
+            "een overdrijving",
+            "een metafoor",
+            "een eufemisme",
+            "een herhaling"
+          ],
+          "antwoord": 0,
+          "uitleg": "Une hyperbole: niemand wacht duizend jaar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Il nous a quittés » in plaats van « il est mort ». Welke stijlfiguur is dat?",
+          "opties": [
+            "een eufemisme",
+            "een overdrijving",
+            "een vergelijking",
+            "een personificatie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een harde boodschap wordt verzacht, zoals in « on l'a remercié » voor « on l'a renvoyé »."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? » (Racine). Welke stijlfiguur hoor je in de s-klanken? Eén woord.",
+          "antwoord": [
+            "alliteratie",
+            "allitération",
+            "een alliteratie"
+          ],
+          "uitleg": "De s keert telkens terug en klinkt zelf als sissende slangen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Assonantie is de herhaling van dezelfde medeklinker.",
+          "antwoord": false,
+          "uitleg": "Assonantie herhaalt een klinkerklank. Een herhaalde medeklinker is alliteratie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat zijn rimes plates?",
+          "opties": [
+            "gepaard rijm: aabb",
+            "gekruist rijm: abab",
+            "omarmend rijm: abba",
+            "binnenrijm in één vers"
+          ],
+          "antwoord": 0,
+          "uitleg": "Twee verzen na elkaar rijmen telkens."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk rijmschema hebben rimes embrassées? Schrijf het met vier letters.",
+          "antwoord": [
+            "abba",
+            "ABBA"
+          ],
+          "uitleg": "Omarmend rijm: de buitenste verzen omarmen de middelste."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een enjambement loopt de zin door naar het volgende vers.",
+          "antwoord": true,
+          "uitleg": "De zin stopt niet aan het einde van de regel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke stijlfiguren werken met klank?",
+          "opties": [
+            "alliteratie",
+            "assonantie",
+            "metafoor",
+            "eufemisme"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Metafoor en eufemisme werken met betekenis, niet met klank."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom herhaalt een dichter een vers in elke strofe?",
+          "opties": [
+            "om iets te benadrukken",
+            "omdat het gedicht anders niet rijmt",
+            "om de lezer te verwarren",
+            "omdat een sonnet dat verplicht"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zo'n refrein blijft hangen en geeft het gedicht ritme."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een eufemisme maakt een harde boodschap nog harder.",
+          "antwoord": false,
+          "uitleg": "Een eufemisme verzacht net."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk effect heeft een overdrijving meestal?",
+          "opties": [
+            "ze maakt iets sterker of grappiger",
+            "ze maakt een zin korter en zakelijker",
+            "ze verbergt de mening van de schrijver",
+            "ze zorgt voor rijm aan het einde"
+          ],
+          "antwoord": 0,
+          "uitleg": "Wie overdrijft, wil iets in de verf zetten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Marie lit un livre. » Welke functie heeft « un livre »?",
+          "opties": [
+            "COD",
+            "COI",
+            "sujet",
+            "attribut du sujet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Complément d'objet direct: wat leest Marie? Un livre."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Il parle à sa mère. » Welke functie heeft « à sa mère »?",
+          "opties": [
+            "COI",
+            "COD",
+            "sujet",
+            "complément circonstanciel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Complément d'objet indirect, met het voorzetsel à."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Elle est contente. » Welke functie heeft « contente »?",
+          "opties": [
+            "attribut du sujet",
+            "COD",
+            "COI",
+            "complément circonstanciel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na het koppelwerkwoord être zegt het iets over het onderwerp."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In « Demain, nous partons à Paris » zijn « demain » en « à Paris » compléments circonstanciels.",
+          "antwoord": true,
+          "uitleg": "Bijwoordelijke bepalingen van tijd en plaats."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je in het Frans een woord als « Ouf ! » of « Aïe ! »? Eén woord.",
+          "antwoord": [
+            "interjection",
+            "une interjection",
+            "tussenwerpsel"
+          ],
+          "uitleg": "Une interjection drukt een gevoel of een klank uit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke woordsoorten staan in « Hélas, il pleut. »?",
+          "opties": [
+            "une interjection",
+            "un pronom",
+            "un verbe",
+            "un adjectif"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Hélas is een tussenwerpsel, il een voornaamwoord, pleut een werkwoord. Er staat geen bijvoeglijk naamwoord."
+        }
+      ]
+    },
+    {
       "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 1",
       "niveau": "boost-doorstroom",
       "gratis": false,

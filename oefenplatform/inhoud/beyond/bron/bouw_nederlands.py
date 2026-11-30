@@ -66,6 +66,7 @@ THEMAS = [
     ("nl_semantiek", "Semantiek: betekenisrelaties, gevoelswaarde en herkomst"),
     ("nl_schrijven", "Schrijven en schriftelijke interactie"),
     ("nl_spreken", "Spreken en gesprekken voeren"),
+    ("nl_literatuurvisies", "Visies op literatuur, het literaire bedrijf en adaptaties"),
 ]
 
 

@@ -9151,6 +9151,424 @@
           "uitleg": "In je hoofd loopt alles vlot. Pas hardop merk je waar een zin niet uit te spreken is."
         }
       ]
+    },
+    {
+      "titel": "Visies op literatuur, het literaire bedrijf en adaptaties — deel 1",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt men met 'l'art pour l'art'?",
+          "opties": [
+            "kunst die geen ander doel heeft dan zichzelf",
+            "kunst die het volk wil opvoeden",
+            "kunst die vooral geld moet opbrengen",
+            "kunst die een politieke partij steunt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Letterlijk: kunst om de kunst. Het werk staat op zichzelf; dat heet de autonomie van het literaire werk."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een roman klaagt misstanden aan omdat de schrijver de wereld wil verbeteren. Bij welke visie past dat?",
+          "opties": [
+            "engagement",
+            "l'art pour l'art",
+            "literatuur als ontspanning",
+            "autonomie van het werk"
+          ],
+          "antwoord": 0,
+          "uitleg": "Geëngageerde literatuur wil iets veranderen in de samenleving."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Wie literatuur als volksverheffing ziet, wil met boeken gewone mensen ontwikkelen en vormen.",
+          "antwoord": true,
+          "uitleg": "Volksverheffing is een vorm van engagement: lezen moest het volk vooruithelpen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een thriller die je vooral leest om je te ontspannen, past bij de visie 'literatuur als entertainment'.",
+          "antwoord": true,
+          "uitleg": "Ontspanning is een volwaardige functie van literatuur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke functies kan literatuur hebben volgens de verschillende visies?",
+          "opties": [
+            "ontspannen",
+            "de wereld verbeteren",
+            "je identiteit helpen vormen",
+            "een handleiding vervangen"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Entertainment, engagement en identiteitsontwikkeling zijn drie van de functies."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een dichter wil enkel zijn eigen gevoel zo zuiver mogelijk uitdrukken, zonder boodschap voor de maatschappij. Welke visie is dat?",
+          "opties": [
+            "de autonomie van het werk",
+            "literatuur als volksverheffing",
+            "geëngageerde literatuur",
+            "literatuur als entertainment"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het werk hoeft nergens nuttig voor te zijn: l'art pour l'art."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Volgens de visie van de autonomie moet een literair werk vooral nuttig zijn voor de samenleving.",
+          "antwoord": false,
+          "uitleg": "Dat is net de visie van het engagement. Autonome literatuur staat op zichzelf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe kan literatuur bijdragen aan je identiteitsontwikkeling?",
+          "opties": [
+            "je herkent jezelf in personages",
+            "je leert er de spellingregels uit",
+            "je onthoudt er jaartallen mee",
+            "je oefent er je handschrift mee"
+          ],
+          "antwoord": 0,
+          "uitleg": "Door je in te leven in personages, denk je na over wie je zelf bent en wil zijn."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke tijd ontstond het modernisme?",
+          "opties": [
+            "een tijd van onrust, crisis en oorlogsdreiging",
+            "een lange periode van vrede en zekerheid",
+            "de bloeitijd van de ridderromans",
+            "de tijd van het vroege nationalisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Politieke onrust, economische crises en oorlogsdreiging vormden de achtergrond."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Het modernisme vormde een breuk met het realisme van de negentiende eeuw.",
+          "antwoord": true,
+          "uitleg": "Modernisten vonden dat je de snel veranderende wereld niet meer gewoon kon nabootsen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vraag stellen modernistische auteurs zich?",
+          "opties": [
+            "of je de wereld nog kan kennen",
+            "hoe je een sonnet correct opbouwt",
+            "hoe je zo veel mogelijk boeken verkoopt",
+            "welke taal de oudste van Europa is"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ze proberen vat te krijgen op snelle ontwikkelingen en twijfelen of dat wel kan."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je de heersende manier van denken en voelen in een bepaalde periode? Eén woord.",
+          "antwoord": [
+            "tijdsgeest",
+            "de tijdsgeest",
+            "zeitgeist"
+          ],
+          "uitleg": "De tijdsgeest kleurt hoe schrijvers schrijven en hoe lezers lezen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "De literair-historische context speelt geen rol als je een literair werk wil begrijpen.",
+          "antwoord": false,
+          "uitleg": "Net wel: je legt verbanden tussen een tekst en de tijd waarin hij ontstond."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vragen stel je als je de receptie van een werk onderzoekt?",
+          "opties": [
+            "Hoe werd het onthaald toen het verscheen?",
+            "Stelde het bestaande denkkaders in vraag?",
+            "In welk lettertype werd het gedrukt?",
+            "Hoeveel hoofdstukken telt het?"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Receptie is hoe een werk ontvangen wordt, toen en nu."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt men als een tekst 'denkkaders in vraag stelt'?",
+          "opties": [
+            "je gaat twijfelen aan wat je vanzelfsprekend vond",
+            "de tekst bestaat uit vragen zonder antwoord",
+            "de schrijver stelt zijn lezers een quizvraag",
+            "de tekst heeft een kader rond elke alinea"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een goede tekst kan je doen nadenken over ideeën die iedereen normaal vindt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een werk dat bij verschijnen slecht onthaald werd, kan later als belangrijk gezien worden.",
+          "antwoord": true,
+          "uitleg": "De receptie verandert met de tijd en de tijdsgeest."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een schrijver zegt: 'Mijn roman moet niemand iets leren, hij moet alleen mooi zijn.' Welke visie verdedigt hij?",
+          "opties": [
+            "l'art pour l'art",
+            "volksverheffing",
+            "engagement",
+            "identiteitsontwikkeling"
+          ],
+          "antwoord": 0,
+          "uitleg": "Schoonheid om zichzelf: de autonomie van het literaire werk."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Geëngageerde literatuur en literatuur als entertainment sluiten elkaar altijd uit.",
+          "antwoord": false,
+          "uitleg": "Een spannend boek kan ook een maatschappelijke boodschap hebben."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een jeugdroman over een meisje dat haar plek zoekt na een verhuis, doet lezers nadenken over wie ze zelf zijn. Welke functie heeft het boek?",
+          "opties": [
+            "identiteitsontwikkeling",
+            "volksverheffing",
+            "l'art pour l'art",
+            "zuivere informatie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Literatuur kan een onderdeel zijn van wie je wordt."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Er bestaat één juiste visie op literatuur waarover iedereen het eens is.",
+          "antwoord": false,
+          "uitleg": "Er zijn verschillende visies naast elkaar. Je verbindt ze met een concreet werk."
+        }
+      ]
+    },
+    {
+      "titel": "Visies op literatuur, het literaire bedrijf en adaptaties — deel 2",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort bij het literaire bedrijf?",
+          "opties": [
+            "bibliotheken",
+            "uitgeverijen",
+            "recensenten",
+            "een rijmschema"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Het literaire bedrijf zijn alle mensen en organisaties rond het boek. Een rijmschema hoort bij de tekst zelf."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet een uitgeverij?",
+          "opties": [
+            "kiest, verzorgt en verspreidt boeken",
+            "schrijft de boeken van auteurs",
+            "leent boeken gratis uit aan lezers",
+            "beoordeelt boeken in de krant"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een uitgeverij kiest manuscripten, laat ze nalezen, drukken en verkopen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je iemand die in een krant of tijdschrift een beoordeling van een boek schrijft? Eén woord.",
+          "antwoord": [
+            "recensent",
+            "criticus",
+            "literatuurcriticus"
+          ],
+          "uitleg": "Een recensent schrijft een recensie."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een recensie kan mee bepalen of veel mensen een boek gaan lezen.",
+          "antwoord": true,
+          "uitleg": "Recensenten hebben invloed: een lovende recensie zet een boek in de kijker."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke rol speelt een literaire prijs in het literaire bedrijf?",
+          "opties": [
+            "hij zet een boek in de kijker",
+            "hij bepaalt de prijs van het boek",
+            "hij verbiedt slechte boeken",
+            "hij kiest de kaft van het boek"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een prijs geeft aandacht en vaak ook meer verkoop."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Ook literatuurwetenschappers horen bij het literaire bedrijf.",
+          "antwoord": true,
+          "uitleg": "Wat zij onderzoeken en onderwijzen, bepaalt mee welke boeken als belangrijk gelden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe veranderen sociale media het literaire bedrijf?",
+          "opties": [
+            "lezers raden elkaar boeken aan",
+            "uitgeverijen zijn overbodig geworden",
+            "recensenten mogen niets meer schrijven",
+            "boeken worden niet meer gedrukt"
+          ],
+          "antwoord": 0,
+          "uitleg": "Filmpjes en berichten van lezers kunnen een boek tot bestseller maken."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bibliotheken spelen geen rol in het literaire bedrijf, want ze verkopen geen boeken.",
+          "antwoord": false,
+          "uitleg": "Bibliotheken maken boeken bereikbaar en organiseren leesactiviteiten. Ze horen er zeker bij."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze ondersteunen de literatuurbeleving?",
+          "opties": [
+            "een boekenbeurs",
+            "een poëziefestival",
+            "een leesclub in de bib",
+            "een autosalon",
+            "een schrijversbezoek op school"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "uitleg": "Literaire evenementen en organisaties brengen lezers en boeken samen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een boek dat een grote prijs wint, wordt daardoor door alle recensenten goed onthaald.",
+          "antwoord": false,
+          "uitleg": "Recensenten oordelen zelf. Een prijs maakt nog geen eensgezindheid."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is het literaire bedrijf belangrijk voor hoe we naar literatuur kijken?",
+          "opties": [
+            "het bepaalt mee welke boeken aandacht krijgen",
+            "het schrijft voor wat je mag lezen",
+            "het verandert de inhoud van elk boek",
+            "het kiest welke boeken op school verboden zijn"
+          ],
+          "antwoord": 0,
+          "uitleg": "Uitgevers, recensenten, prijzen en lezers op sociale media bepalen mee wat zichtbaar is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een graphic novel als adaptatie van een roman?",
+          "opties": [
+            "het verhaal verteld in beelden en tekst",
+            "een samenvatting van de roman in punten",
+            "een recensie van de roman met foto's",
+            "de roman met een nieuwe kaft"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een bewerking naar een ander medium, met eigen keuzes in beeld en tekst."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een adaptatie mag de maker scènes schrappen, personages samenvoegen of het einde veranderen.",
+          "antwoord": true,
+          "uitleg": "Een adaptatie is een nieuw werk. Die keuzes kan je vergelijken en bespreken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In de roman vertelt een ik-verteller. Hoe kan een film dat vertelperspectief tonen?",
+          "opties": [
+            "met een stem die over de beelden vertelt",
+            "door de aftiteling langer te maken",
+            "door alle scènes in zwart-wit te filmen",
+            "door de muziek helemaal weg te laten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een voice-over, of een camera die door de ogen van het personage kijkt."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je de stem die in een film over de beelden heen vertelt?",
+          "antwoord": [
+            "voice-over",
+            "voice over",
+            "vertelstem"
+          ],
+          "uitleg": "Een voice-over laat de gedachten van een verteller horen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een adaptatie is altijd minder waardevol dan het oorspronkelijke boek.",
+          "antwoord": false,
+          "uitleg": "Een adaptatie kan het verhaal juist anders belichten of een nieuw publiek bereiken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarop let je als je een boek met de verfilming vergelijkt?",
+          "opties": [
+            "hoe de sfeer gemaakt wordt",
+            "welke personages geschrapt zijn",
+            "het ISBN-nummer van het boek",
+            "de dikte van de kaft"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Je vergelijkt verhaal, personages, perspectief en sfeer, niet de uitvoering van het boek."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom kiezen makers van een adaptatie soms een ander einde?",
+          "opties": [
+            "om aan te sluiten bij een nieuw publiek",
+            "omdat het boek geen einde had",
+            "omdat een film nooit mag eindigen zoals een boek",
+            "omdat de schrijver dat altijd eist"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een ander medium en een ander publiek vragen soms andere keuzes."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een theatervoorstelling kan ook een adaptatie van een roman zijn.",
+          "antwoord": true,
+          "uitleg": "Film, theater, musical en graphic novel zijn allemaal mogelijke adaptaties."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een uitgeverij brengt een oude roman opnieuw uit met een filmfoto op de kaft, net nu de verfilming in de zalen komt. Wat toont dat?",
+          "opties": [
+            "dat literair bedrijf en adaptaties elkaar versterken",
+            "dat de roman pas nu geschreven is",
+            "dat de film de roman vervangt",
+            "dat de recensenten de film maakten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een verfilming doet mensen het boek opnieuw ontdekken, en de uitgeverij speelt daarop in."
+        }
+      ]
     }
   ]
 }

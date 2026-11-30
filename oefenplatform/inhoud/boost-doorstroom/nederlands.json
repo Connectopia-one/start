@@ -7751,6 +7751,435 @@
           "uitleg": "Getallensymboliek verwacht je in de middeleeuwen, sociale wantoestanden in het realisme, dromerig verlangen in de romantiek."
         }
       ]
+    },
+    {
+      "titel": "Taalfamilies, taalhandelingen en literatuur in context — deel 1",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Tot welke taalfamilie behoort het Nederlands?",
+          "opties": [
+            "de Germaanse talen",
+            "de Romaanse talen",
+            "de Slavische talen",
+            "de Keltische talen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het Nederlands is familie van het Engels, het Duits, het Fries en de Scandinavische talen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze talen zijn Germaanse talen?",
+          "opties": [
+            "het Zweeds",
+            "het Afrikaans",
+            "het Roemeens",
+            "het IJslands",
+            "het Portugees"
+          ],
+          "antwoord": [
+            0,
+            1,
+            3
+          ],
+          "uitleg": "Roemeens en Portugees zijn Romaanse talen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze talen is een Romaanse taal?",
+          "opties": [
+            "het Roemeens",
+            "het Noors",
+            "het Oekraïens",
+            "het Bretoens"
+          ],
+          "antwoord": 0,
+          "uitleg": "Noors is Germaans, Oekraïens Slavisch en Bretoens Keltisch."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Het Iers en het Welsh zijn Keltische talen.",
+          "antwoord": true,
+          "uitleg": "Ook het Schots-Gaelisch en het Bretoens horen bij de Keltische talen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Het Russisch en het Pools behoren tot de Germaanse talen.",
+          "antwoord": false,
+          "uitleg": "Het zijn Slavische talen, net als het Oekraïens en het Servo-Kroatisch."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Uit welke taal zijn de Romaanse talen ontstaan? Eén woord.",
+          "antwoord": [
+            "Latijn",
+            "het Latijn",
+            "Volkslatijn"
+          ],
+          "uitleg": "Het Frans, het Italiaans, het Spaans, het Portugees en het Roemeens groeiden uit het Latijn."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "huis – house – Haus – maison. Welk woord komt uit een andere taalfamilie dan de rest?",
+          "opties": [
+            "maison",
+            "house",
+            "Haus",
+            "huis"
+          ],
+          "antwoord": 0,
+          "uitleg": "Maison is Frans, een Romaanse taal. De andere drie zijn Germaans en lijken duidelijk op elkaar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelen we met een lexicale gelijkenis tussen twee talen?",
+          "opties": [
+            "woorden lijken in vorm en betekenis op elkaar",
+            "zinnen hebben dezelfde woordvolgorde",
+            "alle klinkers klinken in beide talen gelijk",
+            "beide talen gebruiken dezelfde lidwoorden"
+          ],
+          "antwoord": 0,
+          "uitleg": "Lexicaal gaat over de woordenschat, zoals water, Wasser en water."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar staan de letters S, V en O voor in de termen SVO-taal en SOV-taal?",
+          "opties": [
+            "subject, verb, object",
+            "spelling, verbuiging, opbouw",
+            "stam, vervoeging, ontkenning",
+            "streek, variëteit, oorsprong"
+          ],
+          "antwoord": 0,
+          "uitleg": "Onderwerp, werkwoord en voorwerp. De volgorde van die drie verschilt per taal."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In welke Nederlandse zin staat het werkwoord achter het voorwerp, zoals in een SOV-taal?",
+          "opties": [
+            "... omdat ik een boek lees.",
+            "Ik lees een boek.",
+            "Lees jij een boek?",
+            "Lees eerst dat boek uit!"
+          ],
+          "antwoord": 0,
+          "uitleg": "In een Nederlandse bijzin schuift het werkwoord naar achteren. In een hoofdzin staat het vooraan."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In een Engelse bijzin schuift het werkwoord, net als in het Nederlands, naar het einde van de zin.",
+          "antwoord": false,
+          "uitleg": "Engels is een SVO-taal: '... because I read a book.' Het werkwoord blijft voor het voorwerp staan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke medeklinkers zijn stemhebbend?",
+          "opties": [
+            "b",
+            "d",
+            "p",
+            "t",
+            "z"
+          ],
+          "antwoord": [
+            0,
+            1,
+            4
+          ],
+          "uitleg": "Bij b, d en z trillen je stembanden. P en t zijn stemloos."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je een medeklinker waarbij je stembanden niet trillen, zoals de p en de t? Eén woord.",
+          "antwoord": [
+            "stemloos",
+            "stemloze",
+            "stemloze medeklinker"
+          ],
+          "uitleg": "Stemloos. Leg je hand op je keel: bij een v voel je trilling, bij een f niet."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een stemhebbende medeklinker trillen je stembanden.",
+          "antwoord": true,
+          "uitleg": "Daarom voel je bij de v, de z en de d een zoem in je keel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelen we met articulatie?",
+          "opties": [
+            "hoe je klanken vormt met tong en lippen",
+            "hoe je een tekst in alinea's verdeelt",
+            "hoeveel lettergrepen een woord telt",
+            "in welke volgorde de woorden staan"
+          ],
+          "antwoord": 0,
+          "uitleg": "Wie duidelijk articuleert, vormt elke klank goed met mond, tong, tanden en lippen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk werkwoord is overgankelijk?",
+          "opties": [
+            "geven",
+            "slapen",
+            "lachen",
+            "vallen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een overgankelijk werkwoord kan een lijdend voorwerp krijgen: iemand iets geven."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Slapen' is een onovergankelijk werkwoord: je kan er geen lijdend voorwerp bij zetten.",
+          "antwoord": true,
+          "uitleg": "Je kan niet 'iets slapen'. Daarom heet het onovergankelijk."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "'De jongen die ik gisteren zag, woont hier.' Naar welk woord verwijst 'die'? Eén woord.",
+          "antwoord": [
+            "jongen",
+            "de jongen"
+          ],
+          "uitleg": "'Die' verwijst naar 'jongen'. Dat woord is het antecedent van de betrekkelijke bijzin."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe noem je het woord waarnaar een betrekkelijk voornaamwoord verwijst?",
+          "opties": [
+            "het antecedent",
+            "de persoonsvorm",
+            "het onderwerp",
+            "de bijzin"
+          ],
+          "antwoord": 0,
+          "uitleg": "In 'het boek dat ik lees' is 'boek' het antecedent van 'dat'."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In het Engels krijgt elk zelfstandig naamwoord, net als in het Nederlands, een de- of een het-lidwoord.",
+          "antwoord": false,
+          "uitleg": "Het Engels heeft maar één bepaald lidwoord, 'the'. Het Nederlands kent de en het, en ook mannelijk, vrouwelijk en onzijdig."
+        }
+      ]
+    },
+    {
+      "titel": "Taalfamilies, taalhandelingen en literatuur in context — deel 2",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Je zegt 'Wat is het hier koud!' omdat je wil dat iemand het raam sluit. Wat voor taalhandeling is dat?",
+          "opties": [
+            "een indirecte taalhandeling",
+            "een directe taalhandeling",
+            "een retorische stijlfiguur",
+            "een zakelijke mededeling"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je verzoek klinkt als een mededeling. De ander moet zelf begrijpen wat je bedoelt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin is een directe taalhandeling om het raam te laten sluiten?",
+          "opties": [
+            "Doe het raam dicht.",
+            "Het tocht hier wel.",
+            "Brr, wat is het fris.",
+            "Staat het raam nog open?"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een bevel zegt rechtstreeks wat je wil. De andere zinnen laten het raden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke aspecten van een boodschap onderscheiden we?",
+          "opties": [
+            "zakelijk",
+            "expressief",
+            "relationeel",
+            "appellerend",
+            "grammaticaal"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Zakelijk is de inhoud, expressief het gevoel van de zender, relationeel de verhouding en appellerend wat je van de ander wil."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk aspect van een boodschap gaat over wat de zender wil dat de ontvanger doet? Eén woord.",
+          "antwoord": [
+            "appellerend",
+            "het appellerende",
+            "appellerende"
+          ],
+          "uitleg": "Appelleren is een beroep doen op iemand."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarover gaat het relationele aspect van een boodschap?",
+          "opties": [
+            "de verhouding tussen zender en ontvanger",
+            "de feitelijke inhoud van de boodschap",
+            "het kanaal waarlangs de boodschap gaat",
+            "de taal waarin de boodschap staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tegen je directeur spreek je anders dan tegen je beste vriend."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een indirecte taalhandeling kan verkeerd begrepen worden.",
+          "antwoord": true,
+          "uitleg": "Wie 'Wat is het hier koud!' hoort, kan denken dat je gewoon over het weer praat."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een directe taalhandeling is altijd de beleefdste keuze.",
+          "antwoord": false,
+          "uitleg": "Een bevel kan bot overkomen. Vaak is een indirecte vraag vriendelijker."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wanneer is communicatie geslaagd?",
+          "opties": [
+            "als het effect overeenkomt met het doel",
+            "als de zender veel woorden gebruikt",
+            "als de ontvanger niets terugzegt",
+            "als de boodschap in standaardtaal staat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bereikt je boodschap wat je wilde bereiken? Dan is ze geslaagd."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn taalhandelingen?",
+          "opties": [
+            "beloven",
+            "waarschuwen",
+            "je verontschuldigen",
+            "onderstrepen"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Met taal doe je iets: beloven, waarschuwen, groeten, bedanken. Onderstrepen doe je met een pen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Zou je misschien even willen helpen?' is een verzoek dat als vraag geformuleerd is.",
+          "antwoord": true,
+          "uitleg": "Een indirecte taalhandeling: je vraagt of de ander wil, maar je bedoelt 'help me'."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom kwamen schrijvers in de romantiek op voor hun eigen taal en cultuur?",
+          "opties": [
+            "onder invloed van het nationalisme",
+            "omdat de drukpers nog niet bestond",
+            "omdat Latijn verplicht werd op school",
+            "door de opkomst van de film"
+          ],
+          "antwoord": 0,
+          "uitleg": "Gebeurtenissen in de maatschappij en de politiek beïnvloeden hoe een werk gemaakt wordt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waartegen reageerde het realisme?",
+          "opties": [
+            "tegen emotie en fantasie in de romantiek",
+            "tegen de ridderverhalen uit de oudheid",
+            "tegen het schrijven in de volkstaal",
+            "tegen de opkomst van poëzie op de radio"
+          ],
+          "antwoord": 0,
+          "uitleg": "Realisten wilden de werkelijkheid tonen zoals ze is."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Gebeurtenissen in de politiek en de maatschappij kunnen beïnvloeden hoe een literair werk gemaakt wordt.",
+          "antwoord": true,
+          "uitleg": "Daarom leg je verbanden tussen een tekst en zijn socioculturele context."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je een bewerking van een boek tot een film, een theatervoorstelling of een musical? Eén woord.",
+          "antwoord": [
+            "adaptatie",
+            "een adaptatie",
+            "bewerking"
+          ],
+          "uitleg": "Een adaptatie. Je kan ze vergelijken met het origineel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat kan je vergelijken tussen een roman en de verfilming ervan?",
+          "opties": [
+            "welke verhaallijnen weggelaten zijn",
+            "hoe het vertelperspectief getoond wordt",
+            "hoe de ruimte in beeld komt",
+            "het lettertype van de roman"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Een film moet kiezen: wat blijft, wat valt weg, en hoe toon je wat de verteller denkt?"
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een verfilming moet het boek scène per scène volgen, anders is het geen adaptatie.",
+          "antwoord": false,
+          "uitleg": "Een adaptatie mag keuzes maken. Juist die keuzes kan je bespreken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je verbindt de gedachten van een personage met de tijd waarin het verhaal speelt. Wat doe je dan?",
+          "opties": [
+            "je legt een verband met de tijd",
+            "je bepaalt het rijmschema van het werk",
+            "je telt de alinea's van elk hoofdstuk",
+            "je zoekt het moeilijkste woord op"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een personage uit de negentiende eeuw denkt anders dan jij, en dat zegt iets over die tijd."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een tekst uit de middeleeuwen kan nog relevant zijn voor jouw leefwereld.",
+          "antwoord": true,
+          "uitleg": "Thema's als liefde, macht of bedrog blijven herkenbaar. Je legt uit in welke mate."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat hoort typisch bij de middeleeuwse literatuur?",
+          "opties": [
+            "ridderromans en abele spelen",
+            "vrije verzen zonder rijm",
+            "romans over fabrieksarbeiders",
+            "graphic novels in kleur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ridderverhalen en de eerste toneelstukken in de volkstaal zijn typisch middeleeuws."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In het realisme staan dromen en fantasiewerelden centraal.",
+          "antwoord": false,
+          "uitleg": "Dat past bij de romantiek. Het realisme beschrijft het gewone leven zo getrouw mogelijk."
+        }
+      ]
     }
   ]
 }

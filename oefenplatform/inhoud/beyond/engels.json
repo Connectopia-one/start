@@ -6302,6 +6302,439 @@
           "uitleg": "At the moment vraagt de passieve vorm van de present continuous: is being repaired."
         }
       ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief — deel 1",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Een roman speelt in een toekomstige samenleving waar alles gecontroleerd wordt en niemand vrij is. Welk genre is dat?",
+          "opties": [
+            "a dystopia",
+            "a utopia",
+            "a historical novel",
+            "a fable"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een dystopie toont een samenleving die helemaal misgelopen is."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "A utopia describes an ideal society.",
+          "antwoord": true,
+          "uitleg": "Utopie is het tegenovergestelde van dystopie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is a historical novel?",
+          "opties": [
+            "een verzonnen verhaal in een echte periode",
+            "een schoolboek over de geschiedenis",
+            "een verslag van een echte veldslag",
+            "een biografie van een koning"
+          ],
+          "antwoord": 0,
+          "uitleg": "De personages kunnen verzonnen zijn, de tijd en de achtergrond zijn echt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn fictiegenres?",
+          "opties": [
+            "fantasy",
+            "science fiction",
+            "an opinion piece",
+            "a historical novel"
+          ],
+          "antwoord": [
+            0,
+            1,
+            3
+          ],
+          "uitleg": "Een opiniestuk is non-fictie."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet in het Engels het personage dat de hoofdpersoon tegenwerkt? Eén woord.",
+          "antwoord": [
+            "antagonist",
+            "the antagonist",
+            "an antagonist"
+          ],
+          "uitleg": "De protagonist is de hoofdpersoon, de antagonist de tegenspeler."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is the protagonist?",
+          "opties": [
+            "het hoofdpersonage",
+            "de tegenspeler",
+            "de verteller",
+            "een nevenpersonage"
+          ],
+          "antwoord": 0,
+          "uitleg": "Rond de protagonist draait het verhaal."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "The antagonist is always a human being.",
+          "antwoord": false,
+          "uitleg": "De tegenkracht kan ook de natuur, de samenleving of iets in de hoofdpersoon zelf zijn."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is slam poetry?",
+          "opties": [
+            "poëzie die je voordraagt voor publiek",
+            "poëzie die altijd veertien regels telt",
+            "poëzie zonder klank of ritme",
+            "poëzie die enkel over de natuur gaat"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij een slam brengen dichters hun tekst live, vaak in een wedstrijd."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet een personele verteller?",
+          "opties": [
+            "vertelt in de hij-vorm vanuit één personage",
+            "vertelt in de ik-vorm over zichzelf",
+            "spreekt de lezer aan met jij",
+            "vertelt enkel wat de lezer al weet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je kijkt mee door de ogen van één personage, maar het verhaal staat in de derde persoon."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een ik-verteller weet je als lezer enkel wat dat personage weet en voelt.",
+          "antwoord": true,
+          "uitleg": "Daarom kan een ik-verteller je ook misleiden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'She wondered if he had read the letter. She hoped not.' Welk vertelperspectief is dat?",
+          "opties": [
+            "een personele verteller",
+            "een ik-verteller",
+            "een dialoog",
+            "een verteller in de jij-vorm"
+          ],
+          "antwoord": 0,
+          "uitleg": "Derde persoon, en je kent enkel de gedachten van 'she'."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt men met gelaagdheid in een tekst?",
+          "opties": [
+            "de tekst heeft meer dan één betekenislaag",
+            "de tekst is in lagen gedrukt",
+            "de tekst heeft veel moeilijke woorden",
+            "de tekst bestaat uit korte alinea's"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een fabel over dieren kan ook iets zeggen over mensen of over politiek."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet in het Engels het genre van verhalen in een magische wereld met draken en tovenaars? Eén woord.",
+          "antwoord": [
+            "fantasy"
+          ],
+          "uitleg": "Fantasy speelt in een verzonnen wereld waar magie bestaat."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Science fiction gaat altijd over ruimtereizen.",
+          "antwoord": false,
+          "uitleg": "Science fiction gaat over wetenschap en techniek in de toekomst: robots, klonen, nieuwe uitvindingen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom kiest een schrijver voor een ik-verteller?",
+          "opties": [
+            "je beleeft alles van heel dichtbij",
+            "zo kent de lezer alle gedachten van iedereen",
+            "zo moet het verhaal niet in de tijd verlopen",
+            "zo heeft het verhaal geen hoofdpersonage"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je zit in het hoofd van één personage."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarover kan je spreken bij literatuurbeleving?",
+          "opties": [
+            "hoe de fictie verschilt van de realiteit",
+            "of je akkoord gaat met recensenten",
+            "hoe de tekst denkkaders in vraag stelt",
+            "de prijs van het boek in de winkel"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Je legt de relevantie van de tekst uit voor jou en voor de samenleving."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Je mag het oneens zijn met een recensent, als je je mening met de tekst onderbouwt.",
+          "antwoord": true,
+          "uitleg": "Een eigen oordeel telt, op voorwaarde dat je het staaft."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom schrijft een auteur een dystopie?",
+          "opties": [
+            "om te waarschuwen voor gevaren in de samenleving",
+            "om de lezer te laten ontspannen met humor",
+            "om echte feiten uit het verleden te vertellen",
+            "om uit te leggen hoe je een gedicht schrijft"
+          ],
+          "antwoord": 0,
+          "uitleg": "Door een donkere toekomst te tonen, kijk je kritischer naar het heden."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een haiku rijmt altijd.",
+          "antwoord": false,
+          "uitleg": "Een haiku draait om drie korte regels en een beeld, niet om rijm."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een verhaal springt plots naar wat twintig jaar later zal gebeuren. Wat gebruikt de schrijver?",
+          "opties": [
+            "een flashforward",
+            "een flashback",
+            "een refrein",
+            "een anafoor"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een sprong vooruit in de tijd."
+        }
+      ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief — deel 2",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "'Every day I wait. Every day I hope. Every day I fear.' Welke stijlfiguur is dat?",
+          "opties": [
+            "een anafoor",
+            "een alliteratie",
+            "een paradox",
+            "een metonymie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dezelfde woorden keren terug aan het begin van opeenvolgende zinnen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'The White House announced new rules.' Welke stijlfiguur zit hierin?",
+          "opties": [
+            "een metonymie",
+            "een personificatie",
+            "een eufemisme",
+            "een anafoor"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het gebouw staat voor de regering die erin zetelt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Less is more.' Welke stijlfiguur is dat?",
+          "opties": [
+            "een paradox",
+            "een vergelijking",
+            "een retorische vraag",
+            "een eufemisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het lijkt tegenstrijdig, maar er zit een waarheid in."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Who wouldn't want to be happy?' Welke stijlfiguur is dat?",
+          "opties": [
+            "een retorische vraag",
+            "een paradox",
+            "een metonymie",
+            "een anafoor"
+          ],
+          "antwoord": 0,
+          "uitleg": "Er wordt geen antwoord verwacht; iedereen weet het al."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'I used to be a banker, but I lost interest.' Welke stijlfiguur is dat?",
+          "opties": [
+            "een woordspeling",
+            "een overdrijving",
+            "een metafoor",
+            "een anafoor"
+          ],
+          "antwoord": 0,
+          "uitleg": "'Interest' betekent zowel interesse als rente."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet een vraag waarop de schrijver geen antwoord verwacht? Twee woorden.",
+          "antwoord": [
+            "retorische vraag",
+            "rhetorical question",
+            "een retorische vraag"
+          ],
+          "uitleg": "Een retorische vraag zet de lezer aan het denken of benadrukt iets."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een metonymie noem je iets met een woord dat er nauw mee verbonden is, zoals 'the crown' voor de koning.",
+          "antwoord": true,
+          "uitleg": "De kroon hoort bij de koning, dus het ene woord kan het andere vervangen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een paradox is een uitspraak die tegenstrijdig lijkt maar toch iets waars zegt.",
+          "antwoord": true,
+          "uitleg": "Zoals 'Less is more'."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een anafoor?",
+          "opties": [
+            "een herhaling aan het begin van zinnen",
+            "een herhaling aan het einde van zinnen",
+            "een zin die doorloopt in de volgende regel",
+            "een woord dat twee betekenissen heeft"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ana-: het begin. Sprekers gebruiken het om iets in te prenten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'The city never sleeps, and its millions of eyes watch you.' Welke stijlfiguren zitten erin?",
+          "opties": [
+            "een personificatie",
+            "een overdrijving",
+            "een eufemisme",
+            "een woordspeling"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "De stad slaapt en kijkt als een mens, en 'millions of eyes' is overdreven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk effect heeft een retorische vraag in een speech?",
+          "opties": [
+            "de luisteraar denkt mee en stemt in",
+            "de luisteraar moet luidop antwoorden",
+            "de spreker geeft toe dat hij twijfelt",
+            "de speech wordt korter en zakelijker"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het antwoord ligt voor de hand, dus de luisteraar gaat mee."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Assonance repeats the same consonant sound.",
+          "antwoord": false,
+          "uitleg": "Assonance herhaalt een klinkerklank. Herhaalde beginmedeklinkers zijn alliteration."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'The cat sat on the mat.' Welk soort rijm hoor je?",
+          "opties": [
+            "binnenrijm",
+            "gekruist rijm",
+            "omarmend rijm",
+            "gepaard rijm"
+          ],
+          "antwoord": 0,
+          "uitleg": "Cat, sat en mat rijmen binnen één regel."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet een woordspeling in het Engels? Eén woord.",
+          "antwoord": [
+            "pun",
+            "a pun",
+            "wordplay"
+          ],
+          "uitleg": "A pun speelt met woorden die gelijk klinken of twee betekenissen hebben."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'The pen is mightier than the sword.' Welke stijlfiguur zit hierin?",
+          "opties": [
+            "een metonymie",
+            "een alliteratie",
+            "een anafoor",
+            "een retorische vraag"
+          ],
+          "antwoord": 0,
+          "uitleg": "De pen staat voor het geschreven woord, het zwaard voor geweld. Een zin van Bulwer-Lytton uit 1839."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een eufemisme gebruik je om iets harder en directer te zeggen.",
+          "antwoord": false,
+          "uitleg": "Een eufemisme verzacht. Het omgekeerde, iets harder zeggen, is geen eufemisme."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een dichter laat een zin doorlopen over twee versregels. Hoe heet dat?",
+          "opties": [
+            "een enjambement",
+            "een anafoor",
+            "een refrein",
+            "een binnenrijm"
+          ],
+          "antwoord": 0,
+          "uitleg": "De lezer wordt naar de volgende regel getrokken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat onderzoek je als je de opbouw van een tekst analyseert?",
+          "opties": [
+            "hoe de inleiding de aandacht trekt",
+            "waarnaar verwijswoorden verwijzen",
+            "welke tekst het doel het best bereikt",
+            "de kleur van het papier"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Opbouw en structuur bepalen hoe doeltreffend de communicatie is."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "'Time is a thief' is een vergelijking, want de dichter vergelijkt de tijd met een dief.",
+          "antwoord": false,
+          "uitleg": "Er staat geen 'like' of 'as'. Het is een metafoor."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Tell me, tell me, tell me why.' Welke stijlfiguur valt het meest op?",
+          "opties": [
+            "een herhaling",
+            "een paradox",
+            "een metonymie",
+            "een eufemisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het herhalen maakt de vraag dringender."
+        }
+      ]
     }
   ]
 }

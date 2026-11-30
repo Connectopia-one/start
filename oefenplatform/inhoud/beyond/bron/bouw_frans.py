@@ -60,6 +60,7 @@ THEMAS = [
     ("fr_verleden", "De verleden tijden en de accord van het deelwoord"),
     ("fr_wijzen", "Futur, conditionnel, subjonctif en de gérondif"),
     ("fr_zinsbouw", "Zinsbouw, indirecte rede en de passieve zin"),
+    ("fr_stijlfiguren", "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief"),
     # 28 november 2026, na de enquête van een tester die Frans geeft: meer
     # grammatica en meer leesopdrachten. Achteraan, zodat de hoofdstukken die al
     # in de databank staan hun plaats houden.

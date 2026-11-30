@@ -10489,6 +10489,439 @@
           "uitleg": "Alleen maar korte hoofdzinnen leest hakkelend, alleen maar lange samengestelde zinnen leest zwaar. De afwisseling maakt het verschil."
         }
       ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres en stijlfiguren — deel 1",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze teksten is non-fictie?",
+          "opties": [
+            "an opinion piece",
+            "a fairy tale",
+            "a fable",
+            "a detective story"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een opiniestuk geeft een echte mening over de werkelijkheid. De andere zijn verzonnen verhalen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is a fable?",
+          "opties": [
+            "een kort verhaal met dieren en een les",
+            "een lang gedicht over een held",
+            "een toneelstuk dat slecht afloopt",
+            "een krantenartikel over de natuur"
+          ],
+          "antwoord": 0,
+          "uitleg": "In een fabel gedragen dieren zich als mensen, en het verhaal heeft een moraal."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe noem je een kortverhaal in het Engels? Twee woorden.",
+          "antwoord": [
+            "short story",
+            "a short story"
+          ],
+          "uitleg": "A short story. Een novel is een roman."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn poëzievormen?",
+          "opties": [
+            "a limerick",
+            "a ballad",
+            "a novella",
+            "a short story"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Een novella en een short story zijn proza."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "A limerick is usually a funny poem of five lines.",
+          "antwoord": true,
+          "uitleg": "Rijmschema aabba, met de grap in de laatste regel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Tot welk hoofdgenre behoren tragedy en comedy?",
+          "opties": [
+            "drama",
+            "proza",
+            "poëzie",
+            "non-fictie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het zijn de twee grote subgenres van het toneel."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In a tragedy, the story usually ends happily for the main character.",
+          "antwoord": false,
+          "uitleg": "Een tragedie loopt slecht af. Een comedy eindigt meestal goed."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is a flashback?",
+          "opties": [
+            "een scène uit het verleden van het verhaal",
+            "een sprong naar de toekomst van het verhaal",
+            "een regel die in elke strofe terugkomt",
+            "een onverwachte wending op het einde"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het verhaal gaat even terug in de tijd."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet in het Engels een sprong vooruit in de tijd in een verhaal? Eén woord.",
+          "antwoord": [
+            "flashforward",
+            "flash-forward",
+            "a flashforward"
+          ],
+          "uitleg": "Het tegenovergestelde van een flashback."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is the setting of a story?",
+          "opties": [
+            "de tijd en plaats van het verhaal",
+            "de belangrijkste persoon in het verhaal",
+            "de boodschap achter het verhaal",
+            "de titel en de schrijver van het boek"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tijd en ruimte samen."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "The plot of a story is the same as its theme.",
+          "antwoord": false,
+          "uitleg": "De plot is wat er gebeurt. Het thema is waar het verhaal eigenlijk over gaat."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is a plot twist?",
+          "opties": [
+            "een onverwachte wending",
+            "een rustig begin van het verhaal",
+            "een herhaalde zin in een lied",
+            "een lijst met alle personages"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een wending die de lezer verrast en het verhaal een andere richting geeft."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'I opened the door and saw my brother.' Welk vertelperspectief gebruikt deze zin?",
+          "opties": [
+            "een ik-verteller",
+            "een hij-verteller",
+            "een dialoog zonder verteller",
+            "een verteller in de jij-vorm"
+          ],
+          "antwoord": 0,
+          "uitleg": "'I' vertelt zelf: first-person narrator."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is a stanza?",
+          "opties": [
+            "een strofe",
+            "een versregel",
+            "een refrein",
+            "een rijmschema"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een groep versregels die samen een blok vormen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet in het Engels het stuk dat na elke strofe van een lied terugkomt? Eén woord.",
+          "antwoord": [
+            "chorus",
+            "refrain",
+            "the chorus"
+          ],
+          "uitleg": "The chorus of refrain."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een graphic novel kan je analyseren met dezelfde begrippen als een roman: personages, tijd, ruimte en thema.",
+          "antwoord": true,
+          "uitleg": "Ook een graphic novel, een strip of een film is een literaire tekst."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke begrippen gebruik je om een verhaal te analyseren?",
+          "opties": [
+            "characters",
+            "setting",
+            "plot",
+            "theme",
+            "page number"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Personages, tijd en ruimte, verhaallijn en thema. Het paginanummer zegt niets over het verhaal."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "A novella is longer than a novel.",
+          "antwoord": false,
+          "uitleg": "Een novella is korter dan een roman en langer dan een kortverhaal."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is the theme of a story?",
+          "opties": [
+            "waar het verhaal eigenlijk over gaat",
+            "de plaats waar alles gebeurt",
+            "de naam van de hoofdpersoon",
+            "het aantal hoofdstukken"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld vriendschap, verraad of opgroeien."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In een verhaal staat een rijke prins tegenover een arme bedelaar. Wat gebruikt de schrijver?",
+          "opties": [
+            "contrast",
+            "een flashforward",
+            "een refrein",
+            "een enjambement"
+          ],
+          "antwoord": 0,
+          "uitleg": "Twee tegengestelden naast elkaar maken beide sterker zichtbaar."
+        }
+      ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres en stijlfiguren — deel 2",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "'Her eyes were stars.' Welke stijlfiguur is dat?",
+          "opties": [
+            "een metafoor",
+            "een vergelijking",
+            "een overdrijving",
+            "een alliteratie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Er staat geen 'like' of 'as': de ogen zíjn sterren. Dat is een metafoor."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'He ran like the wind.' Welke stijlfiguur is dat?",
+          "opties": [
+            "een vergelijking",
+            "een metafoor",
+            "een eufemisme",
+            "een personificatie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met 'like' of 'as' is het een vergelijking (simile)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'The wind whispered through the trees.' Welke stijlfiguur is dat?",
+          "opties": [
+            "een personificatie",
+            "een eufemisme",
+            "een alliteratie",
+            "een vergelijking"
+          ],
+          "antwoord": 0,
+          "uitleg": "De wind doet iets menselijks: fluisteren."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'I've told you a million times!' Welke stijlfiguur is dat?",
+          "opties": [
+            "een overdrijving",
+            "een metafoor",
+            "een personificatie",
+            "een eufemisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Niemand zegt iets echt een miljoen keer. Overdrijving (hyperbole)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'We had to let him go' in plaats van 'We fired him'. Welke stijlfiguur is dat?",
+          "opties": [
+            "een eufemisme",
+            "een overdrijving",
+            "een herhaling",
+            "een vergelijking"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een onaangename boodschap wordt verzacht."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "'Peter Piper picked a peck of pickled peppers.' Welke stijlfiguur hoor je? Eén woord.",
+          "antwoord": [
+            "alliteratie",
+            "alliteration",
+            "een alliteratie"
+          ],
+          "uitleg": "Dezelfde beginmedeklinker, de p, keert telkens terug."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Assonantie is de herhaling van dezelfde klinkerklank in woorden dicht bij elkaar.",
+          "antwoord": true,
+          "uitleg": "Bijvoorbeeld de lange o in 'Go slow over the road'."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe heet het rijmschema aabb?",
+          "opties": [
+            "gepaard rijm",
+            "gekruist rijm",
+            "omarmend rijm",
+            "binnenrijm"
+          ],
+          "antwoord": 0,
+          "uitleg": "Telkens twee regels na elkaar rijmen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe heet het rijmschema abab?",
+          "opties": [
+            "gekruist rijm",
+            "gepaard rijm",
+            "omarmend rijm",
+            "eindrijm zonder schema"
+          ],
+          "antwoord": 0,
+          "uitleg": "De rijmen wisselen elkaar af."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Rijmschema abba heet ... rijm. Vul aan met één woord.",
+          "antwoord": [
+            "omarmend",
+            "omarmend rijm",
+            "omarmd"
+          ],
+          "uitleg": "De buitenste regels omarmen de twee middelste."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is een enjambement?",
+          "opties": [
+            "een zin loopt door in de volgende versregel",
+            "twee versregels eindigen op dezelfde klank",
+            "elke strofe eindigt met hetzelfde woord",
+            "een versregel begint met een hoofdletter"
+          ],
+          "antwoord": 0,
+          "uitleg": "De zin stopt niet aan het einde van de regel, maar loopt verder."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Binnenrijm is rijm tussen woorden binnen dezelfde versregel.",
+          "antwoord": true,
+          "uitleg": "Zoals 'the cat sat on the mat'. Eindrijm zit aan het einde van de regels."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke stijlfiguren vergelijken twee dingen met elkaar?",
+          "opties": [
+            "een metafoor",
+            "een vergelijking",
+            "een eufemisme",
+            "een alliteratie"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Een vergelijking doet het met 'like' of 'as', een metafoor zonder."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een herhaling heeft in een gedicht nooit een functie; het is altijd een fout.",
+          "antwoord": false,
+          "uitleg": "Herhaling benadrukt, zoals in 'Never, never, never give up.'"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom gebruikt een schrijver een eufemisme?",
+          "opties": [
+            "om iets onaangenaams zachter te zeggen",
+            "om iets grappigs nog grappiger te maken",
+            "om een zin te laten rijmen",
+            "om een personage te beschrijven"
+          ],
+          "antwoord": 0,
+          "uitleg": "Zoals 'passed away' in plaats van 'died'."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'She made him angry.' Welke functie heeft 'angry' in deze zin?",
+          "opties": [
+            "bepaling van gesteldheid",
+            "lijdend voorwerp",
+            "onderwerp",
+            "meewerkend voorwerp"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het zegt iets over 'him' door de handeling: object complement."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'She is a teacher.' Welke functie heeft 'a teacher'?",
+          "opties": [
+            "naamwoordelijk deel van het gezegde",
+            "lijdend voorwerp",
+            "bijwoordelijke bepaling",
+            "meewerkend voorwerp"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na een koppelwerkwoord als 'is': subject complement."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'He waited for the bus' is 'for the bus' een voorzetselvoorwerp.",
+          "antwoord": true,
+          "uitleg": "'Wait for' hoort vast bij elkaar: prepositional object."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Tot welke woordsoort behoort 'Ouch!'? Eén woord, in het Nederlands of het Engels.",
+          "antwoord": [
+            "tussenwerpsel",
+            "interjection",
+            "an interjection"
+          ],
+          "uitleg": "Een tussenwerpsel drukt een gevoel of klank uit."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "In 'Yesterday I saw a fox' is 'yesterday' het lijdend voorwerp.",
+          "antwoord": false,
+          "uitleg": "'Yesterday' is een bijwoordelijke bepaling van tijd. 'A fox' is het lijdend voorwerp."
+        }
+      ]
     }
   ]
 }

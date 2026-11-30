@@ -5855,6 +5855,442 @@
       ]
     },
     {
+      "titel": "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief — deel 1",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is un roman historique?",
+          "opties": [
+            "een verzonnen verhaal in een echte periode",
+            "een schoolboek over de geschiedenis",
+            "een verslag van een echte veldslag",
+            "een dagboek van een bekende koning"
+          ],
+          "antwoord": 0,
+          "uitleg": "De personages kunnen verzonnen zijn, de tijd en de achtergrond zijn echt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke van deze zijn fictiegenres?",
+          "opties": [
+            "le roman historique",
+            "la science-fiction",
+            "la fantasy",
+            "l'article de presse"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Een krantenartikel is non-fictie."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet in het Frans het personage dat de hoofdpersoon tegenwerkt? Eén woord.",
+          "antwoord": [
+            "antagoniste",
+            "l'antagoniste",
+            "un antagoniste"
+          ],
+          "uitleg": "Le protagoniste is de hoofdpersoon, l'antagoniste de tegenspeler."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Le protagoniste is het hoofdpersonage van een verhaal.",
+          "antwoord": true,
+          "uitleg": "Rond de protagonist draait het verhaal."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is le slam?",
+          "opties": [
+            "poëzie die je voordraagt voor publiek",
+            "een gedicht van precies veertien verzen",
+            "een toneelstuk dat goed afloopt",
+            "een verhaal met dieren en een moraal"
+          ],
+          "antwoord": 0,
+          "uitleg": "Slameurs brengen hun tekst live, met ritme en klank, zonder muziek."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Rap en chanson tellen niet als literaire teksten, omdat ze gezongen worden.",
+          "antwoord": false,
+          "uitleg": "Ook liedteksten, slam en rap kan je analyseren met rijm, beelden en stijlfiguren."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Il pensait qu'elle ne viendrait plus. Pourtant, il attendait. » Welk vertelperspectief is dat?",
+          "opties": [
+            "een personele verteller",
+            "een ik-verteller",
+            "een dialoog",
+            "een verteller in de jij-vorm"
+          ],
+          "antwoord": 0,
+          "uitleg": "Derde persoon, en je kent enkel wat 'il' denkt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet een personele verteller?",
+          "opties": [
+            "vertelt in de hij-vorm vanuit één personage",
+            "vertelt in de ik-vorm over zichzelf",
+            "spreekt de lezer aan met vous",
+            "vertelt enkel feiten zonder gedachten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je kijkt mee door de ogen van één personage, in de derde persoon."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een ik-verteller weet je enkel wat dat personage weet en voelt.",
+          "antwoord": true,
+          "uitleg": "Daarom kan een ik-verteller je ook op een dwaalspoor zetten."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk Frans woord betekent 'verteller'? Eén woord.",
+          "antwoord": [
+            "narrateur",
+            "le narrateur",
+            "narratrice"
+          ],
+          "uitleg": "Le narrateur of la narratrice. Niet te verwarren met l'auteur."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt men met gelaagdheid (plusieurs niveaux de lecture)?",
+          "opties": [
+            "de tekst heeft meer dan één betekenislaag",
+            "de tekst staat in verschillende talen",
+            "de tekst heeft veel moeilijke woorden",
+            "de tekst bestaat uit korte strofen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een verhaal over een dier kan ook iets zeggen over mensen of macht."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is un rebondissement?",
+          "opties": [
+            "een onverwachte wending",
+            "een sprong terug in de tijd",
+            "een rustig slot van het verhaal",
+            "een lijst met de personages"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een wending die de lezer verrast."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij literatuurbeleving mag je enkel zeggen of je een boek mooi vond.",
+          "antwoord": false,
+          "uitleg": "Je bespreekt ook de relevantie, de denkkaders en het verschil tussen fictie en realiteit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke vragen helpen je om een literaire tekst te bespreken?",
+          "opties": [
+            "Wat zegt de tekst over onze samenleving?",
+            "Hoe verschilt het verhaal van de realiteit?",
+            "Ben ik het eens met de recensent?",
+            "Welke denkkaders stelt de tekst in vraag?",
+            "Hoe zwaar weegt het boek?"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Het gewicht van het boek zegt niets over de inhoud."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Des années plus tard, il comprendrait enfin. » Wat gebruikt de schrijver hier?",
+          "opties": [
+            "een flashforward",
+            "een flashback",
+            "een anafoor",
+            "een refrein"
+          ],
+          "antwoord": 0,
+          "uitleg": "De verteller springt vooruit naar wat later zal gebeuren."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Le cadre van een verhaal is de tijd en de plaats waarin het zich afspeelt.",
+          "antwoord": true,
+          "uitleg": "Wanneer en waar: de ruimte en de tijd."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is une critique van een boek?",
+          "opties": [
+            "een recensie met een onderbouwd oordeel",
+            "een samenvatting van elk hoofdstuk",
+            "een lijst met moeilijke woorden",
+            "een tekening op de kaft"
+          ],
+          "antwoord": 0,
+          "uitleg": "Un critique schrijft une critique."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een recensent heeft altijd gelijk over een boek.",
+          "antwoord": false,
+          "uitleg": "Je mag het oneens zijn, als je je mening met de tekst onderbouwt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is le thème van een verhaal?",
+          "opties": [
+            "waar het verhaal eigenlijk over gaat",
+            "de plaats waar alles gebeurt",
+            "de eerste zin van het boek",
+            "de naam van de uitgeverij"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijvoorbeeld la liberté, l'exil of la trahison."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een roman speelt in een wereld met magie, draken en betoverde wouden. Welk genre is dat?",
+          "opties": [
+            "la fantasy",
+            "le roman historique",
+            "le roman policier",
+            "l'autobiographie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Fantasy speelt in een verzonnen wereld waar magie bestaat."
+        }
+      ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief — deel 2",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "« On va boire un verre ? » Welke stijlfiguur zit hierin?",
+          "opties": [
+            "een metonymie",
+            "een paradox",
+            "een anafoor",
+            "een eufemisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je drinkt niet het glas, maar wat erin zit: de houder staat voor de inhoud."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Plus je le connais, moins je le comprends. » Welke stijlfiguur is dat?",
+          "opties": [
+            "een paradox",
+            "een metonymie",
+            "een vergelijking",
+            "een eufemisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het lijkt tegenstrijdig, maar er zit iets waars in."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Il faut lire. Il faut rêver. Il faut vivre. » Welke stijlfiguur is dat?",
+          "opties": [
+            "une anaphore",
+            "une allitération",
+            "une métonymie",
+            "un euphémisme"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dezelfde woorden keren terug aan het begin van elke zin."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Qui n'a jamais rêvé de voler ? » Welke stijlfiguur is dat?",
+          "opties": [
+            "een retorische vraag",
+            "een paradox",
+            "een metonymie",
+            "een anafoor"
+          ],
+          "antwoord": 0,
+          "uitleg": "Er wordt geen antwoord verwacht."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Le temps passe, mais le thym reste. » Welke stijlfiguur is dat?",
+          "opties": [
+            "een woordspeling",
+            "een overdrijving",
+            "een anafoor",
+            "een metonymie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Temps en thym klinken hetzelfde: een spel met de klank."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe zeg je 'woordspeling' in het Frans? Drie woorden.",
+          "antwoord": [
+            "jeu de mots",
+            "calembour",
+            "un calembour"
+          ],
+          "uitleg": "Un jeu de mots, ook un calembour."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "« Elle a une volonté de fer » is een metafoor.",
+          "antwoord": true,
+          "uitleg": "Zonder 'comme': haar wil ís van ijzer."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een anafoor herhaalt een woord aan het einde van elke zin.",
+          "antwoord": false,
+          "uitleg": "Een anafoor herhaalt aan het begin van de zinnen of verzen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Il est rapide comme l'éclair. » Welke stijlfiguur is dat?",
+          "opties": [
+            "een vergelijking",
+            "een metafoor",
+            "een metonymie",
+            "een anafoor"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met 'comme' is het une comparaison."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Le vent hurlait et mille arbres pleuraient. » Welke stijlfiguren zitten erin?",
+          "opties": [
+            "een personificatie",
+            "een overdrijving",
+            "een eufemisme",
+            "een woordspeling"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "De wind huilt en de bomen wenen als mensen, en 'mille arbres' is overdreven."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat is une rime intérieure?",
+          "opties": [
+            "rijm binnen één vers",
+            "rijm aan het einde van twee verzen",
+            "rijm volgens het schema abab",
+            "een vers zonder rijm"
+          ],
+          "antwoord": 0,
+          "uitleg": "Binnenrijm: twee woorden in hetzelfde vers rijmen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk rijmschema hebben rimes croisées?",
+          "opties": [
+            "abab",
+            "aabb",
+            "abba",
+            "aaaa"
+          ],
+          "antwoord": 0,
+          "uitleg": "Gekruist rijm: de rijmen wisselen elkaar af."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Een retorische vraag verwacht een echt antwoord van de lezer.",
+          "antwoord": false,
+          "uitleg": "Het antwoord ligt voor de hand. De vraag benadrukt iets."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "« Il a rendu l'âme » betekent dat iemand gestorven is. Welke stijlfiguur is dat? Eén woord.",
+          "antwoord": [
+            "eufemisme",
+            "euphémisme",
+            "een eufemisme"
+          ],
+          "uitleg": "Een zachtere manier om over de dood te spreken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doet een enjambement met het lezen van een gedicht?",
+          "opties": [
+            "je leest door naar het volgende vers",
+            "je stopt na elk vers een hele tijd",
+            "je leest het gedicht van onder naar boven",
+            "je slaat de laatste strofe over"
+          ],
+          "antwoord": 0,
+          "uitleg": "De zin loopt over de grens van het vers en trekt je mee."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Toute la salle applaudit. » Welke stijlfiguur zit hierin?",
+          "opties": [
+            "een metonymie",
+            "een personificatie",
+            "een paradox",
+            "een anafoor"
+          ],
+          "antwoord": 0,
+          "uitleg": "De zaal staat voor de mensen die erin zitten."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Bij een paradox lijken twee ideeën elkaar tegen te spreken.",
+          "antwoord": true,
+          "uitleg": "En toch zit er een waarheid in."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat onderzoek je als je de structuur van een tekst analyseert?",
+          "opties": [
+            "hoe de inleiding de aandacht trekt",
+            "waarnaar verwijswoorden verwijzen",
+            "de dikte van het papier",
+            "het aantal letters in de titel"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Opbouw en structuur bepalen hoe doeltreffend een tekst is."
+        },
+        {
+          "type": "waarofniet",
+          "vraag": "Alliteratie is de herhaling van dezelfde beginmedeklinker in woorden dicht bij elkaar.",
+          "antwoord": true,
+          "uitleg": "Zoals de s in « ses six sœurs sont sages »."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk effect heeft een anafoor in een speech?",
+          "opties": [
+            "het idee blijft beter hangen",
+            "de speech wordt korter",
+            "de spreker verbergt zijn mening",
+            "de luisteraar moet antwoorden"
+          ],
+          "antwoord": 0,
+          "uitleg": "Herhaling aan het begin prent de boodschap in."
+        }
+      ]
+    },
+    {
       "titel": "Grammatica toepassen: zinnen aanvullen en verbeteren — deel 1",
       "niveau": "beyond-doorstroom",
       "gratis": false,

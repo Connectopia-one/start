@@ -69,6 +69,7 @@ THEMAS = [
     ("en3_verleden", "De verleden tijden"),
     ("en3_modalen", "De toekomst, de modale hulpwerkwoorden en de gerund"),
     ("en3_zinsbouw", "Zinsbouw, indirecte rede en de passieve vorm"),
+    ("en3_literatuur", "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief"),
 ]
 
 def controleer(titel: str, nummer: int, vraag: dict):

@@ -58,6 +58,7 @@ THEMAS = [
     ("en_verleden", "De verleden en de toekomende tijden"),
     ("en_modalen", "Modal auxiliaries, imperative en infinitive"),
     ("en_zinsbouw", "Zinsdelen, soorten zinnen en bijzinnen"),
+    ("en_literatuur", "Literaire teksten analyseren: genres en stijlfiguren"),
 ]
 
 
