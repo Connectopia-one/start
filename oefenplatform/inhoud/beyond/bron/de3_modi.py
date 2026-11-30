@@ -1,0 +1,133 @@
+# -*- coding: utf-8 -*-
+"""Werkwoorden: Futur I, Konjunktiv II, Konjunktiv I en de lijdende vorm.
+
+Uit de grammaticalijst van de vakfiche Duits van de 3de graad doorstroom
+(moderne talen): Futur I; Konjunktiv II van haben, sein en de modale
+werkwoorden en würde + infinitief (om iets beleefd te vragen); Konjunktiv I
+receptief; en het passief receptief (Beide Männer wurden gerettet).
+"Receptief" betekent dat je de vorm moet herkennen en begrijpen in een
+tekst, niet zelf maken. Die vragen toetsen dus enkel begrijpen.
+
+Deel 1: Futur I en Konjunktiv II.
+Deel 2: Konjunktiv I en de lijdende vorm, herkennen en begrijpen.
+"""
+from de3_hulp import M, W, I
+
+DEEL1 = [
+    M("Vul aan in het Futur I: Nächstes Jahr ... ich in Berlin studieren.",
+      ["werde", "wird", "würde", "wurde"], 0,
+      "Futur I: werden + infinitief achteraan. Ich werde, du wirst, er wird."),
+    I("Vervoeg werden: du ... (Futur I) Du ... morgen sicher müde sein.", ["wirst"],
+      "Werden: ich werde, du wirst, er wird, wir werden, ihr werdet, sie werden."),
+    W("In de zin Es wird morgen regnen staat het werkwoord in het Futur I.", True,
+      "Wird + infinitief regnen: Futur I. Het zal morgen regenen."),
+    M("Waar staat de infinitief in een zin in het Futur I?",
+      ["helemaal achteraan", "op de tweede plaats", "vooraan", "na het onderwerp"], 0,
+      "Ich werde morgen meine Oma besuchen. Werden en de infinitief vormen samen de Satzklammer."),
+    M("Hoe vraag je beleefd om een glas water?",
+      ["Könnte ich bitte ein Glas Wasser haben?", "Kann ich Wasser!", "Ich will Wasser.", "Gib Wasser, bitte."], 0,
+      "Könnte is de Konjunktiv II van können: de beleefde vorm."),
+    M("Welke vormen zijn Konjunktiv II? Duid alles aan wat klopt.",
+      ["ich hätte", "ich wäre", "ich hatte", "ich war"], [0, 1],
+      "Hätte en wäre met Umlaut zijn Konjunktiv II. Hatte en war zijn Präteritum."),
+    I("Vul de Konjunktiv II van haben in: Ich ... gern ein Stück Kuchen.", ["hätte"],
+      "Ich hätte gern: ik had graag. Zo bestel je beleefd."),
+    W("Ich wäre gern Pilot betekent: Ik was graag piloot.", False,
+      "Wäre is Konjunktiv II: Ik zou graag piloot zijn. Ik was is ich war."),
+    M("Vul aan: Wenn ich mehr Zeit ..., würde ich mehr lesen.",
+      ["hätte", "habe", "hatte", "haben"], 0,
+      "Een onwerkelijke voorwaarde: Konjunktiv II. Als ik meer tijd had, zou ik meer lezen."),
+    M("Wat betekent Ich würde gern nach Island fahren?",
+      ["Ik zou graag naar IJsland reizen.", "Ik ben graag naar IJsland gereisd.", "Ik reis graag naar IJsland.", "Ik zal naar IJsland reizen."], 0,
+      "Würde + infinitief: zou ... Het drukt een wens uit."),
+    I("Vul aan met de Konjunktiv II van sollen: Du ... mehr Wasser trinken. (zou moeten)", ["solltest"],
+      "Du solltest: je zou moeten. Zo geef je een raad, bijvoorbeeld een tip om gezonder te leven."),
+    W("Würden Sie mir bitte helfen? is een beleefde vraag.", True,
+      "Würden Sie ... ? Zou u ...? Met würde + infinitief vraag je iets beleefd."),
+    M("Wat betekent Ich könnte dir helfen?",
+      ["ik zou je kunnen helpen", "ik kon je helpen", "ik kan je helpen", "ik heb je kunnen helpen"], 0,
+      "Könnte met Umlaut is Konjunktiv II: zou kunnen. Zonder Umlaut, konnte, is het Präteritum: kon."),
+    M("Welke zinnen geven beleefd een raad? Duid alles aan wat klopt.",
+      ["An deiner Stelle würde ich früher schlafen gehen.", "Du solltest mehr Obst essen.",
+       "Du hast mehr Obst gegessen.", "Du isst zu viel Obst."], [0, 1],
+      "An deiner Stelle würde ich ... (in jouw plaats zou ik ...) en du solltest ... zijn raadgevingen."),
+    W("Ich werde betekent altijd: ik zal.", False,
+      "Werden is ook een gewoon werkwoord: worden. Ich werde Lehrer: ik word leraar. Pas met een infinitief erbij is het Futur."),
+    M("Vul aan: ... du mir bitte das Fenster öffnen?",
+      ["Würdest", "Wirst", "Wurdest", "Werdet"], 0,
+      "Würdest du ...? Zou je ...? Beleefd, met Konjunktiv II van werden."),
+    I("Vul aan met de Konjunktiv II van dürfen: ... ich kurz Ihr Telefon benutzen?", ["Dürfte"],
+      "Dürfte ich ...? Zou ik mogen ...? Een heel beleefde vraag."),
+    M("Wat betekent Wir müssten eigentlich lernen?",
+      ["we zouden eigenlijk moeten leren", "we moesten eigenlijk leren", "we moeten eigenlijk leren", "we zullen eigenlijk leren"], 0,
+      "Müssten met Umlaut: Konjunktiv II, zouden moeten."),
+    W("In Wenn ich reich wäre, würde ich ein Haus kaufen staan twee vormen van de Konjunktiv II.", True,
+      "Wäre (van sein) en würde ... kaufen drukken samen iets onwerkelijks uit."),
+    M("Welke zin staat in het Futur I?",
+      ["Sie wird bald achtzehn.", "Sie wird ihre Freundin anrufen.", "Sie wurde krank.", "Sie würde gern kommen."], 1,
+      "Wird + infinitief anrufen: Futur I. In de eerste zin betekent wird worden, de derde is Präteritum, de vierde Konjunktiv II."),
+]
+
+BERICHT = ("Ein Sprecher der Polizei sagte, der Unfall sei gegen 22 Uhr passiert. Der Fahrer habe die Kontrolle "
+           "über sein Auto verloren. Niemand sei schwer verletzt worden.")
+RETTUNG = ("Am Samstag wurden zwei Wanderer in den Alpen vermisst. Sie wurden am Sonntagmorgen von einem "
+           "Hubschrauber gefunden. Beide Männer wurden gerettet und ins Krankenhaus gebracht.")
+
+DEEL2 = [
+    M(f"{BERICHT}\n\nWaarom staan sei en habe in deze tekst?",
+      ["de journalist geeft weer wat iemand anders gezegd heeft",
+       "de journalist geeft zijn eigen mening over het ongeval",
+       "het gaat over iets wat in de toekomst gebeurt",
+       "het zijn bevelen aan de lezer van de krant"], 0,
+      "Konjunktiv I (sei, habe) gebruikt men in de indirecte rede, vooral in kranten en het nieuws: zo zegt de politie het."),
+    W(f"{BERICHT}\n\nVolgens de politie raakte niemand zwaargewond.", True,
+      "Niemand sei schwer verletzt worden: volgens de woordvoerder is niemand zwaargewond."),
+    I(f"{BERICHT}\n\nOm hoe laat gebeurde het ongeval ongeveer? Schrijf het uur als getal.", ["22", "22 uur", "22 Uhr"],
+      "Gegen 22 Uhr: rond 22 uur."),
+    M("Wat betekent Er sagt, er sei krank?",
+      ["Hij zegt dat hij ziek is.", "Hij zegt dat hij ziek zal worden.", "Hij zegt dat hij ziek zou zijn als ...", "Hij was ziek."], 0,
+      "Sei is Konjunktiv I van sein in de indirecte rede. In het Nederlands vertaal je gewoon: dat hij ziek is."),
+    M("Welke vormen zijn Konjunktiv I? Duid alles aan wat klopt.",
+      ["er sei", "sie habe", "er ist", "sie hat"], [0, 1],
+      "Sei en habe zijn Konjunktiv I. Ist en hat zijn de gewone Präsensvormen."),
+    W("De Konjunktiv I moet je op het examen zelf kunnen maken.", False,
+      "Konjunktiv I is receptief: je moet hem herkennen en begrijpen, vooral in nieuwsberichten."),
+    M("Die Ministerin erklärte, die Schulen würden im Winter nicht geschlossen. Wat verklaarde de minister?",
+      ["dat de scholen in de winter open blijven", "dat de scholen in de winter dichtgaan",
+       "dat zij de scholen zelf zal sluiten", "dat de scholen vroeger gesloten waren"], 0,
+      "Nicht geschlossen: niet gesloten. Würden + deelwoord geeft hier weer wat de minister zei."),
+    M(f"{RETTUNG}\n\nWat gebeurde er met de wandelaars?",
+      ["ze werden gevonden en gered", "ze vonden zelf de weg terug naar het dal",
+       "ze redden een andere wandelaar met een helikopter", "ze worden nog altijd vermist"], 0,
+      "Sie wurden gefunden ... Beide Männer wurden gerettet: ze werden gevonden en gered."),
+    W(f"{RETTUNG}\n\nDe wandelaars vlogen zelf met de helikopter.", False,
+      "Von einem Hubschrauber gefunden: ze werden door een helikopter gevonden. Von + datief noemt wie of wat de handeling doet."),
+    I(f"{RETTUNG}\n\nWaar werden de mannen naartoe gebracht? Schrijf het Nederlandse woord.", ["ziekenhuis", "het ziekenhuis", "naar het ziekenhuis"],
+      "Ins Krankenhaus: naar het ziekenhuis."),
+    M("Welke zinnen staan in de lijdende vorm? Duid alles aan wat klopt.",
+      ["Das Haus wurde 1900 gebaut.", "Hier wird Deutsch gesprochen.", "Er baut ein Haus.", "Er wird Lehrer."], [0, 1],
+      "Werden + voltooid deelwoord: lijdende vorm. Er wird Lehrer betekent hij wordt leraar."),
+    M("Wat betekent Das Museum wird renoviert?",
+      ["het museum wordt gerenoveerd", "het museum zal renoveren",
+       "het museum werd gerenoveerd", "het museum renoveert iets"], 0,
+      "Wird + deelwoord: Präsens van de lijdende vorm, wordt ... gedaan."),
+    W("Die Briefe wurden gestern verschickt betekent: de brieven werden gisteren verstuurd.", True,
+      "Wurden + deelwoord: Präteritum van de lijdende vorm."),
+    M("Der Dieb wurde von der Polizei festgenommen. Wie deed de handeling?",
+      ["de politie", "de dief", "een getuige", "niemand"], 0,
+      "Von der Polizei: door de politie. De dief onderging de handeling."),
+    I("Wat betekent wurde gerettet? Schrijf het in het Nederlands.", ["werd gered"],
+      "Retten is redden. Wurde gerettet: werd gered."),
+    M("Op een bordje staat: Hier wird nicht geraucht. Wat betekent dat?",
+      ["Hier wordt niet gerookt.", "Hier rookt hij niet.", "Hier zal niet gerookt worden.", "Hier werd vroeger gerookt."], 0,
+      "Wird + deelwoord, zonder iemand die de handeling doet: een algemene regel."),
+    W("In Das Auto wird repariert is wird een vorm van werden.", True,
+      "In de lijdende vorm staat werden met een voltooid deelwoord."),
+    M("Er sagte, er habe keine Zeit. Wat zei hij letterlijk?",
+      ["Ich habe keine Zeit.", "Ich hätte gern Zeit.", "Ich hatte keine Zeit.", "Ich werde Zeit haben."], 0,
+      "In de indirecte rede wordt ich habe: er habe. Het blijft tegenwoordige tijd."),
+    W("Het passief vertaal je in het Nederlands met worden of werden.", True,
+      "Wird gebaut: wordt gebouwd. Wurde gebaut: werd gebouwd."),
+    W("In de zin Der Präsident sagte, er komme morgen staat komme in de gebiedende wijs.", False,
+      "Komme is hier Konjunktiv I in de indirecte rede: de president zei dat hij morgen komt."),
+]
