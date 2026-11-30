@@ -1,0 +1,84 @@
+{
+ "vak": "Frans",
+ "titel": "Literaire teksten analyseren: genres en stijlfiguren",
+ "onder": "De Franse woorden om over een verhaal of gedicht te praten: genres, bouwstenen, stijlfiguren, rijm en zinsdelen.",
+ "secties": [
+  {
+   "kop": "Waarom dit hoofdstuk?",
+   "blokken": [
+    {
+     "soort": "tekst",
+     "html": "In de richting moderne talen gaan de taalvakken dieper: je bekijkt taal als een systeem, je analyseert literaire teksten en je gebruikt de juiste vakwoorden. Dit hoofdstuk zet dat extra stuk op een rij. Ook in een andere richting heb je er veel aan."
+    }
+   ]
+  },
+  {
+   "kop": "Fictie, non-fictie en genres",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">hoofdgenre</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Franse voorbeelden</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">herken je aan</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">proza</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">un roman, une nouvelle, un conte (sprookje), une fable (dieren en een moraal), un roman policier (detective), une bande dessinée</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">verhalende tekst</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">poëzie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">un sonnet (14 verzen), un haïku (Japanse dichtvorm, 3 korte regels)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">des vers en des strophes</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">drama: une pièce de théâtre</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">une tragédie (loopt slecht af), une comédie (doet lachen, loopt goed af)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gespeeld</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Un article d'opinion is non-fictie. Une bande dessinée analyseer je met dezelfde begrippen als een roman."
+    }
+   ]
+  },
+  {
+   "kop": "De bouwstenen van een verhaal",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Frans</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Nederlands</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le personnage principal / secondaire</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">hoofdpersonage / nevenpersonage</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le narrateur, la narratrice</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">de verteller (niet de auteur!)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le cadre</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">tijd en ruimte</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le thème</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">waar het eigenlijk over gaat: l'amitié, la liberté</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">un rebondissement</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een onverwachte wending</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">un flashback / un flashforward</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">terugblik / vooruitblik</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">un vers, une strophe, un refrain</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">versregel, strofe, refrein</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "« Je suis entrée dans la classe ... » heeft een ik-verteller; « Léa regardait la maison » een zij-verteller. Bij een ik-verteller weet je niet meer dan de verteller. Een verhaal loopt van la situation initiale over l'élément perturbateur en les péripéties naar le dénouement. Contrast: een lawaaierige stad tegenover een stil dorp."
+    }
+   ]
+  },
+  {
+   "kop": "Stijlfiguren",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">stijlfiguur</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">Frans</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">metafoor</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la métaphore</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Ma mère est un soleil. Cet homme est un ours.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">vergelijking</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la comparaison (met comme)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il est fort comme un lion.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">personificatie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la personnification</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">La ville dort sous la neige.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">overdrijving</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">l'hyperbole</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">J'ai attendu mille ans ! Je meurs de faim !</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eufemisme</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">l'euphémisme</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il nous a quittés. On l'a remercié (= ontslagen).</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">herhaling</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">la répétition</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">een vers dat in elke strofe terugkomt</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">alliteratie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">l'allitération</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Pour qui sont ces serpents qui sifflent sur vos têtes ? (Racine)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">assonantie</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">l'assonance</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">herhaling van een klinkerklank</td></tr></table>"
+    }
+   ]
+  },
+  {
+   "kop": "Rijm",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">soort</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">schema</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">in het Frans</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gepaard rijm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">aabb</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rimes plates (of suivies)</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">gekruist rijm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">abab</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rimes croisées</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">omarmend rijm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">abba</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rimes embrassées</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">binnenrijm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rijm binnen één regel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rime intérieure</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">eindrijm</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rijm aan het einde van de regels</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">rime finale</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "Bij een <strong>enjambement</strong> loopt de zin door naar het volgende vers."
+    }
+   ]
+  },
+  {
+   "kop": "Zinsdelen en tussenwerpsels",
+   "blokken": [
+    {
+     "soort": "kader",
+     "html": "<table style=\"width:100%;border-collapse:collapse;font-family:'IBM Plex Sans',sans-serif;font-size:10.5pt;text-align:left;\"><tr><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">zinsdeel</th><th style=\"border:1px solid #e4ded0;background:rgba(47,93,80,.09);padding:6px 9px;color:#234539;font-weight:600;text-align:left;\">voorbeeld</th></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le sujet</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><u>Mon frère</u> joue au foot.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le COD</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Marie lit <u>un livre</u>.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le COI (met à)</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Il parle <u>à sa mère</u>. Je <u>lui</u> donne un cadeau.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">l'attribut du sujet</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">Elle est <u>contente</u>.</td></tr><tr><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\">le complément circonstanciel</td><td style=\"border:1px solid #e4ded0;padding:6px 9px;color:#23291f;\"><u>Demain</u>, nous partons <u>à Paris</u>.</td></tr></table>"
+    },
+    {
+     "soort": "tekst",
+     "html": "<em>Ouf ! Aïe ! Hélas !</em> zijn <strong>interjections</strong>, tussenwerpsels. Andere woordsoorten: un pronom (il, elle), un verbe (pleut, lit), un adjectif (content), un nom (livre). In « Hélas, il pleut. » staan une interjection, un pronom en un verbe."
+    }
+   ]
+  }
+ ],
+ "onthoud": [
+  "Proza, poëzie (sonnet 14 verzen, haïku 3 regels), drama (tragédie, comédie).",
+  "Le narrateur is niet l'auteur.",
+  "Métaphore zonder comme, comparaison met comme.",
+  "Rimes plates aabb, croisées abab, embrassées abba.",
+  "COD zonder voorzetsel, COI met à, attribut na être."
+ ]
+}

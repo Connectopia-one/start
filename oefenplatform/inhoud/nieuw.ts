@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "1 december 2026",
+    titel: "Taalvakken: extra hoofdstukken over literatuur en taal",
+    tekst:
+      "Bij Nederlands, Engels en Frans in Boost doorstroom en Beyond doorstroom staat telkens een nieuw hoofdstuk, vooral handig voor de richting moderne talen. Bij Nederlands leer je in Boost hoe talen familie zijn van elkaar, hoe je met taal iets doet en hoe een tekst vastzit aan zijn tijd, en in Beyond wat literatuur volgens verschillende visies moet doen, wie rond een boek meebeslist en hoe een boek een film wordt. Bij Engels en Frans analyseer je literaire teksten: genres, stijlfiguren, rijm en de verteller. Elk hoofdstuk heeft twee delen van twintig vragen, een pittig hoofdstuk van dertig vragen, een leerbundel, een oefenbundel en een klikbare bundel.",
+    link: { tekst: "Naar Boost doorstroom", href: "/niveaus/boost-doorstroom" },
+  },
+  {
     datum: "30 november 2026",
     titel: "Nieuw vak: Duits in Beyond",
     tekst:
