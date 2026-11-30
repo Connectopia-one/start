@@ -27,6 +27,7 @@ THEMAS = [
     ("betekenis", "Betekenis, beeldspraak en gevoelswaarde"),
     ("verhaal", "Verhalen ontleden: verteller, tijd en ruimte"),
     ("poezie", "Poëzie, drama en literaire stromingen"),
+    ("taalinzicht", "Taalfamilies, taalhandelingen en literatuur in context"),
 ]
 
 _PAK = f"{__package__ + '.' if __package__ else ''}boost_do_nl_themas"

@@ -30,6 +30,7 @@ THEMAS = [
     ("verleden", "De verleden tijden"),
     ("modalen", "De toekomst, de modale hulpwerkwoorden en de gerund"),
     ("zinsbouw", "Zinsbouw, indirecte rede en de passieve vorm"),
+    ("literatuur", "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief"),
 ]
 
 _PAK = f"{__package__ + '.' if __package__ else ''}beyond_en_themas"

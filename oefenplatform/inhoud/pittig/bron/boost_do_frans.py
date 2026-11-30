@@ -27,6 +27,7 @@ THEMAS = [
     ("verleden", "Passé composé, imparfait en plus-que-parfait"),
     ("toekomst", "Futur, conditionnel en subjonctif"),
     ("zinsbouw", "Soorten zinnen, bijzinnen en si-zinnen"),
+    ("literatuur", "Literaire teksten analyseren: genres en stijlfiguren"),
 ]
 
 _PAK = f"{__package__ + '.' if __package__ else ''}boost_do_fr_themas"

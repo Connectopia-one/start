@@ -5237,6 +5237,451 @@
           "uitleg": "Conditional zero: twee keer present simple."
         }
       ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres en stijlfiguren — pittig",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Read the poem.\n\nThe Old Bike\n\nMy rusty red bike sleeps by the wall,\nits silver bell no longer calls.\nIt carried me through rain and sun,\nthrough every race I never won.\n\nNow dust lies on its tired seat,\nlike snow that never knew the street.\nBut when I touch its rusty frame,\nmy childhood whispers out my name.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "The poem has [[*two|three|four]] stanzas.",
+              "uitleg": "Twee strofen van vier regels."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Het rijmschema van elke strofe is [[*aabb|abab|abba]]: gepaard rijm.",
+              "uitleg": "Sun en won, seat en street, frame en name rijmen telkens per twee."
+            },
+            {
+              "type": "sorteren",
+              "vraag": "Welke stijlfiguur zit in dit stukje?",
+              "kolommen": [
+                "personificatie",
+                "vergelijking",
+                "alliteratie"
+              ],
+              "items": [
+                [
+                  "rusty red",
+                  "alliteratie"
+                ],
+                [
+                  "its silver bell no longer calls",
+                  "personificatie"
+                ],
+                [
+                  "like snow that never knew the street",
+                  "vergelijking"
+                ],
+                [
+                  "my childhood whispers out my name",
+                  "personificatie"
+                ]
+              ],
+              "uitleg": "Een bel die roept en een jeugd die fluistert: dingen doen iets menselijks."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het thema van het gedicht?",
+              "opties": [
+                "herinneringen aan je kindertijd",
+                "de prijs van een nieuwe fiets",
+                "een wielerwedstrijd in de regen",
+                "het weer in de winter"
+              ],
+              "antwoord": 0,
+              "uitleg": "De oude fiets roept de jeugd van de ik-figuur op."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over het gedicht?",
+              "rijen": [
+                "De ik-figuur heeft elke wedstrijd gewonnen.",
+                "De fiets wordt beschreven alsof hij leeft.",
+                "Het gedicht bestaat uit strofen van vier regels."
+              ],
+              "antwoord": [
+                false,
+                true,
+                true
+              ],
+              "uitleg": "'every race I never won': hij won er geen enkele."
+            },
+            {
+              "type": "open",
+              "vraag": "Leg uit waarom de dichter de fiets laat 'slapen'.",
+              "antwoord": "Het is een personificatie: de fiets wordt niet meer gebruikt en staat stil, alsof hij slaapt. Zo voelt de fiets als een oude vriend."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Proza, poëzie of drama?",
+          "kolommen": [
+            "proza",
+            "poëzie",
+            "drama"
+          ],
+          "items": [
+            [
+              "a novel",
+              "proza"
+            ],
+            [
+              "a fable",
+              "proza"
+            ],
+            [
+              "a sonnet",
+              "poëzie"
+            ],
+            [
+              "a limerick",
+              "poëzie"
+            ],
+            [
+              "a tragedy",
+              "drama"
+            ],
+            [
+              "a comedy",
+              "drama"
+            ],
+            [
+              "a ballad",
+              "poëzie"
+            ],
+            [
+              "a graphic novel",
+              "proza"
+            ]
+          ],
+          "uitleg": "Drama is toneel, poëzie staat in verzen, proza is verhalende tekst."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Fictie of non-fictie?",
+          "rijen": [
+            "a fairy tale",
+            "an opinion piece",
+            "a detective story",
+            "a newspaper report"
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Fictie is verzonnen.",
+          "kolommen": [
+            "fictie",
+            "non-fictie"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het Engelse begrip aan de betekenis.",
+          "paren": [
+            [
+              "setting",
+              "tijd en ruimte"
+            ],
+            [
+              "plot",
+              "verhaallijn"
+            ],
+            [
+              "theme",
+              "waar het om draait"
+            ],
+            [
+              "character",
+              "personage"
+            ]
+          ],
+          "extra": [
+            "rijmschema"
+          ],
+          "uitleg": "Vier bouwstenen van een verhaal."
+        },
+        {
+          "casus": "Read the text.\n\nMia stared at the empty classroom. Ten years earlier, she had sat in the third row, too shy to speak. Now she was the new teacher. She took a deep breath, but her hands were shaking. Then the door opened, and the first pupil walked in: a small boy who looked exactly as frightened as she felt.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "'Ten years earlier, she had sat in the third row' is een [[*flashback|flashforward|refrein]].",
+              "uitleg": "Het verhaal gaat even terug in de tijd."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welk contrast valt op?",
+              "opties": [
+                "vroeger verlegen leerling, nu leerkracht",
+                "eerst een rijke, dan een arme leerling",
+                "eerst een warme zomer, dan een koude winter",
+                "eerst een oude school, dan een nieuw gebouw"
+              ],
+              "antwoord": 0,
+              "uitleg": "Mia staat nu aan de andere kant van de klas."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Het verhaal wordt verteld door een [[*hij/zij-verteller|ik-verteller|jij-verteller]].",
+              "uitleg": "'She', niet 'I'."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is de wending op het einde?",
+              "opties": [
+                "de eerste leerling is net zo bang als Mia",
+                "Mia besluit toch geen leerkracht te worden",
+                "de klas blijft de hele dag leeg",
+                "Mia herkent haar oude leerkracht"
+              ],
+              "antwoord": 0,
+              "uitleg": "De bange leerkracht ziet zichzelf terug in een bange leerling."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke stijlfiguur is dit?",
+          "kolommen": [
+            "metafoor",
+            "vergelijking",
+            "eufemisme",
+            "overdrijving"
+          ],
+          "items": [
+            [
+              "Life is a rollercoaster.",
+              "metafoor"
+            ],
+            [
+              "She sings like an angel.",
+              "vergelijking"
+            ],
+            [
+              "He is between jobs.",
+              "eufemisme"
+            ],
+            [
+              "This bag weighs a ton!",
+              "overdrijving"
+            ],
+            [
+              "Her smile was pure sunshine.",
+              "metafoor"
+            ]
+          ],
+          "uitleg": "'Like' of 'as' wijst op een vergelijking."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de stijlfiguren?",
+          "rijen": [
+            "'As busy as a bee' is een vergelijking.",
+            "'He passed away' is een overdrijving.",
+            "Bij assonantie herhaal je een klinkerklank.",
+            "Een enjambement is een soort rijmschema."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "'Passed away' is een eufemisme voor sterven."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "'Sally sells sea shells' is een voorbeeld van [[*alliteratie|assonantie|eufemisme]].",
+          "uitleg": "De s keert telkens terug."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een strofe waarin regel 1 en 4 rijmen, en regel 2 en 3, heeft [[*omarmend rijm|gekruist rijm|gepaard rijm]].",
+          "uitleg": "Het schema abba."
+        },
+        {
+          "casus": "Read the stanza.\n\nThe morning light is soft and grey,\nthe city slowly starts to wake,\nthe buses roll along their way,\nand all the sleepy windows shake.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Het rijm in deze strofe is [[*gekruist|gepaard|omarmend]] rijm.",
+              "uitleg": "Grey en way, wake en shake: abab."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de strofe?",
+              "rijen": [
+                "'the city slowly starts to wake' is een personificatie.",
+                "Er staat in deze strofe geen enkel eindrijm.",
+                "Grey en way vormen eindrijm."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Een stad die wakker wordt, doet iets menselijks."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke functie heeft het deel tussen haakjes?",
+          "kolommen": [
+            "lijdend voorwerp",
+            "bepaling van gesteldheid",
+            "naamwoordelijk deel van het gezegde",
+            "voorzetselvoorwerp",
+            "bijwoordelijke bepaling"
+          ],
+          "items": [
+            [
+              "She painted [the door].",
+              "lijdend voorwerp"
+            ],
+            [
+              "She painted the door [green].",
+              "bepaling van gesteldheid"
+            ],
+            [
+              "He became [a doctor].",
+              "naamwoordelijk deel van het gezegde"
+            ],
+            [
+              "They talked [about the film].",
+              "voorzetselvoorwerp"
+            ],
+            [
+              "[Last week] we moved.",
+              "bijwoordelijke bepaling"
+            ]
+          ],
+          "uitleg": "Object, object complement, subject complement, prepositional object en adverbial."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het woord aan de woordsoort.",
+          "paren": [
+            [
+              "Wow!",
+              "interjection"
+            ],
+            [
+              "quickly",
+              "adverb"
+            ],
+            [
+              "and",
+              "conjunction"
+            ],
+            [
+              "under",
+              "preposition"
+            ]
+          ],
+          "extra": [
+            "article"
+          ],
+          "uitleg": "Tussenwerpsel, bijwoord, voegwoord en voorzetsel."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'They named the puppy Max.' Welke functie heeft 'Max'?",
+          "opties": [
+            "bepaling van gesteldheid",
+            "lijdend voorwerp",
+            "naamwoordelijk deel van het gezegde",
+            "meewerkend voorwerp"
+          ],
+          "antwoord": 0,
+          "uitleg": "'Max' zegt iets over 'the puppy' door de handeling: object complement."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de delen van een klassieke verhaallijn in de juiste volgorde.",
+          "opties": [
+            "je leert de personages en de setting kennen",
+            "er ontstaat een probleem",
+            "de spanning stijgt tot een wending",
+            "het verhaal loopt af"
+          ],
+          "uitleg": "De plot loopt van begin over een wending naar een einde."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf een Engelse zin met een personificatie over het weer.",
+          "antwoord": "The angry wind knocked on every door in the street."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom laat een schrijver een spannend verhaal vertellen door een ik-verteller?",
+          "opties": [
+            "je weet niet meer dan de verteller",
+            "je kent de gedachten van iedereen",
+            "je kan het verhaal sneller uitlezen",
+            "je hoort het einde al aan het begin"
+          ],
+          "antwoord": 0,
+          "uitleg": "De lezer zit in het hoofd van één personage en moet mee raden."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over poëzie?",
+          "rijen": [
+            "A stanza is een groep versregels.",
+            "A chorus komt maar één keer voor in een lied.",
+            "Een limerick heeft vijf regels.",
+            "Een sonnet heeft twaalf regels."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Een sonnet telt veertien regels; het refrein keert terug."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "A [[tragedy]] ends badly, a [[comedy]] ends well, and a [[fable]] teaches a lesson with animals.",
+          "extra": [
+            "sonnet",
+            "novella"
+          ],
+          "uitleg": "Drie genres met elk een eigen herkenningsteken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een schrijver zet een dapper en een laf personage naast elkaar. Wat is het effect?",
+          "opties": [
+            "beide worden sterker zichtbaar",
+            "het verhaal krijgt een vast rijmschema",
+            "de lezer kent meteen het einde",
+            "de tijd en plaats worden duidelijker"
+          ],
+          "antwoord": 0,
+          "uitleg": "Contrast laat verschillen opvallen."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een zin die na elke strofe van een lied terugkomt, heet [[*the chorus|the stanza|the plot]].",
+          "uitleg": "Ook wel refrain."
+        },
+        {
+          "type": "open",
+          "vraag": "Leg in het Nederlands uit wat het verschil is tussen plot en theme, met een voorbeeld uit een boek of film die je kent.",
+          "antwoord": "De plot is wat er gebeurt: in een film zoekt een meisje haar verdwenen hond. Het thema is waar het eigenlijk over gaat: vriendschap en niet opgeven."
+        }
+      ]
     }
   ]
 }

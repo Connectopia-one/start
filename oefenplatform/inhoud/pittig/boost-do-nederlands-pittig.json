@@ -5002,6 +5002,499 @@
           "uitleg": "De beginletters van de regels vormen samen het woord."
         }
       ]
+    },
+    {
+      "titel": "Taalfamilies, taalhandelingen en literatuur in context — pittig",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "sorteren",
+          "vraag": "Tot welke taalfamilie behoort deze taal?",
+          "kolommen": [
+            "Germaans",
+            "Romaans",
+            "Slavisch",
+            "Keltisch"
+          ],
+          "items": [
+            [
+              "het Fries",
+              "Germaans"
+            ],
+            [
+              "het Deens",
+              "Germaans"
+            ],
+            [
+              "het Portugees",
+              "Romaans"
+            ],
+            [
+              "het Italiaans",
+              "Romaans"
+            ],
+            [
+              "het Oekraïens",
+              "Slavisch"
+            ],
+            [
+              "het Servo-Kroatisch",
+              "Slavisch"
+            ],
+            [
+              "het Bretoens",
+              "Keltisch"
+            ],
+            [
+              "het Schots-Gaelisch",
+              "Keltisch"
+            ]
+          ],
+          "uitleg": "Germaans, Romaans, Slavisch en Keltisch zijn vier grote taalfamilies in Europa."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over taalverwantschap?",
+          "rijen": [
+            "Het Afrikaans is een Germaanse taal.",
+            "Het Roemeens is een Slavische taal.",
+            "Het Welsh is verwant met het Iers.",
+            "Het Engels is een Romaanse taal."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Roemeens is Romaans, Engels is Germaans."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het woord voor 'huis' aan de taal.",
+          "paren": [
+            [
+              "Haus",
+              "Duits"
+            ],
+            [
+              "house",
+              "Engels"
+            ],
+            [
+              "maison",
+              "Frans"
+            ],
+            [
+              "casa",
+              "Italiaans"
+            ]
+          ],
+          "extra": [
+            "Pools"
+          ],
+          "uitleg": "Haus en house lijken op huis: Germaans. Maison en casa zijn Romaans."
+        },
+        {
+          "casus": "Lees de reeks.\n\nnacht – night – Nacht – nuit – notte",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke woorden komen uit Romaanse talen?",
+              "opties": [
+                "nuit",
+                "notte",
+                "night",
+                "Nacht"
+              ],
+              "antwoord": [
+                0,
+                1
+              ],
+              "uitleg": "Nuit is Frans, notte Italiaans. Night en Nacht zijn Germaans."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De gelijkenis tussen nacht, night en Nacht is een [[*lexicale|syntactische|grammaticale]] gelijkenis.",
+              "uitleg": "Het gaat over de woorden zelf, de woordenschat."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Uit welke taal stammen nuit en notte allebei? Eén woord.",
+              "antwoord": [
+                "Latijn",
+                "het Latijn"
+              ],
+              "uitleg": "Het Latijnse woord is nox."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Staat het werkwoord achter het lijdend voorwerp (SOV) of ervoor (SVO)?",
+          "rijen": [
+            "... dat zij een brief schrijft.",
+            "She writes a letter.",
+            "Elle écrit une lettre.",
+            "... omdat hij de bal trapt."
+          ],
+          "antwoord": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "uitleg": "In een Nederlandse bijzin staat het werkwoord achteraan. Engels en Frans houden SVO.",
+          "kolommen": [
+            "SOV",
+            "SVO"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarin verschilt de woordvolgorde van het Nederlands van die van het Engels en het Frans?",
+          "opties": [
+            "in bijzinnen schuift het werkwoord naar achteren",
+            "het Nederlands heeft geen lijdend voorwerp",
+            "in het Nederlands staat het onderwerp altijd achteraan",
+            "het Nederlands kent geen bijzinnen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Daarom noemt men het Nederlands soms een SOV-taal, en Engels en Frans SVO-talen."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Stemhebbend of stemloos?",
+          "kolommen": [
+            "stemhebbend",
+            "stemloos"
+          ],
+          "items": [
+            [
+              "b",
+              "stemhebbend"
+            ],
+            [
+              "v",
+              "stemhebbend"
+            ],
+            [
+              "z",
+              "stemhebbend"
+            ],
+            [
+              "f",
+              "stemloos"
+            ],
+            [
+              "s",
+              "stemloos"
+            ],
+            [
+              "k",
+              "stemloos"
+            ]
+          ],
+          "uitleg": "Leg je hand op je keel: bij b, v en z voel je trilling."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Het woord 'hond' schrijf je met een d, maar aan het einde spreek je die uit als een [[*t|d|v]].",
+          "uitleg": "Aan het einde van een woord wordt een stemhebbende medeklinker stemloos."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Overgankelijk of onovergankelijk?",
+          "rijen": [
+            "kopen",
+            "lopen",
+            "zien",
+            "sterven",
+            "schrijven"
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Kan je er een lijdend voorwerp bij zetten? Dan is het werkwoord overgankelijk.",
+          "kolommen": [
+            "overgankelijk",
+            "onovergankelijk"
+          ]
+        },
+        {
+          "casus": "Lees de zin.\n\nDe fiets die mijn zus kocht, staat in de gang.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Wat is het antecedent van 'die'? Eén woord.",
+              "antwoord": [
+                "fiets",
+                "de fiets"
+              ],
+              "uitleg": "'Die' verwijst terug naar 'fiets'."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "'die mijn zus kocht' is een [[*betrekkelijke bijzin|hoofdzin|bijwoordelijke bepaling]].",
+              "uitleg": "Een bijzin die begint met een betrekkelijk voornaamwoord."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welk woord is het lijdend voorwerp in de bijzin?",
+              "opties": [
+                "die",
+                "mijn zus",
+                "kocht",
+                "de gang"
+              ],
+              "antwoord": 0,
+              "uitleg": "Mijn zus kocht iets: 'die', en dat is de fiets."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In '... dat ik morgen zal kunnen komen' vormen de werkwoorden achteraan de [[*werkwoordelijke eindgroep|persoonsvorm|bijzin]].",
+          "uitleg": "De werkwoorden achteraan in een bijzin vormen samen de werkwoordelijke eindgroep."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welk aspect van de boodschap staat hier voorop?",
+          "kolommen": [
+            "zakelijk",
+            "expressief",
+            "relationeel",
+            "appellerend"
+          ],
+          "items": [
+            [
+              "De trein vertrekt om 8.12 uur.",
+              "zakelijk"
+            ],
+            [
+              "Ik ben zo blij voor jou!",
+              "expressief"
+            ],
+            [
+              "Beste mevrouw, met alle respect ...",
+              "relationeel"
+            ],
+            [
+              "Schrijf je vandaag nog in!",
+              "appellerend"
+            ]
+          ],
+          "uitleg": "Elke boodschap heeft de vier aspecten, maar meestal valt er één op."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Directe of indirecte taalhandeling?",
+          "rijen": [
+            "Geef me het zout.",
+            "Kan jij aan het zout?",
+            "Het eten is wel wat flauw.",
+            "Ik beloof dat ik op tijd kom."
+          ],
+          "antwoord": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "uitleg": "Bij een indirecte taalhandeling moet de ander je bedoeling raden.",
+          "kolommen": [
+            "direct",
+            "indirect"
+          ]
+        },
+        {
+          "casus": "Lees de situatie.\n\nLina zit op de bus naast een jongen die luid muziek speelt. Ze zegt: 'Wauw, de hele bus kan meegenieten van je muziek.' De jongen glimlacht en zet het geluid nog wat harder.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Lina gebruikt een [[*indirecte|directe|zakelijke]] taalhandeling.",
+              "uitleg": "Ze bedoelt: zet het stiller, maar ze zegt het niet."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom mislukt de communicatie?",
+              "opties": [
+                "de jongen begrijpt haar bedoeling niet",
+                "Lina spreekt geen standaardtaal",
+                "de jongen hoort niets door zijn muziek",
+                "Lina geeft een direct bevel"
+              ],
+              "antwoord": 0,
+              "uitleg": "Het effect komt niet overeen met het doel."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke zin had haar doel beter bereikt, zonder bot te zijn?",
+              "opties": [
+                "Zou je je muziek wat zachter willen zetten?",
+                "Zet die vreselijke herrie nu meteen af!",
+                "Wat is dit toch een mooie, rustige bus.",
+                "Weet jij eigenlijk hoe deze zanger precies heet?"
+              ],
+              "antwoord": 0,
+              "uitleg": "Een beleefde vraag is duidelijk en niet bot."
+            }
+          ]
+        },
+        {
+          "type": "open",
+          "vraag": "Je wil dat je broer de vaatwasser uitlaadt. Schrijf een directe en een indirecte taalhandeling, en leg uit welke je bij hem zou kiezen.",
+          "antwoord": "Direct: 'Laad jij de vaatwasser uit?' Indirect: 'De vaatwasser is klaar, hoor.' Bij mijn broer kies ik de directe, want hij begrijpt hints slecht."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over romantiek en realisme?",
+          "rijen": [
+            "Romantische schrijvers kwamen op voor hun eigen taal en cultuur.",
+            "Het realisme bouwde verder op de fantasie van de romantiek.",
+            "Het nationalisme beïnvloedde de literatuur van de romantiek.",
+            "Realisten beschreven bij voorkeur sprookjeswerelden."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Het realisme was een reactie tegen emotie en fantasie."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Past dit bij de middeleeuwen, de romantiek of het realisme?",
+          "kolommen": [
+            "middeleeuwen",
+            "romantiek",
+            "realisme"
+          ],
+          "items": [
+            [
+              "ridderromans",
+              "middeleeuwen"
+            ],
+            [
+              "abele spelen",
+              "middeleeuwen"
+            ],
+            [
+              "nationalisme",
+              "romantiek"
+            ],
+            [
+              "gevoel en fantasie",
+              "romantiek"
+            ],
+            [
+              "het gewone leven getrouw beschrijven",
+              "realisme"
+            ],
+            [
+              "reactie tegen de romantiek",
+              "realisme"
+            ]
+          ],
+          "uitleg": "Elke stroming hoort bij een eigen tijd en een eigen manier van kijken."
+        },
+        {
+          "casus": "Lees de situatie.\n\nIn een roman denkt de ik-figuur een heel hoofdstuk na over een brief die ze niet durft te openen. In de verfilming zie je haar twee minuten naar de envelop staren, terwijl er zachte pianomuziek klinkt. Haar oom, een nevenpersonage uit het boek, komt in de film niet voor.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom kiest de film voor muziek en een lang beeld van de envelop?",
+              "opties": [
+                "om de gedachten zonder woorden te tonen",
+                "omdat de film de inhoud van de brief wil verbergen",
+                "omdat de oom die muziek speelt",
+                "om de film zo kort mogelijk te maken"
+              ],
+              "antwoord": 0,
+              "uitleg": "Een film kan niet zomaar een hoofdstuk gedachten tonen. Beeld en muziek nemen dat over."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over deze adaptatie?",
+              "rijen": [
+                "De film schrapt een nevenpersonage.",
+                "De film volgt het boek scène per scène.",
+                "Het vertelperspectief van het boek moet de film op een andere manier tonen."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Een adaptatie maakt eigen keuzes."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Een verfilming van een boek is een [[*adaptatie|recensie|samenvatting]].",
+              "uitleg": "Een bewerking naar een ander medium."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom kan een verhaal uit de negentiende eeuw over kinderarbeid vandaag nog relevant zijn?",
+          "opties": [
+            "het doet nadenken over uitbuiting vandaag",
+            "het leert je vooral hoe fabrieken toen precies werkten",
+            "het bewijst dat realisme beter is",
+            "het toont hoe je een roman schrijft"
+          ],
+          "antwoord": 0,
+          "uitleg": "Je legt uit in welke mate een tekst iets zegt over jouw leefwereld of onze samenleving."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet deze stromingen in de juiste volgorde in de tijd.",
+          "opties": [
+            "middeleeuwen",
+            "romantiek",
+            "realisme"
+          ],
+          "uitleg": "De romantiek bloeide in de negentiende eeuw, het realisme reageerde daar later in die eeuw op."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel de taalhandeling aan het voorbeeld.",
+          "paren": [
+            [
+              "beloven",
+              "Ik kom zeker op je feest."
+            ],
+            [
+              "waarschuwen",
+              "Pas op, de trap is glad!"
+            ],
+            [
+              "bedanken",
+              "Merci voor je hulp!"
+            ],
+            [
+              "je verontschuldigen",
+              "Sorry dat ik te laat ben."
+            ]
+          ],
+          "extra": [
+            "Hoe laat is het?"
+          ],
+          "uitleg": "Met taal doe je iets."
+        },
+        {
+          "type": "open",
+          "vraag": "Leg uit waarom 'huis' en 'house' meer op elkaar lijken dan 'huis' en 'maison'.",
+          "antwoord": "Nederlands en Engels zijn allebei Germaanse talen en hebben dezelfde oorsprong. Frans is een Romaanse taal die uit het Latijn komt, dus de woorden verschillen meer."
+        }
+      ]
     }
   ]
 }

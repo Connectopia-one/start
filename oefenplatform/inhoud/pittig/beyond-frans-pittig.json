@@ -4804,6 +4804,406 @@
           "uitleg": "Passief: être + deelwoord, het onderwerp ondergaat de handeling."
         }
       ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "sorteren",
+          "vraag": "Quel genre ?",
+          "kolommen": [
+            "science-fiction",
+            "fantasy",
+            "roman historique",
+            "roman policier"
+          ],
+          "items": [
+            [
+              "Un robot de l'an 2300 veut devenir humain.",
+              "science-fiction"
+            ],
+            [
+              "Une jeune fille découvre qu'elle parle aux dragons.",
+              "fantasy"
+            ],
+            [
+              "Un soldat survit à la bataille de Waterloo en 1815.",
+              "roman historique"
+            ],
+            [
+              "Un inspecteur cherche le voleur d'un tableau.",
+              "roman policier"
+            ]
+          ],
+          "uitleg": "Kijk naar de tijd, de wereld en het probleem in het verhaal."
+        },
+        {
+          "casus": "Lisez le texte de slam.\n\nOn m'a dit de me taire.\nOn m'a dit d'attendre.\nOn m'a dit que mes mots ne valaient rien.\nMais qui décide de la valeur des mots ?\nPas les murs de la classe.\nPas les écrans qui vendent des rêves.\nMoi. Toi. Nous.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "« On m'a dit » drie keer aan het begin is une [[*anaphore|allitération|métonymie]].",
+              "uitleg": "Herhaling aan het begin van de verzen."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "« Mais qui décide de la valeur des mots ? » is een [[*retorische vraag|echte vraag|woordspeling]].",
+              "uitleg": "Het antwoord volgt meteen: Moi. Toi. Nous."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de slamtekst?",
+              "rijen": [
+                "« les écrans qui vendent des rêves » is een personificatie.",
+                "Le slam is bedoeld om luidop gebracht te worden.",
+                "Deze tekst is een roman historique."
+              ],
+              "antwoord": [
+                true,
+                true,
+                false
+              ],
+              "uitleg": "Schermen die iets verkopen, doen iets menselijks."
+            },
+            {
+              "type": "open",
+              "vraag": "Welk denkkader stelt deze slam in vraag? Leg uit in het Nederlands.",
+              "antwoord": "Het idee dat jongeren moeten zwijgen en dat hun woorden niets waard zijn. De slam zegt dat wij zelf bepalen wat onze woorden waard zijn."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke stijlfiguur is dit?",
+          "kolommen": [
+            "anaphore",
+            "métonymie",
+            "paradoxe",
+            "question rhétorique",
+            "jeu de mots"
+          ],
+          "items": [
+            [
+              "Je sais seulement que je ne sais rien.",
+              "paradoxe"
+            ],
+            [
+              "Il a lu tout Victor Hugo.",
+              "métonymie"
+            ],
+            [
+              "Faut-il vraiment le dire ?",
+              "question rhétorique"
+            ],
+            [
+              "Les poissons n'aiment pas l'école, mais ils adorent les bancs.",
+              "jeu de mots"
+            ],
+            [
+              "Rien ne m'arrête. Rien ne me fait peur. Rien ne me fait taire.",
+              "anaphore"
+            ]
+          ],
+          "uitleg": "Un banc is een schoolbank én een school vissen; 'Victor Hugo' staat voor zijn boeken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over personages?",
+          "rijen": [
+            "Le protagoniste is altijd een vriendelijk personage.",
+            "L'antagoniste kan ook een groep of de samenleving zijn.",
+            "Un personnage secondaire kan het verhaal doen kantelen."
+          ],
+          "antwoord": [
+            false,
+            true,
+            true
+          ],
+          "uitleg": "De rol zegt niets over goed of slecht."
+        },
+        {
+          "casus": "Lisez le texte.\n\nInès relisait la lettre pour la troisième fois. Pourquoi son père ne lui avait-il jamais parlé de ce frère ? Elle sentait la colère monter, puis la peur. Dehors, la pluie frappait la fenêtre comme si quelqu'un voulait entrer.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Dit fragment heeft een [[*personele verteller|ik-verteller|verteller in de jij-vorm]].",
+              "uitleg": "Zij-vorm, en je kent enkel wat Inès denkt."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over het fragment met Inès?",
+              "rijen": [
+                "Je kent de gedachten van Inès.",
+                "Je weet wat haar vader denkt.",
+                "« comme si quelqu'un voulait entrer » is een vergelijking."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "'Comme si' maakt er een vergelijking van."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat doet de regen in dit fragment?",
+              "opties": [
+                "hij versterkt de spanning",
+                "hij verklaart het geheim",
+                "hij toont dat het zomer is",
+                "hij is een flashback"
+              ],
+              "antwoord": 0,
+              "uitleg": "De regen klopt alsof er iemand binnen wil: dat maakt het dreigend."
+            },
+            {
+              "type": "open",
+              "vraag": "Herschrijf de eerste zin met een ik-verteller.",
+              "antwoord": "Je relisais la lettre pour la troisième fois."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel de tekstsoort aan de uitleg.",
+          "paren": [
+            [
+              "le slam",
+              "poëzie die je live brengt"
+            ],
+            [
+              "le rap",
+              "tekst op een ritme en een beat"
+            ],
+            [
+              "la chanson",
+              "gezongen tekst met refrein"
+            ],
+            [
+              "le sonnet",
+              "gedicht van veertien verzen"
+            ]
+          ],
+          "extra": [
+            "un article de presse"
+          ],
+          "uitleg": "Ook liedteksten zijn literaire teksten."
+        },
+        {
+          "casus": "Lisez la fable.\n\nLe renard devint roi de la forêt, parce qu'il parlait mieux que tous les autres. Au début, il partageait les fruits. Mais chaque hiver, sa réserve grandissait et les autres maigrissaient. Quand un jeune lapin demanda pourquoi, le renard sourit : « Parce que je parle pour vous tous. »",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom noem je deze fabel gelaagd?",
+              "opties": [
+                "ze gaat ook over macht bij mensen",
+                "ze heeft veel moeilijke woorden",
+                "ze telt veel korte alinea's",
+                "ze bestaat tegelijk in twee verschillende talen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Onder het dierenverhaal ligt een laag over leiders en macht."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over la fable du renard?",
+              "rijen": [
+                "Le renard is de antagonist voor de andere dieren.",
+                "La fable is non-fictie.",
+                "De tekst geeft kritiek op leiders die hun macht misbruiken."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "De vos 'spreekt voor iedereen', maar vult vooral zijn eigen voorraad."
+            },
+            {
+              "type": "open",
+              "vraag": "Wat zegt deze fabel over onze samenleving?",
+              "antwoord": "Dat mooie woorden niet genoeg zijn: wie goed praat, is niet altijd eerlijk. Je moet leiders beoordelen op wat ze doen."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welk rijm hebben deze eindwoorden?",
+          "rijen": [
+            "soleil / pareil / chanson / maison",
+            "lune / rêve / dune / trêve",
+            "jour / nuit / bruit / amour"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "aabb, abab en abba.",
+          "kolommen": [
+            "rimes plates",
+            "rimes croisées",
+            "rimes embrassées"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "« La nuit, la pluie luit sur la rue » heeft rijm binnen één vers: une [[*rime intérieure|rime plate|rime croisée]].",
+          "uitleg": "Nuit, pluie en luit rijmen in hetzelfde vers."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Allitération of assonance?",
+          "kolommen": [
+            "allitération",
+            "assonance"
+          ],
+          "items": [
+            [
+              "Si six scies scient six cyprès",
+              "allitération"
+            ],
+            [
+              "le vent violent vole",
+              "allitération"
+            ],
+            [
+              "une plume brune",
+              "assonance"
+            ],
+            [
+              "Ah, la vague à l'âme",
+              "assonance"
+            ]
+          ],
+          "uitleg": "Allitération herhaalt medeklinkers, assonance klinkers."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf een Franse anafoor van drie zinnen over de vakantie.",
+          "antwoord": "Je veux dormir. Je veux nager. Je veux tout oublier."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over literatuurbeleving?",
+          "rijen": [
+            "Je mag een roman saai vinden, als je uitlegt waarom.",
+            "Fictie moet precies de werkelijkheid tonen.",
+            "Je kan het oneens zijn met une critique.",
+            "Een tekst uit 1850 zegt niets over vandaag."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Je bespreekt relevantie, realiteit en denkkaders."
+        },
+        {
+          "casus": "Lisez la critique.\n\n« La ville sans nuit » est un roman étonnant. L'auteure imagine Paris en 2150, où le soleil ne se couche jamais. L'idée est brillante, mais le rythme est lent et les personnages secondaires restent flous. Une lecture qui fait réfléchir, malgré ses défauts.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Het genre van dit boek is [[*la science-fiction|le roman historique|le roman policier]].",
+              "uitleg": "Parijs in 2150 waar de zon nooit ondergaat."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Wat vindt de recensent?",
+              "rijen": [
+                "l'idée",
+                "le rythme",
+                "les personnages secondaires",
+                "la réflexion"
+              ],
+              "antwoord": [
+                0,
+                1,
+                1,
+                0
+              ],
+              "uitleg": "Brillant idee, maar traag en vaag.",
+              "kolommen": [
+                "positief",
+                "negatief"
+              ]
+            },
+            {
+              "type": "open",
+              "vraag": "Zou jij dit boek lezen na deze critique? Onderbouw je antwoord.",
+              "antwoord": "Ja, want het idee van een stad zonder nacht spreekt me aan, en een traag ritme stoort me minder als het boek doet nadenken."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« L'Élysée a réagi hier soir. » Wat zit hierin?",
+          "opties": [
+            "une métonymie",
+            "une anaphore",
+            "un paradoxe",
+            "un jeu de mots"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het paleis staat voor de Franse president."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "« Plus je cours, moins j'avance » is un [[*paradoxe|euphémisme|jeu de mots]].",
+          "uitleg": "Tegenstrijdig, maar toch herkenbaar."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "In welke volgorde analyseer je een chanson?",
+          "opties": [
+            "de tekst helemaal beluisteren of lezen",
+            "refrein en strofen bekijken",
+            "beelden en klankfiguren zoeken",
+            "verwoorden wat de tekst met je doet"
+          ],
+          "uitleg": "Van het geheel naar de details, en dan naar je eigen beleving."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom werkt een rappeur vaak met binnenrijm en woordspelingen?",
+          "opties": [
+            "de tekst moet klinken op het ritme",
+            "rap mag geen eindrijm hebben",
+            "het publiek leest de tekst stil op papier mee",
+            "zo wordt de tekst een sonnet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Klank en spel met woorden maken de tekst sterk op een beat."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "« Il s'est éteint paisiblement » voor iemand die gestorven is, is un [[*euphémisme|paradoxe|jeu de mots]].",
+          "uitleg": "Een zachtere manier om over de dood te spreken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de verteller?",
+          "rijen": [
+            "Un narrateur personnel vertelt in de derde persoon.",
+            "Une narratrice is altijd de schrijfster zelf.",
+            "Bij een ik-verteller kan de lezer misleid worden."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true
+          ],
+          "uitleg": "De verteller is een stem in het verhaal, niet de auteur."
+        },
+        {
+          "type": "open",
+          "vraag": "Leg uit wat gelaagdheid is, met een voorbeeld uit een Franstalig lied, boek of film.",
+          "antwoord": "Een tekst heeft meer dan één betekenislaag. Een fabel van La Fontaine over dieren gaat eigenlijk over mensen en macht."
+        }
+      ]
     }
   ]
 }

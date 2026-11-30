@@ -9132,6 +9132,438 @@
           "antwoord": "Standpunt: ik ben tegen een verplichting, wel voor aanmoediging. Argument 1: wie verplicht wordt, doet het met minder inzet. Argument 2: niet iedereen kan een jaar missen, bijvoorbeeld wie moet werken. Vraag: \"Hoe zou jij ervoor zorgen dat jongeren het graag doen?\""
         }
       ]
+    },
+    {
+      "titel": "Visies op literatuur, het literaire bedrijf en adaptaties — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "sorteren",
+          "vraag": "Welke visie op literatuur spreekt hier?",
+          "kolommen": [
+            "l'art pour l'art",
+            "engagement",
+            "entertainment",
+            "identiteitsontwikkeling"
+          ],
+          "items": [
+            [
+              "Een gedicht moet enkel mooi zijn, niets meer.",
+              "l'art pour l'art"
+            ],
+            [
+              "Mijn roman moet de lezer wakker schudden over armoede.",
+              "engagement"
+            ],
+            [
+              "Ik schrijf thrillers waarbij je even alles vergeet.",
+              "entertainment"
+            ],
+            [
+              "Wie dit boek leest, leert zichzelf beter kennen.",
+              "identiteitsontwikkeling"
+            ],
+            [
+              "Boeken moeten gewone mensen ontwikkelen en vormen.",
+              "engagement"
+            ]
+          ],
+          "uitleg": "Volksverheffing is een vorm van engagement."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de visies op literatuur?",
+          "rijen": [
+            "Volksverheffing is een vorm van engagement.",
+            "Autonome literatuur wil vooral de samenleving veranderen.",
+            "Eén werk kan meer dan één functie hebben.",
+            "Ontspanning is geen echte functie van literatuur."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Een spannende roman kan ontspannen én een boodschap hebben."
+        },
+        {
+          "casus": "Lees het fragment uit een verzonnen voorwoord.\n\n'Wie dit boek opent, vindt geen les en geen boodschap. Ik heb niet geschreven om iemand te verbeteren of om in de krant te komen. Ik wilde alleen dat elke zin zo zuiver mogelijk klonk, zoals een glas dat je met een natte vinger laat zingen.'",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "De schrijver verdedigt de [[*autonomie van het werk|geëngageerde literatuur|volksverheffing]].",
+              "uitleg": "Het werk staat op zichzelf en hoeft nergens nuttig voor te zijn."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welke Franse uitdrukking vat deze visie samen?",
+              "antwoord": [
+                "l'art pour l'art",
+                "art pour l'art",
+                "kunst om de kunst"
+              ],
+              "uitleg": "L'art pour l'art: kunst om de kunst."
+            },
+            {
+              "type": "open",
+              "vraag": "Bedenk één zin die deze schrijver nooit zou schrijven, en leg uit waarom.",
+              "antwoord": "'Met dit boek wil ik jongeren leren zuinig te leven.' Dat is een boodschap voor de samenleving, en de schrijver wil net geen les geven."
+            }
+          ]
+        },
+        {
+          "casus": "Lees de tekst.\n\nIn de eerste helft van de twintigste eeuw volgden oorlogen, crisissen en snelle uitvindingen elkaar op. Veel schrijvers vonden dat je de werkelijkheid niet langer rustig van begin tot einde kon navertellen, zoals de realisten deden. Hun verhalen springen in de tijd, tonen versnipperde gedachten en laten de lezer met vragen achter.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "De tekst beschrijft de achtergrond van het [[*modernisme|realisme|nationalisme]].",
+              "uitleg": "Onrust, crisis en oorlogsdreiging vormen de achtergrond van het modernisme."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit volgens de tekst?",
+              "rijen": [
+                "Modernisten breken met de manier van vertellen van het realisme.",
+                "Modernistische verhalen lopen altijd netjes in chronologische volgorde.",
+                "Onrust in de samenleving kleurt de literatuur."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "De tijdsgeest laat sporen na in de vorm van het verhaal."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke vraag past bij deze schrijvers?",
+              "opties": [
+                "Kunnen we de wereld nog wel kennen?",
+                "Hoe verkopen we zo veel mogelijk boeken?",
+                "Hoe schrijf je een correct sonnet?",
+                "Waarom is ons land het mooiste?"
+              ],
+              "antwoord": 0,
+              "uitleg": "Ze vragen zich af of het mogelijk is om de wereld te kennen."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het begrip aan de uitleg.",
+          "paren": [
+            [
+              "receptie",
+              "hoe een werk ontvangen wordt"
+            ],
+            [
+              "tijdsgeest",
+              "de denkwijze van een periode"
+            ],
+            [
+              "engagement",
+              "literatuur die wil veranderen"
+            ],
+            [
+              "autonomie",
+              "het werk staat op zichzelf"
+            ]
+          ],
+          "extra": [
+            "de prijs van een boek"
+          ],
+          "uitleg": "Vier begrippen om over literatuur in zijn context te spreken."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort dit bij het literaire bedrijf of bij de tekst zelf?",
+          "kolommen": [
+            "literair bedrijf",
+            "tekst zelf"
+          ],
+          "items": [
+            [
+              "uitgeverij",
+              "literair bedrijf"
+            ],
+            [
+              "recensent",
+              "literair bedrijf"
+            ],
+            [
+              "literaire prijs",
+              "literair bedrijf"
+            ],
+            [
+              "rijmschema",
+              "tekst zelf"
+            ],
+            [
+              "vertelperspectief",
+              "tekst zelf"
+            ],
+            [
+              "bibliotheek",
+              "literair bedrijf"
+            ],
+            [
+              "boekenbeurs",
+              "literair bedrijf"
+            ],
+            [
+              "metafoor",
+              "tekst zelf"
+            ]
+          ],
+          "uitleg": "Het literaire bedrijf zijn de mensen en organisaties rond het boek."
+        },
+        {
+          "casus": "Lees de verzonnen recensie.\n\n'Met haar tweede roman bewijst de schrijfster dat ze meer kan dan één succes. Toch stoort de traagheid van het middendeel: honderd bladzijden lang gebeurt er nauwelijks iets. Wie doorzet, wordt beloond met een slot dat lang blijft nazinderen. Drie sterren.'",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Deze tekst is een [[*recensie|samenvatting|adaptatie]].",
+              "uitleg": "Een onderbouwd oordeel over een boek."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Wat vindt de recensent?",
+              "rijen": [
+                "het slot",
+                "het middendeel",
+                "haar talent"
+              ],
+              "antwoord": [
+                0,
+                1,
+                0
+              ],
+              "uitleg": "Een goede recensie weegt sterke en zwakke punten.",
+              "kolommen": [
+                "positief",
+                "negatief"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke invloed kan deze recensie hebben?",
+              "opties": [
+                "lezers twijfelen of het boek iets voor hen is",
+                "het boek mag niet meer verkocht worden",
+                "de schrijfster moet het slot van haar boek herschrijven",
+                "de bibliotheek mag het boek niet aankopen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Recensenten bepalen mee hoe lezers naar een boek kijken."
+            },
+            {
+              "type": "open",
+              "vraag": "Zou jij dit boek lezen? Onderbouw je antwoord met wat de recensent schrijft.",
+              "antwoord": "Ja, want ik hou van een sterk slot en ik vind een traag middendeel niet erg als het einde de moeite is."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over het literaire bedrijf?",
+          "rijen": [
+            "Een literaire prijs zorgt vaak voor meer verkoop.",
+            "Literatuurwetenschappers staan buiten het literaire bedrijf.",
+            "Lezers op sociale media kunnen een boek populair maken.",
+            "Een uitgeverij beslist niet welke manuscripten een boek worden."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Uitgevers kiezen, recensenten oordelen, prijzen zetten in de kijker, lezers delen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een uitgeverij weigert een manuscript omdat het 'moeilijk zal verkopen'. Wat toont dat?",
+          "opties": [
+            "het bedrijf bepaalt mee welke boeken verschijnen",
+            "recensenten hebben het boek al helemaal afgekraakt in de krant",
+            "de schrijver heeft het boek nooit afgewerkt",
+            "bibliotheken kiezen welke boeken gedrukt worden"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het literaire bedrijf heeft invloed op wat lezers te zien krijgen."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Een [[recensent]] schrijft een oordeel in de krant, een [[uitgeverij]] kiest en verspreidt boeken, en een [[bibliotheek]] leent ze uit.",
+          "extra": [
+            "vertaler",
+            "drukkerij"
+          ],
+          "uitleg": "Drie spelers uit het literaire bedrijf."
+        },
+        {
+          "casus": "Lees de situatie.\n\nEen roman over een jongen die uit zijn land vlucht, wordt een graphic novel. De ik-verteller uit het boek verdwijnt: in de graphic novel zie je de jongen van buitenaf, en zijn gedachten staan in kleine tekstvakken. Het open einde van de roman wordt een hoopvol slotbeeld.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Welke keuze maakte de maker van de graphic novel?",
+              "rijen": [
+                "de gedachten in tekstvakken zetten",
+                "het einde hoopvoller maken",
+                "de ik-verteller behouden zoals in het boek"
+              ],
+              "antwoord": [
+                true,
+                true,
+                false
+              ],
+              "uitleg": "De jongen wordt van buitenaf getoond."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Als een open einde wordt ingevuld, verandert de [[*betekenis|lengte|titel]] van het verhaal.",
+              "uitleg": "De lezer mag niet meer zelf kiezen hoe het afloopt."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom zou de maker het einde hoopvoller maken?",
+              "opties": [
+                "om jonge lezers wat hoop te geven",
+                "omdat een strip nooit open mag eindigen",
+                "omdat de uitgeverij het slot kwijt was",
+                "omdat de schrijver het boek niet afmaakte"
+              ],
+              "antwoord": 0,
+              "uitleg": "Een ander medium en een ander publiek vragen soms andere keuzes."
+            },
+            {
+              "type": "open",
+              "vraag": "Wat verlies je en wat win je als de ik-verteller in een beeldverhaal verdwijnt?",
+              "antwoord": "Je verliest de stem van binnenuit en een deel van zijn gedachten. Je wint beelden: je ziet zijn gezicht, de plaatsen en de mensen rond hem."
+            }
+          ]
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de weg van een boek in een logische volgorde.",
+          "opties": [
+            "de schrijver levert een manuscript",
+            "de uitgeverij kiest en verzorgt het",
+            "het boek wordt gedrukt en verspreid",
+            "recensenten bespreken het boek"
+          ],
+          "uitleg": "Pas als een boek verschenen is, kunnen recensenten het bespreken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is dit een adaptatie?",
+          "rijen": [
+            "een verfilming van een roman",
+            "een musical naar een sprookje",
+            "een recensie van een roman",
+            "een samenvatting op een leeswebsite"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Een adaptatie is een nieuwe bewerking in een ander medium."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een boek uit 1960 wordt vandaag heel anders gelezen dan toen. Wat onderzoek je als je dat bestudeert?",
+          "opties": [
+            "de receptie",
+            "de adaptatie",
+            "de autonomie",
+            "de uitgave"
+          ],
+          "antwoord": 0,
+          "uitleg": "Receptie: hoe een werk ontvangen wordt, en hoe dat verandert."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wie vindt dat literatuur gewone mensen moet opvoeden, verdedigt [[*volksverheffing|l'art pour l'art|entertainment]].",
+          "uitleg": "Volksverheffing: het volk ontwikkelen via lezen."
+        },
+        {
+          "type": "open",
+          "vraag": "Kies een boek of film die je kent. Welke functie van literatuur past erbij? Leg uit met een voorbeeld.",
+          "antwoord": "De film over een meisje dat uit de kast komt, past bij identiteitsontwikkeling: kijkers herkennen zich in haar twijfels."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Waar hoort dit bij?",
+          "kolommen": [
+            "visie op literatuur",
+            "literair bedrijf",
+            "adaptatie"
+          ],
+          "items": [
+            [
+              "engagement",
+              "visie op literatuur"
+            ],
+            [
+              "literaire prijs",
+              "literair bedrijf"
+            ],
+            [
+              "verfilming",
+              "adaptatie"
+            ],
+            [
+              "l'art pour l'art",
+              "visie op literatuur"
+            ],
+            [
+              "boekenbeurs",
+              "literair bedrijf"
+            ],
+            [
+              "theaterbewerking",
+              "adaptatie"
+            ]
+          ],
+          "uitleg": "Drie manieren om naar literatuur buiten de tekst te kijken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over receptie en tijdsgeest?",
+          "rijen": [
+            "De ontvangst van een boek kan veranderen in de loop van de tijd.",
+            "Een boek dat slecht ontvangen werd, blijft voor altijd onbelangrijk.",
+            "Een tekst kan bestaande denkkaders in vraag stellen."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Wat in de ene tijd schokt, kan later een klassieker worden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom hoort een filmpje van een lezer die boeken aanraadt bij het literaire bedrijf?",
+          "opties": [
+            "het beïnvloedt welke boeken gelezen worden",
+            "het is een adaptatie van een roman",
+            "het vervangt de uitgeverij en de boekhandel helemaal",
+            "het is een vorm van l'art pour l'art"
+          ],
+          "antwoord": 0,
+          "uitleg": "Sociale media zijn een nieuwe speler in het literaire bedrijf."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een film waarin je de gedachten van de ik-figuur hoort over de beelden heen, gebruikt een [[*voice-over|refrein|recensie]].",
+          "uitleg": "Zo neemt de film het vertelperspectief van het boek over."
+        }
+      ]
     }
   ]
 }

@@ -27,6 +27,7 @@ THEMAS = [
     ("verleden", "De verleden en de toekomende tijden"),
     ("modalen", "Modal auxiliaries, imperative en infinitive"),
     ("zinsbouw", "Zinsdelen, soorten zinnen en bijzinnen"),
+    ("literatuur", "Literaire teksten analyseren: genres en stijlfiguren"),
 ]
 
 _PAK = f"{__package__ + '.' if __package__ else ''}boost_en_themas"

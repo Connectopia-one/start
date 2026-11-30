@@ -29,6 +29,7 @@ THEMAS = [
     ("verleden", "De verleden tijden en de accord van het deelwoord"),
     ("wijzen", "Futur, conditionnel, subjonctif en de gérondif"),
     ("zinsbouw", "Zinsbouw, indirecte rede en de passieve zin"),
+    ("stijlfiguren", "Literaire teksten analyseren: genres, stijlfiguren en vertelperspectief"),
 ]
 
 _PAK = f"{__package__ + '.' if __package__ else ''}beyond_fr_themas"

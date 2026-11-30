@@ -5259,6 +5259,451 @@
           "uitleg": "Na een ontkenning wordt du gewoon de."
         }
       ]
+    },
+    {
+      "titel": "Literaire teksten analyseren: genres en stijlfiguren — pittig",
+      "niveau": "boost-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lisez le poème.\n\nLa mer\n\nLa mer chante doucement le soir,\nelle berce les bateaux du port.\nSes vagues sont comme des miroirs\nqui gardent la lumière d'or.\n\nMais quand le vent se met en colère,\nla mer devient un loup qui gronde.\nElle avale les cris de la terre\net fait trembler le bout du monde.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Le poème compte [[*deux|trois|quatre]] strophes.",
+              "uitleg": "Twee strofen van vier verzen."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Het rijmschema is [[*abab|aabb|abba]]: rimes croisées.",
+              "uitleg": "Soir en miroirs, port en or: de rijmen wisselen af."
+            },
+            {
+              "type": "sorteren",
+              "vraag": "Welke stijlfiguur zit in dit stukje?",
+              "kolommen": [
+                "personificatie",
+                "vergelijking",
+                "metafoor",
+                "overdrijving"
+              ],
+              "items": [
+                [
+                  "La mer chante doucement le soir",
+                  "personificatie"
+                ],
+                [
+                  "comme des miroirs",
+                  "vergelijking"
+                ],
+                [
+                  "la mer devient un loup qui gronde",
+                  "metafoor"
+                ],
+                [
+                  "fait trembler le bout du monde",
+                  "overdrijving"
+                ],
+                [
+                  "quand le vent se met en colère",
+                  "personificatie"
+                ]
+              ],
+              "uitleg": "Met 'comme' is het een vergelijking, zonder 'comme' een metafoor."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welk contrast bouwt het gedicht op?",
+              "opties": [
+                "een rustige en een woeste zee",
+                "een arme en een rijke visser",
+                "de lente en de herfst",
+                "een drukke grote stad en een stil dorp"
+              ],
+              "antwoord": 0,
+              "uitleg": "Strofe 1 is zacht, strofe 2 is wild."
+            },
+            {
+              "type": "open",
+              "vraag": "Leg uit waarom de dichter de zee een wolf noemt.",
+              "antwoord": "Bij storm wordt de zee gevaarlijk en wild, zoals een wolf die gromt. De metafoor maakt de zee dreigend."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Proza, poëzie of drama?",
+          "kolommen": [
+            "proza",
+            "poëzie",
+            "drama"
+          ],
+          "items": [
+            [
+              "un roman",
+              "proza"
+            ],
+            [
+              "une nouvelle",
+              "proza"
+            ],
+            [
+              "un conte",
+              "proza"
+            ],
+            [
+              "un sonnet",
+              "poëzie"
+            ],
+            [
+              "un haïku",
+              "poëzie"
+            ],
+            [
+              "une tragédie",
+              "drama"
+            ],
+            [
+              "une comédie",
+              "drama"
+            ]
+          ],
+          "uitleg": "Drama is toneel, poëzie staat in verzen."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel het Franse begrip aan de betekenis.",
+          "paren": [
+            [
+              "le personnage principal",
+              "hoofdpersonage"
+            ],
+            [
+              "le narrateur",
+              "verteller"
+            ],
+            [
+              "le cadre",
+              "tijd en ruimte"
+            ],
+            [
+              "le thème",
+              "waar het om draait"
+            ]
+          ],
+          "extra": [
+            "refrein"
+          ],
+          "uitleg": "Bouwstenen van een verhaal."
+        },
+        {
+          "casus": "Lisez le texte.\n\nLéa regardait la vieille maison. Quand elle était petite, elle y passait tous ses étés avec sa grand-mère. Aujourd'hui, les volets étaient fermés et le jardin était sauvage. Elle poussa la porte. Sur la table de la cuisine, une lettre l'attendait, avec son nom écrit à la main.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "« Quand elle était petite, elle y passait tous ses étés » is een [[*flashback|flashforward|refrein]].",
+              "uitleg": "Het verhaal gaat terug naar haar kindertijd."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Het verhaal wordt verteld door een [[*zij-verteller|ik-verteller|jij-verteller]].",
+              "uitleg": "'Elle', niet 'je'."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke spanning brengt het slot?",
+              "opties": [
+                "een brief met haar naam wacht op haar",
+                "de grootmoeder doet de deur open",
+                "Léa verkoopt meteen het huis",
+                "de tuin blijkt al die jaren netjes onderhouden"
+              ],
+              "antwoord": 0,
+              "uitleg": "Wie schreef de brief? De lezer wil verder lezen."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over het verhaal van Léa?",
+              "rijen": [
+                "Het verhaal gaat even terug naar het verleden.",
+                "Het huis is goed onderhouden.",
+                "Le cadre is een oud huis met een tuin."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Gesloten luiken en een wilde tuin: het huis is verlaten."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke stijlfiguur is dit?",
+          "kolommen": [
+            "metafoor",
+            "vergelijking",
+            "eufemisme",
+            "overdrijving"
+          ],
+          "items": [
+            [
+              "Il est doux comme un agneau.",
+              "vergelijking"
+            ],
+            [
+              "Cet homme est un ours.",
+              "metafoor"
+            ],
+            [
+              "Il est parti pour un monde meilleur.",
+              "eufemisme"
+            ],
+            [
+              "Je meurs de faim !",
+              "overdrijving"
+            ],
+            [
+              "Elle est belle comme le jour.",
+              "vergelijking"
+            ]
+          ],
+          "uitleg": "'Comme' wijst op een vergelijking."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over deze Franse stijlfiguren?",
+          "rijen": [
+            "« Les feuilles dansent dans le vent » is een personificatie.",
+            "Bij een vergelijking staat er een woord als « comme ».",
+            "« Il est un peu fort » in plaats van « hij is dik » is een overdrijving.",
+            "Assonantie herhaalt een medeklinker."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "« Un peu fort » verzacht: een eufemisme. Assonantie herhaalt een klinker."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "« Le vieux vin vient de Vienne » is een voorbeeld van [[*alliteratie|assonantie|eufemisme]].",
+          "uitleg": "De v keert telkens terug."
+        },
+        {
+          "casus": "Lisez la strophe.\n\nDans la forêt, sous les grands arbres,\nle silence a posé ses mains,\net les vieux troncs, comme du marbre,\nregardent passer les chemins.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Het rijm in deze strofe zijn [[*rimes croisées|rimes plates|rimes embrassées]].",
+              "uitleg": "Arbres en marbre, mains en chemins: abab."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de strofe in het bos?",
+              "rijen": [
+                "« le silence a posé ses mains » is een personificatie.",
+                "« comme du marbre » is een metafoor.",
+                "Arbres en marbre vormen eindrijm."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Met 'comme' is het een vergelijking."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke sfeer roept de strofe op?",
+              "opties": [
+                "rust en stilte",
+                "drukte en lawaai",
+                "vrolijkheid en feest",
+                "angst en geweld"
+              ],
+              "antwoord": 0,
+              "uitleg": "Stilte, grote bomen en trage beelden."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Rimes plates, croisées of embrassées?",
+          "rijen": [
+            "aabb",
+            "abab",
+            "abba"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Gepaard, gekruist en omarmend rijm.",
+          "kolommen": [
+            "plates",
+            "croisées",
+            "embrassées"
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke functie heeft het deel tussen haakjes?",
+          "kolommen": [
+            "sujet",
+            "COD",
+            "COI",
+            "attribut du sujet",
+            "complément circonstanciel"
+          ],
+          "items": [
+            [
+              "[Mon frère] joue au foot.",
+              "sujet"
+            ],
+            [
+              "Il mange [une pomme].",
+              "COD"
+            ],
+            [
+              "Elle écrit [à son amie].",
+              "COI"
+            ],
+            [
+              "Tu sembles [fatigué].",
+              "attribut du sujet"
+            ],
+            [
+              "Nous partons [ce soir].",
+              "complément circonstanciel"
+            ]
+          ],
+          "uitleg": "Wie doet het, wat, aan wie, hoe is het onderwerp, en wanneer of waar."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "« Je lui donne un cadeau. » Welke functie heeft « lui »?",
+          "opties": [
+            "COI",
+            "COD",
+            "sujet",
+            "attribut du sujet"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ik geef aan hem: lui is een COI. Un cadeau is het COD."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "« Aïe ! Ça fait mal ! » « Aïe » is une [[*interjection|préposition|conjonction]].",
+          "uitleg": "Een tussenwerpsel drukt een gevoel uit."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Frans een zin met een vergelijking over je school.",
+          "antwoord": "Mon école est grande comme une petite ville."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom zegt iemand « elle n'est plus toute jeune » in plaats van « elle est vieille »?",
+          "opties": [
+            "om het beleefder en zachter te zeggen",
+            "om het grappiger en harder te maken",
+            "omdat 'vieille' geen Frans woord is",
+            "om een rijm te maken met het woord 'jeune'"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een eufemisme verzacht een onaangename boodschap."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Une [[tragédie]] finit mal, une [[comédie]] fait rire, et une [[fable]] donne une leçon avec des animaux.",
+          "extra": [
+            "sonnet",
+            "nouvelle"
+          ],
+          "uitleg": "Drie genres met elk een eigen herkenningsteken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over haïku, sonnet en strofe?",
+          "rijen": [
+            "Un haïku telt drie korte regels.",
+            "Un sonnet telt twaalf verzen.",
+            "Une strophe is een groep verzen.",
+            "Un refrain komt maar één keer voor."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Een sonnet telt veertien verzen; een refrein keert terug."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een schrijver laat een detectiveverhaal vertellen door « je ». Wat is het effect?",
+          "opties": [
+            "je weet niet meer dan de verteller",
+            "je kent alle gedachten van iedereen",
+            "het verhaal heeft geen hoofdpersonage",
+            "de lezer kent het einde al"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een ik-verteller laat je mee raden."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel de stijlfiguur aan de uitleg.",
+          "paren": [
+            [
+              "métaphore",
+              "beeld zonder comme"
+            ],
+            [
+              "comparaison",
+              "beeld met comme"
+            ],
+            [
+              "euphémisme",
+              "iets zachter zeggen"
+            ],
+            [
+              "hyperbole",
+              "iets overdrijven"
+            ]
+          ],
+          "extra": [
+            "rijm binnen één vers"
+          ],
+          "uitleg": "Vier stijlfiguren met hun Franse naam."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de delen van een verhaal in de juiste volgorde.",
+          "opties": [
+            "la situation initiale",
+            "l'élément perturbateur",
+            "les péripéties",
+            "le dénouement"
+          ],
+          "uitleg": "Begin, een probleem, gebeurtenissen en wendingen, en de afloop."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een groep van vier verzen in een gedicht noem je une [[*strophe|rime|scène]].",
+          "uitleg": "Une strophe."
+        },
+        {
+          "type": "open",
+          "vraag": "Leg in het Nederlands uit wat een enjambement is en waarom een dichter het gebruikt.",
+          "antwoord": "De zin loopt door over het einde van het vers naar het volgende. Zo trekt de dichter je verder of zet hij een woord in de verf."
+        }
+      ]
     }
   ]
 }

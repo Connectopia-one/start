@@ -38,6 +38,7 @@ THEMAS = [
     ("semantiek", "Semantiek: betekenisrelaties, gevoelswaarde en herkomst"),
     ("schrijven", "Schrijven en schriftelijke interactie"),
     ("spreken", "Spreken en gesprekken voeren"),
+    ("literatuurvisies", "Visies op literatuur, het literaire bedrijf en adaptaties"),
 ]
 
 _PAK = f"{__package__ + '.' if __package__ else ''}beyond_nederlands_themas"
