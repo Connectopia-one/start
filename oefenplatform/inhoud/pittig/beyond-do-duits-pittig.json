@@ -1,0 +1,4529 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Een Duitse tekst lezen: onderwerp, hoofdgedachte en hoofdpunten — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lies den Text.\n\nEhrenamt: Jugendliche helfen mit\n\nIn Deutschland engagieren sich fast ein Drittel der Jugendlichen ehrenamtlich, zum Beispiel im Sportverein, bei der Feuerwehr oder in einem Altenheim. Sie bekommen dafür kein Geld. Trotzdem lohnt es sich, sagen viele: Man lernt neue Menschen kennen, übernimmt Verantwortung und sammelt Erfahrungen für den späteren Beruf. Manche Firmen achten bei einer Bewerbung sogar darauf. Kritiker warnen aber, dass Schülerinnen und Schüler neben Schule und Ehrenamt auch genug Zeit zum Ausruhen brauchen.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is de hoofdgedachte van de tekst?",
+              "opties": [
+                "Vrijwilligerswerk levert jongeren veel op, al moeten ze ook rust nemen.",
+                "Jongeren worden voor hun werk bij de brandweer en in de sportclub goed betaald.",
+                "Bedrijven nemen voortaan enkel nog jongeren aan die al vrijwilligerswerk deden.",
+                "Een derde van de jongeren werkt in een rusthuis."
+              ],
+              "antwoord": 0,
+              "uitleg": "De tekst noemt de voordelen (lohnt sich) en sluit af met een waarschuwing (Kritiker warnen aber). Bedrijven letten er soms op, maar dat is niet de hoofdzaak."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Staat dit in de tekst?",
+              "rijen": [
+                "Vrijwilligers krijgen een kleine vergoeding.",
+                "Je leert verantwoordelijkheid opnemen.",
+                "Sommige bedrijven kijken naar vrijwilligerswerk als je solliciteert.",
+                "Alle jongeren doen aan vrijwilligerswerk."
+              ],
+              "antwoord": [
+                false,
+                true,
+                true,
+                false
+              ],
+              "uitleg": "Sie bekommen kein Geld. Fast ein Drittel, dus ongeveer een op drie, niet iedereen."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Het woord ehrenamtlich betekent [[*zonder loon, als vrijwilliger|als betaalde studentenjob|enkel tijdens de vakantie]].",
+              "uitleg": "Ehrenamt: werk uit eer, niet voor geld. Sie bekommen dafür kein Geld."
+            }
+          ]
+        },
+        {
+          "casus": "Lies den Leserbrief.\n\nIch finde es falsch, dass immer mehr Geschäfte in unserer Innenstadt schließen. Natürlich ist Online-Shopping bequem: Man bestellt abends vom Sofa aus, und am nächsten Tag ist das Paket da. Aber wer berät uns noch, wenn es keine Verkäufer mehr gibt? Außerdem fahren jeden Tag Hunderte Lieferwagen durch die Stadt. Deshalb kaufe ich, so oft es geht, im Laden um die Ecke. – Martina K., Freiburg",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke soort tekst is dit?",
+              "opties": [
+                "een opiniërende tekst",
+                "een prescriptieve tekst over online winkelen",
+                "een narratieve tekst over een dag in Freiburg",
+                "een informatieve tekst zonder mening"
+              ],
+              "antwoord": 0,
+              "uitleg": "Ich finde es falsch: de schrijfster geeft haar mening in een lezersbrief."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Welke argumenten gebruikt Martina?",
+              "rijen": [
+                "Er is niemand meer om je raad te geven.",
+                "Online winkelen is te duur.",
+                "Er rijden veel bestelwagens door de stad."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Wer berät uns noch? en Hunderte Lieferwagen. Over prijzen zegt ze niets."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat geeft Martina toe aan de andere kant?",
+              "opties": [
+                "Online bestellen is handig.",
+                "Winkels in de binnenstad zijn te klein.",
+                "Verkopers geven slechte raad.",
+                "Pakjes komen vaak te laat."
+              ],
+              "antwoord": 0,
+              "uitleg": "Natürlich ist Online-Shopping bequem: natuurlijk is het makkelijk. Daarna volgt aber."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoofdpunt of detail bij de hoofdgedachte 'Een gsm-vrije week was voor onze klas een goede ervaring'?",
+          "kolommen": [
+            "hoofdpunt",
+            "detail"
+          ],
+          "items": [
+            [
+              "We praatten in de pauze meer met elkaar.",
+              "hoofdpunt"
+            ],
+            [
+              "Mijn gsm is blauw.",
+              "detail"
+            ],
+            [
+              "Veel leerlingen sliepen beter.",
+              "hoofdpunt"
+            ],
+            [
+              "De week begon op 3 maart.",
+              "detail"
+            ],
+            [
+              "We konden ons beter concentreren in de les.",
+              "hoofdpunt"
+            ],
+            [
+              "Onze klas telt 24 leerlingen.",
+              "detail"
+            ]
+          ],
+          "uitleg": "Een hoofdpunt ondersteunt de hoofdgedachte. Een kleur, een datum of een aantal zijn details."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "In welke volgorde pak je een leestekst op het examen het best aan?",
+          "opties": [
+            "titel en beeld bekijken en voorspellen",
+            "de vraag lezen",
+            "de juiste plaats in de tekst zoeken",
+            "die plaats grondig lezen en antwoorden"
+          ],
+          "uitleg": "Eerst voorspellen, dan weten wat je zoekt, dan gericht zoeken en lezen."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Wat betekent het woord? Splits het in zijn delen.",
+          "paren": [
+            [
+              "das Schwimmbad",
+              "het zwembad"
+            ],
+            [
+              "der Wochenmarkt",
+              "de weekmarkt"
+            ],
+            [
+              "die Haustür",
+              "de voordeur"
+            ],
+            [
+              "das Lieblingsessen",
+              "het lievelingseten"
+            ]
+          ],
+          "extra": [
+            "het weekend",
+            "de huiskamer"
+          ],
+          "uitleg": "Schwimm + Bad, Woche + Markt, Haus + Tür, Liebling + Essen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Die Ausstellung ist nicht nur für Kinder, sondern auch für Erwachsene interessant.' Voor wie is de tentoonstelling?",
+          "opties": [
+            "voor jong en oud",
+            "alleen voor kinderen",
+            "alleen voor volwassenen",
+            "voor niemand in het bijzonder"
+          ],
+          "antwoord": 0,
+          "uitleg": "Nicht nur ..., sondern auch ...: niet alleen ..., maar ook ..."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Der Eintritt ist frei, eine Anmeldung ist aber erforderlich.' Wat moet je doen?",
+          "opties": [
+            "je vooraf inschrijven",
+            "toegang betalen aan de kassa",
+            "een identiteitskaart tonen",
+            "niets, gewoon binnenwandelen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Frei: gratis. Erforderlich: nodig. Je moet je dus wel inschrijven."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is dit een onderwerp of een hoofdgedachte bij een tekst over energie sparen?",
+          "rijen": [
+            "energie sparen thuis",
+            "Met kleine gewoontes bespaar je veel energie.",
+            "het verbruik van huishoudens",
+            "Wie de verwarming een graad lager zet, spaart geld en het klimaat."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Een onderwerp zijn enkele woorden. Een hoofdgedachte is een volledige zin met de boodschap.",
+          "kolommen": [
+            "onderwerp",
+            "hoofdgedachte"
+          ]
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Na [[doch]] of aber volgt vaak de belangrijkste boodschap. Een zin met [[deshalb]] toont wat er het gevolg van is.",
+          "extra": [
+            "zum Beispiel",
+            "zuerst"
+          ],
+          "uitleg": "Doch is een tegenstelling, deshalb een gevolg. Zum Beispiel en zuerst passen hier niet."
+        },
+        {
+          "casus": "Lies den Text.\n\nMein Austauschjahr in Kanada\n\nAls ich im August in Toronto ankam, war alles fremd: die Sprache, das Essen und sogar die Schule. Unterricht gab es nur bis 15 Uhr, danach trafen sich alle in Clubs. Ich habe Eishockey ausprobiert und war am Anfang furchtbar schlecht. Im Winter war es oft minus zwanzig Grad. Inzwischen spreche ich fließend Englisch und habe Freunde fürs Leben gefunden. Ich würde jedem empfehlen, so ein Jahr zu machen.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is de hoofdgedachte?",
+              "opties": [
+                "Het uitwisselingsjaar was eerst vreemd, maar werd een heel rijke ervaring.",
+                "In Canada is het in de winter altijd veel te koud om nog buiten te komen of te sporten.",
+                "IJshockey is een sport die je als nieuwkomer al in een paar weken onder de knie krijgt.",
+                "Canadese scholen hebben veel te lange lesdagen."
+              ],
+              "antwoord": 0,
+              "uitleg": "Am Anfang fremd, inzwischen fließend Englisch en Freunde fürs Leben, en ze raadt het iedereen aan."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Tot hoe laat duurden de lessen? Schrijf het uur als getal.",
+              "antwoord": [
+                "15",
+                "15 uur",
+                "15 Uhr",
+                "15u"
+              ],
+              "uitleg": "Unterricht gab es nur bis 15 Uhr."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Met Inzwischen beschrijft de schrijver [[*hoe het nu gaat|hoe het in het begin was|wat hij volgend jaar plant]].",
+              "uitleg": "Inzwischen betekent intussen: de toestand nu, tegenover am Anfang."
+            }
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "'Die Praxis bleibt vom 23. Dezember bis zum 2. Januar geschlossen.' Op welke dag in januari is de praktijk weer open? Schrijf het getal.",
+          "antwoord": [
+            "3",
+            "drie"
+          ],
+          "uitleg": "Bis zum 2. Januar geschlossen: op 3 januari gaat ze weer open."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een tekst heeft de titel 'Fünf Tipps gegen Prüfungsstress'. Wat verwacht je?",
+          "opties": [
+            "raad om rustig te blijven voor examens",
+            "een verhaal over een mislukt examen",
+            "uitslagen van een examen",
+            "een klacht over te veel examens"
+          ],
+          "antwoord": 0,
+          "uitleg": "Tipps gegen Prüfungsstress: tips tegen examenstress. Een prescriptieve tekst."
+        },
+        {
+          "type": "open",
+          "vraag": "Lies: 'Immer mehr Menschen in Deutschland verzichten auf Fleisch. Sie wollen gesünder leben und das Klima schützen. Viele essen aber noch gern Fisch.' Schrijf het onderwerp in enkele Nederlandse woorden en de hoofdgedachte in één zin.",
+          "antwoord": "Onderwerp: minder vlees eten. Hoofdgedachte: steeds meer Duitsers eten geen vlees meer, voor hun gezondheid en het klimaat.",
+          "uitleg": "Verzichten auf: afzien van. Het onderwerp zijn enkele woorden, de hoofdgedachte een volledige zin."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke vraag hoort bij welk stukje uit een advertentie?",
+          "paren": [
+            [
+              "Wann beginnt der Kurs?",
+              "Start: 4. März"
+            ],
+            [
+              "Was kostet der Kurs?",
+              "Gebühr: 80 Euro"
+            ],
+            [
+              "Wo findet er statt?",
+              "Ort: Volkshochschule, Raum 12"
+            ],
+            [
+              "Wer darf mitmachen?",
+              "Für alle ab 16 Jahren"
+            ]
+          ],
+          "extra": [
+            "Dauer: zehn Wochen"
+          ],
+          "uitleg": "Wann: tijd. Was kostet: prijs. Wo: plaats. Wer: personen."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "'Das Museum ist montags geschlossen, an allen anderen Tagen geöffnet.' Je kan het museum bezoeken op [[*zaterdag|maandag|geen enkele dag]].",
+          "uitleg": "Enkel op maandag gesloten."
+        },
+        {
+          "casus": "Lies den Text.\n\nNeu in der Mensa: Ab Oktober gibt es jeden Tag ein vegetarisches Gericht. Am Donnerstag ist die ganze Mensa fleischfrei. Die Schülervertretung hatte das gefordert, weil viele Schüler weniger Fleisch essen wollen. Nicht alle sind zufrieden: Einige Eltern finden, dass ihre Kinder ohne Fleisch nicht satt werden.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de refter?",
+              "rijen": [
+                "Op donderdag is er geen vlees in de refter.",
+                "Vanaf oktober is er elke dag enkel vegetarisch eten.",
+                "Het idee kwam van de leerlingenraad."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Jeden Tag ein vegetarisches Gericht: elke dag één vegetarisch gerecht, niet enkel vegetarisch. Die Schülervertretung hatte das gefordert."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom zijn sommige ouders niet tevreden?",
+              "opties": [
+                "Ze denken dat hun kinderen niet genoeg eten krijgen.",
+                "Ze vinden vegetarische gerechten veel te duur voor een schoolrefter.",
+                "Ze willen dat er elke dag ook vis op het menu van de refter staat.",
+                "Ze vinden de refter te druk."
+              ],
+              "antwoord": 0,
+              "uitleg": "Ohne Fleisch nicht satt werden: zonder vlees niet verzadigd raken."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk Duits woord in de tekst betekent zonder vlees?",
+              "antwoord": [
+                "fleischfrei"
+              ],
+              "uitleg": "Fleischfrei: vrij van vlees. Zo ook alkoholfrei, autofrei."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Bei Regen fällt das Konzert im Park aus. Es findet dann in der Stadthalle statt.' Wat gebeurt er als het regent?",
+          "opties": [
+            "Het concert verhuist naar de stadshal.",
+            "Het concert wordt helemaal geschrapt.",
+            "Het concert begint later in het park.",
+            "Het concert wordt een week uitgesteld."
+          ],
+          "antwoord": 0,
+          "uitleg": "Fällt im Park aus, findet dann in der Stadthalle statt: niet in het park, wel in de stadshal."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "'Bitte lassen Sie Ihr Fahrrad nicht vor dem Eingang stehen.' Waar mag je je fiets niet laten staan? Vul aan: voor de ...",
+          "antwoord": [
+            "ingang"
+          ],
+          "uitleg": "Der Eingang: de ingang. Der Ausgang: de uitgang."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Je kent het woord Bürgersteig niet. In de zin 'Kinder sollen auf dem Bürgersteig gehen, nicht auf der Straße' betekent het [[*het voetpad|het fietspad|de parking]].",
+          "uitleg": "Tegenover der Straße en voor wie te voet gaat (gehen): het voetpad."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke strategie helpt bij lezen?",
+          "rijen": [
+            "Bepalen of een onbekend woord belangrijk is voor je het opzoekt.",
+            "Elk woord vertalen voor je verder leest.",
+            "Letten op signaalwoorden zoals zuerst en danach.",
+            "De titel overslaan om tijd te winnen."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Op het examen heb je geen tijd om alles op te zoeken. Titel en signaalwoorden helpen je net."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Van wie komt de tekst 'Liebe Fahrgäste, wegen einer Störung fahren heute keine Züge zwischen Köln und Bonn'?",
+          "opties": [
+            "van een spoorwegmaatschappij",
+            "van een reisbureau dat vakanties verkoopt",
+            "van een reiziger die klaagt",
+            "van een fietsclub"
+          ],
+          "antwoord": 0,
+          "uitleg": "Liebe Fahrgäste: beste reizigers. De spoorwegmaatschappij meldt een storing."
+        },
+        {
+          "type": "open",
+          "vraag": "Je leest: 'Im Sommer ist das Freibad bis 21 Uhr geöffnet, im September nur bis 19 Uhr.' Je wil op 10 september om 19.30 uur zwemmen. Kan dat? Leg uit in het Nederlands.",
+          "antwoord": "Nee, in september gaat het openluchtzwembad al om 19 uur dicht.",
+          "uitleg": "Im September nur bis 19 Uhr: 19.30 uur is te laat."
+        }
+      ]
+    },
+    {
+      "titel": "Tekstsoorten, signaalwoorden en verwijswoorden — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "sorteren",
+          "vraag": "Informatief, persuasief of opiniërend? Sorteer de zinnen.",
+          "kolommen": [
+            "informatief",
+            "persuasief",
+            "opiniërend"
+          ],
+          "items": [
+            [
+              "Kauf jetzt und spare 30 Prozent!",
+              "persuasief"
+            ],
+            [
+              "Der Film war langweilig, ich gebe zwei Sterne.",
+              "opiniërend"
+            ],
+            [
+              "Das Museum hat 300 000 Besucher pro Jahr.",
+              "informatief"
+            ],
+            [
+              "Mach mit beim Stadtlauf – es lohnt sich!",
+              "persuasief"
+            ],
+            [
+              "Meiner Meinung nach ist das Hotel zu teuer.",
+              "opiniërend"
+            ],
+            [
+              "Der Zug fährt ab Montag stündlich.",
+              "informatief"
+            ]
+          ],
+          "uitleg": "Een oproep om iets te doen overtuigt, een oordeel is een mening, cijfers en feiten informeren."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Prescriptief, narratief of literair? Sorteer de zinnen.",
+          "kolommen": [
+            "prescriptief",
+            "narratief",
+            "literair"
+          ],
+          "items": [
+            [
+              "Drücken Sie zuerst den grünen Knopf.",
+              "prescriptief"
+            ],
+            [
+              "Gestern bin ich zum ersten Mal Ski gefahren.",
+              "narratief"
+            ],
+            [
+              "Der Mond schaut still ins Zimmer, / die Nacht ist dunkel wie noch nie.",
+              "literair"
+            ],
+            [
+              "Im Unterricht ist das Handy aus.",
+              "prescriptief"
+            ],
+            [
+              "Letztes Jahr habe ich in Wien ein Praktikum gemacht.",
+              "narratief"
+            ]
+          ],
+          "uitleg": "Instructies en regels zijn prescriptief, een verslag van wat gebeurde is narratief, een gedicht is literair."
+        },
+        {
+          "casus": "Lies den Text.\n\nSchon wieder ein neues Handy? Jedes Jahr kaufen Millionen Menschen ein neues Smartphone, obwohl das alte noch funktioniert. Dabei braucht man für die Herstellung seltene Metalle, und alte Geräte landen oft im Müll. Deshalb unser Tipp: Lass dein Handy reparieren oder kauf ein gebrauchtes! Dein Geldbeutel und die Umwelt sagen danke.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het doel van de tekst?",
+              "opties": [
+                "de lezer overtuigen zijn gsm langer te gebruiken",
+                "uitleggen hoe je zelf een gsm herstelt in vijf stappen",
+                "vertellen hoe de schrijver zijn gsm verloor",
+                "de prijzen van nieuwe gsm's vergelijken"
+              ],
+              "antwoord": 0,
+              "uitleg": "Lass dein Handy reparieren oder kauf ein gebrauchtes: een oproep. Het is een persuasieve tekst."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Welke functie heeft het signaalwoord in deze tekst?",
+              "rijen": [
+                "obwohl",
+                "Deshalb",
+                "oder"
+              ],
+              "antwoord": [
+                0,
+                1,
+                2
+              ],
+              "uitleg": "Obwohl: hoewel (toegeving). Deshalb: daarom (gevolg). Oder: of (keuze).",
+              "kolommen": [
+                "toegeving",
+                "gevolg",
+                "keuze"
+              ]
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Met Dein Geldbeutel und die Umwelt sagen danke spreekt de schrijver de lezer [[*rechtstreeks en informeel|formeel met Sie|helemaal niet]] aan.",
+              "uitleg": "Dein en lass horen bij du: een informele, rechtstreekse aanspreking, typisch voor reclame."
+            }
+          ]
+        },
+        {
+          "casus": "Lies den Text.\n\nMeine Oma wohnt in einem kleinen Dorf in Tirol. Jeden Sommer besuche ich sie. Sie hat einen großen Garten, und dort pflücken wir zusammen Beeren. Ihr Hund heißt Bruno. Er ist schon alt, aber er begleitet uns immer. Dort fühle ich mich zu Hause.",
+          "vragen": [
+            {
+              "type": "koppelen",
+              "vraag": "Waarnaar verwijst het woord?",
+              "paren": [
+                [
+                  "sie (in Jeden Sommer besuche ich sie)",
+                  "de oma"
+                ],
+                [
+                  "dort (in dort pflücken wir)",
+                  "de tuin"
+                ],
+                [
+                  "Er (in Er ist schon alt)",
+                  "de hond Bruno"
+                ],
+                [
+                  "uns",
+                  "de oma en de ik-figuur"
+                ]
+              ],
+              "extra": [
+                "het dorp in Tirol"
+              ],
+              "uitleg": "Sie volgt op meine Oma, dort op einen großen Garten, er op ihr Hund."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke tekstsoort is het tekstje over oma in Tirol?",
+              "opties": [
+                "een narratieve tekst",
+                "een prescriptieve tekst",
+                "een persuasieve tekst",
+                "een informatieve tekst over Tirol"
+              ],
+              "antwoord": 0,
+              "uitleg": "De ik-figuur vertelt over zijn eigen ervaring: een narratieve tekst."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk Duits woord in de laatste zin verwijst naar een plaats?",
+              "antwoord": [
+                "Dort",
+                "dort"
+              ],
+              "uitleg": "Dort: daar. In de laatste zin verwijst het naar het dorp van oma."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welk verband geeft het signaalwoord aan?",
+          "rijen": [
+            "trotzdem",
+            "weil",
+            "also",
+            "außerdem",
+            "zum Schluss"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "uitleg": "Trotzdem: toch. Weil: omdat. Also: dus (let op, niet ook). Außerdem: bovendien. Zum Schluss: tot slot.",
+          "kolommen": [
+            "tegenstelling",
+            "reden",
+            "gevolg",
+            "opsomming",
+            "volgorde"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich habe viel gelernt. [[*Trotzdem|Deshalb|Außerdem]] habe ich die Prüfung nicht bestanden.",
+          "uitleg": "Ondanks het leren lukte het niet: een tegenstelling, trotzdem."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Es war sehr heiß. [[*Deshalb|Trotzdem|Obwohl]] sind wir schwimmen gegangen.",
+          "uitleg": "Het zwemmen is het gevolg van de hitte: deshalb."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich mag Berlin, [[*denn|deshalb|obwohl]] die Stadt ist so lebendig.",
+          "uitleg": "Na denn blijft de woordvolgorde van een hoofdzin (die Stadt ist). Na obwohl zou ist achteraan staan."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "[[Zuerst]] schneidest du die Zwiebeln, [[danach]] brätst du sie in Öl, und [[zum Schluss]] gibst du Salz dazu.",
+          "extra": [
+            "deshalb",
+            "obwohl"
+          ],
+          "uitleg": "Een recept volgt stappen: zuerst, danach, zum Schluss."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent also in 'Es regnet, also nehme ich einen Schirm mit'?",
+          "opties": [
+            "dus",
+            "ook",
+            "toch",
+            "hoewel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Also is een vals vriendje: het betekent dus. Ook is auch."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "'Die Lehrerin erklärt den Schülern die Aufgabe. Sie verstehen sie sofort.' Waarnaar verwijst het eerste Sie in de tweede zin?",
+          "opties": [
+            "naar de leerlingen",
+            "naar de lerares",
+            "naar de opdracht",
+            "naar de lezer"
+          ],
+          "antwoord": 0,
+          "uitleg": "Sie verstehen: meervoud (verstehen), dus de leerlingen. Het tweede sie is de opdracht (die Aufgabe)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "'Das ist mein neues Fahrrad. ... ist leicht und schnell.' Vul het verwijswoord in.",
+          "antwoord": [
+            "Es"
+          ],
+          "uitleg": "Das Fahrrad is onzijdig: es."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over het communicatiemodel?",
+          "rijen": [
+            "Een mail aan een bedrijf schrijf je anders dan een bericht aan een vriend.",
+            "De zender van een reclame wil meestal iets verkopen.",
+            "Het doel van een recept is je mening te geven.",
+            "Wie de ontvanger is, maakt niet uit voor de toon."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Zender, ontvanger en doel bepalen hoe een tekst eruitziet. Een recept schrijft voor, het geeft geen mening."
+        },
+        {
+          "casus": "Lies die Rezension.\n\nDas neue Buch von Lena Fischer hat mich zuerst begeistert: Die Geschichte spielt in Hamburg, und die Hauptfigur ist witzig und sympathisch. Leider wird die Handlung in der Mitte langweilig. Das Ende ist dafür wieder spannend. Insgesamt gebe ich drei von fünf Sternen.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat vindt de schrijver van het midden van het boek?",
+              "opties": [
+                "saai",
+                "spannend",
+                "grappig",
+                "verrassend en sterk"
+              ],
+              "antwoord": 0,
+              "uitleg": "Leider wird die Handlung in der Mitte langweilig."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Wat is positief en wat is negatief?",
+              "rijen": [
+                "de hoofdfiguur",
+                "het midden van het verhaal",
+                "het einde"
+              ],
+              "antwoord": [
+                0,
+                1,
+                0
+              ],
+              "uitleg": "Witzig und sympathisch en spannend zijn positief, langweilig is negatief.",
+              "kolommen": [
+                "positief",
+                "negatief"
+              ]
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Het woord dafür in 'Das Ende ist dafür wieder spannend' toont [[*een tegenstelling met het saaie midden|een reden voor het saaie midden|een voorbeeld van het saaie midden]].",
+              "uitleg": "Dafür: daartegenover, ter compensatie."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekst is literair?",
+          "opties": [
+            "een kortverhaal met een open einde",
+            "een handleiding voor een printer",
+            "een krantenbericht over een staking",
+            "een folder van een sportschool"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een kortverhaal speelt in op gevoelens en heeft een esthetische waarde."
+        },
+        {
+          "type": "open",
+          "vraag": "Een flyer zegt: 'Nur heute: zwei Pizzen zum Preis von einer!' Geef twee kenmerken waaraan je herkent dat dit een persuasieve tekst is.",
+          "antwoord": "Er is een aanbod (twee voor de prijs van één) en er is tijdsdruk (nur heute).",
+          "uitleg": "Reclame lokt met een voordeel en wil dat je snel beslist."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de zinnen van het verslag in de juiste volgorde.",
+          "opties": [
+            "Am Morgen sind wir früh aufgestanden.",
+            "Dann sind wir mit dem Bus zum See gefahren.",
+            "Danach haben wir dort gepicknickt.",
+            "Zum Schluss sind wir müde nach Hause gekommen."
+          ],
+          "uitleg": "Am Morgen, dann, danach en zum Schluss ordenen de dag."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarnaar verwijst ihnen in 'Meine Eltern arbeiten viel. Am Wochenende helfe ich ihnen im Garten'?",
+          "opties": [
+            "naar de ouders",
+            "naar de tuin",
+            "naar het weekend",
+            "naar de ik-figuur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ihnen is datief meervoud: helfen + datief. Het verwijst naar meine Eltern."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een tekst met 'Sehr geehrte Kundin, sehr geehrter Kunde, Ihre Bestellung ist unterwegs' is bedoeld voor [[*een klant van een webwinkel|een vriend van de schrijver|leerlingen van een school]].",
+          "uitleg": "Kundin, Kunde en Bestellung: een webwinkel schrijft een klant."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Welk Duits signaalwoord betekent bijvoorbeeld? Schrijf het voluit of als afkorting.",
+          "antwoord": [
+            "zum Beispiel",
+            "z. B.",
+            "z.B."
+          ],
+          "uitleg": "Zum Beispiel, afgekort z. B., kondigt een voorbeeld aan."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir gehen spazieren, [[*obwohl|weil|denn]] es regnet.",
+          "uitleg": "Wandelen ondanks de regen: een toegeving, obwohl. Regnet staat achteraan."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een tekst begint met 'Es war einmal ein armer Müller ...'. Welke tekstsoort verwacht je?",
+          "opties": [
+            "een literaire tekst",
+            "een recept met stappen voor het avondeten",
+            "een reclame voor een nieuw product",
+            "een informatieve mail aan een klant"
+          ],
+          "antwoord": 0,
+          "uitleg": "Es war einmal: er was eens. Zo begint een sprookje, een literaire tekst."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Ich komme heute nicht, [[weil]] ich krank bin. Ich bleibe [[deshalb]] im Bett.",
+          "extra": [
+            "obwohl",
+            "zuerst"
+          ],
+          "uitleg": "Weil geeft de reden (bin staat achteraan), deshalb het gevolg."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Duits een zin over het weer met het signaalwoord trotzdem.",
+          "antwoord": "Es regnet. Trotzdem gehe ich joggen.",
+          "uitleg": "Na trotzdem op de eerste plaats komt meteen de persoonsvorm: Trotzdem gehe ich."
+        }
+      ]
+    },
+    {
+      "titel": "Cultuur van de Duitstalige landen en literaire teksten — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lies den Text.\n\nLuca (16) aus Gent macht ein Austauschjahr in Köln. Er erzählt: „In der ersten Woche habe ich meine Lehrerin geduzt. Alle haben gelacht. Hier sagt man zu Lehrern Sie. Auf meinem ersten Zeugnis hatte ich in Mathe eine 2. Ich war enttäuscht, bis meine Gastmutter mir erklärt hat, dass das eine gute Note ist. Sonntags wollte ich Brot kaufen, aber alle Bäckereien waren zu – nur eine kleine am Bahnhof hatte offen.“",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Wat leerde Luca over Duitsland?",
+              "rijen": [
+                "Leerkrachten spreek je aan met Sie.",
+                "Een 2 is een slecht cijfer.",
+                "Op zondag zijn de meeste winkels dicht.",
+                "Bakkers zijn op zondag altijd open."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true,
+                false
+              ],
+              "uitleg": "Een 2 is goed (1 is het beste). Op zondag zijn de meeste winkels dicht, enkel uitzonderingen zoals aan het station."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom lachten de anderen?",
+              "opties": [
+                "Luca sprak zijn lerares aan met du.",
+                "Luca sprak de naam van zijn lerares verkeerd uit.",
+                "Luca kwam op de eerste dag veel te laat.",
+                "Luca had een slecht cijfer."
+              ],
+              "antwoord": 0,
+              "uitleg": "In der ersten Woche habe ich meine Lehrerin geduzt."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk Duits woord in de tekst betekent rapport?",
+              "antwoord": [
+                "Zeugnis",
+                "das Zeugnis"
+              ],
+              "uitleg": "Auf meinem ersten Zeugnis: op mijn eerste rapport."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Du of Sie?",
+          "rijen": [
+            "een nieuwe collega in een start-up waar iedereen tutoyeert",
+            "een medewerker van het stadhuis",
+            "de directeur in een sollicitatiegesprek",
+            "je Duitse uitwisselingspartner van 16",
+            "een arts in het ziekenhuis"
+          ],
+          "antwoord": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Bij de overheid, in een sollicitatie en bij een arts blijft Sie de veilige keuze. Onder jongeren en in veel jonge bedrijven zegt men du.",
+          "kolommen": [
+            "du",
+            "Sie"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Waar hoor of lees je dit?",
+          "paren": [
+            [
+              "Grüezi!",
+              "in Zwitserland"
+            ],
+            [
+              "Grüß Gott!",
+              "in Oostenrijk of Beieren"
+            ],
+            [
+              "Moin!",
+              "in Noord-Duitsland"
+            ],
+            [
+              "der Jänner",
+              "in Oostenrijk"
+            ]
+          ],
+          "extra": [
+            "in Oost-België"
+          ],
+          "uitleg": "Grüezi is Zwitsers, Grüß Gott Oostenrijks of Beiers, Moin Noord-Duits, Jänner is het Oostenrijkse woord voor januari."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar ligt de Duitstalige Gemeenschap van België?",
+          "opties": [
+            "in het oosten, rond Eupen en Sankt Vith",
+            "aan de kust, rond Oostende en Knokke",
+            "in het zuiden, rond Aarlen",
+            "in het centrum, rond Brussel"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ostbelgien: in het oosten, tegen de grens met Duitsland."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de Duitstalige Gemeenschap?",
+          "rijen": [
+            "Ze heeft een eigen parlement.",
+            "Er wonen ongeveer 80 000 mensen.",
+            "Duits is er geen officiële taal."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Duits is in België een officiële taal, naast Nederlands en Frans."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Waar hoort het bij?",
+          "kolommen": [
+            "school in Duitsland",
+            "eten en drinken"
+          ],
+          "items": [
+            [
+              "das Abitur",
+              "school in Duitsland"
+            ],
+            [
+              "das Abendbrot",
+              "eten en drinken"
+            ],
+            [
+              "die Grundschule",
+              "school in Duitsland"
+            ],
+            [
+              "Kaffee und Kuchen",
+              "eten en drinken"
+            ],
+            [
+              "das Gymnasium",
+              "school in Duitsland"
+            ]
+          ],
+          "uitleg": "Abitur, Grundschule en Gymnasium horen bij school. Abendbrot en Kaffee und Kuchen bij eetgewoontes."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de schoolloopbaan van een Duitse leerling in de juiste volgorde.",
+          "opties": [
+            "Grundschule",
+            "Gymnasium",
+            "Abitur",
+            "Universität"
+          ],
+          "uitleg": "Eerst de Grundschule, dan bijvoorbeeld het Gymnasium, dat eindigt met het Abitur. Daarmee mag je naar de universiteit."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wie in Duitsland een lege fles terugbrengt naar de supermarkt, krijgt [[*het statiegeld terug|een gratis nieuwe fles|een boete]].",
+          "uitleg": "Pfand: statiegeld dat je terugkrijgt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je Duitse vriendin viert Silvester. Welke wens past?",
+          "opties": [
+            "Einen guten Rutsch!",
+            "Frohe Ostern und schöne Feiertage!",
+            "Herzlichen Glückwunsch zum Geburtstag!",
+            "Gute Besserung!"
+          ],
+          "antwoord": 0,
+          "uitleg": "Einen guten Rutsch ins neue Jahr: op Silvester."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In Duitsland pakken veel kinderen hun kerstcadeaus uit op [[*24 december|6 december|31 december]].",
+          "uitleg": "Heiligabend, kerstavond: 24 december."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over gewoontes in Duitsland?",
+          "rijen": [
+            "Stiptheid is belangrijk.",
+            "Een handdruk is een gewone begroeting.",
+            "De warme maaltijd is meestal 's avonds.",
+            "Afval wordt zorgvuldig gesorteerd."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "De warme maaltijd is meestal 's middags; 's avonds eet men vaak Abendbrot."
+        },
+        {
+          "casus": "Lies das Gedicht.\n\nAm Bahnhof\n\nDer Zug fährt los, du winkst mir zu,\nich steh im Regen, so wie du.\nEin Jahr ist lang, ein Jahr ist weit,\ndoch ich zähl jeden Tag die Zeit.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welk gevoel overheerst in het gedicht?",
+              "opties": [
+                "afscheid en verlangen",
+                "woede en jaloezie",
+                "vreugde over een reis",
+                "angst voor de trein"
+              ],
+              "antwoord": 0,
+              "uitleg": "Iemand vertrekt voor een jaar, de ik-figuur telt elke dag: afscheid en verlangen."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk woord rijmt op weit?",
+              "antwoord": [
+                "Zeit"
+              ],
+              "uitleg": "Ein Jahr ist weit / doch ich zähl jeden Tag die Zeit."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over het gedicht?",
+              "rijen": [
+                "Het regent.",
+                "De ik-figuur vertrekt met de trein.",
+                "Ze zien elkaar pas na een jaar terug."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Du winkst mir zu vanuit de trein; de ik-figuur blijft staan (ich steh im Regen). Ein Jahr ist lang."
+            }
+          ]
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Duits twee zinnen over wat het gedicht 'Am Bahnhof' (afscheid aan de trein, een jaar wachten) met jou doet. Gebruik weil.",
+          "antwoord": "Das Gedicht macht mich traurig, weil ein Jahr sehr lang ist. Ich kann mich gut in das Ich hineinversetzen, weil ich auch einmal eine Freundin vermisst habe.",
+          "uitleg": "Een beleving is persoonlijk. Na weil staat de persoonsvorm achteraan."
+        },
+        {
+          "casus": "Lies den Anfang der Geschichte.\n\nDer Brief\n\nAls Jonas nach Hause kam, lag ein Brief auf dem Tisch. Auf dem Umschlag stand sein Name, aber keine Adresse. Er öffnete ihn langsam. Darin war nur ein Foto: ein altes Haus am Meer. Auf der Rückseite stand: „Komm am Samstag.“ Jonas kannte das Haus nicht.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "In welke tijd staat het verhaal?",
+              "opties": [
+                "Präteritum",
+                "Präsens",
+                "Futur I",
+                "Imperativ"
+              ],
+              "antwoord": 0,
+              "uitleg": "Kam, lag, stand, öffnete, war, kannte: Präteritum, de vertelvorm."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Past dit einde bij het verhaal?",
+              "rijen": [
+                "Am Samstag fuhr Jonas ans Meer und fand das Haus.",
+                "Jonas zeigte das Foto seiner Mutter, und sie erkannte das Haus.",
+                "Jonas aß eine Pizza, und der Brief war nie wichtig."
+              ],
+              "antwoord": [
+                true,
+                true,
+                false
+              ],
+              "uitleg": "Een goed einde knoopt aan bij het geheim van de brief. Het laatste einde negeert het verhaal."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De sfeer van het begin is vooral [[*geheimzinnig|grappig|saai]].",
+              "uitleg": "Een brief zonder adres, enkel een foto en een uitnodiging: geheimzinnig."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke Duitse zin hoort bij welke bedoeling?",
+          "paren": [
+            [
+              "Das Ende hat mich überrascht.",
+              "een gevoel over het einde"
+            ],
+            [
+              "Ich kann mich gut in Mia hineinversetzen.",
+              "je herkennen in een personage"
+            ],
+            [
+              "So etwas habe ich auch schon erlebt.",
+              "een eigen ervaring"
+            ],
+            [
+              "Die Sprache ist sehr einfach und klar.",
+              "iets over de stijl"
+            ]
+          ],
+          "extra": [
+            "een samenvatting van de inhoud"
+          ],
+          "uitleg": "Zo verwoord je je beleving bij een literaire tekst."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Das Gedicht [[gefällt]] mir, weil es so [[ehrlich]] ist.",
+          "extra": [
+            "gefallen",
+            "Ehrlichkeit"
+          ],
+          "uitleg": "Gefallen + datief: es gefällt mir. Na ist volgt een bijvoeglijk naamwoord zonder uitgang: ehrlich."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt iemand met 'Der Text hat mich nachdenklich gemacht'?",
+          "opties": [
+            "De tekst deed me nadenken.",
+            "De tekst maakte me heel boos.",
+            "De tekst was moeilijk te lezen.",
+            "De tekst deed me lachen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Nachdenklich: peinzend, nadenkend."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom schrijft men in Zwitserland 'Strasse' en niet 'Straße'?",
+          "opties": [
+            "Omdat men er geen ß gebruikt.",
+            "Omdat het een tikfout is.",
+            "Omdat Strasse daar een ander woord is.",
+            "Omdat de straat er korter is."
+          ],
+          "antwoord": 0,
+          "uitleg": "In het Zwitserse Duits bestaat de ß niet: men schrijft ss."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet het Duitse eindexamen van het Gymnasium? Eén woord.",
+          "antwoord": [
+            "Abitur",
+            "Abi"
+          ],
+          "uitleg": "Das Abitur, in de volksmond das Abi."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat bedoelt een Duitse familie met Kaffee und Kuchen?",
+          "opties": [
+            "koffie met taart in de namiddag",
+            "een snel ontbijt voor school",
+            "de warme maaltijd 's avonds",
+            "een drankje na het werk in de kroeg"
+          ],
+          "antwoord": 0,
+          "uitleg": "Kaffee und Kuchen: vooral op zondagnamiddag koffie met taart."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk feest of welke periode hoort bij welke uitleg?",
+          "paren": [
+            [
+              "Heiligabend",
+              "24 december"
+            ],
+            [
+              "Silvester",
+              "31 december"
+            ],
+            [
+              "der Advent",
+              "de vier weken voor Kerstmis"
+            ],
+            [
+              "Fasching",
+              "carnaval"
+            ]
+          ],
+          "extra": [
+            "Pasen"
+          ],
+          "uitleg": "Pasen is Ostern. Fasching is het Zuid-Duitse en Oostenrijkse woord voor Karneval."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wie in Duitsland op zondag nog boodschappen wil doen, vindt het best een open winkel [[*in een station|in het stadscentrum|in elk dorp]].",
+          "uitleg": "Sonntagsruhe: de meeste winkels zijn dicht, met uitzonderingen in stations."
+        },
+        {
+          "type": "open",
+          "vraag": "Je Duitse vriend vraagt wat er anders is aan de cijfers op school in België. Leg het verschil uit in het Nederlands.",
+          "antwoord": "In Duitsland is 1 het beste cijfer en 6 het slechtste. Bij ons krijg je punten, bijvoorbeeld op 10 of op 20, en hoe hoger hoe beter.",
+          "uitleg": "Op een Duits Zeugnis is 1 sehr gut en 6 ungenügend."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke uitspraak over du en Sie klopt het best voor vandaag?",
+          "opties": [
+            "Du wordt vaker gebruikt dan vroeger, ook tussen collega's.",
+            "Sie wordt tegenwoordig nergens meer gebruikt, ook niet bij de overheid of de dokter.",
+            "Du mag je in Duitsland enkel tegen familieleden zeggen.",
+            "Jongeren moeten elkaar met Sie aanspreken."
+          ],
+          "antwoord": 0,
+          "uitleg": "De beleefdheidsvorm is in evolutie: du wint terrein, maar Sie blijft gewoon bij de overheid, artsen en sollicitaties."
+        }
+      ]
+    },
+    {
+      "titel": "Schrijven en schriftelijke interactie — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "sorteren",
+          "vraag": "Hoort het in een formele of een informele mail?",
+          "kolommen": [
+            "formeel",
+            "informeel"
+          ],
+          "items": [
+            [
+              "Sehr geehrte Frau Becker,",
+              "formeel"
+            ],
+            [
+              "Hey Jonas!",
+              "informeel"
+            ],
+            [
+              "Mit freundlichen Grüßen",
+              "formeel"
+            ],
+            [
+              "Bis bald und liebe Grüße",
+              "informeel"
+            ],
+            [
+              "Ich freue mich auf Ihre Antwort.",
+              "formeel"
+            ],
+            [
+              "Schreib mir bald!",
+              "informeel"
+            ]
+          ],
+          "uitleg": "Sie, Sehr geehrte en Mit freundlichen Grüßen zijn formeel; du, Hey en Liebe Grüße informeel."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de delen van een formele mail in de juiste volgorde.",
+          "opties": [
+            "Betreff: Anfrage Sprachkurs",
+            "Sehr geehrte Damen und Herren,",
+            "ich interessiere mich für Ihren Sprachkurs im Juli.",
+            "Könnten Sie mir bitte die Preise schicken?",
+            "Mit freundlichen Grüßen",
+            "Sara Peeters"
+          ],
+          "uitleg": "Onderwerp, aanhef, inleiding, vraag, groet, naam."
+        },
+        {
+          "casus": "Lies die E-Mail.\n\nBetreff: Ferienjob\n\nhallo Herr Schulz,\nich heiße Tim und bin 17. Ich will bei euch im Sommer arbeiten. Was zahlt ihr pro Stunde? Schreib mir schnell zurück.\nTschüss, Tim",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Wat moet Tim verbeteren?",
+              "rijen": [
+                "hallo Herr Schulz → Sehr geehrter Herr Schulz",
+                "euch en ihr → Ihnen en Sie",
+                "Schreib mir schnell zurück → Ich freue mich auf Ihre Antwort.",
+                "ich heiße Tim → mein Name Tim"
+              ],
+              "antwoord": [
+                true,
+                true,
+                true,
+                false
+              ],
+              "uitleg": "Aan een onbekende werkgever schrijf je formeel. Ich heiße Tim is correct en mag blijven."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Een beleefde versie van 'Ich will bei euch arbeiten' is: Ich [[*würde gern|will sofort|muss]] in Ihrem Team arbeiten.",
+              "uitleg": "Würde gern is beleefder dan will."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welke slotformule vervangt Tschüss in deze mail? Drie woorden.",
+              "antwoord": [
+                "Mit freundlichen Grüßen"
+              ],
+              "uitleg": "Mit freundlichen Grüßen: de vaste formele groet."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke reactie past?",
+          "paren": [
+            [
+              "Entschuldigung, ich habe dein Buch vergessen.",
+              "Kein Problem, das macht nichts."
+            ],
+            [
+              "Vielen Dank für deine Hilfe!",
+              "Gern geschehen!"
+            ],
+            [
+              "Ich habe mir das Bein gebrochen.",
+              "Gute Besserung!"
+            ],
+            [
+              "Ich habe die Prüfung bestanden!",
+              "Herzlichen Glückwunsch!"
+            ]
+          ],
+          "extra": [
+            "Guten Appetit!"
+          ],
+          "uitleg": "Een excuus, een bedankje, slecht nieuws en goed nieuws vragen elk een andere reactie."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Je nodigt een vriendin uit: [[*Hast du Lust|Haben Sie Zeit|Musst du]], am Freitag mit ins Kino zu kommen?",
+          "uitleg": "Hast du Lust ...? Heb je zin om ...? Informeel, tegen een vriendin."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Je zegt beleefd af: [[*Leider|Zum Glück|Deshalb]] kann ich am Samstag nicht kommen, weil ich arbeiten muss.",
+          "uitleg": "Leider: helaas. Zo toon je dat je het jammer vindt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin vraagt beleefd en correct om informatie?",
+          "opties": [
+            "Könnten Sie mir sagen, wann der Kurs beginnt?",
+            "Könnten Sie mir sagen, wann beginnt der Kurs?",
+            "Sagen Sie mir, wann der Kurs beginnen!",
+            "Wann der Kurs beginnt, sagen Sie?"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na wann in een indirecte vraag staat de persoonsvorm achteraan: wann der Kurs beginnt."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Ich [[finde]], dass Schuluniformen keine gute Idee [[sind]].",
+          "extra": [
+            "finden",
+            "ist"
+          ],
+          "uitleg": "Ich finde: eerste persoon. Na dass gaat de persoonsvorm achteraan; Schuluniformen is meervoud, dus sind."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een mening, een voorstel of een vraag naar iemands mening?",
+          "rijen": [
+            "Meiner Meinung nach ist das zu teuer.",
+            "Wie wäre es mit einem Picknick?",
+            "Was hältst du davon?",
+            "Ich schlage vor, dass wir den Zug nehmen.",
+            "Ich bin der Meinung, dass Sport wichtig ist."
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            1,
+            0
+          ],
+          "uitleg": "Meiner Meinung nach en Ich bin der Meinung: mening. Wie wäre es mit en Ich schlage vor: voorstel. Was hältst du davon: je vraagt een mening.",
+          "kolommen": [
+            "mening",
+            "voorstel",
+            "vraag naar mening"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Iemand schrijft in een discussie: 'Handys sollten in der Schule verboten werden.' Welke reactie is beleefd en tegelijk tegen?",
+          "opties": [
+            "Ich verstehe dich, aber ich sehe das anders, weil man Handys auch zum Lernen braucht.",
+            "Das ist totaler Quatsch, so etwas habe ich noch nie gehört, wirklich nicht.",
+            "Du hast keine Ahnung, ehrlich.",
+            "Egal, mir doch egal."
+          ],
+          "antwoord": 0,
+          "uitleg": "Je toont begrip (ich verstehe dich), zegt dat je het anders ziet en geeft een reden."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de stappen van het recept in de juiste volgorde.",
+          "opties": [
+            "Zuerst wäschst du die Tomaten.",
+            "Dann schneidest du sie in Stücke.",
+            "Danach gibst du Öl und Salz dazu.",
+            "Zum Schluss stellst du den Salat in den Kühlschrank."
+          ],
+          "uitleg": "Zuerst, dann, danach, zum Schluss."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een tip om gezonder te leven: [[*Trink|Trinkst|Trinken]] jeden Tag genug Wasser!",
+          "uitleg": "Imperativ met du: trink, zonder -st."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een tip in de beleefde vorm: [[*Gehen Sie|Geh|Sie gehen]] jeden Tag eine halbe Stunde spazieren.",
+          "uitleg": "Imperativ met Sie: werkwoord vooraan, dan Sie."
+        },
+        {
+          "casus": "Lies den Urlaubsbericht.\n\nLetzten Sommer ___ (1) ich mit meiner Familie nach Österreich gefahren. Wir ___ (2) in einer Hütte in den Bergen gewohnt. Jeden Tag sind wir gewandert. Am letzten Tag ___ (3) es geregnet, aber das war nicht schlimm.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Vul in op plaats (1).",
+              "antwoord": [
+                "bin"
+              ],
+              "uitleg": "Fahren met een verplaatsing: Perfekt met sein, ich bin gefahren."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Vul in op plaats (2).",
+              "antwoord": [
+                "haben"
+              ],
+              "uitleg": "Wohnen: Perfekt met haben, wir haben gewohnt."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Vul in op plaats (3).",
+              "antwoord": [
+                "hat"
+              ],
+              "uitleg": "Regnen: Perfekt met haben, es hat geregnet."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke weguitleg is correct?",
+          "opties": [
+            "Gehen Sie über die Brücke und dann die erste Straße rechts.",
+            "Gehen Sie über der Brücke und dann die Straße rechts erste.",
+            "Sie gehen über Brücke, dann rechts die erste.",
+            "Über die Brücke gehen Sie die rechts erste Straße."
+          ],
+          "antwoord": 0,
+          "uitleg": "Über die Brücke (accusatief, beweging), die erste Straße rechts."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf een kort zoekertje in het Duits (drie zinnen): je verkoopt je oude gitaar. Noem de staat, de prijs en hoe men je kan bereiken.",
+          "antwoord": "Verkaufe meine Gitarre, fünf Jahre alt, guter Zustand. Preis: 60 Euro. Bei Interesse schreib mir eine Nachricht.",
+          "uitleg": "Een zoekertje is kort en geeft de belangrijkste informatie."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf een informele mail van vier zinnen aan je Duitse vriend Max: bedank hem voor het verjaardagscadeau en stel voor om samen naar de film te gaan.",
+          "antwoord": "Lieber Max, vielen Dank für das tolle Geschenk! Ich habe mich sehr gefreut. Hast du Lust, am Samstag mit mir ins Kino zu gehen? Viele Grüße, Lotte",
+          "uitleg": "Informeel: Lieber, du, Viele Grüße. Bedanken met Vielen Dank, voorstellen met Hast du Lust ...?"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is deze zin correct?",
+          "rijen": [
+            "Ich danke Ihnen für Ihre Hilfe.",
+            "Ich freue mich auf deine Antwort.",
+            "Sehr geehrte Frau Lang, Ich schreibe Ihnen ...",
+            "Ich entschuldige mich für die Verspätung."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Na de aanhef met komma begint de eerste zin met een kleine letter: ich schreibe Ihnen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je kent het Duitse woord voor stofzuiger niet en wil schrijven dat je thuis helpt. Wat doe je het best?",
+          "opties": [
+            "Ik omschrijf het: Ich mache das Haus sauber.",
+            "Ik schrijf gewoon het Nederlandse woord ertussen en hoop dat men het begrijpt.",
+            "Ik laat de hele zin weg.",
+            "Ik stop met schrijven."
+          ],
+          "antwoord": 0,
+          "uitleg": "Probeer je doel te bereiken met woorden die je wel kent."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul aan: Ich möchte mich für die Stelle als Babysitter ... (solliciteren, infinitief)",
+          "antwoord": [
+            "bewerben"
+          ],
+          "uitleg": "Sich bewerben für: solliciteren voor. Na möchte staat de infinitief achteraan."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Je bedankt formeel: Ich [[*danke Ihnen|danke dich|danke euch]] für die schnelle Antwort.",
+          "uitleg": "Danken + datief. Beleefd: Ihnen."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Je reageert op een excuus: [[*Das macht nichts|Gern geschehen|Gute Reise]], das kann jedem passieren.",
+          "uitleg": "Das macht nichts: dat geeft niet."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort de zin bij een verslag (verleden) of bij een uitleg (stappen)?",
+          "kolommen": [
+            "verslag",
+            "uitleg"
+          ],
+          "items": [
+            [
+              "Wir sind um sechs Uhr losgefahren.",
+              "verslag"
+            ],
+            [
+              "Zuerst drückst du auf Start.",
+              "uitleg"
+            ],
+            [
+              "Am Abend haben wir gegrillt.",
+              "verslag"
+            ],
+            [
+              "Danach wählst du die Sprache.",
+              "uitleg"
+            ],
+            [
+              "Das Wetter war leider schlecht.",
+              "verslag"
+            ]
+          ],
+          "uitleg": "Een verslag staat in het Perfekt of Präteritum; een uitleg gebruikt zuerst, danach en het Präsens of de Imperativ."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke onderwerpregel past bij een mail waarin je je ziek meldt voor je stage?",
+          "opties": [
+            "Krankmeldung",
+            "Hallo, wie geht es Ihnen?",
+            "Mit freundlichen Grüßen",
+            "Mein Wochenende war schön"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een Betreff zegt kort waarover het gaat: Krankmeldung, ziekmelding."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul aan om iemands mening te vragen: Was ... du von meiner Idee? (houden)",
+          "antwoord": [
+            "hältst"
+          ],
+          "uitleg": "Was hältst du von ...? Halten: du hältst."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke zin past in een mail aan een volwassene die je niet kent?",
+          "rijen": [
+            "Könnten Sie mir bitte helfen?",
+            "Kannst du mir mal schnell helfen?",
+            "Ich würde mich über eine Antwort freuen."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Formeel: Sie en Könnten. Kannst du en mal schnell zijn informeel."
+        }
+      ]
+    },
+    {
+      "titel": "Woordvelden: personen, gevoelens en gezondheid — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lies das Formular.\n\nAnmeldung Jugendherberge\nNachname: Janssens\nVorname: Noor\nGeburtsdatum: 02.11.2008\nGeburtsort: Hasselt\nStaatsangehörigkeit: belgisch\nWohnort: Leuven\nAllergien: Nüsse\nNotfallkontakt: Mutter, 0470 12 34 56",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over Noor?",
+              "rijen": [
+                "Ze woont in Hasselt.",
+                "Ze is allergisch voor noten.",
+                "Bij een noodgeval belt men haar moeder.",
+                "Haar familienaam is Noor."
+              ],
+              "antwoord": [
+                false,
+                true,
+                true,
+                false
+              ],
+              "uitleg": "Geburtsort Hasselt is haar geboorteplaats; ze woont (Wohnort) in Leuven. Nachname is Janssens."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "In welk jaar is Noor geboren? Schrijf het getal.",
+              "antwoord": [
+                "2008"
+              ],
+              "uitleg": "Geburtsdatum: 02.11.2008."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Notfallkontakt betekent [[*contactpersoon bij nood|vaste huisarts|reservatienummer]].",
+              "uitleg": "Der Notfall: het noodgeval. Der Kontakt: het contact."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk familielid is het?",
+          "paren": [
+            [
+              "die Tochter meiner Schwester",
+              "die Nichte"
+            ],
+            [
+              "der Vater meines Vaters",
+              "der Großvater"
+            ],
+            [
+              "der Sohn meines Onkels",
+              "der Cousin"
+            ],
+            [
+              "die Kinder meiner Kinder",
+              "die Enkel"
+            ]
+          ],
+          "extra": [
+            "die Schwiegermutter"
+          ],
+          "uitleg": "De dochter van je zus is je nicht (Nichte), het kind van je oom je neef (Cousin of Vetter), de kinderen van je kinderen je kleinkinderen (Enkel)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Oma erzählt: 'Am Sonntag kommen alle meine Enkel.' Wie komt er op bezoek?",
+          "opties": [
+            "haar kleinkinderen",
+            "haar enkels doen pijn",
+            "haar buren",
+            "haar zussen en broers"
+          ],
+          "antwoord": 0,
+          "uitleg": "Der Enkel is een vals vriendje: het kleinkind."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Land, inwoner of taal?",
+          "rijen": [
+            "Österreicher",
+            "Französisch",
+            "die Schweiz",
+            "Belgierin",
+            "Niederländisch"
+          ],
+          "antwoord": [
+            1,
+            2,
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Inwoners eindigen vaak op -er of -erin, talen op -isch.",
+          "kolommen": [
+            "land",
+            "inwoner",
+            "taal"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Meine Freundin kommt aus [[*der|die|den]] Türkei.",
+          "uitleg": "Die Türkei heeft een lidwoord. Aus neemt de datief: aus der Türkei."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir fahren im Sommer in [[*die|der|den]] Schweiz.",
+          "uitleg": "Waarheen? In + accusatief: in die Schweiz."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Draag je dit vooral in de zomer of in de winter?",
+          "kolommen": [
+            "zomer",
+            "winter"
+          ],
+          "items": [
+            [
+              "die Mütze",
+              "winter"
+            ],
+            [
+              "die Sandalen",
+              "zomer"
+            ],
+            [
+              "die Handschuhe",
+              "winter"
+            ],
+            [
+              "die Sonnenbrille",
+              "zomer"
+            ],
+            [
+              "der Schal",
+              "winter"
+            ],
+            [
+              "die kurze Hose",
+              "zomer"
+            ]
+          ],
+          "uitleg": "Muts, handschoenen en sjaal tegen de kou; sandalen, zonnebril en korte broek in de zomer."
+        },
+        {
+          "casus": "Lies den Chat.\n\nMia: Ich habe morgen die Führerscheinprüfung. Ich kann nicht schlafen!\nLeon: Keine Angst, du schaffst das!\nMia (am nächsten Tag): Ich habe bestanden!!! Ich bin so stolz!\nLeon: Super, ich freue mich für dich!",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe voelt Mia zich de avond voor de proef?",
+              "opties": [
+                "zenuwachtig",
+                "fier",
+                "verdrietig",
+                "boos op haar vriend Leon"
+              ],
+              "antwoord": 0,
+              "uitleg": "Ich kann nicht schlafen: ze is zenuwachtig. Fier (stolz) is ze pas achteraf."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over Mia en Leon?",
+              "rijen": [
+                "Mia is geslaagd.",
+                "Leon is jaloers.",
+                "Leon moedigt Mia aan."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Bestanden: geslaagd. Leon zegt Keine Angst en Ich freue mich für dich."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk Duits woord gebruikt Mia voor fier?",
+              "antwoord": [
+                "stolz"
+              ],
+              "uitleg": "Ich bin so stolz!"
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk voorzetsel hoort bij het gevoel?",
+          "paren": [
+            [
+              "Angst haben ...",
+              "vor"
+            ],
+            [
+              "stolz sein ...",
+              "auf"
+            ],
+            [
+              "sich freuen ... (iets wat al gebeurd is)",
+              "über"
+            ],
+            [
+              "sich ärgern ...",
+              "über"
+            ]
+          ],
+          "extra": [
+            "mit"
+          ],
+          "uitleg": "Angst vor, stolz auf, sich freuen über (wat er is) of auf (wat komt), sich ärgern über."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich freue mich schon [[*auf|über|vor]] die Sommerferien!",
+          "uitleg": "De vakantie moet nog komen: sich freuen auf."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich habe mich sehr [[*über|auf|vor]] dein Geschenk gefreut.",
+          "uitleg": "Het cadeau heb je al: sich freuen über."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de vertaling?",
+          "rijen": [
+            "Ich vermisse dich. → Ik mis je.",
+            "Ich bin enttäuscht. → Ik ben ontgoocheld.",
+            "Er ist wütend. → Hij is moe.",
+            "Sie ist eifersüchtig. → Ze is jaloers."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Wütend betekent woedend. Moe is müde."
+        },
+        {
+          "casus": "Lies den Dialog beim Arzt.\n\nÄrztin: Was fehlt Ihnen denn?\nHerr Peters: Ich habe seit drei Tagen Fieber und Halsschmerzen. Und mir ist ein bisschen schlecht.\nÄrztin: Das ist eine starke Erkältung. Ich schreibe Ihnen ein Rezept. Bleiben Sie bis Freitag zu Hause und trinken Sie viel.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Welke klachten heeft meneer Peters?",
+              "rijen": [
+                "koorts",
+                "keelpijn",
+                "rugpijn",
+                "misselijkheid"
+              ],
+              "antwoord": [
+                true,
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Fieber, Halsschmerzen en mir ist schlecht. Over zijn rug zegt hij niets."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat geeft de dokter mee?",
+              "opties": [
+                "een voorschrift",
+                "een recept om soep te maken",
+                "een doktersbriefje voor zijn werkgever",
+                "een afspraak in het ziekenhuis"
+              ],
+              "antwoord": 0,
+              "uitleg": "Das Rezept is bij de dokter het voorschrift voor medicijnen."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Waar haalt meneer Peters zijn medicijnen? Schrijf het Duitse woord zonder lidwoord.",
+              "antwoord": [
+                "Apotheke"
+              ],
+              "uitleg": "Medicijnen haal je in de Apotheke."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welk lichaamsdeel zit waar?",
+          "kolommen": [
+            "hoofd",
+            "romp en ledematen"
+          ],
+          "items": [
+            [
+              "die Stirn",
+              "hoofd"
+            ],
+            [
+              "das Knie",
+              "romp en ledematen"
+            ],
+            [
+              "die Wange",
+              "hoofd"
+            ],
+            [
+              "der Rücken",
+              "romp en ledematen"
+            ],
+            [
+              "das Kinn",
+              "hoofd"
+            ],
+            [
+              "die Schulter",
+              "romp en ledematen"
+            ]
+          ],
+          "uitleg": "Voorhoofd, wang en kin zitten aan je hoofd; knie, rug en schouder niet."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ik heb buikpijn: Ich habe [[*Bauchschmerzen|Kopfschmerzen|Zahnschmerzen]].",
+          "uitleg": "Der Bauch: de buik."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je vriend schrijft: 'Mir ist schlecht.' Wat is er aan de hand?",
+          "opties": [
+            "Hij is misselijk.",
+            "Hij heeft slechte punten.",
+            "Hij heeft het koud.",
+            "Hij voelt zich slecht behandeld."
+          ],
+          "antwoord": 0,
+          "uitleg": "Mir ist schlecht is een vaste uitdrukking: ik ben misselijk."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In de winkel: Die Hose ist mir zu [[*eng|weit|lang]], ich brauche eine Nummer größer.",
+          "uitleg": "Een maat groter nodig: de broek is te nauw, eng."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe vraag je in een winkel of je de jas mag passen? Vul aan: Kann ich die Jacke ...?",
+          "antwoord": [
+            "anprobieren"
+          ],
+          "uitleg": "Anprobieren: passen."
+        },
+        {
+          "type": "open",
+          "vraag": "Stel jezelf voor in vier Duitse zinnen: naam, leeftijd, woonplaats en een gevoel over deze week.",
+          "antwoord": "Ich heiße Elias, ich bin 17 Jahre alt und wohne in Mechelen. Diese Woche bin ich ein bisschen nervös, weil ich eine Prüfung habe.",
+          "uitleg": "Persoonlijke gegevens en een gevoel met een reden (weil ...)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord is GEEN kledingstuk of accessoire?",
+          "opties": [
+            "der Knöchel",
+            "der Gürtel",
+            "die Brille",
+            "der Anzug"
+          ],
+          "antwoord": 0,
+          "uitleg": "Der Knöchel is de enkel van je voet."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de betekenis van dit valse vriendje?",
+          "rijen": [
+            "die Brille → de bril",
+            "der Schirm → het scherm",
+            "die Bühne → het podium",
+            "der Rock → de rok"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "uitleg": "Der Schirm is een paraplu. Een scherm is der Bildschirm."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Mein Bruder ist [[*verheiratet|verlobt|ledig]], seine Frau heißt Anna.",
+          "uitleg": "Hij heeft een vrouw: verheiratet, gehuwd."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul aan: Ich habe mir den Arm ... (brechen, Partizip II)",
+          "antwoord": [
+            "gebrochen"
+          ],
+          "uitleg": "Brechen, brach, gebrochen: ik heb mijn arm gebroken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin zegt dat je je zorgen maakt om je zus?",
+          "opties": [
+            "Ich mache mir Sorgen um meine Schwester.",
+            "Ich freue mich sehr auf den Besuch meiner Schwester.",
+            "Ich ärgere mich über meine Schwester.",
+            "Ich bin stolz auf meine Schwester."
+          ],
+          "antwoord": 0,
+          "uitleg": "Sich Sorgen machen um: zich zorgen maken over."
+        }
+      ]
+    },
+    {
+      "titel": "Woordvelden: wonen, eten, winkels, diensten en media — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lies die Wohnungsanzeige.\n\nSchöne 3-Zimmer-Wohnung in Aachen, 75 m², 2. Stock, mit Balkon.\nHelle Küche mit Spülmaschine, Bad mit Dusche, kein Aufzug.\nMiete: 820 Euro im Monat, Nebenkosten inklusive.\nHaustiere nicht erlaubt.\nBesichtigung: Samstag ab 10 Uhr.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de woning?",
+              "rijen": [
+                "Er is een lift.",
+                "De keuken heeft een vaatwasser.",
+                "Een kat mag mee.",
+                "Er is een terras of balkon."
+              ],
+              "antwoord": [
+                false,
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Kein Aufzug: geen lift. Haustiere nicht erlaubt: geen huisdieren."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent Nebenkosten inklusive?",
+              "opties": [
+                "De bijkomende kosten zitten in de huur.",
+                "De woning is volledig gemeubeld en klaar.",
+                "Je betaalt de kosten apart per maand.",
+                "Er is geen waarborg nodig."
+              ],
+              "antwoord": 0,
+              "uitleg": "Nebenkosten (water, verwarming ...) inklusive: inbegrepen."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Op welke verdieping ligt de woning? Schrijf het getal.",
+              "antwoord": [
+                "2"
+              ],
+              "uitleg": "2. Stock: tweede verdieping."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "In welke kamer staat het meestal?",
+          "kolommen": [
+            "keuken",
+            "badkamer",
+            "slaapkamer"
+          ],
+          "items": [
+            [
+              "der Herd",
+              "keuken"
+            ],
+            [
+              "die Badewanne",
+              "badkamer"
+            ],
+            [
+              "der Kleiderschrank",
+              "slaapkamer"
+            ],
+            [
+              "der Kühlschrank",
+              "keuken"
+            ],
+            [
+              "das Waschbecken",
+              "badkamer"
+            ],
+            [
+              "das Bett",
+              "slaapkamer"
+            ]
+          ],
+          "uitleg": "Fornuis en koelkast in de keuken, bad en lavabo in de badkamer, kleerkast en bed in de slaapkamer."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Waarvan is het gemaakt?",
+          "paren": [
+            [
+              "ein Glas",
+              "aus Glas"
+            ],
+            [
+              "ein Pullover",
+              "aus Wolle"
+            ],
+            [
+              "ein Tisch",
+              "aus Holz"
+            ],
+            [
+              "ein Löffel",
+              "aus Metall"
+            ]
+          ],
+          "extra": [
+            "aus Papier"
+          ],
+          "uitleg": "Aus + materiaal: aus Holz (hout), aus Wolle (wol), aus Metall."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Der Teller ist [[*rund|eckig|spitz]], wie ein Kreis.",
+          "uitleg": "Een cirkel is rund, rond."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de ochtend in de juiste volgorde.",
+          "opties": [
+            "Ich wache auf.",
+            "Ich stehe auf.",
+            "Ich dusche mich.",
+            "Ich ziehe mich an.",
+            "Ich frühstücke."
+          ],
+          "uitleg": "Wakker worden, opstaan, douchen, aankleden, ontbijten."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Am Wochenende [[räume]] ich mein Zimmer [[auf]].",
+          "extra": [
+            "mache",
+            "an"
+          ],
+          "uitleg": "Aufräumen: opruimen. Het scheidbare deel auf gaat naar het einde."
+        },
+        {
+          "casus": "Lies den Dialog im Restaurant.\n\nKellner: Was darf es sein?\nSofie: Ich hätte gern die Tomatensuppe und danach das Schnitzel mit Pommes.\nKellner: Und zu trinken?\nSofie: Ein Mineralwasser ohne Kohlensäure, bitte.\n...\nSofie: Zahlen, bitte! Stimmt so.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Wat bestelt Sofie?",
+              "rijen": [
+                "soep als voorgerecht",
+                "vis met frietjes",
+                "plat water"
+              ],
+              "antwoord": [
+                true,
+                false,
+                true
+              ],
+              "uitleg": "Tomatensuppe, Schnitzel (geen vis) en Mineralwasser ohne Kohlensäure: plat water."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat bedoelt Sofie met Stimmt so?",
+              "opties": [
+                "Ze laat het wisselgeld als fooi liggen.",
+                "Ze zegt dat het eten heel lekker was.",
+                "Ze vraagt de ober om de rekening na te kijken.",
+                "Ze wil nog een dessert bestellen."
+              ],
+              "antwoord": 0,
+              "uitleg": "Stimmt so: laat maar zo, het verschil is fooi (Trinkgeld)."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Vul de vraag van de ober aan: Was darf es ...?",
+              "antwoord": [
+                "sein"
+              ],
+              "uitleg": "Was darf es sein? Wat mag het zijn?"
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "In welke winkel koop je het?",
+          "rijen": [
+            "Wurst und Fleisch",
+            "Brötchen",
+            "Tabletten",
+            "Briefmarken"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Vlees bij de slager, broodjes bij de bakker, medicijnen in de apotheek, postzegels bij de post.",
+          "kolommen": [
+            "Metzgerei",
+            "Bäckerei",
+            "Apotheke",
+            "Post"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich möchte [[*ein Kilo|ein Liter|eine Flasche]] Äpfel, bitte.",
+          "uitleg": "Appels weeg je: ein Kilo."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Für den Kuchen brauchst du einen [[*halben Liter|halbes Kilo|halbe Stück]] Milch.",
+          "uitleg": "Melk meet je in liter: der Liter, accusatief einen halben Liter."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt het getal?",
+          "rijen": [
+            "dreihundertzwanzig = 320",
+            "siebenundachtzig = 78",
+            "tausendfünfhundert = 1500",
+            "zweiundsechzig = 62"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "uitleg": "In het Duits komen de eenheden eerst: siebenundachtzig is 87."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Schrijf het getal in cijfers: neunhundertneunundvierzig",
+          "antwoord": [
+            "949"
+          ],
+          "uitleg": "Neunhundert (900) + neunundvierzig (49)."
+        },
+        {
+          "casus": "Lies den Aushang im Supermarkt.\n\nSonderangebot! Diese Woche:\nErdbeeren 500 g nur 1,99 €\nKäse – 20 %\nAchtung: Die Milch von Marke 'Alpenfrisch' ist leider ausverkauft.\nPfandflaschen bitte am Automaten neben dem Eingang zurückgeben.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de aanbiedingen?",
+              "rijen": [
+                "Aardbeien zijn deze week in promotie.",
+                "De kaas is 20 euro.",
+                "De melk van Alpenfrisch is uitverkocht.",
+                "Lege flessen breng je naar de kassa."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true,
+                false
+              ],
+              "uitleg": "Käse – 20 %: twintig procent korting. Flessen gaan naar de automaat bij de ingang."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel gram aardbeien krijg je voor 1,99 euro? Schrijf het getal.",
+              "antwoord": [
+                "500"
+              ],
+              "uitleg": "Erdbeeren 500 g."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Sonderangebot betekent [[*speciale aanbieding|nieuw product|uitverkoop wegens sluiting]].",
+              "uitleg": "Das Angebot: het aanbod. Sonder-: speciaal."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk werkwoord hoort bij de gsm?",
+          "paren": [
+            [
+              "een bericht versturen",
+              "eine Nachricht schicken"
+            ],
+            [
+              "iemand opbellen",
+              "jemanden anrufen"
+            ],
+            [
+              "de batterij opladen",
+              "den Akku aufladen"
+            ],
+            [
+              "een app downloaden",
+              "eine App herunterladen"
+            ]
+          ],
+          "extra": [
+            "den Fernseher putzen"
+          ],
+          "uitleg": "Schicken, anrufen, aufladen en herunterladen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je vriendin schrijft: 'Mein Akku ist fast leer.' Wat is het probleem?",
+          "opties": [
+            "Haar gsm-batterij is bijna plat.",
+            "Haar portemonnee is bijna leeg.",
+            "Haar koelkast is bijna leeg.",
+            "Ze heeft bijna geen mobiele data meer."
+          ],
+          "antwoord": 0,
+          "uitleg": "Der Akku: de batterij."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort het bij een kleur of bij een vorm?",
+          "kolommen": [
+            "kleur",
+            "vorm"
+          ],
+          "items": [
+            [
+              "lila",
+              "kleur"
+            ],
+            [
+              "eckig",
+              "vorm"
+            ],
+            [
+              "grau",
+              "kleur"
+            ],
+            [
+              "dreieckig",
+              "vorm"
+            ],
+            [
+              "rosa",
+              "kleur"
+            ]
+          ],
+          "uitleg": "Lila, grau en rosa zijn kleuren; eckig (hoekig) en dreieckig (driehoekig) vormen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord past niet in de rij: der Löffel, die Gabel, das Messer, der Schlüssel?",
+          "opties": [
+            "der Schlüssel",
+            "der Teelöffel",
+            "die Kuchengabel",
+            "das Messer"
+          ],
+          "antwoord": 0,
+          "uitleg": "Lepel, vork en mes zijn bestek. Der Schlüssel is een sleutel."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe heet de stofzuiger in het Duits? Schrijf het woord zonder lidwoord.",
+          "antwoord": [
+            "Staubsauger"
+          ],
+          "uitleg": "Der Staubsauger: letterlijk stofzuiger."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Kannst du bitte [[*den Tisch decken|den Tisch putzen gehen|die Tische fahren]]? Wir essen gleich.",
+          "uitleg": "Den Tisch decken: de tafel dekken."
+        },
+        {
+          "type": "open",
+          "vraag": "Je bent in een Duitse bakkerij. Schrijf twee zinnen: bestel beleefd drie broodjes en vraag wat het kost.",
+          "antwoord": "Ich hätte gern drei Brötchen, bitte. Was kostet das?",
+          "uitleg": "Ich hätte gern of Ich möchte is beleefd. Prijs vragen: Was kostet das? of Wie viel macht das?"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Iemand zegt: 'Das Handtuch hängt im Bad.' Wat hangt er?",
+          "opties": [
+            "een handdoek",
+            "een handtas",
+            "een handschoen",
+            "een zakdoek"
+          ],
+          "antwoord": 0,
+          "uitleg": "Das Handtuch: de handdoek. Een handtas is eine Handtasche."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de vertaling van deze woorden uit de winkel?",
+          "rijen": [
+            "die Rechnung → de rekening",
+            "die Kasse → de kassa",
+            "der Kassenbon → het kasticket",
+            "die Quittung → de korting"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Die Quittung is het ontvangstbewijs. Korting is der Rabatt."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Das T-Shirt ist mir zu klein. Kann ich es [[*umtauschen|umziehen|umsteigen]]?",
+          "uitleg": "Umtauschen: omruilen in de winkel."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "In der Bank kann man [[*Geld abheben|Briefe abschicken|Brot kaufen]].",
+          "uitleg": "Geld abheben: geld afhalen."
+        }
+      ]
+    },
+    {
+      "titel": "Woordvelden: school, werk, vrije tijd, reizen en weer — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lies die Durchsage am Bahnhof.\n\nAchtung an Gleis 4: Der ICE 512 nach München, planmäßige Abfahrt 14:35 Uhr, hat heute etwa 20 Minuten Verspätung. Reisende nach Stuttgart steigen bitte in Mannheim um. Wir bitten um Entschuldigung.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de trein naar München?",
+              "rijen": [
+                "De trein vertrekt van spoor 4.",
+                "De trein vertrekt ongeveer om 14.55 uur.",
+                "Wie naar Stuttgart gaat, stapt over in München."
+              ],
+              "antwoord": [
+                true,
+                true,
+                false
+              ],
+              "uitleg": "14.35 + 20 minuten = 14.55. Umsteigen in Mannheim."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent Verspätung?",
+              "opties": [
+                "vertraging",
+                "afschaffing van de trein",
+                "spoorwijziging",
+                "een extra stopplaats"
+              ],
+              "antwoord": 0,
+              "uitleg": "Die Verspätung: de vertraging."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk Duits werkwoord in de omroep betekent overstappen? Schrijf de infinitief.",
+              "antwoord": [
+                "umsteigen"
+              ],
+              "uitleg": "Steigen ... um: umsteigen."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke valse vriend betekent wat?",
+          "paren": [
+            [
+              "bellen",
+              "blaffen"
+            ],
+            [
+              "fahren",
+              "rijden met een voertuig"
+            ],
+            [
+              "reiten",
+              "paardrijden"
+            ],
+            [
+              "klingeln",
+              "aanbellen"
+            ]
+          ],
+          "extra": [
+            "fietsen"
+          ],
+          "uitleg": "Bellen doet een hond, fahren is rijden met een voertuig, reiten is paardrijden. Aanbellen is klingeln."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Mein Vater [[*fährt|reitet|läuft]] jeden Tag mit dem Auto zur Arbeit.",
+          "uitleg": "Met de auto: fahren, er fährt."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Der Hund des Nachbarn [[*bellt|klingelt|ruft an]] die ganze Nacht.",
+          "uitleg": "Een hond blaft: bellen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Instructietaal: wat moet je doen?",
+          "rijen": [
+            "Kreuzen Sie an.",
+            "Ergänzen Sie.",
+            "Ordnen Sie zu.",
+            "Unterstreichen Sie."
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Ankreuzen, ergänzen, zuordnen en unterstreichen staan in opdrachten.",
+          "kolommen": [
+            "aankruisen",
+            "aanvullen",
+            "verbinden",
+            "onderlijnen"
+          ]
+        },
+        {
+          "casus": "Lies die Stellenanzeige.\n\nWir suchen: Aushilfe (m/w/d) für unser Café am See\nab Juli, 15 Stunden pro Woche, auch am Wochenende\nSie sind freundlich, zuverlässig und sprechen Deutsch und Englisch.\nBewerbung mit Lebenslauf an: jobs@cafeamsee.de",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over de vakantiejob?",
+              "rijen": [
+                "Je werkt ook op zaterdag of zondag.",
+                "Het is een voltijdse job.",
+                "Je stuurt een cv mee.",
+                "Frans is verplicht."
+              ],
+              "antwoord": [
+                true,
+                false,
+                true,
+                false
+              ],
+              "uitleg": "15 Stunden pro Woche is deeltijds. Gevraagd zijn Duits en Engels."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent zuverlässig?",
+              "opties": [
+                "betrouwbaar",
+                "zuinig",
+                "zelfstandig en snel",
+                "goed gekleed"
+              ],
+              "antwoord": 0,
+              "uitleg": "Zuverlässig: je kan op iemand rekenen."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoe heet een cv in het Duits? Schrijf het woord zonder lidwoord.",
+              "antwoord": [
+                "Lebenslauf"
+              ],
+              "uitleg": "Der Lebenslauf: letterlijk de loop van je leven."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Waar werkt deze persoon?",
+          "paren": [
+            [
+              "der Koch",
+              "in der Küche"
+            ],
+            [
+              "die Krankenpflegerin",
+              "im Krankenhaus"
+            ],
+            [
+              "der Verkäufer",
+              "im Geschäft"
+            ],
+            [
+              "die Bäuerin",
+              "auf dem Bauernhof"
+            ]
+          ],
+          "extra": [
+            "im Kino"
+          ],
+          "uitleg": "Kok in de keuken, verpleegster in het ziekenhuis, verkoper in de winkel, boerin op de boerderij."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welk vervoermiddel is het?",
+          "kolommen": [
+            "over land",
+            "over water of door de lucht"
+          ],
+          "items": [
+            [
+              "die Straßenbahn",
+              "over land"
+            ],
+            [
+              "das Flugzeug",
+              "over water of door de lucht"
+            ],
+            [
+              "die Fähre",
+              "over water of door de lucht"
+            ],
+            [
+              "der Lkw",
+              "over land"
+            ],
+            [
+              "das Schiff",
+              "over water of door de lucht"
+            ]
+          ],
+          "uitleg": "Tram en vrachtwagen rijden; vliegtuig, veerboot en schip niet."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir fahren [[*mit dem|mit den|mit der]] Zug nach Berlin.",
+          "uitleg": "Mit + datief. Der Zug wordt dem Zug."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich fliege nächste Woche [[*nach|in|zu]] Spanien.",
+          "uitleg": "Landen zonder lidwoord: nach Spanien."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Hoe laat is het?",
+          "rijen": [
+            "Viertel nach drei",
+            "halb vier",
+            "Viertel vor vier"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Halb vier is half vier, dus 15.30. Viertel vor: kwart voor.",
+          "kolommen": [
+            "15.15",
+            "15.30",
+            "15.45"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoe laat is es ist zehn vor halb acht? Schrijf als 7.20.",
+          "antwoord": [
+            "7.20",
+            "7:20",
+            "19.20",
+            "19:20"
+          ],
+          "uitleg": "Halb acht is 7.30; tien minuten ervoor is 7.20."
+        },
+        {
+          "casus": "Lies den Wetterbericht.\n\nMorgen ist es im Norden bewölkt und windig, mit Regen am Nachmittag. Im Süden scheint die Sonne bei bis zu 24 Grad. In den Alpen kann es am Abend Gewitter geben. In der Nacht sinken die Temperaturen auf 8 Grad.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit over het weer van morgen?",
+              "rijen": [
+                "In het noorden regent het in de namiddag.",
+                "In het zuiden is het zonnig.",
+                "In de Alpen sneeuwt het.",
+                "'s Nachts wordt het 18 graden."
+              ],
+              "antwoord": [
+                true,
+                true,
+                false,
+                false
+              ],
+              "uitleg": "In de Alpen onweer (Gewitter). 's Nachts 8 graden."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat neem je best mee naar het noorden?",
+              "opties": [
+                "een regenjas",
+                "zonnecrème en een zonnehoed",
+                "een slee",
+                "skischoenen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Bewölkt, windig en Regen: een regenjas."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Gewitter betekent [[*onweer|mist|ijzel]].",
+              "uitleg": "Das Gewitter: onweer met bliksem en donder."
+            }
+          ]
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de maanden in de juiste volgorde.",
+          "opties": [
+            "März",
+            "Mai",
+            "Juli",
+            "September",
+            "November"
+          ],
+          "uitleg": "März, Mai, Juli, September, November."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Im [[Winter]] fahren wir Ski, und im [[Herbst]] fallen die Blätter.",
+          "extra": [
+            "Frühling",
+            "Sommer"
+          ],
+          "uitleg": "Skiën doe je in de winter, de bladeren vallen in de herfst."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Mein Geburtstag ist [[*am|im|um]] 3. Mai.",
+          "uitleg": "Datum: am 3. Mai. Im staat bij maanden zonder datum, um bij uren."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin over het begin van de film is correct?",
+          "opties": [
+            "Der Film beginnt um acht Uhr.",
+            "Der Film beginnt am acht Uhr.",
+            "Der Film beginnt im acht Uhr.",
+            "Der Film beginnt in acht Uhr."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij een uur: um."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over school?",
+          "rijen": [
+            "die Note → het cijfer",
+            "das Fach → het vak",
+            "die Hausaufgaben → de huistaken",
+            "die Tafel → de schoolbank"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Die Tafel is het bord. Een schoolbank is die Schulbank."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke sport?",
+          "kolommen": [
+            "met een bal",
+            "zonder bal"
+          ],
+          "items": [
+            [
+              "Handball",
+              "met een bal"
+            ],
+            [
+              "Schwimmen",
+              "zonder bal"
+            ],
+            [
+              "Tennis",
+              "met een bal"
+            ],
+            [
+              "Reiten",
+              "zonder bal"
+            ],
+            [
+              "Volleyball",
+              "met een bal"
+            ]
+          ],
+          "uitleg": "Reiten is paardrijden, zonder bal."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Duits drie zinnen over je ideale vakantie: waar, met wat en wat je daar doet.",
+          "antwoord": "Ich fahre mit dem Zug nach Österreich. Ich wohne in einer Hütte in den Bergen. Jeden Tag wandere ich und am Abend lese ich.",
+          "uitleg": "Nach of in + land, mit dem + vervoermiddel, activiteiten in het Präsens."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil een hotelkamer boeken. Welke vraag past?",
+          "opties": [
+            "Haben Sie noch ein Doppelzimmer frei?",
+            "Wo ist hier die nächste Haltestelle?",
+            "Wann fährt der letzte Bus?",
+            "Darf ich Ihnen helfen?"
+          ],
+          "antwoord": 0,
+          "uitleg": "Ein Doppelzimmer frei: een tweepersoonskamer vrij."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir übernachten auf einem [[*Campingplatz|Bahnsteig|Parkplatz]] am See.",
+          "uitleg": "Overnachten in een tent: op de camping, der Campingplatz."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een vriend schrijft: 'Ich reite jeden Samstag.' Wat doet hij?",
+          "opties": [
+            "Hij rijdt paard.",
+            "Hij rijdt met de fiets.",
+            "Hij rijdt met de auto naar oma.",
+            "Hij gaat lopen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Reiten is een vals vriendje: paardrijden."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul aan: Im Sommer mache ich ein ... in einer Firma. (stage)",
+          "antwoord": [
+            "Praktikum"
+          ],
+          "uitleg": "Das Praktikum: de stage."
+        }
+      ]
+    },
+    {
+      "titel": "Naamwoorden, bijvoeglijke naamwoorden en naamvallen — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "sorteren",
+          "vraag": "Der, die of das?",
+          "kolommen": [
+            "der",
+            "die",
+            "das"
+          ],
+          "items": [
+            [
+              "Mädchen",
+              "das"
+            ],
+            [
+              "Zeitung",
+              "die"
+            ],
+            [
+              "Löffel",
+              "der"
+            ],
+            [
+              "Freiheit",
+              "die"
+            ],
+            [
+              "Montag",
+              "der"
+            ],
+            [
+              "Häuschen",
+              "das"
+            ]
+          ],
+          "uitleg": "Op -chen: das. Op -ung en -heit: die. Dagen: der. Der Löffel moet je leren."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt het meervoud?",
+          "rijen": [
+            "das Buch → die Bücher",
+            "die Frau → die Frauen",
+            "der Tisch → die Tischen",
+            "das Auto → die Autos"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Der Tisch wordt die Tische."
+        },
+        {
+          "casus": "Lies den Text.\n\nGestern hat ___ (1) Lehrer ___ (2) Schülern einen Test gegeben. Ein Schüler hatte ___ (3) Kuli vergessen. Der Lehrer hat ihm einen Kuli geliehen. Das war nett ___ (4) Lehrers.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (1): [[*der|den|dem]] Lehrer",
+              "uitleg": "De leraar is het onderwerp: nominatief, der."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (2): [[*den|die|der]] Schülern",
+              "uitleg": "Aan wie? Datief meervoud: den Schülern, met -n."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (3): [[*seinen|sein|seinem]] Kuli",
+              "uitleg": "Was hatte er vergessen? Lijdend voorwerp, mannelijk: seinen."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (4): nett [[*des|der|dem]] Lehrers",
+              "uitleg": "Van de leraar: genitief mannelijk, des Lehrers."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke naamval heeft elk zinsdeel in: Ich gebe meinem Bruder das Buch.",
+          "rijen": [
+            "Ich",
+            "meinem Bruder",
+            "das Buch"
+          ],
+          "antwoord": [
+            0,
+            2,
+            1
+          ],
+          "uitleg": "Wie geeft? Ich. Aan wie? Meinem Bruder. Wat? Das Buch.",
+          "kolommen": [
+            "nominatief",
+            "accusatief",
+            "datief"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Hast du [[*einen|ein|einem]] Bleistift für mich?",
+          "uitleg": "Der Bleistift, lijdend voorwerp: einen."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich wohne bei [[*einer|eine|einem]] Gastfamilie.",
+          "uitleg": "Bei + datief. Die Familie wordt einer Familie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin over de auto van papa is correct?",
+          "opties": [
+            "Das ist das Auto meines Vaters.",
+            "Das ist das Auto mein Vater.",
+            "Das ist das Auto meinem Vaters.",
+            "Das ist das Auto meines Vater."
+          ],
+          "antwoord": 0,
+          "uitleg": "Genitief mannelijk: meines Vaters, met -s."
+        },
+        {
+          "casus": "Lies die Anzeige (mit Tabelle der Endungen).\n\nZu verkaufen: ein alt___ (1) Fahrrad, eine schön___ (2) Lampe und der groß___ (3) Spiegel aus dem Flur.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Vul de uitgang in op plaats (1): ein alt... Fahrrad",
+              "antwoord": [
+                "es"
+              ],
+              "uitleg": "Ein + onzijdig, nominatief of accusatief: ein altes Fahrrad."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Vul de uitgang in op plaats (2): eine schön... Lampe",
+              "antwoord": [
+                "e"
+              ],
+              "uitleg": "Eine schöne Lampe."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Vul de uitgang in op plaats (3): der groß... Spiegel",
+              "antwoord": [
+                "e"
+              ],
+              "uitleg": "Na der in de nominatief: der große Spiegel."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Die Suppe ist [[*heiß|heiße|heißes]].",
+          "uitleg": "Predicatief, na ist: geen uitgang."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de vergelijking?",
+          "rijen": [
+            "gut – besser – am besten",
+            "viel – mehr – am meisten",
+            "groß – größer – am größten",
+            "hoch – hocher – am hochsten"
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Hoch wordt höher, am höchsten."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Mein Bruder ist zwei Jahre älter [[*als|wie|dann]] ich.",
+          "uitleg": "Bij een verschil: als. Bij gelijkheid: so alt wie."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Lisa ist so groß [[*wie|als|dass]] ihre Mutter.",
+          "uitleg": "Even groot: so ... wie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin zegt dat Paul de snelste is?",
+          "opties": [
+            "Paul läuft am schnellsten.",
+            "Paul läuft schneller.",
+            "Paul läuft so schnell wie Tom.",
+            "Paul läuft sehr schnell."
+          ],
+          "antwoord": 0,
+          "uitleg": "De overtreffende trap: am schnellsten."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul de vergrotende trap in: Im Sommer sind die Tage ... als im Winter. (lang)",
+          "antwoord": [
+            "länger"
+          ],
+          "uitleg": "Lang wordt länger, met umlaut."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Gibt es hier einen Geldautomaten? Waarom eindigt Geldautomaten hier op -en?",
+          "opties": [
+            "Der Automat is een zwak zelfstandig naamwoord: buiten de nominatief krijgt het -en.",
+            "Het staat in het meervoud.",
+            "Het is een tikfout.",
+            "Na gibt es komt altijd een datief."
+          ],
+          "antwoord": 0,
+          "uitleg": "Zwakke zelfstandige naamwoorden zoals der Automat, der Student en der Junge krijgen -(e)n in de andere naamvallen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een zwak zelfstandig naamwoord (met -n of -en buiten de nominatief)?",
+          "rijen": [
+            "der Junge",
+            "der Tisch",
+            "der Student",
+            "der Hund"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Der Junge, den Jungen; der Student, den Studenten. Der Tisch en der Hund krijgen geen -en."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Ich kaufe [[den]] roten Pulli und [[die]] blaue Mütze.",
+          "extra": [
+            "der",
+            "dem"
+          ],
+          "uitleg": "Accusatief: den roten Pulli (mannelijk), die blaue Mütze (vrouwelijk)."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk lidwoord past in de datief?",
+          "paren": [
+            [
+              "mit ... Zug (der)",
+              "dem"
+            ],
+            [
+              "mit ... Straßenbahn (die)",
+              "der"
+            ],
+            [
+              "mit ... Fahrrad (das)",
+              "dem"
+            ],
+            [
+              "mit ... Freunden (meervoud)",
+              "den"
+            ]
+          ],
+          "extra": [
+            "die"
+          ],
+          "uitleg": "Datief: dem, der, dem, den."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord is meervoud?",
+          "opties": [
+            "die Äpfel",
+            "der Apfel",
+            "dem Apfel",
+            "des Apfels"
+          ],
+          "antwoord": 0,
+          "uitleg": "Der Apfel, die Äpfel: meervoud met umlaut."
+        },
+        {
+          "type": "open",
+          "vraag": "Vergelijk in twee Duitse zinnen de trein en het vliegtuig. Gebruik een vergrotende trap en als.",
+          "antwoord": "Das Flugzeug ist schneller als der Zug. Der Zug ist aber billiger und besser für die Umwelt.",
+          "uitleg": "Vergrotende trap + als."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich habe [[*keinen|kein|keine]] Hunger.",
+          "uitleg": "Der Hunger, accusatief: keinen Hunger."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir helfen [[*den|die|dem]] Kindern bei den Hausaufgaben.",
+          "uitleg": "Helfen + datief, meervoud: den Kindern."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt het geslacht?",
+          "rijen": [
+            "das Wetter",
+            "die Auto",
+            "der Garten",
+            "das Zeitung"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Das Auto en die Zeitung."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin bevat een bijvoeglijk naamwoord zonder uitgang?",
+          "opties": [
+            "Der Kaffee ist zu stark.",
+            "Ich trinke einen starken Kaffee.",
+            "Das ist ein starker Kaffee.",
+            "Mit starkem Kaffee wache ich auf."
+          ],
+          "antwoord": 0,
+          "uitleg": "Na ist (predicatief) krijgt het bijvoeglijk naamwoord geen uitgang."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het lidwoord in: Das ist die Tasche ... Lehrerin. (genitief, bepaald)",
+          "antwoord": [
+            "der"
+          ],
+          "uitleg": "Genitief vrouwelijk: der Lehrerin."
+        }
+      ]
+    },
+    {
+      "titel": "Voornaamwoorden: ook onbepaald en betrekkelijk — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "casus": "Lies die Nachricht.\n\nHallo Oma! Danke für das Paket. Ich habe ___ (1) sofort geöffnet. Die Schokolade schmeckt super, ich habe ___ (2) mit meinem Bruder geteilt. Er sagt auch danke. Wir besuchen ___ (3) bald! Kuss, Emma",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (1): Ich habe [[*es|ihn|sie]] sofort geöffnet.",
+              "uitleg": "Das Paket, onzijdig: es."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (2): ich habe [[*sie|es|ihr]] mit meinem Bruder geteilt.",
+              "uitleg": "Die Schokolade, vrouwelijk, accusatief: sie."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (3): Wir besuchen [[*dich|dir|du]] bald!",
+              "uitleg": "Besuchen + accusatief: dich."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Accusatief of datief?",
+          "rijen": [
+            "Ich helfe ihm.",
+            "Ich sehe ihn.",
+            "Das gefällt mir.",
+            "Ich rufe dich an.",
+            "Ich danke Ihnen."
+          ],
+          "antwoord": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Helfen, gefallen en danken nemen een datief. Sehen en anrufen een accusatief.",
+          "kolommen": [
+            "accusatief",
+            "datief"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk persoonlijk voornaamwoord in de datief hoort erbij?",
+          "paren": [
+            [
+              "ich",
+              "mir"
+            ],
+            [
+              "du",
+              "dir"
+            ],
+            [
+              "wir",
+              "uns"
+            ],
+            [
+              "sie (meervoud)",
+              "ihnen"
+            ]
+          ],
+          "extra": [
+            "euch"
+          ],
+          "uitleg": "Mir, dir, uns, ihnen. Euch hoort bij ihr."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Kannst du [[*mir|mich|ich]] bitte das Salz geben?",
+          "uitleg": "Aan wie? Datief: mir."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wo ist Jonas? Ich habe [[*ihn|ihm|er]] heute noch nicht gesehen.",
+          "uitleg": "Sehen + accusatief, mannelijk: ihn."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Lena und [[ihr]] Bruder besuchen [[ihre]] Großeltern.",
+          "extra": [
+            "sein",
+            "seine"
+          ],
+          "uitleg": "Van Lena: ihr. Der Bruder: ihr Bruder. Die Großeltern (meervoud): ihre."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Tim sucht [[*seinen|ihren|sein]] Schlüssel.",
+          "uitleg": "Van Tim: sein. Der Schlüssel in de accusatief: seinen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin over onze auto is correct?",
+          "opties": [
+            "Wir fahren mit unserem Auto.",
+            "Wir fahren mit unser Auto.",
+            "Wir fahren mit unseren Auto.",
+            "Wir fahren mit unsere Auto."
+          ],
+          "antwoord": 0,
+          "uitleg": "Mit + datief, das Auto: unserem Auto."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt het bezittelijk voornaamwoord?",
+          "rijen": [
+            "Herr Müller, ist das Ihr Koffer?",
+            "Kinder, wo sind eure Jacken?",
+            "Sara und ihre Schwester.",
+            "Paul und ihr Hund."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Van Paul: sein Hund."
+        },
+        {
+          "casus": "Lies den Dialog im Geschäft.\n\nVerkäuferin: Welcher Pullover gefällt Ihnen?\nKunde: Dieser hier, der blaue. Haben Sie den auch in Größe L?\nVerkäuferin: Ja, den habe ich noch. Möchten Sie auch eine Mütze? Hier ist eine, die gut dazu passt.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarnaar verwijst den in 'Haben Sie den auch in Größe L?'",
+              "opties": [
+                "naar de blauwe trui",
+                "naar de verkoopster",
+                "naar de muts die erbij past",
+                "naar de klant"
+              ],
+              "antwoord": 0,
+              "uitleg": "Den is hier aanwijzend en verwijst naar der Pullover."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Welcher in 'Welcher Pullover gefällt Ihnen?' is een [[*vragend voornaamwoord|betrekkelijk voornaamwoord|persoonlijk voornaamwoord]].",
+              "uitleg": "Welcher? Welke? Daarmee stel je een vraag."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk woord in de laatste zin is een betrekkelijk voornaamwoord?",
+              "antwoord": [
+                "die"
+              ],
+              "uitleg": "Eine, die gut dazu passt: die verwijst naar die Mütze en leidt een bijzin in."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Das ist der Mann, [[*der|den|dem]] im dritten Stock wohnt.",
+          "uitleg": "Der Mann is het onderwerp van de bijzin: nominatief, der."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Das ist der Mann, [[*den|der|dem]] ich gestern gesehen habe.",
+          "uitleg": "Ich habe ihn gesehen: accusatief, den."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Das ist die Freundin, [[*der|die|den]] ich mein Fahrrad geliehen habe.",
+          "uitleg": "Ich habe ihr geliehen: datief vrouwelijk, der."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Die Kinder, [[*die|denen|der]] im Garten spielen, sind laut.",
+          "uitleg": "Onderwerp in het meervoud: die."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin met een betrekkelijk voornaamwoord is correct?",
+          "opties": [
+            "Das Buch, das ich lese, ist spannend.",
+            "Das Buch, das ich lese ist, spannend.",
+            "Das Buch, was ich lese, ist spannend.",
+            "Das Buch, die ich lese, ist spannend."
+          ],
+          "antwoord": 0,
+          "uitleg": "Das Buch: das. Lese staat achteraan in de bijzin."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Onbepaald voornaamwoord: klopt de betekenis?",
+          "rijen": [
+            "jemand → iemand",
+            "niemand → niemand",
+            "etwas → niets",
+            "alle → iedereen"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Etwas is iets. Niets is nichts."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ist [[*jemand|niemand|nichts]] zu Hause? Ich höre Musik.",
+          "uitleg": "Je hoort muziek, dus vraag je of er iemand thuis is: jemand."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich habe Hunger, aber im Kühlschrank ist [[*nichts|etwas|jemand]] mehr.",
+          "uitleg": "Honger en een lege koelkast: nichts mehr."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk vraagwoord past?",
+          "paren": [
+            [
+              "... hast du gestern getroffen? – Meinen Cousin.",
+              "Wen"
+            ],
+            [
+              "... gehört das Handy? – Mir.",
+              "Wem"
+            ],
+            [
+              "... kommt heute? – Lisa.",
+              "Wer"
+            ],
+            [
+              "... Auto ist das? – Das ist Papas Auto.",
+              "Wessen"
+            ]
+          ],
+          "extra": [
+            "Was"
+          ],
+          "uitleg": "Wer (nominatief), wen (accusatief), wem (datief), wessen (genitief)."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Wat voor voornaamwoord is het?",
+          "kolommen": [
+            "aanwijzend",
+            "onbepaald",
+            "vragend"
+          ],
+          "items": [
+            [
+              "dieser",
+              "aanwijzend"
+            ],
+            [
+              "man",
+              "onbepaald"
+            ],
+            [
+              "welche",
+              "vragend"
+            ],
+            [
+              "jener",
+              "aanwijzend"
+            ],
+            [
+              "jeder",
+              "onbepaald"
+            ],
+            [
+              "wer",
+              "vragend"
+            ]
+          ],
+          "uitleg": "Dieser en jener wijzen aan, man en jeder zijn onbepaald, welche en wer vragen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het onbepaald voornaamwoord in: In Deutschland ... man zu Lehrern Sie. (zegt)",
+          "antwoord": [
+            "sagt"
+          ],
+          "uitleg": "Man + derde persoon enkelvoud: man sagt."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent man in 'Hier darf man nicht rauchen'?",
+          "opties": [
+            "men, je",
+            "een man",
+            "mannen",
+            "mijn"
+          ],
+          "antwoord": 0,
+          "uitleg": "Man (met één n) is een onbepaald voornaamwoord: men."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het aanwijzend voornaamwoord correct gebruikt?",
+          "rijen": [
+            "Gefällt dir dieses Lied?",
+            "Ich kenne diesen Mann nicht.",
+            "Mit diese Leute rede ich nicht."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Mit + datief meervoud: mit diesen Leuten."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Duits een zin over je beste vriend of vriendin met een betrekkelijk voornaamwoord.",
+          "antwoord": "Meine beste Freundin ist ein Mädchen, das immer lacht und mir bei Mathe hilft.",
+          "uitleg": "Das Mädchen: das. De persoonsvorm staat achteraan in de bijzin."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Hast du meine Schlüssel gesehen? – Ja, ich habe [[*sie|ihn|es]] auf den Tisch gelegt.",
+          "uitleg": "Die Schlüssel, meervoud: sie."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul in: Das ist das Haus, in ... ich wohne. (betrekkelijk, datief)",
+          "antwoord": [
+            "dem"
+          ],
+          "uitleg": "In + datief, das Haus: in dem."
+        }
+      ]
+    },
+    {
+      "titel": "Präsens, Imperativ, Perfekt en Präteritum — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "tabel",
+          "vraag": "Infinitief, persoonsvorm of voltooid deelwoord?",
+          "rijen": [
+            "gegangen",
+            "schläft",
+            "lesen",
+            "gekauft",
+            "nimmst"
+          ],
+          "antwoord": [
+            2,
+            1,
+            0,
+            2,
+            1
+          ],
+          "uitleg": "Ge-...-en of ge-...-t is een voltooid deelwoord, een vervoegde vorm is een persoonsvorm.",
+          "kolommen": [
+            "infinitief",
+            "persoonsvorm",
+            "voltooid deelwoord"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Mein Bruder [[*liest|lest|lesen]] jeden Abend ein Buch.",
+          "uitleg": "Lesen is sterk: e wordt ie bij du en er/sie/es. Er liest."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "[[*Fährst|Fahrst|Fahren]] du morgen mit dem Bus?",
+          "uitleg": "Fahren: a wordt ä bij du en er. Du fährst."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir [[*sind|haben|seid]] heute sehr müde.",
+          "uitleg": "Sein: wir sind."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke vorm van het werkwoord past bij het onderwerp?",
+          "paren": [
+            [
+              "du (nehmen)",
+              "nimmst"
+            ],
+            [
+              "er (essen)",
+              "isst"
+            ],
+            [
+              "ihr (sprechen)",
+              "sprecht"
+            ],
+            [
+              "sie, enkelvoud (sehen)",
+              "sieht"
+            ]
+          ],
+          "extra": [
+            "nehmt"
+          ],
+          "uitleg": "Sterke werkwoorden veranderen hun klinker bij du en er/sie/es, niet bij ihr."
+        },
+        {
+          "casus": "Lies die Tipps.\n\nSo bleibst du fit:\n___ (1) jeden Tag Obst!\n___ (2) genug!\nGeh früh ins Bett.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Vul de Imperativ in op plaats (1): essen, met du.",
+              "antwoord": [
+                "Iss"
+              ],
+              "uitleg": "Essen, du isst: Imperativ iss."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Vul de Imperativ in op plaats (2): schlafen, met du.",
+              "antwoord": [
+                "Schlaf",
+                "Schlafe"
+              ],
+              "uitleg": "Schlafen: schlaf! De a krijgt in de Imperativ geen umlaut."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wie spreekt de tekst aan?",
+              "opties": [
+                "één persoon met du",
+                "een groep met ihr",
+                "een volwassene met Sie",
+                "niemand"
+              ],
+              "antwoord": 0,
+              "uitleg": "Bleibst du, geh: Imperativ met du."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Kinder, [[*seid|sind|sein]] bitte leise!",
+          "uitleg": "Imperativ van sein met ihr: seid."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Herr Weber, [[*nehmen Sie|nimm|nehmt]] bitte Platz.",
+          "uitleg": "Beleefd: nehmen Sie."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Perfekt met haben of met sein?",
+          "kolommen": [
+            "haben",
+            "sein"
+          ],
+          "items": [
+            [
+              "fahren (naar Berlijn)",
+              "sein"
+            ],
+            [
+              "essen",
+              "haben"
+            ],
+            [
+              "bleiben",
+              "sein"
+            ],
+            [
+              "schlafen",
+              "haben"
+            ],
+            [
+              "aufstehen",
+              "sein"
+            ],
+            [
+              "kaufen",
+              "haben"
+            ]
+          ],
+          "uitleg": "Sein bij een verplaatsing of verandering (fahren, aufstehen) en bij bleiben. De rest haben."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt het voltooid deelwoord?",
+          "rijen": [
+            "schreiben → geschrieben",
+            "trinken → getrunken",
+            "besuchen → gebesucht",
+            "anrufen → angerufen"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Werkwoorden met be-, ver-, er- krijgen geen ge-: besucht."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Gestern [[bin]] ich ins Kino gegangen und [[habe]] Popcorn gegessen.",
+          "extra": [
+            "habe",
+            "bin"
+          ],
+          "uitleg": "Gehen: sein (ich bin gegangen). Essen: haben (ich habe gegessen)."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het voltooid deelwoord in: Ich habe meine Hausaufgaben schon ... (machen)",
+          "antwoord": [
+            "gemacht"
+          ],
+          "uitleg": "Zwak werkwoord: ge-mach-t."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het voltooid deelwoord in: Wir haben den Zug ... (nehmen)",
+          "antwoord": [
+            "genommen"
+          ],
+          "uitleg": "Nehmen, nahm, genommen."
+        },
+        {
+          "casus": "Lies den Bericht.\n\nLetzten Samstag ___ (1) wir einen Ausflug nach Trier. Wir fuhren mit dem Zug. Das Wetter ___ (2) schön. Zuerst besuchten wir die Porta Nigra, dann ___ (3) wir in einem Café Kuchen. Um sechs Uhr kamen wir müde nach Hause.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (1): wir [[*machten|machen|gemacht]] einen Ausflug",
+              "uitleg": "Het verslag staat in het Präteritum: machten."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (2): Das Wetter [[*war|ist|wurde]] schön.",
+              "uitleg": "Präteritum van sein: war."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (3): dann [[*aßen|essen|gegessen]] wir Kuchen.",
+              "uitleg": "Essen, aß, gegessen. Wir aßen."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke Präteritumvorm hoort bij de infinitief?",
+          "paren": [
+            [
+              "gehen",
+              "ging"
+            ],
+            [
+              "kommen",
+              "kam"
+            ],
+            [
+              "sehen",
+              "sah"
+            ],
+            [
+              "haben",
+              "hatte"
+            ]
+          ],
+          "extra": [
+            "gang"
+          ],
+          "uitleg": "Sterke werkwoorden veranderen van klinker: ging, kam, sah. Haben wordt hatte."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Präteritum of Perfekt?",
+          "rijen": [
+            "Ich war krank.",
+            "Ich bin krank gewesen.",
+            "Sie hatte keine Zeit.",
+            "Wir haben gespielt."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Perfekt = haben of sein + voltooid deelwoord. Präteritum = één vorm.",
+          "kolommen": [
+            "Präteritum",
+            "Perfekt"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin staat in het Perfekt en is correct?",
+          "opties": [
+            "Wir sind nach Hause gelaufen.",
+            "Wir haben nach Hause gelaufen.",
+            "Wir sind nach Hause gelauft.",
+            "Wir sind gelaufen nach Hause."
+          ],
+          "antwoord": 0,
+          "uitleg": "Laufen naar huis: verplaatsing, sein. Het voltooid deelwoord staat achteraan."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de zin in het Perfekt in de juiste volgorde.",
+          "opties": [
+            "Am Wochenende",
+            "habe",
+            "ich",
+            "mein Zimmer",
+            "aufgeräumt"
+          ],
+          "uitleg": "Persoonsvorm op de tweede plaats, voltooid deelwoord achteraan."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Er [[*konnte|kann|gekonnt]] gestern nicht kommen, weil er krank war.",
+          "uitleg": "Gestern: verleden tijd. Modale werkwoorden staan meestal in het Präteritum: konnte."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Zet in het Präteritum: Ich muss lernen. → Ich ... lernen.",
+          "antwoord": [
+            "musste"
+          ],
+          "uitleg": "Müssen, musste: zonder umlaut."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom zegt iemand 'Ich bin um sieben aufgestanden' en niet 'Ich habe ...'?",
+          "opties": [
+            "Aufstehen is een verandering van toestand: Perfekt met sein.",
+            "Omdat het om zeven uur is.",
+            "Omdat aufstehen een scheidbaar werkwoord is en die nemen altijd sein.",
+            "Omdat de zin begint met ich."
+          ],
+          "antwoord": 0,
+          "uitleg": "Scheidbaar of niet maakt niet uit: anrufen neemt haben. Opstaan is een verandering: sein."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Duits drie zinnen over je laatste weekend. Gebruik het Perfekt.",
+          "antwoord": "Am Samstag habe ich Fußball gespielt. Danach bin ich zu meiner Oma gefahren. Am Sonntag habe ich lange geschlafen.",
+          "uitleg": "Haben of sein op de tweede plaats, het voltooid deelwoord achteraan."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de vervoeging in het Präsens?",
+          "rijen": [
+            "du arbeitest",
+            "er wartet",
+            "du tanzst"
+          ],
+          "antwoord": [
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Na een stam op -z of -s volgt -t bij du: du tanzt."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het Präsens in: Das Baby ... schon. (schlafen)",
+          "antwoord": [
+            "schläft"
+          ],
+          "uitleg": "Schlafen: a wordt ä bij er/sie/es."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin vertelt over vroeger in het Präteritum?",
+          "opties": [
+            "Als Kind wohnte ich in Gent.",
+            "Als Kind habe ich in Gent gewohnt.",
+            "Als Kind wohne ich in Gent.",
+            "Als Kind werde ich in Gent wohnen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Wohnte: Präteritum van een zwak werkwoord, met -te."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wann [[*stehst|stehen|steht]] du morgen auf?",
+          "uitleg": "Du stehst ... auf: het scheidbare deel staat achteraan."
+        }
+      ]
+    },
+    {
+      "titel": "Futur, Konjunktiv II, Konjunktiv I en passief — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "keuzelijst",
+          "vraag": "Nächstes Jahr [[*werde|wird|würde]] ich in Leuven studieren.",
+          "uitleg": "Futur I: werden + infinitief. Ich werde."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Morgen [[*wird|werdet|werden]] es regnen.",
+          "uitleg": "Es wird regnen."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de zin in de Futur I in de juiste volgorde.",
+          "opties": [
+            "Im Sommer",
+            "werden",
+            "wir",
+            "nach Italien",
+            "fahren"
+          ],
+          "uitleg": "Werden op de tweede plaats, de infinitief achteraan."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Futur I of Präsens?",
+          "rijen": [
+            "Ich werde Arzt.",
+            "Ich werde dich anrufen.",
+            "Sie wird müde.",
+            "Wir werden sehen."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Werden + infinitief is Futur I. Werden alleen (+ beroep of bijvoeglijk naamwoord) betekent worden, in het Präsens.",
+          "kolommen": [
+            "Präsens",
+            "Futur I"
+          ]
+        },
+        {
+          "casus": "Lies die E-Mail an das Hotel.\n\nSehr geehrte Damen und Herren,\nich ___ (1) gern vom 3. bis 5. Mai ein Einzelzimmer reservieren. ___ (2) Sie mir bitte sagen, ob das Frühstück im Preis inbegriffen ist? Es ___ (3) schön, wenn das Zimmer ruhig wäre.\nMit freundlichen Grüßen\nMilan Claes",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (1): ich [[*würde|werde|wurde]] gern reservieren",
+              "uitleg": "Beleefd vragen: würde gern + infinitief."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (2): [[*Könnten|Können|Konnten]] Sie mir bitte sagen ...?",
+              "uitleg": "Konjunktiv II van können: könnten, extra beleefd."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (3): Es [[*wäre|war|ist]] schön, wenn ...",
+              "uitleg": "Konjunktiv II van sein: wäre. Het is een wens."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke Konjunktiv II-vorm hoort erbij?",
+          "paren": [
+            [
+              "haben (ich)",
+              "hätte"
+            ],
+            [
+              "sein (ich)",
+              "wäre"
+            ],
+            [
+              "können (ich)",
+              "könnte"
+            ],
+            [
+              "müssen (ich)",
+              "müsste"
+            ]
+          ],
+          "extra": [
+            "würden"
+          ],
+          "uitleg": "Hätte, wäre, könnte, müsste: met umlaut."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'Wenn ich Zeit hätte, würde ich mitkommen'?",
+          "opties": [
+            "Als ik tijd had, zou ik meekomen.",
+            "Ik heb tijd, dus ik kom mee.",
+            "Ik had toen tijd en ben daarom met jullie meegekomen.",
+            "Ik zal tijd hebben en meekomen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Konjunktiv II: iets wat niet echt is. Ik heb geen tijd."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een beleefde vraag of een wens?",
+          "rijen": [
+            "Könnten Sie das Fenster schließen?",
+            "Ich hätte gern einen Hund.",
+            "Würdest du mir helfen?",
+            "Wenn ich nur reich wäre!"
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Met Konjunktiv II vraag je beleefd en druk je wensen uit.",
+          "kolommen": [
+            "beleefde vraag",
+            "wens"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Maak beleefder: Ich will einen Kaffee. → Ich ... gern einen Kaffee.",
+          "antwoord": [
+            "hätte",
+            "möchte"
+          ],
+          "uitleg": "Ich hätte gern of ich möchte: beleefder dan will."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "An deiner Stelle [[*würde|werde|wurde]] ich mehr schlafen.",
+          "uitleg": "Een raad: an deiner Stelle würde ich ..."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Du [[*solltest|sollst|sollen]] mehr Wasser trinken.",
+          "uitleg": "Een raad: Konjunktiv II van sollen, du solltest."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Wenn ich mehr Geld [[hätte]], [[würde]] ich eine Weltreise machen.",
+          "extra": [
+            "habe",
+            "werde"
+          ],
+          "uitleg": "Een droom: Konjunktiv II, hätte en würde."
+        },
+        {
+          "casus": "Lies die Zeitungsmeldung.\n\nIn Hamburg wurden gestern zwei Männer aus der Elbe gerettet. Sie wurden ins Krankenhaus gebracht. Die Polizei sagte, die Männer seien mit einem kleinen Boot unterwegs gewesen. Ein Zeuge erklärte, er habe laute Rufe gehört.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Klopt dit volgens de krant?",
+              "rijen": [
+                "Twee mannen hebben iemand gered.",
+                "Twee mannen werden gered.",
+                "Ze zijn naar het ziekenhuis gebracht.",
+                "Een getuige hoorde geroep."
+              ],
+              "antwoord": [
+                false,
+                true,
+                true,
+                true
+              ],
+              "uitleg": "Wurden gerettet is passief: zij werden gered, ze redden zelf niemand."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom staat er 'die Männer seien unterwegs gewesen' en niet 'waren'?",
+              "opties": [
+                "Het is Konjunktiv I: de krant geeft door wat de politie zegt.",
+                "Het is een fout in de krant.",
+                "Het is de Futur I, de krant voorspelt iets over morgen.",
+                "Seien is een wens van de journalist."
+              ],
+              "antwoord": 0,
+              "uitleg": "Konjunktiv I gebruik je in de indirecte rede: je geeft weer wat iemand anders zei."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welke vorm van werden gebruikt de krant voor het passief in de verleden tijd?",
+              "antwoord": [
+                "wurden"
+              ],
+              "uitleg": "Wurden + voltooid deelwoord: passief in het Präteritum."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Actief of passief?",
+          "rijen": [
+            "Das Haus wird renoviert.",
+            "Die Firma renoviert das Haus.",
+            "Der Brief wurde gestern geschickt.",
+            "Wir schicken den Brief."
+          ],
+          "antwoord": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Werden + voltooid deelwoord: passief.",
+          "kolommen": [
+            "actief",
+            "passief"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'Hier wird nicht geraucht'?",
+          "opties": [
+            "Hier rookt men niet.",
+            "Hier zal er niet gerookt worden.",
+            "Hier werd vroeger gerookt.",
+            "Hier wordt er veel gerookt."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een passief zonder onderwerp: er wordt hier niet gerookt, men rookt hier niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent 'Das Museum wurde 1890 gebaut'?",
+          "opties": [
+            "Het museum werd in 1890 gebouwd.",
+            "Het museum wordt in 1890 gebouwd.",
+            "Het museum zal in 1890 gebouwd worden.",
+            "Het museum heeft in 1890 gebouwd."
+          ],
+          "antwoord": 0,
+          "uitleg": "Wurde + gebaut: passief, verleden tijd."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Herken je de Konjunktiv I?",
+          "rijen": [
+            "Er sagt, er sei krank.",
+            "Er ist krank.",
+            "Sie meint, sie habe keine Zeit.",
+            "Sie hat keine Zeit."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Sei en habe zijn Konjunktiv I: je hoort ze in de indirecte rede."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een krant schrijft: 'Der Minister sagte, er habe nichts gewusst.' Wat bedoelt de krant?",
+          "opties": [
+            "De minister zegt dat hij niets wist, de krant geeft dat door.",
+            "De krant weet zeker dat de minister niets wist.",
+            "De minister zal later iets vertellen.",
+            "De minister wil van de journalisten weten wat er allemaal precies gebeurd is."
+          ],
+          "antwoord": 0,
+          "uitleg": "Konjunktiv I: de krant geeft weer wat de minister zei, zonder het zelf te beweren."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Was [[*würdest|wirst|wurdest]] du machen, wenn du im Lotto gewinnen würdest?",
+          "uitleg": "Een droom: würdest du machen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul in: Ich ... dir morgen helfen, wenn du willst. (können, Konjunktiv II)",
+          "antwoord": [
+            "könnte"
+          ],
+          "uitleg": "Könnte: een vriendelijk aanbod."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir [[*müssten|mussten|müssen]] eigentlich lernen, aber wir gehen lieber schwimmen.",
+          "uitleg": "Eigentlich zou het moeten, maar het gebeurt niet: Konjunktiv II, müssten."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Duits twee zinnen: wat zou je doen als je een dag vrij had? Gebruik wenn en würde.",
+          "antwoord": "Wenn ich einen Tag frei hätte, würde ich lange schlafen. Dann würde ich mit Freunden an den See fahren.",
+          "uitleg": "Wenn + hätte of wäre, dan würde + infinitief achteraan."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bis morgen [[*werde|würde|wurde]] ich die Aufgabe fertig machen, versprochen!",
+          "uitleg": "Een belofte voor morgen: Futur I, ich werde."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de betekenis?",
+          "rijen": [
+            "Ich wäre gern Pilot. → Ik zou graag piloot zijn.",
+            "Ich werde Pilot. → Ik word piloot.",
+            "Ich wurde Pilot. → Ik zou piloot worden."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false
+          ],
+          "uitleg": "Ich wurde Pilot: ik werd piloot (verleden tijd)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin is een passief in het Präsens?",
+          "opties": [
+            "Die Fenster werden jeden Montag geputzt.",
+            "Die Fenster wurden gestern geputzt.",
+            "Wir putzen jeden Montag die Fenster.",
+            "Die Fenster werden morgen bestimmt wieder schön glänzen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Werden (Präsens) + voltooid deelwoord. De laatste zin is Futur I, geen passief."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul in: Wenn ich du ..., würde ich das Angebot nehmen. (sein, Konjunktiv II)",
+          "antwoord": [
+            "wäre"
+          ],
+          "uitleg": "Wenn ich du wäre: als ik jou was."
+        }
+      ]
+    },
+    {
+      "titel": "Zinsbouw, voegwoorden, voorzetsels en uitspraak — pittig",
+      "niveau": "beyond-doorstroom",
+      "gratis": false,
+      "vragen": [
+        {
+          "type": "volgorde",
+          "vraag": "Zet de zin in de juiste volgorde (Satzklammer).",
+          "opties": [
+            "Ich",
+            "rufe",
+            "dich",
+            "morgen",
+            "an"
+          ],
+          "uitleg": "Persoonsvorm op de tweede plaats, het scheidbare deel an achteraan."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de bijzin in de juiste volgorde: Ich bleibe zu Hause, ...",
+          "opties": [
+            "weil",
+            "ich",
+            "Fieber",
+            "habe"
+          ],
+          "uitleg": "Na weil staat de persoonsvorm achteraan."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Nevenschikkend of onderschikkend voegwoord?",
+          "rijen": [
+            "denn",
+            "weil",
+            "aber",
+            "obwohl",
+            "dass",
+            "und"
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "uitleg": "Na und, aber, oder, denn blijft de volgorde van de hoofdzin. Na weil, obwohl, dass gaat de persoonsvorm achteraan.",
+          "kolommen": [
+            "nevenschikkend",
+            "onderschikkend"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin met denn of weil is correct?",
+          "opties": [
+            "Ich komme nicht, denn ich habe keine Zeit.",
+            "Ich komme nicht, denn ich keine Zeit habe.",
+            "Ich komme nicht, weil ich habe keine Zeit.",
+            "Ich komme nicht, weil habe ich keine Zeit."
+          ],
+          "antwoord": 0,
+          "uitleg": "Na denn: hoofdzinvolgorde. Na weil zou habe achteraan staan."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich weiß nicht, [[*ob|dass|wenn]] er morgen kommt.",
+          "uitleg": "Of hij komt of niet: ob."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "[[*Wenn|Als|Ob]] es morgen regnet, bleiben wir zu Hause.",
+          "uitleg": "Een voorwaarde in het heden of de toekomst: wenn."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "[[*Als|Wenn|Wann]] ich klein war, wohnte ich in Brüssel.",
+          "uitleg": "Eén periode in het verleden: als."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Morgen [[fahre]] ich nach Köln, [[weil]] meine Tante dort wohnt.",
+          "extra": [
+            "fahren",
+            "denn"
+          ],
+          "uitleg": "Morgen op de eerste plaats: dan meteen de persoonsvorm. Wohnt staat achteraan, dus weil."
+        },
+        {
+          "casus": "Lies den Text.\n\nJeden Morgen gehe ich ___ (1) Schule. Ich fahre ___ (2) Fahrrad. Nach der Schule gehe ich oft ___ (3) Park. Am Abend sitze ich ___ (4) Schreibtisch und lerne.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (1): [[*zur|zum|in die]] Schule",
+              "uitleg": "Zu + der = zur, die Schule."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (2): [[*mit dem|mit das|mit den]] Fahrrad",
+              "uitleg": "Mit + datief: mit dem Fahrrad."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (3): [[*in den|im|in dem]] Park",
+              "uitleg": "Waarheen? Wechselpräposition + accusatief: in den Park."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Vul in op plaats (4): [[*am|an den|an das]] Schreibtisch",
+              "uitleg": "Waar? An + datief: an dem, samen am."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Wo? of Wohin? Welke naamval volgt?",
+          "rijen": [
+            "Ich lege das Buch auf den Tisch.",
+            "Das Buch liegt auf dem Tisch.",
+            "Ich hänge das Bild an die Wand.",
+            "Das Bild hängt an der Wand."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Wohin (beweging naar): accusatief. Wo (plaats): datief.",
+          "kolommen": [
+            "accusatief",
+            "datief"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke naamval volgt altijd na dit voorzetsel?",
+          "paren": [
+            [
+              "mit",
+              "datief"
+            ],
+            [
+              "für",
+              "accusatief"
+            ],
+            [
+              "ohne",
+              "accusatief"
+            ],
+            [
+              "bei",
+              "datief"
+            ]
+          ],
+          "extra": [
+            "genitief"
+          ],
+          "uitleg": "Mit, bei, nach, von, zu: datief. Für, ohne, durch, gegen, um: accusatief."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Das Geschenk ist [[*für dich|für dir|für du]].",
+          "uitleg": "Für + accusatief: dich."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Waar zit de klemtoon?",
+          "kolommen": [
+            "eerste lettergreep",
+            "niet op de eerste lettergreep"
+          ],
+          "items": [
+            [
+              "Arbeit",
+              "eerste lettergreep"
+            ],
+            [
+              "Musik",
+              "niet op de eerste lettergreep"
+            ],
+            [
+              "Bahnhof",
+              "eerste lettergreep"
+            ],
+            [
+              "Hotel",
+              "niet op de eerste lettergreep"
+            ],
+            [
+              "anrufen",
+              "eerste lettergreep"
+            ]
+          ],
+          "uitleg": "Duitse woorden hebben de klemtoon meestal vooraan; leenwoorden zoals Musik en Hotel niet."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de uitspraak?",
+          "rijen": [
+            "ie in Liebe klinkt als ie.",
+            "ei in Wein klinkt als aai.",
+            "eu in heute klinkt als oi.",
+            "w in Wasser klinkt als de Nederlandse w."
+          ],
+          "antwoord": [
+            true,
+            true,
+            true,
+            false
+          ],
+          "uitleg": "De Duitse w klinkt als de Nederlandse v."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt de spelling?",
+          "rijen": [
+            "die Straße",
+            "das Fahrad",
+            "schön",
+            "der Fuß"
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "uitleg": "Fahrrad met twee r'en: fahren + Rad."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk woord schrijf je met ß?",
+          "opties": [
+            "groß",
+            "Wasser",
+            "essen",
+            "Klasse"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na een lange klinker of tweeklank: ß (groß). Na een korte klinker: ss (Wasser)."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Mein Geburtstag ist am [[*dritten|drei|dritte]] Juli.",
+          "uitleg": "Rangtelwoord na am: am dritten."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Schrijf het rangtelwoord voluit: Heute ist der ... Mai. (1.)",
+          "antwoord": [
+            "erste"
+          ],
+          "uitleg": "Der erste Mai."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke soort zin is het?",
+          "rijen": [
+            "Komm sofort her!",
+            "Wohnst du in Gent?",
+            "Was für ein schöner Tag!",
+            "Ich wohne in Gent."
+          ],
+          "antwoord": [
+            2,
+            1,
+            3,
+            0
+          ],
+          "uitleg": "Bevel, vraag, uitroep, mededeling.",
+          "kolommen": [
+            "mededelend",
+            "vragend",
+            "bevelend",
+            "uitroepend"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Hast du keinen Hunger? – [[*Doch|Ja|Nein]], ich habe Hunger!",
+          "uitleg": "Op een ontkennende vraag antwoord je positief met doch."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Ich trinke [[*nie|immer|oft]] Kaffee, ich mag ihn nämlich gar nicht.",
+          "uitleg": "Je houdt er niet van: nie."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke zin met dass is correct?",
+          "opties": [
+            "Ich glaube, dass er krank ist.",
+            "Ich glaube, dass er ist krank.",
+            "Ich glaube, dass ist er krank.",
+            "Ich glaube dass, er krank ist."
+          ],
+          "antwoord": 0,
+          "uitleg": "Komma voor dass, de persoonsvorm achteraan."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Ich kann nicht kommen, [[obwohl]] ich gern [[möchte]].",
+          "extra": [
+            "weil",
+            "möchten"
+          ],
+          "uitleg": "Ondanks de wil: obwohl. Ich möchte, achteraan."
+        },
+        {
+          "type": "open",
+          "vraag": "Schrijf in het Duits twee zinnen over je school: één met weil en één met obwohl.",
+          "antwoord": "Ich mag Mathe, weil der Lehrer gut erklärt. Ich gehe gern zur Schule, obwohl ich früh aufstehen muss.",
+          "uitleg": "Na weil en obwohl gaat de persoonsvorm achteraan."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Wir gehen heute Abend [[*ins|im|in]] Kino.",
+          "uitleg": "Waarheen? In + das = ins."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Vul het voorzetsel in: Ich warte ... den Bus. (op)",
+          "antwoord": [
+            "auf"
+          ],
+          "uitleg": "Warten auf + accusatief."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Sie wohnt [[*bei|mit|zu]] ihren Eltern.",
+          "uitleg": "Bij iemand wonen: bei."
+        }
+      ]
+    }
+  ]
+}
