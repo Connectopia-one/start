@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "1 december 2026",
+    titel: "Economie en bedrijfseconomie: elk pittig hoofdstuk telt nu dertig vragen",
+    tekst:
+      "In Beyond dubbele finaliteit hadden enkele pittige hoofdstukken van economie en van bedrijfseconomie en boekhouden minder dan dertig vragen. Die zijn nu aangevuld, met nieuwe oefeningen over onder meer leningen en btw, marktonderzoek, prijzen en promotie, de balans en de kerncijfers, en bij economie over de conjunctuur, oligopolie, inflatie en de wisselkoers. Zo heeft elk pittig hoofdstuk van beide vakken er dertig, net als bij de andere vakken.",
+    link: { tekst: "Naar Beyond dubbele finaliteit", href: "/niveaus/beyond-dubbele-finaliteit" },
+  },
+  {
+    datum: "1 december 2026",
     titel: "Alles in één blik: biologie Boost op één blad",
     tekst:
       "Voor wie graag met beelden leert. Bij biologie in Boost doorstroom staat bovenaan het vak een knop \"Wat moet je kunnen?\": het hele vak op één blad, in gewone woorden. En bij de leerstof van elk hoofdstuk vind je nu \"Alles in één blik\": de leerstof samengevat op één blad, met tekeningen waar het kan, zoals het oog, een zenuwcel of de menstruatiecyclus. Je kan het bekijken of afdrukken. We beginnen met biologie en breiden het later uit naar andere vakken.",

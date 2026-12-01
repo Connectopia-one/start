@@ -2302,6 +2302,229 @@
               ]
             }
           ]
+        },
+        {
+          "casus": "Bakkerij Meel bv koopt op 1 maart een oven van 30 000 euro plus 21 % btw, te betalen binnen 30 dagen. Ze leent bij de bank 30 000 euro, af te lossen in drie gelijke jaarlijkse schijven, met 4 % interest per jaar op het openstaande bedrag.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro btw kan Meel terugvorderen? Schrijf enkel het getal.",
+              "antwoord": [
+                "6300",
+                "6 300"
+              ],
+              "uitleg": "21 % van 30 000 euro = 6 300 euro, op 41100 Terug te vorderen btw."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Debet of credit bij het boeken van de aankoopfactuur van de oven?",
+              "rijen": [
+                "de rekening van de oven in groep 2",
+                "41100 Terug te vorderen btw",
+                "44000 Leveranciers, voor 36 300 euro"
+              ],
+              "antwoord": [
+                0,
+                0,
+                1
+              ],
+              "uitleg": "De oven en de terug te vorderen btw komen debet. De schuld aan de leverancier, met btw, komt credit.",
+              "kolommen": [
+                "debet",
+                "credit"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke boeking hoort bij het ontvangen van de lening op de bankrekening?",
+              "opties": [
+                "55000 Kredietinstellingen debet aan 17 Schulden op meer dan een jaar, 30 000 euro",
+                "17 Schulden op meer dan een jaar debet aan 55000 Kredietinstellingen, 30 000 euro",
+                "55000 Kredietinstellingen debet aan 65 Financiële kosten, 30 000 euro",
+                "Groep 2 debet aan 17 Schulden op meer dan een jaar, 30 000 euro"
+              ],
+              "antwoord": 0,
+              "uitleg": "Er komt geld op de bank (55000 debet) en er ontstaat een schuld op meer dan een jaar (17 credit)."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro interest betaalt Meel bij de eerste aflossing? Schrijf enkel het getal.",
+              "antwoord": [
+                "1200",
+                "1 200"
+              ],
+              "uitleg": "4 % van 30 000 euro = 1 200 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro betaalt Meel in totaal aan de bank bij de eerste aflossing? Schrijf enkel het getal.",
+              "antwoord": [
+                "11200",
+                "11 200"
+              ],
+              "uitleg": "10 000 euro kapitaal plus 1 200 euro interest."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro interest betaalt Meel bij de tweede aflossing? Schrijf enkel het getal.",
+              "antwoord": "800",
+              "uitleg": "Er staat nog 20 000 euro open. 4 % daarvan is 800 euro."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is dit een kost of geen kost voor de onderneming?",
+          "kolommen": [
+            "een kost",
+            "geen kost"
+          ],
+          "items": [
+            [
+              "de interest op een investeringskrediet",
+              "een kost"
+            ],
+            [
+              "de aflossing van het kapitaal van een lening",
+              "geen kost"
+            ],
+            [
+              "de aankoop van een nieuwe machine",
+              "geen kost"
+            ],
+            [
+              "de jaarlijkse afschrijving op de machine",
+              "een kost"
+            ],
+            [
+              "het storten van het btw-saldo aan de staat",
+              "geen kost"
+            ]
+          ],
+          "uitleg": "Interest en afschrijvingen zijn kosten. Een aflossing verlaagt enkel de schuld, een machine is een bezit en het btw-saldo is een schuld aan de staat."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over leningen en investeringen?",
+          "rijen": [
+            "Een lening ontvangen verhoogt het vreemd vermogen.",
+            "De interest op een lening verlaagt de winst.",
+            "Een machine op krediet kopen verlaagt meteen het eigen vermogen.",
+            "Groep 42 bevat het deel van de lening dat binnen het jaar vervalt.",
+            "Een aflossing van het kapitaal staat op de resultatenrekening."
+          ],
+          "antwoord": [
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Een lening is vreemd vermogen. De interest is een financiële kost. Een investering verandert het eigen vermogen niet: er komt een bezit en een schuld bij. Een aflossing staat niet op de resultatenrekening.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "casus": "Op het einde van het kwartaal staat er 9 800 euro op 45100 Te betalen btw en 12 300 euro op 41100 Terug te vorderen btw.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke boeking is de btw-verrekening?",
+              "opties": [
+                "45100 Te betalen btw debet aan 41100 Terug te vorderen btw, 9 800 euro",
+                "41100 Terug te vorderen btw debet aan 45100 Te betalen btw, 9 800 euro",
+                "45100 Te betalen btw debet aan 41100 Terug te vorderen btw, 12 300 euro",
+                "41100 Terug te vorderen btw debet aan 45100 Te betalen btw, 12 300 euro"
+              ],
+              "antwoord": 0,
+              "uitleg": "Je boekt het kleinste bedrag tegen elkaar weg: 45100 debet en 41100 credit voor 9 800 euro."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat blijft er na de verrekening over?",
+              "opties": [
+                "2 500 euro op 41100: de staat moet dat bedrag nog aan de onderneming geven",
+                "2 500 euro op 45100: de onderneming moet dat bedrag nog aan de staat storten",
+                "22 100 euro op 45100: de onderneming moet beide bedragen samen storten",
+                "Er blijft niets over, want de twee rekeningen heffen elkaar volledig op"
+              ],
+              "antwoord": 0,
+              "uitleg": "12 300 − 9 800 = 2 500 euro blijft op 41100 staan: een vordering op de staat."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Na de btw-verrekening blijft er een saldo op 45100 Te betalen btw. Bij de betaling staat 45100 [[*debet|credit]] en 55000 Kredietinstellingen [[*credit|debet]].",
+          "uitleg": "De schuld aan de staat verdwijnt (45100 debet) en het geld verlaat de bank (55000 credit)."
+        },
+        {
+          "type": "open",
+          "vraag": "Een vennootschap koopt een bestelwagen met een lening over vier jaar. Leg uit waarom de lening op het einde van elk jaar deels van groep 17 naar groep 42 gaat.",
+          "antwoord": "Groep 17 bevat schulden op meer dan een jaar. Het deel dat het volgende jaar afgelost moet worden, is een schuld geworden die binnen het jaar vervalt. Dat deel hoort in groep 42, zodat de balans toont wat er binnen het jaar betaald moet worden."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Een onderneming koopt een machine met een banklening. Zet de boekingen in de volgorde waarin ze gebeuren.",
+          "opties": [
+            "De aankoopfactuur van de machine boeken.",
+            "De ontvangen lening boeken op de bankrekening.",
+            "De leverancier betalen via de bank.",
+            "Op 31 december het deel van de lening voor volgend jaar naar groep 42 overboeken."
+          ],
+          "uitleg": "Eerst de factuur en de lening, dan de betaling, en op het einde van het boekjaar de overboeking naar groep 42."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een lening van 60 000 euro wordt afgelost in zes gelijke jaarlijkse schijven. Hoeveel euro staat er na de eerste aflossing en de overboeking op 31 december nog in groep 17? Schrijf enkel het getal.",
+          "antwoord": [
+            "40000",
+            "40 000"
+          ],
+          "uitleg": "Na de eerste aflossing is er 50 000 euro schuld. Daarvan gaat 10 000 euro naar groep 42. In groep 17 blijft 40 000 euro."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een onderneming koopt een bestelwagen van 25 000 euro zonder btw. Hoeveel euro betaalt ze in totaal aan de leverancier, met 21 % btw? Schrijf enkel het getal.",
+          "antwoord": [
+            "30250",
+            "30 250"
+          ],
+          "uitleg": "25 000 + 21 % van 25 000 = 25 000 + 5 250 = 30 250 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een lening van 50 000 euro aan 3 % wordt afgelost in vijf gelijke jaarlijkse schijven. Hoeveel interest betaal je bij de tweede aflossing?",
+          "opties": [
+            "1 200 euro",
+            "1 500 euro",
+            "300 euro",
+            "10 000 euro"
+          ],
+          "antwoord": 0,
+          "uitleg": "Na de eerste aflossing staat er nog 40 000 euro open. 3 % daarvan is 1 200 euro."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke rekening gebruik je bij deze verrichting rond een lening?",
+          "rijen": [
+            "de nieuwe schuld door een ontvangen lening op tien jaar",
+            "de interest die de onderneming dit jaar betaalt",
+            "het deel van de lening dat volgend jaar afgelost moet worden"
+          ],
+          "antwoord": [
+            0,
+            2,
+            1
+          ],
+          "uitleg": "De lening zelf staat in groep 17, de interest is een financiële kost, en het deel van volgend jaar gaat naar groep 42.",
+          "kolommen": [
+            "17 Schulden op meer dan een jaar",
+            "42 Schulden op meer dan een jaar die binnen het jaar vervallen",
+            "65 Financiële kosten"
+          ]
         }
       ]
     },
@@ -2659,6 +2882,53 @@
             "Debet",
             "Credit"
           ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke overlopende rekening hoort bij deze situatie op 31 december?",
+          "rijen": [
+            "De huur van december voor een loods wordt pas in januari betaald.",
+            "Een klant betaalde in december al het onderhoudscontract voor volgend jaar.",
+            "Het abonnement op een vakblad voor volgend jaar is al betaald.",
+            "De commissie op verkopen van december wordt pas in februari ontvangen."
+          ],
+          "antwoord": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "uitleg": "Al betaald, voor later: over te dragen kosten. Nog te betalen, van dit jaar: toe te rekenen kosten. Al ontvangen, voor later: over te dragen opbrengsten. Nog te ontvangen, van dit jaar: verkregen opbrengsten.",
+          "kolommen": [
+            "over te dragen kosten",
+            "toe te rekenen kosten",
+            "over te dragen opbrengsten",
+            "verkregen opbrengsten"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een machine van 40 000 euro, met 4 000 euro restwaarde, wordt lineair afgeschreven over 6 jaar. Wat is de boekwaarde na 3 volle jaren?",
+          "opties": [
+            "22 000 euro",
+            "20 000 euro",
+            "18 000 euro",
+            "24 000 euro"
+          ],
+          "antwoord": 0,
+          "uitleg": "Jaarlijkse afschrijving: (40 000 − 4 000) / 6 = 6 000 euro. Na 3 jaar: 40 000 − 18 000 = 22 000 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant van 6 050 euro wordt dubieus. Je verwacht dat hij nog de helft van het bedrag zonder btw (5 000 euro) betaalt. Hoe groot is de waardevermindering?",
+          "opties": [
+            "2 500 euro",
+            "3 025 euro",
+            "5 000 euro",
+            "6 050 euro"
+          ],
+          "antwoord": 0,
+          "uitleg": "De waardevermindering slaat op het bedrag zonder btw dat je niet meer verwacht: de helft van 5 000 euro."
         }
       ]
     },
@@ -3005,6 +3275,145 @@
             "Geluid en verkeer",
             "Rendement"
           ]
+        },
+        {
+          "casus": "Fietsherstel Spaak is een kleine fietsenwinkel in Hasselt. De eigenaar is een ervaren hersteller. De winkel heeft geen webshop. Er komen veel e-bikes bij in de stad, en een grote keten opent een filiaal op twee kilometer.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Waar hoort elk punt in de SWOT van Spaak?",
+              "rijen": [
+                "De eigenaar is een ervaren hersteller.",
+                "Er is geen webshop.",
+                "Er komen veel e-bikes bij in de stad.",
+                "Een grote keten opent een filiaal in de buurt."
+              ],
+              "antwoord": [
+                0,
+                1,
+                2,
+                3
+              ],
+              "uitleg": "Sterktes en zwaktes gaan over de winkel zelf, kansen en bedreigingen komen van buiten.",
+              "kolommen": [
+                "sterkte",
+                "zwakte",
+                "kans",
+                "bedreiging"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke strategie gebruikt een sterkte om een kans te benutten?",
+              "opties": [
+                "Een snelle hersteldienst voor e-bikes uitbouwen",
+                "Een webshop bouwen om de keten bij te houden",
+                "De prijzen verlagen tot onder die van de keten",
+                "De winkel verhuizen naar een andere stad"
+              ],
+              "antwoord": 0,
+              "uitleg": "De ervaring van de eigenaar (sterkte) past bij de vele e-bikes (kans)."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke maatregel werkt vooral aan een zwakte?",
+              "opties": [
+                "Een eenvoudige webshop of online afspraaktool starten",
+                "Meer e-bikes herstellen dan vroeger, zonder iets te veranderen",
+                "Een klacht indienen tegen de nieuwe keten bij de gemeente",
+                "Een tweede ervaren hersteller in dienst nemen voor de zomer"
+              ],
+              "antwoord": 0,
+              "uitleg": "Het ontbreken van een webshop is een zwakte. Een online kanaal werkt daar rechtstreeks aan."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elke zin aan wat hij is.",
+          "paren": [
+            [
+              "Wij herstellen elke fiets binnen 48 uur, met eerlijk advies.",
+              "de missie"
+            ],
+            [
+              "In 2030 zijn wij de bekendste e-bikeherstellers van Limburg.",
+              "de visie"
+            ],
+            [
+              "We openen een tweede werkplaats en leiden twee herstellers op.",
+              "de strategie"
+            ]
+          ],
+          "extra": [
+            "de SWOT-analyse"
+          ],
+          "uitleg": "De missie zegt wat je vandaag doet en waarom, de visie waar je naartoe wil, de strategie hoe je daar raakt."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over stakeholders?",
+          "rijen": [
+            "De overheid is een externe stakeholder.",
+            "Een stakeholder moet altijd aandelen hebben.",
+            "Werknemers zijn interne stakeholders.",
+            "Leveranciers hebben geen enkel belang bij een onderneming."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Stakeholders zijn alle mensen en groepen met een belang, binnen of buiten de onderneming, ook zonder aandelen.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een supermarkt wil haar parking uitbreiden en daarvoor een stuk bos kappen. Welke stakeholders hebben het meest tegengestelde belangen?",
+          "opties": [
+            "De eigenaars, die meer klanten willen, en de buurtbewoners, die het bos willen houden",
+            "De werknemers, die meer collega's willen, en de klanten, die lagere prijzen willen",
+            "De bank, die interest wil, en de leveranciers, die snel betaald willen worden",
+            "De klanten, die een grotere parking willen, en de eigenaars, die meer winst willen"
+          ],
+          "antwoord": 0,
+          "uitleg": "De eigenaars en klanten hebben baat bij een grotere parking. De buurtbewoners verliezen het bos."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is deze informatie voor de SWOT intern of extern?",
+          "kolommen": [
+            "intern",
+            "extern"
+          ],
+          "items": [
+            [
+              "De machines in het atelier zijn verouderd.",
+              "intern"
+            ],
+            [
+              "De overheid geeft een premie voor zonnepanelen.",
+              "extern"
+            ],
+            [
+              "Het personeel is goed opgeleid.",
+              "intern"
+            ],
+            [
+              "Een nieuwe wet verbiedt plastic zakjes.",
+              "extern"
+            ]
+          ],
+          "uitleg": "Intern gaat over de onderneming zelf (sterktes, zwaktes). Extern komt uit de omgeving (kansen, bedreigingen)."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een [[*actuele ontwikkeling|sterkte]], zoals een nieuwe wet, kan de strategie veranderen. De onderneming bepaalt zelf haar [[*sterktes en zwaktes|kansen en bedreigingen]].",
+          "uitleg": "Kansen en bedreigingen komen van buiten en heb je niet zelf in de hand. Aan je sterktes en zwaktes kan je werken."
         }
       ]
     },
@@ -4162,6 +4571,269 @@
           ],
           "antwoord": 2,
           "uitleg": "Een eerste advertentie hoort bij bewustwording."
+        },
+        {
+          "casus": "Een nieuwe ijssalon in Tongeren wil weten of er genoeg klanten zijn voor vegan ijs. Ze heeft maar een klein budget.",
+          "vragen": [
+            {
+              "type": "sorteren",
+              "vraag": "Is dit primair of secundair onderzoek?",
+              "kolommen": [
+                "primair",
+                "secundair"
+              ],
+              "items": [
+                [
+                  "cijfers van Statbel over de inwoners van Tongeren",
+                  "secundair"
+                ],
+                [
+                  "een korte enquête bij 200 voorbijgangers",
+                  "primair"
+                ],
+                [
+                  "een artikel over de groei van vegan voeding",
+                  "secundair"
+                ],
+                [
+                  "een proeverij met tien klanten die hun mening geven",
+                  "primair"
+                ]
+              ],
+              "uitleg": "Primair verzamel je zelf voor jouw vraag. Secundair gebruik je gegevens die al bestaan."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarmee begint de ijssalon best, gezien het kleine budget?",
+              "opties": [
+                "Met secundair onderzoek, want dat is meestal sneller en goedkoper",
+                "Met een groot primair onderzoek bij 2 000 mensen uit de hele streek rond Tongeren",
+                "Met een focusgroep in elke gemeente van de provincie Limburg",
+                "Met helemaal geen onderzoek, want dat kost altijd te veel geld"
+              ],
+              "antwoord": 0,
+              "uitleg": "Secundair onderzoek is goedkoper en sneller. Daarna kan ze gericht primair onderzoek doen."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De ijssalon laat acht vaste klanten een uur praten over hun smaken en wensen. Welk onderzoek is dat?",
+              "opties": [
+                "kwalitatief onderzoek",
+                "kwantitatief onderzoek",
+                "secundair onderzoek",
+                "een buyer persona"
+              ],
+              "antwoord": 0,
+              "uitleg": "Een diepgaand gesprek met een kleine groep is kwalitatief onderzoek, zoals een focusgroep."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke vorm van handel is dit?",
+          "rijen": [
+            "Een groothandel levert koffiebonen aan cafés.",
+            "Een webwinkel verkoopt koptelefoons aan particulieren.",
+            "Een student verkoopt zijn oude gsm via een app aan een andere student.",
+            "Een fotograaf verkoopt zijn foto's aan een reclamebureau via een fotosite."
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Bedrijf aan bedrijf: B2B. Bedrijf aan consument: B2C. Consument aan consument: C2C. Consument aan bedrijf: C2B.",
+          "kolommen": [
+            "B2B",
+            "B2C",
+            "C2C",
+            "C2B"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elk touchpoint aan de fase van de customer journey.",
+          "paren": [
+            [
+              "een affiche aan de bushalte",
+              "bewustwording"
+            ],
+            [
+              "reviews lezen op een vergelijkingssite",
+              "overweging"
+            ],
+            [
+              "afrekenen in de webshop",
+              "aankoop"
+            ],
+            [
+              "een mail met onderhoudstips na de aankoop",
+              "service"
+            ],
+            [
+              "een spaarkaart die je bij elke aankoop gebruikt",
+              "loyaliteit"
+            ]
+          ],
+          "extra": [],
+          "uitleg": "De klant leert het merk kennen, vergelijkt, koopt, krijgt hulp en blijft trouw."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Op basis van welk soort kenmerk segmenteer je hier?",
+          "kolommen": [
+            "wie de klant is",
+            "waar de klant woont",
+            "hoe de klant leeft"
+          ],
+          "items": [
+            [
+              "jongeren van 16 tot 20 jaar",
+              "wie de klant is"
+            ],
+            [
+              "inwoners van de stad Genk",
+              "waar de klant woont"
+            ],
+            [
+              "mensen die elk weekend gaan wandelen",
+              "hoe de klant leeft"
+            ],
+            [
+              "vrouwen tussen 30 en 45 jaar",
+              "wie de klant is"
+            ],
+            [
+              "gezinnen op het platteland",
+              "waar de klant woont"
+            ]
+          ],
+          "uitleg": "Je kan segmenteren op leeftijd en geslacht, op woonplaats en op levensstijl en interesses."
+        },
+        {
+          "type": "tabel",
+          "vraag": "SEO of SEA?",
+          "rijen": [
+            "De webwinkel betaalt per klik op zijn advertentie bovenaan.",
+            "De webwinkel schrijft duidelijke teksten met de woorden waarop klanten zoeken.",
+            "De webwinkel zorgt dat zijn site snel laadt op de gsm.",
+            "De webwinkel koopt een advertentie bij de zoekterm 'goedkope sneakers'."
+          ],
+          "antwoord": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "uitleg": "Bij SEA betaal je de zoekmachine voor een advertentie. Bij SEO verbeter je je eigen website.",
+          "kolommen": [
+            "SEO",
+            "SEA"
+          ]
+        },
+        {
+          "casus": "Een webshop in boardgames toont een advertentie 20 000 keer. Er komen 400 klikken en 12 bestellingen.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel procent is de klikratio? Schrijf enkel het getal.",
+              "antwoord": [
+                "2",
+                "2 %"
+              ],
+              "uitleg": "400 / 20 000 · 100 = 2 %."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel procent van de klikken leidde tot een bestelling? Schrijf enkel het getal.",
+              "antwoord": [
+                "3",
+                "3 %"
+              ],
+              "uitleg": "12 / 400 · 100 = 3 %."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een sportwinkel maakt een buyer persona: 'Lotte, 28, loopt drie keer per week en leest graag reviews.' Wat doet de winkel daar best mee?",
+          "opties": [
+            "Haar marketing afstemmen op lopers die online reviews lezen",
+            "Lotte opbellen om haar persoonlijk een korting te geven",
+            "Enkel nog verkopen aan klanten die precies 28 jaar zijn",
+            "De persona groot in de winkel ophangen, zodat alle klanten Lotte leren kennen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een buyer persona is een verzonnen typische klant. Je stemt je marketing af op dat soort klant."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een enquête met gesloten vragen bij 1 000 mensen is [[*kwantitatief|kwalitatief]] onderzoek. Een focusgroep met acht mensen is [[*kwalitatief|kwantitatief]] onderzoek.",
+          "uitleg": "Veel mensen en gesloten vragen: kwantitatief. Weinig mensen en een diepgaand gesprek: kwalitatief."
+        },
+        {
+          "type": "open",
+          "vraag": "Een fietsenwinkel ziet dat veel mensen hun winkelmandje in de webshop laten staan zonder te betalen. Leg uit hoe de customer journey helpt om dat probleem aan te pakken.",
+          "antwoord": "Door de customer journey in kaart te brengen, zie je in welke fase klanten afhaken: hier in de fase aankoop. De winkel kan dan dat touchpoint verbeteren, bijvoorbeeld met een eenvoudiger betaling of duidelijke leveringskosten."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over marktonderzoek?",
+          "rijen": [
+            "Een focusgroep levert vooral cijfers over duizenden klanten.",
+            "Primair onderzoek kost meestal meer tijd en geld.",
+            "Je kan in één onderzoek een enquête en een focusgroep combineren."
+          ],
+          "antwoord": [
+            1,
+            0,
+            0
+          ],
+          "uitleg": "Een focusgroep is kwalitatief. Primair onderzoek is duurder. Methodes combineren kan.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Veel bezoekers van een webshop haken af op de gsm bij het betalen. In welke fase van de customer journey ligt het probleem?",
+          "opties": [
+            "aankoop",
+            "bewustwording",
+            "loyaliteit",
+            "service"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het betalen is de fase aankoop. Daar moet de webshop het touchpoint verbeteren."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Van 800 ondervraagde jongeren zegt 30 % dat ze vegan ijs zouden kopen. Hoeveel jongeren zijn dat? Schrijf enkel het getal.",
+          "antwoord": "240",
+          "uitleg": "30 % van 800 = 240 jongeren."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over doelgroepen en zoekmachines?",
+          "rijen": [
+            "Een doelgroep is het deel van de markt waarop een onderneming zich richt.",
+            "Een buyer persona is een echte klant die je bij naam kent.",
+            "Bij C2C verkopen consumenten aan elkaar.",
+            "Bij SEO betaal je de zoekmachine voor elke klik."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Een buyer persona is verzonnen. Bij SEO verbeter je je eigen site, bij SEA betaal je voor advertenties.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
         }
       ]
     },
@@ -4353,6 +5025,248 @@
             "Fysiek",
             "Online"
           ]
+        },
+        {
+          "casus": "Een schoenwinkel had vorig jaar 600 klanten met een klantenkaart. Dit jaar komen er 450 van terug. De omzet steeg van 150 000 naar 168 000 euro.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel procent van de klanten met een klantenkaart bleef trouw? Schrijf enkel het getal.",
+              "antwoord": [
+                "75",
+                "75 %"
+              ],
+              "uitleg": "450 / 600 · 100 = 75 %."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Met hoeveel procent steeg de omzet? Schrijf enkel het getal.",
+              "antwoord": [
+                "12",
+                "12 %"
+              ],
+              "uitleg": "(168 000 − 150 000) / 150 000 · 100 = 12 %."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Het doel was dat 85 % van de klanten trouw blijft. Wat doet de winkel best?",
+              "opties": [
+                "De oorzaak zoeken, bijvoorbeeld bij de klantbeleving, en bijsturen",
+                "Het doel verlagen tot 75 %, zodat de KPI meteen goed scoort",
+                "Stoppen met meten, want de omzet steeg toch al met 12 %",
+                "Alle klanten zonder klantenkaart voortaan weigeren in de winkel"
+              ],
+              "antwoord": 0,
+              "uitleg": "Scoort een KPI slechter dan het doel, dan zoek je de oorzaak en stuur je bij."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Bij welke afdeling hoort deze KPI?",
+          "rijen": [
+            "het aantal nieuwe abonnees op de nieuwsbrief",
+            "de omzet per maand",
+            "de gemiddelde wachttijd aan de telefoon",
+            "het percentage afgekeurde stukken"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Elke afdeling meet wat bij haar doel past.",
+          "kolommen": [
+            "marketing",
+            "verkoop",
+            "klantenservice",
+            "productie"
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is dit fysieke of online klantenwerving?",
+          "kolommen": [
+            "fysiek",
+            "online"
+          ],
+          "items": [
+            [
+              "een stand op een beurs",
+              "fysiek"
+            ],
+            [
+              "gerichte advertenties op sociale media",
+              "online"
+            ],
+            [
+              "een verkoper die bedrijven bezoekt",
+              "fysiek"
+            ],
+            [
+              "een wedstrijd op Instagram",
+              "online"
+            ],
+            [
+              "folders uitdelen op de markt",
+              "fysiek"
+            ]
+          ],
+          "uitleg": "Fysiek: van persoon tot persoon of op papier. Online: via internet en sociale media."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een webshop heeft 5 000 bezoekers en een conversieratio van 4 %. Hoeveel bestellingen zijn dat?",
+          "opties": [
+            "200",
+            "125",
+            "400",
+            "20"
+          ],
+          "antwoord": 0,
+          "uitleg": "4 % van 5 000 = 200 bestellingen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is dit greenwashing of duurzame marketing?",
+          "rijen": [
+            "Een merk noemt zijn plastic flessen 'natuurvriendelijk' zonder bewijs.",
+            "Een kledingmerk neemt oude kleren terug en zegt eerlijk wat het ermee doet.",
+            "Een bedrijf zet een groen blaadje op een product dat niet milieuvriendelijker is.",
+            "Een fabrikant verkoopt herstelbare toestellen en wisselstukken."
+          ],
+          "antwoord": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Duurzame marketing is eerlijk en heeft oog voor mens en milieu. Groen doen zonder dat het klopt, is greenwashing.",
+          "kolommen": [
+            "duurzame marketing",
+            "greenwashing"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elk verkoopbegrip aan wat het betekent.",
+          "paren": [
+            [
+              "klantbeleving",
+              "alle ervaringen van de klant met de onderneming"
+            ],
+            [
+              "klantenbinding",
+              "zorgen dat klanten trouw blijven"
+            ],
+            [
+              "klantenwerving",
+              "nieuwe klanten aantrekken"
+            ],
+            [
+              "multichannel",
+              "verkopen via meerdere kanalen, zoals winkel, webshop en app"
+            ]
+          ],
+          "extra": [
+            "een meetbaar cijfer bij een doel"
+          ],
+          "uitleg": "Een meetbaar cijfer bij een doel is een KPI, geen van deze begrippen."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een bestaande klant houden is meestal [[*goedkoper|duurder]] dan een nieuwe klant winnen. Daarom investeren winkels in [[*klantenbinding|klantenwerving]], bijvoorbeeld met een klantenkaart.",
+          "uitleg": "Klantenbinding loont, omdat het meer kost om nieuwe klanten aan te trekken."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Een bakkerij wil met een actie meer jonge klanten. Zet de stappen in een logische volgorde.",
+          "opties": [
+            "Het doel en de doelgroep bepalen.",
+            "Een actie kiezen die bij jongeren past, zoals een wedstrijd op sociale media.",
+            "De actie uitvoeren.",
+            "Meten met een KPI of de actie gewerkt heeft."
+          ],
+          "uitleg": "Een goede actie start met een duidelijk doel en een doelgroep, en eindigt met meten."
+        },
+        {
+          "type": "open",
+          "vraag": "Een restaurant krijgt online slechte reviews over lange wachttijden. Leg uit hoe dat de klantenbinding beïnvloedt en stel een KPI voor om de verbetering op te volgen.",
+          "antwoord": "Een slechte klantbeleving maakt dat klanten niet terugkomen en anderen afschrikt, dus de klantenbinding daalt. Een KPI kan de gemiddelde wachttijd tot het eten zijn, of het aantal positieve reviews per maand."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant bestelt online en haalt de schoenen op in de winkel. Daar krijgt hij advies over onderhoud. Wat toont dit?",
+          "opties": [
+            "Multichannel, met aandacht voor de klantbeleving",
+            "Klantenwerving via een beurs en persoonlijke verkoop",
+            "Greenwashing, want de klant moet zich zelf verplaatsen",
+            "Een KPI voor productie, gemeten bij het afhalen"
+          ],
+          "antwoord": 0,
+          "uitleg": "De winkel combineert online en fysieke kanalen en zorgt voor een goede beleving."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over KPI's? Kies waar of niet waar.",
+          "rijen": [
+            "'Klanten blij maken' is een goede KPI.",
+            "Een KPI hoort bij een doel.",
+            "De klikratio van een advertentie is een marketing-KPI."
+          ],
+          "antwoord": [
+            1,
+            0,
+            0
+          ],
+          "uitleg": "Een KPI is een meetbaar cijfer bij een doel. 'Klanten blij maken' is niet meetbaar zonder cijfer erbij.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een webshop had 8 000 bezoekers en 240 bestellingen. Wat is de conversieratio?",
+          "opties": [
+            "3 %",
+            "2,4 %",
+            "33 %",
+            "0,3 %"
+          ],
+          "antwoord": 0,
+          "uitleg": "240 / 8 000 · 100 = 3 %."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is deze actie vooral klantenbinding of klantenwerving?",
+          "rijen": [
+            "een spaarkaart met korting bij de tiende aankoop",
+            "een welkomstkorting voor wie voor het eerst bestelt",
+            "een verjaardagsmail met een kleine attentie voor vaste klanten",
+            "flyers uitdelen in een nieuwe woonwijk"
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Klantenbinding houdt bestaande klanten. Klantenwerving trekt nieuwe klanten aan.",
+          "kolommen": [
+            "klantenbinding",
+            "klantenwerving"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een kapsalon had 400 vaste klanten. Na een jaar komen er 340 terug. Hoeveel procent van de vaste klanten ging verloren? Schrijf enkel het getal.",
+          "antwoord": [
+            "15",
+            "15 %"
+          ],
+          "uitleg": "60 klanten kwamen niet terug: 60 / 400 · 100 = 15 %."
         }
       ]
     },
@@ -4520,6 +5434,255 @@
           "type": "open",
           "vraag": "Een producent van ambachtelijke chocolade twijfelt tussen verkoop in elke supermarkt en verkoop in enkele chique delicatessenzaken. Leg uit welke distributie past bij elk plan en wat het gevolg is voor de prijs en het imago.",
           "antwoord": "In elke supermarkt is intensieve distributie: veel bereik, maar meer prijsconcurrentie en een gewoner imago. Enkele delicatessenzaken is selectieve of exclusieve distributie: minder bereik, maar een hogere prijs en een exclusief imago, wat past bij premium pricing."
+        },
+        {
+          "casus": "Een starter maakt houten speelgoed. De kostprijs van een treintje is 30 euro. Vergelijkbare treintjes kosten 50 euro zonder btw.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Met cost-plus pricing rekent hij 40 % opslag op de kostprijs. Wat is de verkoopprijs zonder btw in euro? Schrijf enkel het getal.",
+              "antwoord": "42",
+              "uitleg": "30 + 40 % van 30 = 42 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hij volgt toch competitor-based pricing en vraagt 10 % minder dan de concurrent. Wat is zijn prijs zonder btw in euro? Schrijf enkel het getal.",
+              "antwoord": "45",
+              "uitleg": "50 − 10 % van 50 = 45 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel procent opslag op de kostprijs is die prijs van 45 euro? Schrijf enkel het getal.",
+              "antwoord": [
+                "50",
+                "50 %"
+              ],
+              "uitleg": "(45 − 30) / 30 · 100 = 50 %."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is het grote nadeel als hij alleen cost-plus pricing gebruikt?",
+              "opties": [
+                "Hij kijkt niet naar wat klanten willen betalen en wat de concurrent vraagt",
+                "Hij weet niet hoeveel het houten speelgoed hem zelf kost om te maken en te verpakken",
+                "Hij moet zijn prijs elke dag aanpassen aan die van de concurrenten",
+                "Hij mag volgens de wet geen opslag rekenen op zijn kostprijs"
+              ],
+              "antwoord": 0,
+              "uitleg": "Bij cost-plus pricing vertrek je enkel van je eigen kosten."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke prijsstrategie gebruikt de onderneming hier?",
+          "rijen": [
+            "Een nieuwe smartwatch start duur en zakt na een jaar in prijs.",
+            "Een nieuwe pizzadienst start heel goedkoop om snel klanten te winnen.",
+            "Een luxemerk vraagt bewust een hoge prijs voor zijn imago.",
+            "Een fitness vraagt minder aan studenten."
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Duur starten en zakken: afroom. Goedkoop starten: penetratie. Hoog voor het imago: premium. Verschillende prijzen voor hetzelfde: differentiatie.",
+          "kolommen": [
+            "afroomprijs",
+            "penetratieprijs",
+            "premium pricing",
+            "prijsdifferentiatie"
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Welke distributie past bij dit product?",
+          "kolommen": [
+            "intensief",
+            "selectief",
+            "exclusief"
+          ],
+          "items": [
+            [
+              "frisdrank",
+              "intensief"
+            ],
+            [
+              "een merk van koersfietsen bij gespecialiseerde fietsenwinkels",
+              "selectief"
+            ],
+            [
+              "handgemaakte horloges bij één juwelier per land",
+              "exclusief"
+            ],
+            [
+              "batterijen",
+              "intensief"
+            ],
+            [
+              "een merk van tuingereedschap bij tuincentra",
+              "selectief"
+            ]
+          ],
+          "uitleg": "Producten die je vaak en zonder nadenken koopt: intensief. Enkel bij gespecialiseerde zaken: selectief. Heel beperkt, voor het imago: exclusief."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elke winkel aan zijn assortiment.",
+          "paren": [
+            [
+              "een supermarkt",
+              "breed en ondiep"
+            ],
+            [
+              "een speciaalzaak in thee",
+              "smal en diep"
+            ],
+            [
+              "een warenhuis met veel afdelingen en veel keuze per afdeling",
+              "breed en diep"
+            ]
+          ],
+          "extra": [
+            "smal en ondiep"
+          ],
+          "uitleg": "Breed: veel soorten producten. Diep: veel keuze binnen één soort."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een boer verkoopt zijn appels in de hoevewinkel, maar ook aan een groothandel die ze aan supermarkten levert. Welke kanalen gebruikt hij?",
+          "opties": [
+            "een direct kanaal en een lang indirect kanaal",
+            "enkel een kort indirect kanaal met één tussenschakel",
+            "enkel een direct kanaal, want hij verkoopt zelf",
+            "intensieve distributie zonder tussenschakels"
+          ],
+          "antwoord": 0,
+          "uitleg": "De hoevewinkel is direct. Via groothandel en supermarkt is het een lang, indirect kanaal."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een treinmaatschappij die minder vraagt voor 65-plussers doet aan [[*prijsdifferentiatie|prijsdiscriminatie]]. Hangt de prijs af van wat de klant wil betalen, dan spreek je van [[*prijsdiscriminatie|prijsdifferentiatie]].",
+          "uitleg": "Bij prijsdifferentiatie hangt de prijs af van een duidelijke groep of een moment. Bij prijsdiscriminatie van wat de klant wil betalen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over distributie?",
+          "rijen": [
+            "Een kort kanaal heeft weinig tussenschakels.",
+            "De groothandel verkoopt kleine hoeveelheden aan consumenten.",
+            "Een luxemerk kiest meestal voor intensieve distributie.",
+            "Een eigen webshop is een direct kanaal."
+          ],
+          "antwoord": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "uitleg": "De groothandel verkoopt grote hoeveelheden aan winkels. Luxemerken kiezen selectieve of exclusieve distributie.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de schakels van een lang distributiekanaal in de juiste volgorde.",
+          "opties": [
+            "producent",
+            "groothandel",
+            "kleinhandel",
+            "consument"
+          ],
+          "uitleg": "Bij een lang kanaal gaat het product via de groothandel en de kleinhandel naar de consument."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een supermarktketen verkoopt een eigen budgetlijn naast A-merken. Wat wil ze met die budgetlijn vooral bereiken?",
+          "opties": [
+            "Klanten die op hun geld letten met een lage prijs aantrekken",
+            "Haar imago van een dure luxewinkel nog wat versterken",
+            "De A-merken volledig uit de rekken halen en voortaan enkel budget verkopen",
+            "Een afroomprijs vragen voor wie meteen het nieuwste wil"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een budgetlijn mikt met een lage prijs op prijsbewuste klanten."
+        },
+        {
+          "type": "open",
+          "vraag": "Een nieuwe streamingdienst twijfelt tussen een penetratieprijs en een afroomprijs. Leg uit welke strategie past als er al veel concurrenten zijn, en waarom.",
+          "antwoord": "Een penetratieprijs past beter. Met een lage startprijs win je snel veel klanten weg bij de concurrenten. Een afroomprijs werkt vooral voor een nieuw product dat mensen per se als eerste willen, en bij veel concurrentie gaan klanten dan gewoon elders."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke voordelen heeft e-commerce voor de verkoper?",
+          "opties": [
+            "Hij kan dag en nacht verkopen en klanten in het hele land bereiken",
+            "Hij moet nooit meer pakjes versturen of leveringskosten betalen",
+            "Hij hoeft de prijs met btw niet meer te tonen aan de klant",
+            "Hij heeft na de aankoop geen klantenservice of retourdienst meer nodig voor zijn klanten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een webshop is altijd open en bereikt klanten ver buiten de buurt."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Bij [[cost-plus]] pricing vertrek je van je kostprijs. Bij [[competitor-based]] pricing kijk je naar de concurrent. Bij [[consumer-based]] pricing vertrek je van wat de klant wil betalen.",
+          "extra": [
+            "premium"
+          ],
+          "uitleg": "Drie vertrekpunten: je eigen kosten, de concurrent of de klant."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een handelaar koopt een lamp voor 40 euro en verkoopt ze voor 52 euro zonder btw. Hoeveel procent opslag op de kostprijs is dat? Schrijf enkel het getal.",
+          "antwoord": [
+            "30",
+            "30 %"
+          ],
+          "uitleg": "(52 − 40) / 40 · 100 = 30 %."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een bioscoop vraagt op woensdagnamiddag minder voor een ticket. Welke strategie is dat?",
+          "opties": [
+            "prijsdifferentiatie",
+            "een afroomprijs voor nieuwe films",
+            "premium pricing om het imago te versterken",
+            "cost-plus pricing met een vaste opslag"
+          ],
+          "antwoord": 0,
+          "uitleg": "Dezelfde film kost minder op een bepaald moment: prijsdifferentiatie."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Verkoopt de producent rechtstreeks of via een tussenschakel?",
+          "kolommen": [
+            "direct kanaal",
+            "indirect kanaal"
+          ],
+          "items": [
+            [
+              "een wijnboer verkoopt aan huis",
+              "direct kanaal"
+            ],
+            [
+              "een fabrikant levert aan een supermarktketen",
+              "indirect kanaal"
+            ],
+            [
+              "een kledingmerk verkoopt via zijn eigen webshop",
+              "direct kanaal"
+            ],
+            [
+              "een brouwerij levert aan een drankenhandel, die aan cafés levert",
+              "indirect kanaal"
+            ]
+          ],
+          "uitleg": "Zonder tussenschakel is het een direct kanaal. Met een of meer tussenschakels is het indirect."
         }
       ]
     },
@@ -4686,6 +5849,253 @@
             "60"
           ],
           "uitleg": "Zo kan een winkel een korting niet groter laten lijken dan ze is."
+        },
+        {
+          "casus": "Een webshop verkoopt een jas. De prijs was de voorbije 30 dagen eerst 150 euro en daarna een week 120 euro. Nu kost de jas 90 euro.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Wat is de referentieprijs voor de korting? Schrijf enkel het getal.",
+              "antwoord": "120",
+              "uitleg": "De referentieprijs is de laagste prijs van de voorbije 30 dagen: 120 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel procent korting mag de webshop aankondigen? Schrijf enkel het getal.",
+              "antwoord": [
+                "25",
+                "25 %"
+              ],
+              "uitleg": "(120 − 90) / 120 · 100 = 25 %."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De webshop kondigt '40 % korting' aan. Wat is dat?",
+              "opties": [
+                "een misleidende handelspraktijk",
+                "vergelijkende reclame",
+                "affiliate marketing",
+                "een toegelaten uitverkoop tijdens de solden"
+              ],
+              "antwoord": 0,
+              "uitleg": "40 % klopt enkel tegenover 150 euro, en dat is niet de laagste prijs van de voorbije 30 dagen."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke promotievorm is dit?",
+          "rijen": [
+            "Een tijdelijke actie: twee halen, één betalen.",
+            "Een bedrijf helpt een goed doel en vertelt dat in de pers.",
+            "Een verkoper adviseert een klant bij de keuze van een laptop.",
+            "Een blogger krijgt 5 % van elke verkoop via zijn link."
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Tijdelijke acties: sales promotion. Werken aan je imago: pr. Advies van persoon tot persoon: persoonlijke verkoop. Commissie per verkoop: affiliate marketing.",
+          "kolommen": [
+            "sales promotion",
+            "public relations",
+            "persoonlijke verkoop",
+            "affiliate marketing"
+          ]
+        },
+        {
+          "casus": "Een klant bestelt op 12 april online een stofzuiger. Hij krijgt hem op 16 april. Na 15 maanden valt de motor uit door een fabricagefout.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Tot wanneer kon hij de aankoop herroepen zonder reden?",
+              "opties": [
+                "tot 30 april",
+                "tot 26 april",
+                "tot 12 mei",
+                "tot 16 mei"
+              ],
+              "antwoord": 0,
+              "uitleg": "Hij heeft 14 dagen vanaf de ontvangst: 16 april + 14 dagen = 30 april."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat kan hij na 15 maanden doen?",
+              "opties": [
+                "de wettelijke garantie inroepen bij de verkoper",
+                "zijn aankoop alsnog herroepen zonder reden",
+                "niets meer, want de garantie liep na een jaar af",
+                "enkel de fabrikant aanspreken, niet de verkoper"
+              ],
+              "antwoord": 0,
+              "uitleg": "De wettelijke garantie loopt 2 jaar en de klant spreekt de verkoper aan."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is dit toegelaten of verboden voor een handelaar?",
+          "kolommen": [
+            "mag",
+            "mag niet"
+          ],
+          "items": [
+            [
+              "Een influencer vermeldt duidelijk dat haar post betaalde reclame is.",
+              "mag"
+            ],
+            [
+              "Een winkel noemt een product gratis, terwijl je verplicht iets anders moet kopen.",
+              "mag niet"
+            ],
+            [
+              "Een winkel verkoopt tijdens een toegelaten uitverkoop met verlies.",
+              "mag"
+            ],
+            [
+              "Een bedrijf belt mensen die op de lijst 'Bel me niet meer' staan.",
+              "mag niet"
+            ],
+            [
+              "Een winkel toont de totale prijs in euro, met btw.",
+              "mag"
+            ]
+          ],
+          "uitleg": "De wet beschermt de consument tegen misleiding en ongewenste communicatie, en vraagt eerlijke prijzen."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elke praktijk aan haar soort.",
+          "paren": [
+            [
+              "een klant blijven opbellen tot hij een contract tekent",
+              "agressieve handelspraktijk"
+            ],
+            [
+              "een 'gratis' cadeau dat je toch moet betalen",
+              "misleidende handelspraktijk"
+            ],
+            [
+              "reclame die een concurrent herkenbaar vermeldt",
+              "vergelijkende reclame"
+            ]
+          ],
+          "extra": [
+            "affiliate marketing"
+          ],
+          "uitleg": "Druk zetten is agressief, iets verkeerd voorstellen is misleidend. Vergelijkende reclame vermeldt een concurrent en mag onder voorwaarden."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "De wettelijke soldenperiodes vallen in [[*januari en juli|maart en september]]. Een consument die online koopt, heeft [[*14 dagen|30 dagen]] om te herroepen.",
+          "uitleg": "Solden in januari en juli; herroepen binnen 14 dagen na ontvangst."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Moet dit op het etiket van een voorverpakt voedingsmiddel?",
+          "rijen": [
+            "de lijst met ingrediënten",
+            "de allergenen, duidelijk zichtbaar",
+            "de naam van de vrachtwagenchauffeur",
+            "de houdbaarheidsdatum"
+          ],
+          "antwoord": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Ingrediënten, allergenen en de houdbaarheid moeten op het etiket.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Via de link van een affiliate wordt voor 4 200 euro verkocht. De commissie is 6 %. Hoeveel euro krijgt de affiliate? Schrijf enkel het getal.",
+          "antwoord": "252",
+          "uitleg": "6 % van 4 200 euro = 252 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een webshop wil meer interactie met zijn volgers op Instagram. Wat past het best?",
+          "opties": [
+            "Een fotowedstrijd met het product, met een prijs voor de mooiste foto",
+            "Elke dag dezelfde advertentie posten zonder op reacties te antwoorden",
+            "De reacties onder de posts uitschakelen om negatieve reacties te vermijden",
+            "Een folder in de brievenbus steken van mensen met een Stop Pub-sticker"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een wedstrijd lokt reacties en delen uit. Wie niet reageert of reacties uitschakelt, verliest aandacht."
+        },
+        {
+          "type": "open",
+          "vraag": "Een kledingwinkel wil sociale media gebruiken voor promotie. Geef twee voordelen tegenover een advertentie in de krant.",
+          "antwoord": "Je kan je doelgroep heel gericht bereiken, klanten kunnen reageren en delen, en je kan de resultaten meten, bijvoorbeeld met het bereik of de klikken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant heeft een Stop Pub-sticker op zijn brievenbus. Wat betekent dat voor een winkel?",
+          "opties": [
+            "Ze mag geen ongeadresseerde reclamefolders in die bus steken",
+            "Ze mag de klant nooit meer een mail sturen, ook geen factuur",
+            "Ze moet de klant bellen om te vragen of hij folders wil",
+            "Ze mag enkel nog reclamefolders in die bus steken tijdens de wettelijke soldenperiode"
+          ],
+          "antwoord": 0,
+          "uitleg": "Met een Stop Pub-sticker verzet de consument zich tegen ongewenst reclamedrukwerk."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke informatie hoort een webshop te geven voor de klant bestelt?",
+          "opties": [
+            "het ondernemingsnummer, de totale prijs met leveringskosten en het herroepingsrecht",
+            "het privéadres van elke werknemer en hun uurrooster",
+            "de aankoopprijs die de webshop zelf betaalde aan zijn leverancier",
+            "een volledige lijst van alle andere klanten die het product de voorbije maand kochten"
+          ],
+          "antwoord": 0,
+          "uitleg": "De klant moet weten wie de verkoper is, wat hij in totaal betaalt en dat hij kan herroepen."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een fiets kostte de voorbije 30 dagen steeds 800 euro. Nu kost ze 640 euro. Hoeveel procent korting is dat? Schrijf enkel het getal.",
+          "antwoord": [
+            "20",
+            "20 %"
+          ],
+          "uitleg": "(800 − 640) / 800 · 100 = 20 %."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke vorm van promotie gebruikt de fietsenwinkel hier?",
+          "rijen": [
+            "een advertentie in het regionale weekblad",
+            "een gratis bidon bij elke aankoop deze maand",
+            "de winkel sponsort een wielerwedstrijd voor kinderen",
+            "een medewerker zoekt samen met de klant de juiste framemaat"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Betaalde boodschap in de media: reclame. Tijdelijk voordeel: sales promotion. Werken aan je imago: pr. Advies van persoon tot persoon: persoonlijke verkoop.",
+          "kolommen": [
+            "reclame",
+            "sales promotion",
+            "public relations",
+            "persoonlijke verkoop"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een influencer die betaald wordt voor een post, moet [[*vermelden dat het reclame is|dat geheimhouden]]. Vergelijkende reclame is [[*toegelaten onder voorwaarden|altijd verboden]].",
+          "uitleg": "Betaalde reclame moet herkenbaar zijn. Vergelijkende reclame mag als ze eerlijk en controleerbaar is."
         }
       ]
     },
@@ -4859,6 +6269,279 @@
             "Liquide middelen"
           ],
           "uitleg": "Een voorraad moet eerst verkocht worden, een vordering enkel nog geïnd. Liquide middelen zijn al geld."
+        },
+        {
+          "casus": "De balans voor analyse van Glas nv (in euro): terreinen en gebouwen 500 000, machines 200 000, voorraden 150 000, vorderingen op klanten 100 000, liquide middelen 50 000. Eigen vermogen 400 000, vreemd vermogen op lange termijn 350 000, vreemd vermogen op korte termijn 250 000.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro is het balanstotaal? Schrijf enkel het getal.",
+              "antwoord": [
+                "1000000",
+                "1 000 000"
+              ],
+              "uitleg": "500 000 + 200 000 + 150 000 + 100 000 + 50 000 = 1 000 000 euro. De passiva geven hetzelfde totaal."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro bedragen de courante activa? Schrijf enkel het getal.",
+              "antwoord": [
+                "300000",
+                "300 000"
+              ],
+              "uitleg": "Voorraden, vorderingen en liquide middelen: 150 000 + 100 000 + 50 000 = 300 000 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk percentage geeft de verticale analyse voor het eigen vermogen? Schrijf enkel het getal.",
+              "antwoord": [
+                "40",
+                "40 %"
+              ],
+              "uitleg": "400 000 / 1 000 000 · 100 = 40 %."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Welk percentage geeft de verticale analyse voor de langdurende activa? Schrijf enkel het getal.",
+              "antwoord": [
+                "70",
+                "70 %"
+              ],
+              "uitleg": "Terreinen en gebouwen plus machines: 700 000 / 1 000 000 · 100 = 70 %."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Vorig jaar bedroegen de voorraden 120 000 euro. Wat toont de horizontale analyse?",
+              "opties": [
+                "een stijging van 25 %",
+                "een stijging van 30 %",
+                "een stijging van 20 %",
+                "een daling van 20 %"
+              ],
+              "antwoord": 0,
+              "uitleg": "(150 000 − 120 000) / 120 000 · 100 = 25 %."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort de post bij het eigen vermogen, het vreemd vermogen op lange termijn of het vreemd vermogen op korte termijn?",
+          "kolommen": [
+            "eigen vermogen",
+            "vreemd vermogen lange termijn",
+            "vreemd vermogen korte termijn"
+          ],
+          "items": [
+            [
+              "het kapitaal",
+              "eigen vermogen"
+            ],
+            [
+              "een bankkrediet over 15 jaar",
+              "vreemd vermogen lange termijn"
+            ],
+            [
+              "schulden aan leveranciers",
+              "vreemd vermogen korte termijn"
+            ],
+            [
+              "de reserves",
+              "eigen vermogen"
+            ],
+            [
+              "te betalen btw",
+              "vreemd vermogen korte termijn"
+            ],
+            [
+              "een obligatielening op acht jaar",
+              "vreemd vermogen lange termijn"
+            ]
+          ],
+          "uitleg": "Kapitaal en reserves zijn eigen vermogen. Schulden op meer dan een jaar zijn lange termijn, schulden binnen het jaar korte termijn."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over de balans voor analyse?",
+          "rijen": [
+            "Een vordering op een klant die over drie jaar betaalt, is een langdurend actief.",
+            "Liquide middelen horen bij de langdurende activa.",
+            "Een balans toont de situatie op één moment.",
+            "De overgedragen winst hoort bij het vreemd vermogen."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Vorderingen op meer dan een jaar zijn langdurend. Geld op de bank is courant. Een balans is een momentopname. Overgedragen winst is eigen vermogen.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bij een [[*verticale|horizontale]] analyse zet je elke post als percentage van het balanstotaal. Bij een [[*horizontale|verticale]] analyse vergelijk je een post over de jaren.",
+          "uitleg": "Verticaal: binnen één balans. Horizontaal: dezelfde post over meerdere jaren."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een post stijgt in de horizontale analyse met 15 % en is nu 230 000 euro. Hoeveel was hij vorig jaar?",
+          "opties": [
+            "200 000 euro",
+            "195 500 euro",
+            "215 000 euro",
+            "264 500 euro"
+          ],
+          "antwoord": 0,
+          "uitleg": "230 000 / 1,15 = 200 000 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom zijn verticale percentages handig om een kleine bakkerij met een grote bakkerijketen te vergelijken?",
+          "opties": [
+            "Ze zetten alles in verhouding tot het balanstotaal, los van de grootte",
+            "Ze tonen hoeveel brood elke bakkerij de voorbije jaren per jaar verkocht heeft",
+            "Ze geven de evolutie van elke post over vijf jaar na elkaar",
+            "Ze maken het balanstotaal van beide bakkerijen precies gelijk"
+          ],
+          "antwoord": 0,
+          "uitleg": "In percentages kan je bedrijven van verschillende grootte vergelijken."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet deze activa van minst naar meest liquide.",
+          "opties": [
+            "een fabrieksgebouw",
+            "een voorraad afgewerkte producten",
+            "vorderingen op klanten",
+            "geld op de bankrekening"
+          ],
+          "uitleg": "Een gebouw zet je het moeilijkst om in geld. Voorraad moet je eerst verkopen, een vordering moet je nog innen, en geld op de bank is al liquide."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "De liquide middelen dalen van 60 000 naar 45 000 euro. Met hoeveel procent dalen ze? Schrijf enkel het getal.",
+          "antwoord": [
+            "25",
+            "25 %"
+          ],
+          "uitleg": "(60 000 − 45 000) / 60 000 · 100 = 25 %."
+        },
+        {
+          "type": "open",
+          "vraag": "De verticale analyse toont dat het eigen vermogen van een onderneming daalde van 45 % naar 30 % van het balanstotaal. Leg uit wat dat betekent.",
+          "antwoord": "De onderneming steunt nu meer op vreemd vermogen, dus op schulden. Dat kan komen door nieuwe leningen of door verlies. Ze wordt afhankelijker van banken en leveranciers en loopt meer risico."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waar zoek je de gepubliceerde jaarrekening van een Belgische nv om ze zelf te analyseren?",
+          "opties": [
+            "in de balanscentrale van de Nationale Bank",
+            "bij de FOD Financiën, via de btw-aangifte",
+            "bij Statbel, in de cijfers over de bevolking",
+            "op de website van de Wereldhandelsorganisatie"
+          ],
+          "antwoord": 0,
+          "uitleg": "Vennootschappen publiceren hun jaarrekening bij de balanscentrale van de Nationale Bank."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elke post aan zijn plaats op de balans voor analyse.",
+          "paren": [
+            [
+              "een vrachtwagen",
+              "langdurende activa"
+            ],
+            [
+              "voorraden grondstoffen",
+              "courante activa"
+            ],
+            [
+              "een lening die binnen het jaar vervalt",
+              "vreemd vermogen op korte termijn"
+            ],
+            [
+              "het kapitaal",
+              "eigen vermogen"
+            ]
+          ],
+          "extra": [
+            "vreemd vermogen op lange termijn"
+          ],
+          "uitleg": "Een vrachtwagen blijft langer dan een jaar. Voorraden zijn courant. Wat binnen het jaar vervalt, is korte termijn. Kapitaal is eigen vermogen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke analyse gebruikt deze zin: horizontaal of verticaal?",
+          "rijen": [
+            "De omzet daalde met 8 % tegenover vorig jaar.",
+            "De voorraad is 12 % van het balanstotaal.",
+            "Het eigen vermogen groeide drie jaar na elkaar."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Over de jaren: horizontaal. Als deel van het totaal: verticaal.",
+          "kolommen": [
+            "horizontaal",
+            "verticaal"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Het balanstotaal is 800 000 euro. De voorraden zijn 10 % daarvan. Hoeveel euro voorraden zijn dat? Schrijf enkel het getal.",
+          "antwoord": [
+            "80000",
+            "80 000"
+          ],
+          "uitleg": "10 % van 800 000 = 80 000 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Het eigen vermogen stijgt van 400 000 naar 460 000 euro. Wat toont de horizontale analyse?",
+          "opties": [
+            "een stijging van 15 %",
+            "een stijging van 60 %",
+            "een stijging van ongeveer 13 %",
+            "een daling van 15 %"
+          ],
+          "antwoord": 0,
+          "uitleg": "(460 000 − 400 000) / 400 000 · 100 = 15 %."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is dit een langdurend of een courant actief?",
+          "kolommen": [
+            "langdurende activa",
+            "courante activa"
+          ],
+          "items": [
+            [
+              "een bedrijfsgebouw",
+              "langdurende activa"
+            ],
+            [
+              "handelsgoederen in het magazijn",
+              "courante activa"
+            ],
+            [
+              "een bestelwagen",
+              "langdurende activa"
+            ],
+            [
+              "geld in de kas",
+              "courante activa"
+            ],
+            [
+              "een vordering op een klant die binnen 30 dagen betaalt",
+              "courante activa"
+            ]
+          ],
+          "uitleg": "Wat langer dan een jaar in de onderneming blijft, is langdurend. Wat binnen het jaar geld wordt, is courant."
         }
       ]
     },
@@ -5011,6 +6694,247 @@
               "uitleg": "Een quick ratio onder 1 betekent dat de onderneming afhankelijk is van de verkoop van haar voorraad."
             }
           ]
+        },
+        {
+          "casus": "Uit de balans van Drukkerij Blad bv (in euro): voorraden 90 000, vorderingen op klanten 70 000, liquide middelen 40 000. Vreemd vermogen op korte termijn 125 000.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Bereken de current ratio van Blad. Schrijf het getal met een komma.",
+              "antwoord": [
+                "1,6",
+                "1.6"
+              ],
+              "uitleg": "(90 000 + 70 000 + 40 000) / 125 000 = 200 000 / 125 000 = 1,6."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Bereken de quick ratio van Blad. Schrijf het getal met een komma.",
+              "antwoord": [
+                "0,88",
+                "0.88"
+              ],
+              "uitleg": "(70 000 + 40 000) / 125 000 = 0,88."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat besluit je over de liquiditeit van Blad?",
+              "opties": [
+                "Zonder de voorraad te verkopen, kan Blad haar kortlopende schulden net niet betalen",
+                "Blad kan al haar kortlopende schulden meteen betalen met enkel haar liquide middelen op de bank",
+                "Blad heeft te veel geld vast in de kas en moet meer voorraad kopen",
+                "Blad heeft een liquiditeitsprobleem, want de current ratio is kleiner dan 1"
+              ],
+              "antwoord": 0,
+              "uitleg": "De current ratio is 1,6, maar de quick ratio 0,88: zonder de voorraad volstaat het net niet."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Blad betaalt een leverancier van 25 000 euro met geld van de bank. Hoeveel wordt de current ratio?",
+              "opties": [
+                "1,75",
+                "1,40",
+                "1,60",
+                "1,25"
+              ],
+              "antwoord": 0,
+              "uitleg": "Courante activa 175 000, kortlopende schulden 100 000: 175 000 / 100 000 = 1,75."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Verbetert of verslechtert de current ratio (die groter is dan 1) door deze verrichting?",
+          "rijen": [
+            "Een kortlopende bankschuld wordt omgezet in een lening op tien jaar.",
+            "De onderneming koopt een machine en betaalt contant.",
+            "De aandeelhouders storten extra kapitaal op de bankrekening.",
+            "De onderneming koopt voorraad op krediet bij een leverancier."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Minder kortlopende schulden of meer courante activa verbetert de ratio. Geld uitgeven aan een vast actief, of courante activa en kortlopende schulden evenveel laten stijgen bij een ratio boven 1, verslechtert ze.",
+          "kolommen": [
+            "verbetert",
+            "verslechtert"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elk kerncijfer aan zijn formule.",
+          "paren": [
+            [
+              "current ratio",
+              "courante activa / vreemd vermogen op korte termijn"
+            ],
+            [
+              "quick ratio",
+              "(vorderingen + liquide middelen) / vreemd vermogen op korte termijn"
+            ]
+          ],
+          "extra": [
+            "eigen vermogen / totaal vermogen",
+            "nettowinst / eigen vermogen"
+          ],
+          "uitleg": "De quick ratio laat de voorraden weg. De andere twee formules horen bij de solvabiliteit en de rendabiliteit."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een onderneming heeft een current ratio van 0,8. Wat is een logische maatregel?",
+          "opties": [
+            "Een deel van de kortlopende schulden omzetten in een lening op lange termijn",
+            "Meer voorraad aankopen op krediet bij de leveranciers",
+            "Een nieuwe machine kopen en die meteen contant betalen met het geld van de bank",
+            "Een groter dividend uitkeren aan de aandeelhouders"
+          ],
+          "antwoord": 0,
+          "uitleg": "Minder kortlopende schulden doet de ratio stijgen. De andere maatregelen verslechteren de liquiditeit."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over liquiditeit?",
+          "rijen": [
+            "Een quick ratio van 1,1 betekent dat de onderneming haar kortlopende schulden kan betalen zonder voorraad te verkopen.",
+            "De quick ratio is altijd kleiner dan of gelijk aan de current ratio.",
+            "Een heel hoge current ratio is altijd het beste.",
+            "Normen voor liquiditeit zijn in elke sector dezelfde."
+          ],
+          "antwoord": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "uitleg": "Een quick ratio boven 1 volstaat zonder voorraad. Ze is nooit groter dan de current ratio. Een te hoge ratio wijst op geld dat stilligt. Normen verschillen per sector.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Rangschik deze ondernemingen van minst naar meest liquide, volgens hun current ratio.",
+          "opties": [
+            "A: courante activa 80 000, kortlopende schulden 100 000",
+            "B: courante activa 120 000, kortlopende schulden 100 000",
+            "C: courante activa 300 000, kortlopende schulden 200 000",
+            "D: courante activa 200 000, kortlopende schulden 100 000"
+          ],
+          "uitleg": "A = 0,8; B = 1,2; C = 1,5; D = 2."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Courante activa 420 000 euro, waarvan voorraad 140 000 euro. Vreemd vermogen op korte termijn 350 000 euro. Hoeveel is de quick ratio? Schrijf het getal met een komma.",
+          "antwoord": [
+            "0,8",
+            "0.8"
+          ],
+          "uitleg": "(420 000 − 140 000) / 350 000 = 280 000 / 350 000 = 0,8."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een supermarkt heeft een quick ratio van 0,5. Waarom is dat minder zorgwekkend dan bij een machinebouwer met dezelfde quick ratio?",
+          "opties": [
+            "Een supermarkt verkoopt haar voorraad heel snel en krijgt meteen geld",
+            "Een supermarkt heeft nooit schulden aan haar leveranciers",
+            "Bij een supermarkt telt de voorraad niet mee in de balans",
+            "Een supermarkt mag haar kortlopende schulden bij leveranciers altijd zonder kosten uitstellen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Normen verschillen per sector. In een supermarkt draait de voorraad snel om in geld."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "De [[current]] ratio deelt alle courante activa door het vreemd vermogen op korte termijn. De [[quick]] ratio laat de [[voorraden]] weg.",
+          "extra": [
+            "solvabiliteit",
+            "vorderingen"
+          ],
+          "uitleg": "De quick ratio is strenger: voorraden moeten eerst nog verkocht worden."
+        },
+        {
+          "type": "open",
+          "vraag": "Een onderneming heeft een current ratio van 3,5. Leg uit waarom de bank dat goed vindt, maar de aandeelhouders misschien niet.",
+          "antwoord": "Voor de bank is het veilig: de onderneming kan haar kortlopende schulden ruim betalen. Maar er zit veel geld vast in voorraad of op de bank, dat niet geïnvesteerd wordt en weinig opbrengt. Dat kan de winst voor de aandeelhouders drukken."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Vorderingen 45 000 euro, liquide middelen 15 000 euro, voorraad 40 000 euro. Vreemd vermogen op korte termijn 80 000 euro. Wat zijn de current en de quick ratio?",
+          "opties": [
+            "Current 1,25 en quick 0,75",
+            "Current 0,75 en quick 1,25",
+            "Current 1,25 en quick 1,25",
+            "Current 1,00 en quick 0,50"
+          ],
+          "antwoord": 0,
+          "uitleg": "Current: 100 000 / 80 000 = 1,25. Quick: 60 000 / 80 000 = 0,75."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een klant betaalt zijn factuur van 10 000 euro via de bank. Wat gebeurt er met de current ratio?",
+          "opties": [
+            "Ze blijft gelijk: de vorderingen dalen en de liquide middelen stijgen evenveel",
+            "Ze stijgt, omdat er nu meer geld op de bankrekening van de onderneming staat dan voordien",
+            "Ze daalt, omdat de onderneming een vordering op haar klant verliest",
+            "Ze daalt, omdat de schulden op korte termijn met 10 000 euro stijgen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Beide posten zijn courante activa. Het totaal verandert niet, dus de ratio ook niet."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Courante activa 150 000 euro, vreemd vermogen op korte termijn 100 000 euro. Hoeveel is de current ratio? Schrijf het getal met een komma.",
+          "antwoord": [
+            "1,5",
+            "1.5"
+          ],
+          "uitleg": "150 000 / 100 000 = 1,5."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke ratio is strenger voor een onderneming met veel voorraad?",
+          "opties": [
+            "de quick ratio",
+            "de current ratio",
+            "ze zijn altijd precies even streng",
+            "de solvabiliteit"
+          ],
+          "antwoord": 0,
+          "uitleg": "De quick ratio laat de voorraad weg. Hoe meer voorraad, hoe groter het verschil."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Klopt dit over de current en de quick ratio?",
+          "rijen": [
+            "Een current ratio van 1 betekent dat de courante activa even groot zijn als de kortlopende schulden.",
+            "De quick ratio telt de voorraden mee.",
+            "Een quick ratio van 0,6 betekent 60 cent vorderingen en liquide middelen per euro kortlopende schuld.",
+            "Liquiditeit gaat over schulden op lange termijn."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "De quick ratio laat voorraden weg. Liquiditeit gaat over de korte termijn.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een onderneming heeft 120 000 euro kortlopende schulden en wil een current ratio van 1,5. Hoeveel euro courante activa heeft ze minstens nodig? Schrijf enkel het getal.",
+          "antwoord": [
+            "180000",
+            "180 000"
+          ],
+          "uitleg": "1,5 · 120 000 = 180 000 euro."
         }
       ]
     },
@@ -5142,6 +7066,272 @@
           "type": "keuzelijst",
           "vraag": "De solvabiliteit is het eigen vermogen gedeeld door het [[*totaal vermogen|vreemd vermogen]]. De rendabiliteit van het eigen vermogen is de [[*nettowinst|omzet]] gedeeld door het eigen vermogen.",
           "uitleg": "Beide formules staan in het formularium van het examen."
+        },
+        {
+          "casus": "Uit de jaarrekening van Schrijnwerkerij Eik bv (in euro): eigen vermogen 300 000, vreemd vermogen op lange termijn 400 000, vreemd vermogen op korte termijn 300 000. Nettowinst na belasting 36 000.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro bedraagt het totaal vermogen? Schrijf enkel het getal.",
+              "antwoord": [
+                "1000000",
+                "1 000 000"
+              ],
+              "uitleg": "300 000 + 400 000 + 300 000 = 1 000 000 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Bereken de solvabiliteit van Eik in procent. Schrijf enkel het getal.",
+              "antwoord": [
+                "30",
+                "30 %"
+              ],
+              "uitleg": "300 000 / 1 000 000 · 100 = 30 %."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Bereken de rendabiliteit van het eigen vermogen van Eik in procent. Schrijf enkel het getal.",
+              "antwoord": [
+                "12",
+                "12 %"
+              ],
+              "uitleg": "36 000 / 300 000 · 100 = 12 %."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Eik houdt de hele winst van 36 000 euro in de reserves. Hoeveel wordt de solvabiliteit, als de winst op de bank blijft staan?",
+              "opties": [
+                "ongeveer 32,4 %",
+                "precies 30 %",
+                "ongeveer 27,4 %",
+                "precies 36 %"
+              ],
+              "antwoord": 0,
+              "uitleg": "Eigen vermogen 336 000, totaal vermogen 1 036 000: 336 000 / 1 036 000 · 100 ≈ 32,4 %."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Stijgt of daalt de solvabiliteit door deze verrichting?",
+          "rijen": [
+            "De onderneming maakt verlies.",
+            "De aandeelhouders doen een kapitaalsverhoging.",
+            "De onderneming leent extra bij de bank voor een nieuwe loods.",
+            "De onderneming houdt haar winst in de reserves."
+          ],
+          "antwoord": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Meer eigen vermogen doet de solvabiliteit stijgen. Verlies of extra schulden doen ze dalen.",
+          "kolommen": [
+            "stijgt",
+            "daalt"
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elk kerncijfer aan de vraag die het beantwoordt.",
+          "paren": [
+            [
+              "liquiditeit",
+              "Kan de onderneming haar schulden op korte termijn betalen?"
+            ],
+            [
+              "solvabiliteit",
+              "Kan de onderneming haar schulden op lange termijn dragen?"
+            ],
+            [
+              "rendabiliteit van het eigen vermogen",
+              "Hoeveel winst maakt de onderneming met het geld van de eigenaars?"
+            ]
+          ],
+          "extra": [
+            "Hoeveel klanten heeft de onderneming?"
+          ],
+          "uitleg": "Elk kerncijfer bekijkt een ander aspect van de financiële gezondheid."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Rendabiliteit van het eigen vermogen 8 %, nettowinst 24 000 euro. Hoe groot is het eigen vermogen?",
+          "opties": [
+            "300 000 euro",
+            "192 000 euro",
+            "240 000 euro",
+            "3 000 000 euro"
+          ],
+          "antwoord": 0,
+          "uitleg": "24 000 / 0,08 = 300 000 euro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Solvabiliteit 25 %, totaal vermogen 800 000 euro. Hoeveel euro vreemd vermogen heeft de onderneming?",
+          "opties": [
+            "600 000 euro",
+            "200 000 euro",
+            "750 000 euro",
+            "320 000 euro"
+          ],
+          "antwoord": 0,
+          "uitleg": "Eigen vermogen = 25 % van 800 000 = 200 000 euro. Vreemd vermogen = 800 000 − 200 000 = 600 000 euro."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over solvabiliteit en rendabiliteit?",
+          "rijen": [
+            "Een onderneming zonder schulden heeft een solvabiliteit van 100 %.",
+            "Een rendabiliteit van 6 % betekent 6 euro nettowinst per 100 euro eigen vermogen.",
+            "Bij de rendabiliteit van het eigen vermogen staat de omzet in de teller.",
+            "Een lage solvabiliteit maakt een nieuwe lening makkelijker."
+          ],
+          "antwoord": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "uitleg": "Zonder vreemd vermogen is het eigen vermogen het totaal. De rendabiliteit gebruikt de nettowinst. Banken lenen minder graag bij een lage solvabiliteit.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Rangschik deze ondernemingen van hoogste naar laagste rendabiliteit van het eigen vermogen.",
+          "opties": [
+            "A: nettowinst 30 000, eigen vermogen 150 000",
+            "B: nettowinst 45 000, eigen vermogen 300 000",
+            "C: nettowinst 20 000, eigen vermogen 200 000",
+            "D: nettowinst 10 000, eigen vermogen 250 000"
+          ],
+          "uitleg": "A = 20 %, B = 15 %, C = 10 %, D = 4 %."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een bank vraagt een solvabiliteit van minstens 35 %. Eigen vermogen 280 000 euro, vreemd vermogen 520 000 euro. Wat besluit je?",
+          "opties": [
+            "De solvabiliteit is 35 % en haalt dus net de norm van de bank",
+            "De solvabiliteit is 54 % en ligt ruim boven de norm van de bank",
+            "De solvabiliteit is 28 % en ligt duidelijk onder de norm van de bank",
+            "De solvabiliteit kan je niet berekenen zonder de nettowinst te kennen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Totaal vermogen = 800 000 euro. 280 000 / 800 000 · 100 = 35 %."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een kapitaalsverhoging doet de solvabiliteit [[*stijgen|dalen]]. Een uitgekeerd dividend doet het eigen vermogen [[*dalen|stijgen]].",
+          "uitleg": "Meer kapitaal is meer eigen vermogen. Een dividend gaat uit de onderneming naar de aandeelhouders."
+        },
+        {
+          "type": "open",
+          "vraag": "Een belegger twijfelt tussen een spaarrekening van 2 % en aandelen in een onderneming met een rendabiliteit van het eigen vermogen van 9 %. Leg uit waarom hij beide cijfers vergelijkt en wat hij niet mag vergeten.",
+          "antwoord": "Hij kijkt of het geld in de onderneming genoeg meer opbrengt dan op een spaarrekening. Maar beleggen in een onderneming is riskanter: de winst kan dalen of de onderneming kan verlies maken. Het hogere rendement moet dat risico waard zijn."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Verhoogt deze maatregel de solvabiliteit of niet?",
+          "kolommen": [
+            "verhoogt de solvabiliteit",
+            "verhoogt de solvabiliteit niet"
+          ],
+          "items": [
+            [
+              "winst in de onderneming houden als reserve",
+              "verhoogt de solvabiliteit"
+            ],
+            [
+              "een kapitaalsverhoging doen",
+              "verhoogt de solvabiliteit"
+            ],
+            [
+              "een extra banklening aangaan",
+              "verhoogt de solvabiliteit niet"
+            ],
+            [
+              "de hele winst als dividend uitkeren",
+              "verhoogt de solvabiliteit niet"
+            ]
+          ],
+          "uitleg": "Enkel meer eigen vermogen verhoogt de solvabiliteit. Een lening of een volledig uitgekeerd dividend doet dat niet."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Twee bakkerijen maken elk 40 000 euro nettowinst. Bakkerij A heeft 200 000 euro eigen vermogen, bakkerij B 500 000 euro. Wat klopt?",
+          "opties": [
+            "A heeft een rendabiliteit van 20 %, B van 8 %",
+            "A en B hebben dezelfde rendabiliteit, want de winst is gelijk",
+            "A heeft een rendabiliteit van 8 %, B van 20 %",
+            "B is rendabeler, omdat B meer eigen vermogen heeft"
+          ],
+          "antwoord": 0,
+          "uitleg": "40 000 / 200 000 = 20 % en 40 000 / 500 000 = 8 %."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "De solvabiliteit is het [[eigen]] vermogen gedeeld door het [[totaal]] vermogen. Ze toont of een onderneming haar schulden op [[lange]] termijn kan dragen.",
+          "extra": [
+            "vreemd",
+            "korte"
+          ],
+          "uitleg": "Solvabiliteit gaat over de lange termijn en zet het eigen vermogen tegenover het totaal."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een onderneming maakt een verlies van 50 000 euro. Eigen vermogen voor het verlies 250 000 euro, totaal vermogen 1 000 000 euro. Wat is de solvabiliteit na het verlies, als het verlies de liquide middelen even sterk doet dalen?",
+          "opties": [
+            "ongeveer 21 %",
+            "25 %",
+            "20 %",
+            "ongeveer 26 %"
+          ],
+          "antwoord": 0,
+          "uitleg": "Eigen vermogen 200 000, totaal vermogen 950 000: 200 000 / 950 000 · 100 ≈ 21 %."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Eigen vermogen 450 000 euro, totaal vermogen 1 500 000 euro. Bereken de solvabiliteit in procent. Schrijf enkel het getal.",
+          "antwoord": [
+            "30",
+            "30 %"
+          ],
+          "uitleg": "450 000 / 1 500 000 · 100 = 30 %."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Nettowinst 60 000 euro, eigen vermogen 400 000 euro. Wat is de rendabiliteit van het eigen vermogen?",
+          "opties": [
+            "15 %",
+            "6,7 %",
+            "24 %",
+            "1,5 %"
+          ],
+          "antwoord": 0,
+          "uitleg": "60 000 / 400 000 · 100 = 15 %."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Bij welk kerncijfer hoort deze vraag van een bank of een belegger?",
+          "rijen": [
+            "Kan de onderneming volgende maand haar leveranciers betalen?",
+            "Steunt de onderneming te veel op leningen?",
+            "Brengt mijn geld in de onderneming genoeg winst op?"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Korte termijn: liquiditeit. Verhouding eigen en vreemd vermogen: solvabiliteit. Winst op het eigen vermogen: rendabiliteit.",
+          "kolommen": [
+            "liquiditeit",
+            "solvabiliteit",
+            "rendabiliteit"
+          ]
         }
       ]
     },

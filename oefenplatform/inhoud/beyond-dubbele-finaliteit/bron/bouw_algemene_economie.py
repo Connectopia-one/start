@@ -36,6 +36,7 @@ sys.path.insert(0, str(INHOUD))
 
 import bouw_economie as do  # noqa: E402  (de controles van Beyond doorstroom)
 import eco2_extra as x  # noqa: E402
+import eco2_pittig_aanvulling as aanvulling  # noqa: E402
 import eco2_handelsbelemmeringen as hb  # noqa: E402
 
 NIVEAU = "beyond-dubbele-finaliteit"
@@ -130,6 +131,9 @@ def main():
         else:
             bron = do_pittig[oud or titel]
             pv = zonder(bron["vragen"], PITTIG_WEG.get(oud or titel, []))
+        # Kim, 1 december 2026: elk pittig hoofdstuk krijgt 30 vragen. Wat er
+        # bij het overnemen wegviel, vult eco2_pittig_aanvulling.py aan.
+        pv += copy.deepcopy(aanvulling.AANVULLING.get(titel, []))
         pittig.append({"titel": f"{titel} — pittig", "niveau": NIVEAU, "gratis": False, "vragen": pv})
     for m in do.evenwicht_waar(gewoon):
         raise SystemExit(m)

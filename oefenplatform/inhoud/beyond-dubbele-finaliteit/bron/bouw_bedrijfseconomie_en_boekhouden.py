@@ -41,6 +41,7 @@ import bebk_extra as x  # noqa: E402
 import bebk_klant as kl  # noqa: E402
 import bebk_mix as mx  # noqa: E402
 import be_strategie as be  # noqa: E402
+import bebk_pittig_aanvulling as aanvulling  # noqa: E402
 
 NIVEAU = "beyond-dubbele-finaliteit"
 NAAM = "bedrijfseconomie-en-boekhouden"
@@ -155,6 +156,9 @@ def main():
             else:
                 pv = met(bron, pk[1])
         pv += copy.deepcopy(pextra)
+        # Kim, 1 december 2026: elk pittig hoofdstuk krijgt 30 vragen. Wat er
+        # te weinig was, vult bebk_pittig_aanvulling.py aan.
+        pv += copy.deepcopy(aanvulling.AANVULLING.get(titel, []))
         if pv:
             pittig.append({"titel": f"{titel} — pittig", "niveau": NIVEAU, "gratis": False, "vragen": pv})
     for m in do.evenwicht_waar(gewoon):

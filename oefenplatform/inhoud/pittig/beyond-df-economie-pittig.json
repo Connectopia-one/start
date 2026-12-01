@@ -1215,6 +1215,32 @@
           "type": "open",
           "vraag": "Leg uit waarom een land met een hoog bbp per capita toch veel arme inwoners kan hebben.",
           "antwoord": "Het bbp per capita is een gemiddelde. Het zegt niets over hoe het inkomen verdeeld is: als een kleine groep heel veel verdient, kan het gemiddelde hoog zijn terwijl veel mensen weinig hebben."
+        },
+        {
+          "casus": "Het reëel bbp van een land was 400 miljard euro in jaar 1 en 412 miljard euro in jaar 2. Het land telde beide jaren 8 miljoen inwoners.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel procent bedraagt de economische groei? Schrijf enkel het getal.",
+              "antwoord": [
+                "3",
+                "3 %"
+              ],
+              "uitleg": "(412 − 400) / 400 · 100 = 3 %."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe groot was het bbp per capita in jaar 2?",
+              "opties": [
+                "51 500 euro",
+                "50 000 euro",
+                "48 500 euro",
+                "41 200 euro"
+              ],
+              "antwoord": 0,
+              "uitleg": "412 miljard gedeeld door 8 miljoen inwoners is 51 500 euro per inwoner."
+            }
+          ]
         }
       ]
     },
@@ -1924,6 +1950,106 @@
           "type": "keuzelijst",
           "vraag": "Bij dezelfde schaal wijst een [[*vlakkere|steilere]] aanbodcurve op een [[*elastischer|minder elastisch]] aanbod.",
           "uitleg": "Bij een vlakke curve reageert de aangeboden hoeveelheid sterk op een kleine prijsverandering."
+        },
+        {
+          "casus": "De aanbodfunctie van een producent van zonnepanelen is Qa = 3P − 60 (P in euro, Q in stuks per week).",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel stuks biedt hij aan bij een prijs van 40 euro? Schrijf enkel het getal.",
+              "antwoord": "60",
+              "uitleg": "3 · 40 − 60 = 60 stuks."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Vanaf welke prijs in euro begint hij aan te bieden? Schrijf enkel het getal.",
+              "antwoord": "20",
+              "uitleg": "Qa = 0 als 3P = 60, dus bij P = 20."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De prijs stijgt van 40 naar 50 euro. Hoe groot is de prijselasticiteit van het aanbod, met 40 euro als vertrekpunt?",
+              "opties": [
+                "2",
+                "0,5",
+                "1",
+                "1,5"
+              ],
+              "antwoord": 0,
+              "uitleg": "De hoeveelheid gaat van 60 naar 90: +50 %. De prijs stijgt met 25 %. 50 / 25 = 2: elastisch."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is dit een beweging langs de aanbodcurve of een verschuiving van de aanbodcurve?",
+          "kolommen": [
+            "beweging langs de curve",
+            "verschuiving van de curve"
+          ],
+          "items": [
+            [
+              "De prijs van melk zelf stijgt.",
+              "beweging langs de curve"
+            ],
+            [
+              "Veel melkveehouders stoppen ermee.",
+              "verschuiving van de curve"
+            ],
+            [
+              "Een nieuwe melkmachine maakt melken goedkoper.",
+              "verschuiving van de curve"
+            ],
+            [
+              "De prijs van melk zelf daalt.",
+              "beweging langs de curve"
+            ],
+            [
+              "Het voeder voor de koeien wordt veel duurder.",
+              "verschuiving van de curve"
+            ]
+          ],
+          "uitleg": "Verandert enkel de prijs van het goed zelf, dan beweeg je langs de curve. Verandert het aantal producenten of hun kosten, dan verschuift de curve."
+        },
+        {
+          "type": "tabel",
+          "vraag": "De prijselasticiteit van het aanbod is gegeven. Hoe noem je het aanbod?",
+          "rijen": [
+            "Ea = 0",
+            "Ea = 0,6",
+            "Ea = 1",
+            "Ea = 3"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "uitleg": "Is Ea groter dan 1, dan is het aanbod elastisch; kleiner dan 1 inelastisch; gelijk aan 1 unitair elastisch; 0 perfect inelastisch.",
+          "kolommen": [
+            "perfect inelastisch",
+            "inelastisch",
+            "unitair elastisch",
+            "elastisch"
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een subsidie per geproduceerd stuk doet de kosten van de producenten [[*dalen|stijgen]], waardoor de aanbodcurve naar [[*rechts|links]] verschuift.",
+          "uitleg": "Een subsidie betaalt een deel van de kosten. Bij elke prijs kunnen de producenten dan meer aanbieden: de curve schuift naar rechts."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Twee producenten bieden aan volgens Qa1 = P − 4 en Qa2 = 3P − 12. Hoe groot is het collectieve aanbod bij een prijs van 10?",
+          "opties": [
+            "24",
+            "18",
+            "6",
+            "28"
+          ],
+          "antwoord": 0,
+          "uitleg": "Producent 1 biedt 6 aan, producent 2 biedt 18 aan. Samen 24."
         }
       ]
     },
@@ -2871,6 +2997,230 @@
             "Zijn omzet daalt sterk"
           ],
           "uitleg": "Boven de knik is de vraag elastisch: een hogere prijs kost veel klanten."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke marktvorm hoort bij de beschrijving?",
+          "rijen": [
+            "Honderden kapsalons, elk met een eigen stijl.",
+            "Drie grote energieleveranciers bedienen bijna alle gezinnen.",
+            "Duizenden tarwetelers verkopen dezelfde tarwe.",
+            "Eén bedrijf mag als enige het spoornet uitbaten."
+          ],
+          "antwoord": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "uitleg": "Veel aanbieders met verschillende producten: monopolistische concurrentie. Enkele grote aanbieders: oligopolie. Veel aanbieders van hetzelfde product: volkomen concurrentie. Eén aanbieder: monopolie.",
+          "kolommen": [
+            "volkomen concurrentie",
+            "monopolistische concurrentie",
+            "oligopolie",
+            "monopolie"
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Past dit kenmerk bij monopolistische concurrentie of bij oligopolie?",
+          "kolommen": [
+            "monopolistische concurrentie",
+            "oligopolie"
+          ],
+          "items": [
+            [
+              "Veel aanbieders.",
+              "monopolistische concurrentie"
+            ],
+            [
+              "Hoge toetredingsdrempels.",
+              "oligopolie"
+            ],
+            [
+              "Elk bedrijf houdt rekening met de reactie van zijn concurrenten.",
+              "oligopolie"
+            ],
+            [
+              "Lage toetredingsdrempels.",
+              "monopolistische concurrentie"
+            ],
+            [
+              "Op lange termijn verdwijnt de winst door nieuwe toetreders.",
+              "monopolistische concurrentie"
+            ],
+            [
+              "Een geknikte prijsafzetcurve verklaart prijsstarheid.",
+              "oligopolie"
+            ]
+          ],
+          "uitleg": "Monopolistische concurrentie: veel aanbieders en vrije toetreding. Oligopolie: weinig aanbieders die van elkaar afhangen, met hoge drempels."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een monopolistische concurrent maakt op korte termijn winst. Wat gebeurt er met zijn eigen prijsafzetcurve als er nieuwe aanbieders bijkomen?",
+          "opties": [
+            "Ze schuift naar links: zijn klanten verdelen zich over meer aanbieders",
+            "Ze schuift naar rechts, omdat de hele markt groter en bekender wordt",
+            "Ze wordt helemaal horizontaal, omdat hij geen invloed meer heeft op zijn prijs",
+            "Ze blijft gewoon gelijk, want nieuwe aanbieders verkopen een ander product"
+          ],
+          "antwoord": 0,
+          "uitleg": "Nieuwe toetreders nemen klanten af. De vraag naar zijn product daalt tot de prijs gelijk is aan de gemiddelde kosten."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bij monopolistische concurrentie maakt een aanbieder op lange termijn [[*geen economische winst|een grote economische winst]], want zijn prijsafzetcurve [[*raakt|ligt ver boven]] de GK-curve.",
+          "uitleg": "Op lange termijn treden nieuwe aanbieders toe tot de prijs gelijk is aan de gemiddelde kosten. De winst is dan nul."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over het oligopolie?",
+          "rijen": [
+            "Oligopolisten nemen hun beslissingen zonder op de concurrent te letten.",
+            "Bij een oligopolie zijn de toetredingsdrempels hoog.",
+            "Concurrenten volgen een prijsstijging meestal wel.",
+            "Een geheime prijsafspraak tussen oligopolisten is in de EU verboden."
+          ],
+          "antwoord": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Oligopolisten letten scherp op elkaar. Ze volgen een prijsdaling, geen prijsstijging. Kartels zijn in de EU verboden.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "casus": "Een frisdrankproducent is een van de drie grote spelers op de Belgische markt. Zijn prijsafzetcurve heeft een knik bij een prijs van 2 euro per fles.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Hij verhoogt zijn prijs naar 2,20 euro. Wat gebeurt er waarschijnlijk?",
+              "opties": [
+                "Zijn concurrenten volgen niet, dus hij verliest veel klanten",
+                "Zijn concurrenten volgen meteen, dus er verandert bijna niets",
+                "De overheid verplicht zijn concurrenten om ook te verhogen",
+                "Hij wint klanten, want een hogere prijs toont betere kwaliteit"
+              ],
+              "antwoord": 0,
+              "uitleg": "Boven de knik is de vraag elastisch: de concurrenten volgen een stijging niet."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Hij verlaagt zijn prijs naar 1,80 euro. Wat gebeurt er waarschijnlijk?",
+              "opties": [
+                "Zijn concurrenten volgen, dus hij wint maar weinig klanten",
+                "Zijn concurrenten volgen niet, dus hij wint heel veel klanten",
+                "Zijn concurrenten verhogen hun prijs, dus hij wint alle klanten",
+                "Niemand reageert, want een prijsverlaging valt niet op"
+              ],
+              "antwoord": 0,
+              "uitleg": "Onder de knik is de vraag inelastisch: de concurrenten volgen een daling."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat besluit hij daaruit?",
+              "opties": [
+                "Hij laat zijn prijs op 2 euro staan",
+                "Hij verhoogt zijn prijs stap voor stap",
+                "Hij verlaagt zijn prijs zo ver als hij kan",
+                "Hij stopt met reclame maken"
+              ],
+              "antwoord": 0,
+              "uitleg": "Een stijging en een daling leveren allebei weinig op. Daarom blijft de prijs lang gelijk: prijsstarheid."
+            }
+          ]
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elk begrip over marktvormen aan zijn omschrijving.",
+          "paren": [
+            [
+              "kartel",
+              "een afspraak tussen aanbieders over prijzen of markten"
+            ],
+            [
+              "prijsstarheid",
+              "de prijs blijft lang gelijk, ook als de kosten veranderen"
+            ],
+            [
+              "productdifferentiatie",
+              "een product laten verschillen van dat van de concurrent"
+            ],
+            [
+              "toetredingsdrempel",
+              "iets wat het moeilijk maakt om een markt te betreden"
+            ]
+          ],
+          "extra": [
+            "de overheid legt een maximumprijs op"
+          ],
+          "uitleg": "Een kartel is een verboden afspraak. Prijsstarheid hoort bij oligopolie. Productdifferentiatie is typisch voor monopolistische concurrentie. Toetredingsdrempels zijn hoog bij oligopolie."
+        },
+        {
+          "type": "open",
+          "vraag": "Een kapper in een drukke winkelstraat maakt dit jaar veel winst. Leg uit wat er volgens de theorie van monopolistische concurrentie de komende jaren gebeurt.",
+          "antwoord": "Andere kappers zien de winst en openen ook een zaak, want de drempels zijn laag. De klanten verdelen zich over meer kappers, de vraag naar zijn diensten daalt, tot de prijs gelijk is aan de gemiddelde kosten en er geen economische winst meer is."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is de prijsafzetcurve van één aanbieder bij monopolistische concurrentie minder elastisch dan bij volkomen concurrentie?",
+          "opties": [
+            "Zijn product is wat anders, dus sommige klanten blijven trouw",
+            "Omdat hij als enige aanbieder altijd de volledige marktvraag krijgt",
+            "Omdat de overheid zijn prijs vastlegt en beschermt",
+            "Omdat zijn klanten de prijzen van andere aanbieders niet kennen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Door productdifferentiatie heeft elk bedrijf wat eigen klanten. Bij volkomen concurrentie is het product homogeen en is de curve horizontaal."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Bij monopolistische concurrentie zijn er [[veel]] aanbieders van [[gelijkaardige]] producten. Bij oligopolie zijn er [[enkele]] grote aanbieders die van elkaar [[afhankelijk]] zijn.",
+          "extra": [
+            "weinig",
+            "identieke",
+            "onafhankelijk"
+          ],
+          "uitleg": "Veel aanbieders met gelijkaardige maar verschillende producten tegenover enkele grote aanbieders die op elkaar letten."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Hoe ziet de prijsafzetcurve van één aanbieder eruit?",
+          "rijen": [
+            "bij volkomen concurrentie",
+            "bij monopolistische concurrentie",
+            "bij oligopolie",
+            "bij een monopolie"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "uitleg": "Bij volkomen concurrentie kan één aanbieder de prijs niet beïnvloeden: horizontaal. In de andere marktvormen daalt de curve; bij oligopolie heeft ze een knik.",
+          "kolommen": [
+            "horizontaal",
+            "dalend",
+            "dalend met een knik"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom zit het woord 'monopolistisch' in monopolistische concurrentie?",
+          "opties": [
+            "Elk bedrijf heeft een eigen product en dus wat invloed op zijn prijs",
+            "Er is maar één aanbieder, die de prijs voor de hele markt alleen bepaalt",
+            "De overheid geeft elk bedrijf een vergunning als enige aanbieder in zijn buurt",
+            "De bedrijven maken samen afspraken over hun prijzen en markten"
+          ],
+          "antwoord": 0,
+          "uitleg": "Door productdifferentiatie is elk bedrijf een beetje 'de enige' met zijn product. Er zijn wel veel concurrenten."
         }
       ]
     },
@@ -3967,6 +4317,180 @@
             "Het potentieel bbp stijgt plots sterk"
           ],
           "uitleg": "Een plotse, scherpe omslag naar een neergang heet een crisis."
+        },
+        {
+          "casus": "Groei van het reëel bbp van een land per kwartaal: K1 +0,4 %, K2 −0,2 %, K3 −0,5 %, K4 +0,1 %.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Is er volgens de gangbare definitie een recessie geweest?",
+              "opties": [
+                "Ja, in K2 en K3 daalde het reëel bbp twee kwartalen na elkaar",
+                "Nee, want over het hele jaar is er nog altijd een kleine groei",
+                "Nee, want het reëel bbp moet drie kwartalen na elkaar dalen",
+                "Ja, want in K4 is de groei kleiner dan in K1"
+              ],
+              "antwoord": 0,
+              "uitleg": "Een recessie: het reëel bbp daalt twee kwartalen na elkaar. Dat gebeurde in K2 en K3."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "In welke fase zit de economie waarschijnlijk in K4?",
+              "opties": [
+                "herstel",
+                "boom",
+                "recessie",
+                "crisis"
+              ],
+              "antwoord": 0,
+              "uitleg": "Na het dieptepunt groeit het bbp opnieuw een beetje: het herstel begint."
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Stijgt of daalt dit meestal tijdens een expansie?",
+          "rijen": [
+            "de werkloosheid",
+            "de investeringen",
+            "het aantal faillissementen",
+            "het consumentenvertrouwen"
+          ],
+          "antwoord": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Bij een expansie groeit de economie sterk: bedrijven investeren en werven aan, consumenten zijn optimistisch en er gaan minder bedrijven failliet.",
+          "kolommen": [
+            "stijgt",
+            "daalt"
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is dit een exogene of een endogene verklaring van een conjunctuurschommeling?",
+          "kolommen": [
+            "exogeen",
+            "endogeen"
+          ],
+          "items": [
+            [
+              "Een pandemie legt de economie stil.",
+              "exogeen"
+            ],
+            [
+              "Bedrijven investeren te veel in goede tijden en moeten daarna snoeien.",
+              "endogeen"
+            ],
+            [
+              "Een oorlog doet de olieprijs sterk stijgen.",
+              "exogeen"
+            ],
+            [
+              "Gezinnen worden pessimistisch en stellen aankopen uit.",
+              "endogeen"
+            ],
+            [
+              "Een zware droogte vernielt de oogst.",
+              "exogeen"
+            ]
+          ],
+          "uitleg": "Exogeen: de oorzaak komt van buiten de economie. Endogeen: de oorzaak zit in de economie zelf."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elke indicator aan zijn soort.",
+          "paren": [
+            [
+              "het consumentenvertrouwen",
+              "voorlopend en kwalitatief"
+            ],
+            [
+              "de werkloosheid",
+              "achterlopend en kwantitatief"
+            ],
+            [
+              "een beursindex",
+              "voorlopend en kwantitatief"
+            ]
+          ],
+          "extra": [
+            "achterlopend en kwalitatief"
+          ],
+          "uitleg": "Het consumentenvertrouwen is een peiling naar verwachtingen: voorlopend en kwalitatief. De werkloosheid volgt pas later. Beursindices zijn cijfers die vaak vooruitlopen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Het consumentenvertrouwen stijgt al drie maanden na elkaar, terwijl de werkloosheid nog hoog is. Hoe lees je dat?",
+          "opties": [
+            "Het herstel komt er waarschijnlijk aan; de werkloosheid daalt pas later",
+            "De economie zit nog diep in de recessie en het wordt nog erger",
+            "De indicatoren spreken elkaar tegen, dus je kan niets besluiten",
+            "De werkloosheid is voorlopend, dus ze voorspelt een nieuwe crisis"
+          ],
+          "antwoord": 0,
+          "uitleg": "Het consumentenvertrouwen is voorlopend, de werkloosheid achterlopend. Ze tonen dus een ander moment van dezelfde golf."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een [[*crisis|boom]] is een plotse en scherpe omslag naar een neergang. Het hoogtepunt van de conjunctuurgolf heet de [[*boom|depressie]].",
+          "uitleg": "Een crisis is een plotse en scherpe omslag. De boom is het hoogtepunt, de depressie het dieptepunt."
+        },
+        {
+          "type": "open",
+          "vraag": "Leg uit waarom het aantal faillissementen meestal pas stijgt als een recessie al even bezig is.",
+          "antwoord": "Bedrijven kunnen eerst nog een tijd verder met hun reserves of met leningen. Pas als de verkoop lang tegenvalt, raken ze in betalingsproblemen en gaan ze failliet. Daarom loopt die indicator achter."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Waar of niet waar over de conjunctuur?",
+          "rijen": [
+            "De trend is de groeilijn op lange termijn.",
+            "Tijdens een recessie nemen de faillissementen af.",
+            "Het ondernemersvertrouwen is een kwalitatieve indicator.",
+            "Het aantal faillissementen is een kwalitatieve indicator."
+          ],
+          "antwoord": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "uitleg": "De trend is de groeilijn. Tijdens een recessie nemen de faillissementen toe. Vertrouwen is kwalitatief, faillissementen zijn kwantitatief.",
+          "kolommen": [
+            "waar",
+            "niet waar"
+          ]
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Een land komt uit een depressie. Zet deze gebeurtenissen in de meest logische volgorde.",
+          "opties": [
+            "Het consumentenvertrouwen begint te stijgen.",
+            "Gezinnen kopen opnieuw meer.",
+            "Bedrijven produceren meer en investeren.",
+            "De werkloosheid daalt."
+          ],
+          "uitleg": "Eerst verbeteren de verwachtingen (voorlopend), dan de bestedingen en de productie, en pas daarna de werkloosheid (achterlopend)."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom is het consumentenvertrouwen een voorlopende indicator?",
+          "opties": [
+            "Het meet verwachtingen, en die sturen de aankopen van de komende maanden",
+            "Het telt hoeveel gezinnen vorig jaar een nieuwe wagen kochten",
+            "Het wordt pas berekend als de recessie helemaal voorbij is",
+            "Het volgt altijd een jaar na de werkloosheid"
+          ],
+          "antwoord": 0,
+          "uitleg": "Wie pessimistisch is, stelt grote aankopen uit. Daarom geeft het vertrouwen vooraf een signaal."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Na een boom volgt meestal een [[*recessie|herstel]], en na een depressie volgt meestal een [[*herstel|recessie]].",
+          "uitleg": "De golf gaat van het hoogtepunt (boom) naar beneden, en vanuit het dieptepunt (depressie) weer omhoog."
         }
       ]
     },
@@ -4284,6 +4808,75 @@
           ],
           "antwoord": 0,
           "uitleg": "Conjuncturele inflatie beweegt mee met de conjunctuur; structurele inflatie komt uit blijvende kenmerken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welke soort inflatie zit achter deze prijsstijging?",
+          "rijen": [
+            "Door een hittegolf en een oorlog stijgt de prijs van ingevoerde olie sterk.",
+            "De centrale bank laat de geldhoeveelheid veel sneller stijgen dan de productie.",
+            "Gezinnen en overheid geven samen meer uit dan de economie kan produceren.",
+            "Bedrijven rekenen hogere lonen door in hun prijzen."
+          ],
+          "antwoord": [
+            2,
+            3,
+            0,
+            1
+          ],
+          "uitleg": "Duurdere invoer: importinflatie. Te veel geld: monetaire inflatie. Te veel vraag: bestedingsinflatie. Hogere kosten: kosteninflatie.",
+          "kolommen": [
+            "bestedingsinflatie",
+            "kosteninflatie",
+            "importinflatie",
+            "monetaire inflatie"
+          ]
+        },
+        {
+          "casus": "De lonen worden met 5 % geïndexeerd. Met de centenindex krijgt het deel van een brutoloon boven 4 000 euro maar 3 %.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro stijgt een brutoloon van 3 200 euro? Schrijf enkel het getal.",
+              "antwoord": "160",
+              "uitleg": "Het hele loon ligt onder 4 000 euro: 5 % van 3 200 = 160 euro."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel euro stijgt een brutoloon van 6 000 euro? Schrijf enkel het getal.",
+              "antwoord": "260",
+              "uitleg": "5 % van 4 000 = 200 euro, plus 3 % van 2 000 = 60 euro. Samen 260 euro."
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een restaurant houdt zijn prijzen gelijk, maar er komt geen brood meer bij en je moet zelf aan de toog bestellen. Hoe heet dat?",
+          "opties": [
+            "beknibbelflatie",
+            "krimpflatie",
+            "deflatie",
+            "importinflatie"
+          ],
+          "antwoord": 0,
+          "uitleg": "De kwaliteit of de service daalt, de prijs blijft gelijk: beknibbelflatie."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Stijgen de prijzen in België sneller dan in de buurlanden, dan worden Belgische producten [[*duurder|goedkoper]] voor buitenlandse klanten en [[*daalt|stijgt]] de concurrentiekracht.",
+          "uitleg": "Snellere prijsstijgingen maken de eigen producten relatief duurder. Bedrijven verkopen dan moeilijker in het buitenland."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Iemand heeft een lening met een vaste rente van 3 %. De inflatie stijgt onverwacht naar 6 %. Wat betekent dat voor hem?",
+          "opties": [
+            "Hij wint: de schuld wordt in koopkracht lichter",
+            "Hij verliest: zijn rente stijgt mee met de inflatie",
+            "Er verandert niets, want de rente ligt vast",
+            "Hij verliest: hij moet de lening sneller terugbetalen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij een vaste rente blijft het bedrag gelijk, terwijl het geld minder waard wordt. Wie leent, wint dus bij onverwacht hoge inflatie."
         }
       ]
     },
@@ -4602,6 +5195,87 @@
           ],
           "antwoord": 0,
           "uitleg": "Wie voor een grotere markt produceert, kan meer maken en profiteert van schaalvoordelen."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet deze vormen van samenwerking van minst naar meest verregaand.",
+          "opties": [
+            "vrijhandelszone",
+            "douane-unie",
+            "gemeenschappelijke markt",
+            "economische unie",
+            "monetaire unie"
+          ],
+          "uitleg": "Telkens komt er iets bij: een gemeenschappelijk buitentarief, de vier vrijheden, afgestemd beleid en tot slot één munt."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Koppel elke vorm van samenwerking aan wat er nieuw bijkomt.",
+          "paren": [
+            [
+              "douane-unie",
+              "een gemeenschappelijk buitentarief"
+            ],
+            [
+              "gemeenschappelijke markt",
+              "vrij verkeer van goederen, diensten, personen en kapitaal"
+            ],
+            [
+              "economische unie",
+              "een afgestemd economisch beleid"
+            ],
+            [
+              "monetaire unie",
+              "één munt met één centrale bank"
+            ]
+          ],
+          "extra": [
+            "elk land kiest zelf zijn invoerrechten naar buiten"
+          ],
+          "uitleg": "Een vrijhandelszone laat elk land zelf zijn invoerrechten naar buiten kiezen. Elke volgende stap voegt iets toe."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Frankrijk koopt na een douane-unie wijn bij een partnerland, hoewel een land buiten de unie die goedkoper maakt. Hoe heet dat?",
+          "opties": [
+            "handelsverlegging",
+            "handelstekort",
+            "protectionisme",
+            "een embargo"
+          ],
+          "antwoord": 0,
+          "uitleg": "Door het gemeenschappelijke buitentarief wordt de wijn van buiten de unie duurder. De handel verschuift naar een lid: handelsverlegging."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Bereken het saldo van de handelsbalans (export − import) en duid aan wat het is.",
+          "rijen": [
+            "export 250, import 270",
+            "export 410, import 380",
+            "export 90, import 120"
+          ],
+          "antwoord": [
+            1,
+            0,
+            1
+          ],
+          "uitleg": "Is de export groter dan de import, dan is er een overschot. Is ze kleiner, dan een tekort.",
+          "kolommen": [
+            "handelsoverschot",
+            "handelstekort"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een land heeft een bbp van 300 miljard euro, een export van 240 miljard euro en een import van 255 miljard euro. Welke uitspraak klopt?",
+          "opties": [
+            "De uitvoerquote is 80 % en er is een handelstekort van 15 miljard",
+            "De uitvoerquote is 85 % en er is een handelsoverschot van 15 miljard",
+            "De invoerquote is 80 % en er is een handelstekort van 15 miljard",
+            "De uitvoerquote is 80 % en er is een handelsoverschot van 15 miljard"
+          ],
+          "antwoord": 0,
+          "uitleg": "240 / 300 · 100 = 80 %. 240 − 255 = −15: een tekort. De invoerquote is 85 %."
         }
       ]
     },
@@ -4937,6 +5611,59 @@
             "banken"
           ],
           "uitleg": "Bij een quotum gaat het stuk van de overheid naar de importeurs."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Welk argument gebruikt de overheid?",
+          "rijen": [
+            "We beschermen onze boeren, anders zijn we bij een crisis afhankelijk voor ons voedsel.",
+            "Zij hebben onze kaas belast, dus wij belasten hun auto's.",
+            "Goedkope import kost banen in onze textielfabrieken.",
+            "Speelgoed met giftige verf komt het land niet binnen."
+          ],
+          "antwoord": [
+            1,
+            2,
+            0,
+            3
+          ],
+          "uitleg": "Voedsel bij een crisis: zelfvoorziening. Terugslaan: vergelding. Banen: tewerkstelling. Giftige verf: gezondheid.",
+          "kolommen": [
+            "tewerkstelling",
+            "zelfvoorziening",
+            "vergelding",
+            "gezondheid",
+            "duurzaamheid"
+          ]
+        },
+        {
+          "casus": "Op de Belgische markt voor tablets is de binnenlandse vraag Qv = 90 − P en het binnenlandse aanbod Qa = P − 10 (P in tientallen euro, Q in duizend tablets). De wereldprijs is 30.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel duizend tablets voert België in bij de wereldprijs? Schrijf enkel het getal.",
+              "antwoord": "40",
+              "uitleg": "Vraag 60, aanbod 20: invoer 60 − 20 = 40."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "België legt een importquotum op van 20 000 tablets. Bij welke prijs is de markt dan in evenwicht? Schrijf enkel het getal.",
+              "antwoord": "40",
+              "uitleg": "De invoer moet 20 zijn: (90 − P) − (P − 10) = 20, dus 100 − 2P = 20 en P = 40."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wie krijgt bij dat quotum het bedrag dat bij een invoerrecht naar de overheid zou gaan?",
+              "opties": [
+                "de importeurs of buitenlandse verkopers die mogen invoeren",
+                "de Belgische consumenten, via een lagere prijs in de winkel",
+                "de overheid, via de btw die ze op elke ingevoerde tablet heft",
+                "niemand, want bij een quotum stijgt de prijs niet"
+              ],
+              "antwoord": 0,
+              "uitleg": "Bij een quotum zijn er geen invoerrechten. Wie mag invoeren, verkoopt tegen de hogere binnenlandse prijs."
+            }
+          ]
         }
       ]
     },
@@ -5219,6 +5946,105 @@
             false
           ],
           "uitleg": "Veel soorten kopers en verkopers, ook centrale banken, maar niet enkel zij."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Apprecieert of deprecieert de euro tegenover de dollar?",
+          "rijen": [
+            "De ECB verlaagt de rente, de rente in de VS blijft gelijk.",
+            "Speculanten verwachten dat de euro zal stijgen.",
+            "De inflatie in de eurozone is veel hoger dan in de VS.",
+            "Amerikanen kopen veel meer Europese producten."
+          ],
+          "antwoord": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "uitleg": "Meer vraag naar euro doet hem appreciëren. Een lagere rente en hogere inflatie maken de euro minder aantrekkelijk: hij deprecieert.",
+          "kolommen": [
+            "apprecieert",
+            "deprecieert"
+          ]
+        },
+        {
+          "casus": "De koers EUR/USD gaat van 1,20 naar 1,08.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat is er met de euro gebeurd?",
+              "opties": [
+                "De euro deprecieerde tegenover de dollar",
+                "De euro apprecieerde tegenover de dollar",
+                "De dollar deprecieerde tegenover de euro",
+                "Er veranderde niets voor de handel"
+              ],
+              "antwoord": 0,
+              "uitleg": "Je krijgt minder dollar voor een euro: de euro is minder waard geworden."
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Een Belgisch product kost 300 euro. Hoeveel dollar betaalt een Amerikaan er nu voor? Schrijf enkel het getal.",
+              "antwoord": "324",
+              "uitleg": "300 · 1,08 = 324 dollar. Eerst was dat 360 dollar."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat betekent dit voor een Belgische toerist die naar New York reist?",
+              "opties": [
+                "Zijn reis wordt duurder, want hij krijgt minder dollar per euro",
+                "Zijn reis wordt goedkoper, want de euro is meer waard",
+                "Er verandert niets, want hotels rekenen in euro",
+                "Zijn reis wordt goedkoper, want de dollar deprecieert"
+              ],
+              "antwoord": 0,
+              "uitleg": "Voor elke euro krijgt hij nu 1,08 in plaats van 1,20 dollar. Alles in dollar kost hem meer euro."
+            }
+          ]
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Vraagt deze persoon euro's of biedt hij euro's aan op de wisselmarkt?",
+          "kolommen": [
+            "vraagt euro's",
+            "biedt euro's aan"
+          ],
+          "items": [
+            [
+              "Een Amerikaanse toerist die op reis gaat naar Brugge.",
+              "vraagt euro's"
+            ],
+            [
+              "Een Belgisch bedrijf dat machines koopt in de VS.",
+              "biedt euro's aan"
+            ],
+            [
+              "Een Amerikaanse belegger die Belgische obligaties koopt.",
+              "vraagt euro's"
+            ],
+            [
+              "Een Belgische student die een jaar in Boston gaat studeren.",
+              "biedt euro's aan"
+            ]
+          ],
+          "uitleg": "Wie iets in de eurozone wil kopen, heeft euro's nodig en vraagt ze. Wie iets buiten de eurozone koopt, wisselt zijn euro's in en biedt ze aan."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bij een vaste wisselkoers lopen bedrijven [[*minder|meer]] wisselkoersrisico. Bij een vlottende koers bepalen [[*vraag en aanbod|de banken]] de koers.",
+          "uitleg": "Een vaste koers geeft zekerheid. Een vlottende koers komt tot stand op de markt."
+        },
+        {
+          "type": "open",
+          "vraag": "Een Belgische exporteur verkoopt machines aan een Amerikaanse klant en wordt binnen drie maanden in dollar betaald. Leg uit welk risico hij loopt.",
+          "antwoord": "Hij loopt wisselkoersrisico. Daalt de dollar tegenover de euro (apprecieert de euro) voor hij betaald wordt, dan krijgt hij voor dezelfde dollars minder euro's en verdient hij minder."
+        },
+        {
+          "type": "invultekst",
+          "vraag": "1 euro = 1,25 dollar. Een Amerikaanse winkel koopt Belgische chocolade voor 10 000 euro. Hoeveel dollar betaalt ze? Schrijf enkel het getal.",
+          "antwoord": "12500",
+          "uitleg": "10 000 · 1,25 = 12 500 dollar."
         }
       ]
     },
