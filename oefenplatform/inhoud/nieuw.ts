@@ -41,6 +41,14 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "1 december 2026",
+    titel: "Kunstbeschouwing en filosofie Boost: vragen zonder bijlage",
+    tekst:
+      "Bij kunstbeschouwing en filosofie in Boost doorstroom verwezen een aantal vragen naar \"bijlage 1\" of \"bijlage 2\". Die bijlagen krijg je niet op het examen, dus je moet de middelen van vormgeving, de AUB-methode en het stappenplan zelf kennen. De vragen zeggen nu gewoon waar het over gaat, bijvoorbeeld \"welke soorten symmetrie onderscheid je bij architectuur?\". Ook in de leerbundel over de richtvragen en de middelen van vormgeving stond verkeerd dat je de bijlagen op het examen mag gebruiken. Dat is rechtgezet.",
+    opVraag: true,
+    link: { tekst: "Naar Boost doorstroom", href: "/niveaus/boost-doorstroom" },
+  },
+  {
+    datum: "1 december 2026",
     titel: "Taalvakken: extra hoofdstukken over literatuur en taal",
     tekst:
       "Bij Nederlands, Engels en Frans in Boost doorstroom en Beyond doorstroom staat telkens een nieuw hoofdstuk, vooral handig voor de richting moderne talen. Bij Nederlands leer je in Boost hoe talen familie zijn van elkaar, hoe je met taal iets doet en hoe een tekst vastzit aan zijn tijd, en in Beyond wat literatuur volgens verschillende visies moet doen, wie rond een boek meebeslist en hoe een boek een film wordt. Bij Engels en Frans analyseer je literaire teksten: genres, stijlfiguren, rijm en de verteller. Elk hoofdstuk heeft twee delen van twintig vragen, een pittig hoofdstuk van dertig vragen, een leerbundel, een oefenbundel en een klikbare bundel.",
@@ -55,11 +63,10 @@ export const updates: Update[] = [
   },
   {
     datum: "30 november 2026",
-    titel: "De bijlagen van de Examencommissie bij de vragen",
+    titel: "Het formularium bij statistiek in Beyond",
     tekst:
-      "Sommige vragen verwijzen naar een bijlage, zoals \"welk middel uit bijlage 2?\". Die bijlagen kan je nu openklappen boven de vragen. Bij kunstbeschouwing en filosofie in Boost doorstroom staan de vier bijlagen: de middelen van vormgeving bij beeldende kunst en bij architectuur, de AUB-methode en het stappenplan om een filosofische tekst te analyseren. Bij statistiek in Beyond doorstroom staat het formularium dat je ook op het examen krijgt. Je vindt ze bij elk hoofdstuk van die vakken en bij het examen per vak.",
-    opVraag: true,
-    link: { tekst: "Naar Boost doorstroom", href: "/niveaus/boost-doorstroom" },
+      "Bij statistiek in Beyond doorstroom kan je nu boven de vragen het formularium openklappen dat je ook op het examen krijgt: de vuistregels voor de correlatiecoëfficiënt, de formule voor combinaties en de formules bij de binomiale en de normale verdeling. Je vindt het bij elk hoofdstuk en bij het examen per vak.",
+    link: { tekst: "Naar Beyond doorstroom", href: "/niveaus/beyond-doorstroom" },
   },
   {
     datum: "30 november 2026",

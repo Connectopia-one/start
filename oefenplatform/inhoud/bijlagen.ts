@@ -35,6 +35,7 @@ export type BijlagenSet = {
   bron: string;
 };
 
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
 const KF_BOOST: BijlagenSet = {
   titel: "Bijlagen bij dit vak",
   onder:
@@ -213,7 +214,11 @@ const STATISTIEK_BEYOND: BijlagenSet = {
 
 /** Per "niveau|vak-slug" de bijlagen die boven elk hoofdstuk van dat vak staan. */
 const PER_VAK: Record<string, BijlagenSet> = {
-  "boost-doorstroom|kunstbeschouwing-en-filosofie": KF_BOOST,
+  /* Kunstbeschouwing en filosofie Boost stond hier tot 1 december 2026. Die
+     bijlagen krijg je niet op het examen (de vakfiche van de 3de graad zegt het
+     letterlijk, die van de 2de graad noemt ze niet bij wat je krijgt), dus moet
+     een kind de woorden kennen. KF_BOOST blijft staan voor als het ooit anders
+     wordt. */
   "beyond-doorstroom|statistiek": STATISTIEK_BEYOND,
 };
 

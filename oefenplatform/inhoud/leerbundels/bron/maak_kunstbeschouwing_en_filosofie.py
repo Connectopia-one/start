@@ -515,9 +515,10 @@ zet("richtvragen-en-de-middelen-van-vormgeving",
                              ["<strong>wat</strong>", "<strong>de inhoud</strong>, en in het bijzonder het onderwerp van de kunstuiting"],
                              ["<strong>waarvoor</strong>", "<strong>de functie</strong> van het werk"],
                              ["<strong>wie, waar en wanneer</strong>", "de context: de maker, de plaats en de tijd"]])),
-            ("p", "<em>Hoeveel</em> staat er niet bij. En de middelen staan in een <strong>bijlage</strong> "
-                  "omdat <strong>je ze op het examen mag gebruiken</strong>: het is de woordenlijst voor je "
-                  "analyse, met <strong>een lijst per kunstvorm</strong>. Over de bijlagen klopt dus: "
+            ("p", "<em>Hoeveel</em> staat er niet bij. De middelen staan in een <strong>bijlage</strong> "
+                  "van de Examencommissie: het is de woordenlijst voor je analyse, met <strong>een lijst per "
+                  "kunstvorm</strong>. Die bijlage krijg je <strong>niet</strong> op het examen, dus de woorden "
+                  "moet je zelf kennen. Over de middelen van vormgeving klopt dus: "
                   "<strong>ze geven de woorden voor je analyse</strong>, <strong>er is een lijst per "
                   "kunstvorm</strong> en <strong>je gebruikt ze bij hoe en waarmee</strong>. Over periodes "
                   "zeggen ze niets; daarvoor kijk je naar de stromingen."),

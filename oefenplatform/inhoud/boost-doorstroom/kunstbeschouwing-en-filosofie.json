@@ -2340,7 +2340,7 @@
       "vragen": [
         {
           "type": "meerkeuze",
-          "vraag": "Welke drie groepen middelen noemt bijlage 1?",
+          "vraag": "In welke drie groepen deel je de middelen van vormgeving bij beeldende kunst in?",
           "opties": [
             "bouwstenen, materiaal, technieken",
             "inhoud, functie en de context",
@@ -2372,11 +2372,11 @@
           "type": "waarofniet",
           "vraag": "Een compositiegrondvorm kan horizontaal, verticaal, diagonaal of een driehoek zijn.",
           "antwoord": true,
-          "uitleg": "Zo staat het in bijlage 1. De grondvorm is de lijn waarlangs de figuren geschikt staan."
+          "uitleg": "Zo deel je de compositie bij beeldende kunst in. De grondvorm is de lijn waarlangs de figuren geschikt staan."
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke soorten symmetrie noemt bijlage 1?",
+          "vraag": "Welke soorten symmetrie onderscheid je bij beeldende kunst?",
           "opties": [
             "symmetrisch en asymmetrisch",
             "warm en koud van kleur",
@@ -2399,7 +2399,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke kleurcontrasten noemt bijlage 1?",
+          "vraag": "Welke kleurcontrasten onderscheid je bij beeldende kunst?",
           "opties": [
             "licht-donker",
             "warm-koud",
@@ -2410,11 +2410,11 @@
             0,
             1
           ],
-          "uitleg": "Licht-donker en warm-koud zijn contrasten van de bijlage, en complementair ook. Primair en secundair zijn soorten kleuren en symbolisch is een kleurgebruik."
+          "uitleg": "Licht-donker en warm-koud zijn kleurcontrasten, en complementair ook. Primair en secundair zijn soorten kleuren en symbolisch is een kleurgebruik."
         },
         {
           "type": "waarofniet",
-          "vraag": "Bijlage 1 onderscheidt eigen schaduw van slagschaduw.",
+          "vraag": "Bij licht in beeldende kunst onderscheid je eigen schaduw van slagschaduw.",
           "antwoord": true,
           "uitleg": "Eigen schaduw zit op het voorwerp zelf, slagschaduw valt ernaast op de grond of de muur."
         },
@@ -2432,7 +2432,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke drie dimensies noemt bijlage 1 bij ruimte?",
+          "vraag": "Welke drie dimensies onderscheid je bij ruimte in beeldende kunst?",
           "opties": [
             "hoogte, breedte, diepte",
             "vorm, kleur en licht van het beeld",
@@ -2454,13 +2454,13 @@
         },
         {
           "type": "waarofniet",
-          "vraag": "Materiaal en techniek zijn volgens bijlage 1 hetzelfde middel.",
+          "vraag": "Bij beeldende kunst zijn materiaal en techniek hetzelfde middel van vormgeving.",
           "antwoord": false,
           "uitleg": "Materiaal is waarmee, techniek is hoe. Olieverf is materiaal, een collage maken is een techniek."
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke materialen noemt bijlage 1 bij beeldhouwkunst?",
+          "vraag": "Welke materialen horen bij de beeldhouwkunst?",
           "opties": [
             "steen",
             "klei",
@@ -2490,13 +2490,13 @@
         },
         {
           "type": "waarofniet",
-          "vraag": "Een fresco is volgens bijlage 1 een techniek van de beeldhouwkunst.",
+          "vraag": "Een fresco is een techniek van de beeldhouwkunst.",
           "antwoord": false,
           "uitleg": "Het is schilderen op natte kalk aan de muur, dus een techniek van de schilderkunst."
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke kleurgebruiken noemt bijlage 1?",
+          "vraag": "Welke soorten kleurgebruik onderscheid je bij beeldende kunst?",
           "opties": [
             "expressief",
             "symbolisch",
@@ -2533,7 +2533,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke vormen noemt bijlage 1 als bouwsteen?",
+          "vraag": "Welke vormen horen bij de bouwsteen vorm?",
           "opties": [
             "hoekig",
             "rond",
@@ -2563,15 +2563,15 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Waarom staan de middelen van vormgeving in een bijlage?",
+          "vraag": "Waarvoor gebruik je de middelen van vormgeving bij een analyse?",
           "opties": [
-            "je mag ze op het examen gebruiken",
-            "ze horen niet bij de leerstof van het examen",
-            "ze zijn enkel voor de leraar",
-            "ze gelden enkel voor muziek"
+            "om te zeggen hoe en waarmee het gemaakt is",
+            "om de periode van het werk te bepalen",
+            "om de prijs van het werk te schatten",
+            "om te zeggen wie het werk ooit kocht"
           ],
           "antwoord": 0,
-          "uitleg": "Je gebruikt ze bij de richtvraag hoe en waarmee. Het is de woordenlijst voor je analyse."
+          "uitleg": "Je gebruikt ze bij de richtvraag hoe en waarmee. Het is de woordenlijst voor je analyse, en die woorden moet je kennen."
         }
       ]
     },
@@ -2582,7 +2582,7 @@
       "vragen": [
         {
           "type": "meerkeuze",
-          "vraag": "Welke compositiegrondvormen noemt bijlage 2 bij architectuur?",
+          "vraag": "Welke compositiegrondvormen onderscheid je bij architectuur?",
           "opties": [
             "centraalbouw en langsbouw",
             "horizontaal en verticaal van richting",
@@ -2594,7 +2594,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke soorten symmetrie noemt bijlage 2 bij architectuur?",
+          "vraag": "Welke soorten symmetrie onderscheid je bij architectuur?",
           "opties": [
             "symmetrisch",
             "asymmetrisch",
@@ -2609,7 +2609,7 @@
         },
         {
           "type": "invultekst",
-          "vraag": "Hoe noemt bijlage 2 een gebouw in één kleur? Eén woord.",
+          "vraag": "Hoe noem je het kleurgebruik van een gebouw in één kleur? Eén woord.",
           "antwoord": [
             "monochroom",
             "monochrome"
@@ -2630,13 +2630,13 @@
         },
         {
           "type": "waarofniet",
-          "vraag": "Bijlage 2 noemt bij ruimte het onderscheid open, gesloten en omsloten.",
+          "vraag": "Bij ruimte in architectuur onderscheid je open, gesloten en omsloten.",
           "antwoord": true,
           "uitleg": "Het gaat over de verhouding binnen en buiten: hoe open een gebouw naar zijn omgeving staat."
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke constructietechnieken noemt bijlage 2?",
+          "vraag": "Welke constructietechnieken onderscheid je bij architectuur?",
           "opties": [
             "dragende constructie",
             "hangende constructie",
@@ -2654,7 +2654,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke materialen noemt bijlage 2 als niet-natuurlijk?",
+          "vraag": "Welke bouwmaterialen zijn niet-natuurlijk?",
           "opties": [
             "beton en staal",
             "natuursteen en hout",
@@ -2666,7 +2666,7 @@
         },
         {
           "type": "waarofniet",
-          "vraag": "Natuursteen en hout zijn volgens bijlage 2 niet-natuurlijke materialen.",
+          "vraag": "Natuursteen en hout zijn niet-natuurlijke bouwmaterialen.",
           "antwoord": false,
           "uitleg": "Juist wel natuurlijk. Baksteen, beton, glas en staal zijn de niet-natuurlijke."
         },
@@ -2682,7 +2682,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke woorden noemt bijlage 2 bij structuur en textuur?",
+          "vraag": "Welke woorden horen bij structuur en textuur in architectuur?",
           "opties": [
             "grof en gepolijst",
             "warm en koud",
@@ -2694,7 +2694,7 @@
         },
         {
           "type": "waarofniet",
-          "vraag": "Bijlage 2 laat het licht buiten de middelen van vormgeving.",
+          "vraag": "Bij architectuur hoort licht niet bij de middelen van vormgeving.",
           "antwoord": false,
           "uitleg": "Natuurlijk licht, lichtinval en reflectie staan er juist bij. Waar het licht binnenvalt, bepaalt hoe een ruimte voelt."
         },
@@ -2723,7 +2723,7 @@
             "wie en wanneer"
           ],
           "antwoord": 0,
-          "uitleg": "Hoe en waarmee leidt naar de bouwstenen, het materiaal en de techniek uit de bijlagen."
+          "uitleg": "Hoe en waarmee leidt naar de bouwstenen, het materiaal en de techniek."
         },
         {
           "type": "meerkeuze",
@@ -2778,7 +2778,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke uitspraken over de bijlagen kloppen?",
+          "vraag": "Welke uitspraken over de middelen van vormgeving kloppen?",
           "opties": [
             "ze geven de woorden voor je analyse",
             "er is een lijst per kunstvorm",
@@ -2792,11 +2792,11 @@
             2,
             4
           ],
-          "uitleg": "De bijlagen zeggen niets over periodes. Daarvoor kijk je naar de stromingen."
+          "uitleg": "De middelen van vormgeving zeggen niets over periodes. Daarvoor kijk je naar de stromingen."
         },
         {
           "type": "meerkeuze",
-          "vraag": "Een kerk met veel licht door hoge glasramen. Welk middel uit bijlage 2?",
+          "vraag": "Een kerk met veel licht door hoge glasramen. Welk middel van vormgeving bij architectuur valt hier op?",
           "opties": [
             "de lichtinval",
             "de textuur",
@@ -4715,11 +4715,11 @@
           "type": "waarofniet",
           "vraag": "De B van de AUB-methode mag een zelfbedacht voorbeeld zijn.",
           "antwoord": true,
-          "uitleg": "De bijlage zegt het letterlijk: gebruik je eigen fantasie of zoek informatie op het internet."
+          "uitleg": "De AUB-methode zegt het letterlijk: gebruik je eigen fantasie of zoek informatie op het internet."
         },
         {
           "type": "meerkeuze",
-          "vraag": "Met welke woorden begin je de uitleg volgens de bijlage?",
+          "vraag": "Met welke woorden begin je de uitleg volgens de AUB-methode?",
           "opties": [
             "want of omdat",
             "stel je voor",
@@ -4731,7 +4731,7 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Welke zinaanzetten horen volgens de bijlage bij de B?",
+          "vraag": "Welke zinaanzetten horen bij de B van de AUB-methode?",
           "opties": [
             "stel je voor",
             "het is onderzocht dat",
@@ -4801,9 +4801,9 @@
         },
         {
           "type": "waarofniet",
-          "vraag": "Een voorbeeld moet volgens de bijlage altijd uit onderzoek komen.",
+          "vraag": "Bij de AUB-methode moet een voorbeeld altijd uit onderzoek komen.",
           "antwoord": false,
-          "uitleg": "Het mag ook zelfbedacht zijn: de bijlage noemt je eigen fantasie naast informatie van het internet."
+          "uitleg": "Het mag ook zelfbedacht zijn: de AUB-methode noemt je eigen fantasie naast informatie van het internet."
         },
         {
           "type": "meerkeuze",
@@ -4980,7 +4980,7 @@
             1,
             2
           ],
-          "uitleg": "Drie soorten verbanden uit de bijlage. Jaartallen staan er niet bij."
+          "uitleg": "Drie soorten verbanden uit het stappenplan. Jaartallen staan er niet bij."
         },
         {
           "type": "invultekst",
@@ -5008,7 +5008,7 @@
           "type": "waarofniet",
           "vraag": "In stap 3 laat je kritiek op de tekst beter achterwege.",
           "antwoord": false,
-          "uitleg": "De bijlage vraagt er juist naar: wat zit je dwars, welke tegenvoorbeelden vind je?"
+          "uitleg": "Het stappenplan vraagt er juist naar: wat zit je dwars, welke tegenvoorbeelden vind je?"
         },
         {
           "type": "meerkeuze",
@@ -5024,7 +5024,7 @@
             1,
             2
           ],
-          "uitleg": "Drie reflectievragen van de bijlage. Het aantal bladzijden doet niet mee."
+          "uitleg": "Drie reflectievragen van het stappenplan. Het aantal bladzijden doet niet mee."
         },
         {
           "type": "meerkeuze",
@@ -5040,7 +5040,7 @@
         },
         {
           "type": "waarofniet",
-          "vraag": "Het stappenplan vraagt volgens de bijlage om de tekst slechts één keer te lezen.",
+          "vraag": "Het stappenplan voor een filosofische tekst vraagt om de tekst slechts één keer te lezen.",
           "antwoord": false,
           "uitleg": "Minstens twee keer: eerst oriënterend, dan grondig. Daarna volgt pas de reflectie."
         },
@@ -5082,7 +5082,7 @@
           "type": "waarofniet",
           "vraag": "Volgens stap 3 moet je je eigen overtuiging soms bijstellen.",
           "antwoord": true,
-          "uitleg": "De bijlage vraagt dat letterlijk: als er een meningsverschil is, pas dan je eigen overtuiging aan?"
+          "uitleg": "Het stappenplan vraagt dat letterlijk: als er een meningsverschil is, pas dan je eigen overtuiging aan?"
         },
         {
           "type": "meerkeuze",
