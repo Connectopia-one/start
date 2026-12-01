@@ -22,6 +22,7 @@ import { vakIcoon } from "@/lib/vakbeeld";
 import { vindVaknoot, vindWegwijzer } from "@/inhoud/vaknoten";
 import { isWelzijn } from "@/lib/welzijn";
 import { arenaKnop } from "@/inhoud/arenaPerVak";
+import { vakblad } from "@/inhoud/inEenBlik";
 import { Zoekvak } from "@/components/Zoekvak";
 import { RichtingKeuze } from "@/components/RichtingKeuze";
 import { basisRichting, leerrichting, valtWeg } from "@/lib/leerrichting";
@@ -81,6 +82,9 @@ export default async function NiveauVakPage({
   // Knop naar de begrippenarena van dit vak (Kim, 12 november 2026). Die
   // spellen zijn gratis, dus de knop staat er ook zonder volledige toegang.
   const arena = arenaKnop(niveau.slug, vak.slug);
+  // "Wat moet je kunnen?" op één blad (Kim, 30 november 2026). Zoals de
+  // arena staat die knop er ook zonder volledige toegang. Zie inhoud/inEenBlik.ts.
+  const watKunnen = vakblad(niveau.slug, vak.slug);
 
   const { data: kinderen } = session
     ? await supabase
@@ -202,7 +206,7 @@ export default async function NiveauVakPage({
         {/* Febe vroeg in de enquête van november 2026 om een examen over het
             hele vak, terwijl dat er al was: onderaan, onder alle hoofdstukken.
             Daarom ook hier bovenaan, als korte wegwijzer. */}
-        {(volledigeToegang || arena) && (
+        {(volledigeToegang || arena || watKunnen) && (
           <p className="mt-3 flex flex-wrap gap-2 text-sm">
             {volledigeToegang && (<>
             <Link
@@ -231,6 +235,16 @@ export default async function NiveauVakPage({
               <span aria-hidden>📚</span> Hele cursus downloaden
             </a>
             </>)}
+            {watKunnen && (
+              <a
+                href={watKunnen.bekijken}
+                target="_blank"
+                rel="noopener"
+                className="rounded-full border border-border bg-surface px-3 py-1 text-forest-dark transition hover:border-forest"
+              >
+                <span aria-hidden>🧭</span> Wat moet je kunnen?
+              </a>
+            )}
             {arena && (
               <Link
                 href={arena.href}

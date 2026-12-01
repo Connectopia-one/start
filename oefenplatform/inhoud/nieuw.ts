@@ -41,6 +41,14 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "1 december 2026",
+    titel: "Alles in één blik: biologie Boost op één blad",
+    tekst:
+      "Voor wie graag met beelden leert. Bij biologie in Boost doorstroom staat bovenaan het vak een knop \"Wat moet je kunnen?\": het hele vak op één blad, in gewone woorden. En bij de leerstof van elk hoofdstuk vind je nu \"Alles in één blik\": de leerstof samengevat op één blad, met tekeningen waar het kan, zoals het oog, een zenuwcel of de menstruatiecyclus. Je kan het bekijken of afdrukken. We beginnen met biologie en breiden het later uit naar andere vakken.",
+    opVraag: true,
+    link: { tekst: "Naar biologie in Boost", href: "/niveaus/boost-doorstroom/biologie" },
+  },
+  {
+    datum: "1 december 2026",
     titel: "Kunstbeschouwing en filosofie Boost: vragen zonder bijlage",
     tekst:
       "Bij kunstbeschouwing en filosofie in Boost doorstroom verwezen een aantal vragen naar \"bijlage 1\" of \"bijlage 2\". Die bijlagen krijg je niet op het examen, dus je moet de middelen van vormgeving, de AUB-methode en het stappenplan zelf kennen. De vragen zeggen nu gewoon waar het over gaat, bijvoorbeeld \"welke soorten symmetrie onderscheid je bij architectuur?\". Ook in de leerbundel over de richtvragen en de middelen van vormgeving stond verkeerd dat je de bijlagen op het examen mag gebruiken. Dat is rechtgezet.",

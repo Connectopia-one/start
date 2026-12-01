@@ -27,6 +27,7 @@ import { MeldingKnop } from "@/components/MeldingKnop";
 import { TerugNaarVak } from "@/components/TerugNaarVak";
 import { heeftKlikbareBundel } from "@/lib/leerbundel";
 import { leertVoorDg } from "@/lib/leerrichting";
+import { hoofdstukblad } from "@/inhoud/inEenBlik";
 
 export default async function HoofdstukPage({
   params,
@@ -55,6 +56,7 @@ export default async function HoofdstukPage({
   if (!hoofdstuk) notFound();
 
   const niveau = vindNiveau(hoofdstuk.niveau);
+  const blik = niveau ? hoofdstukblad(niveau.slug, vak.slug, hoofdstuk.titel) : null;
 
   // Een hoofdstuk waarin je beschrijft wat je ziet, hangt zijn prent aan
   // zijn titel; zie lib/prent.ts. Staat er geen, dan is er niets te zien.
@@ -240,7 +242,7 @@ export default async function HoofdstukPage({
           </div>
         ) : (
           <HoofdstukTabs
-            aantalLeerstof={leerstof.length + (bundel.length ? 1 : 0)}
+            aantalLeerstof={leerstof.length + (bundel.length ? 1 : 0) + (blik ? 1 : 0)}
             oefeningen={
               <>
                 {/* Beschrijven wat je ziet: de prent blijft boven de vragen
@@ -295,6 +297,43 @@ export default async function HoofdstukPage({
             rekenmachine={vak.rekenmachine ? <GeoGebraCalculator /> : null}
             leerstof={
               <>
+                {/* Alles in één blik: de leerstof op één blad (Kim, 30
+                    november 2026). Zie inhoud/inEenBlik.ts. */}
+                {blik && (
+                  <div className="mb-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-forest/40 bg-forest/5 px-5 py-4">
+                    <a
+                      href={blik.bekijken}
+                      target="_blank"
+                      rel="noopener"
+                      className="group"
+                    >
+                      <span className="block font-display text-base font-semibold text-ink group-hover:text-forest-dark">
+                        🖼️ Alles in één blik
+                      </span>
+                      <span className="mt-0.5 block text-sm text-ink-dim">
+                        De leerstof op één blad, met een tekening waar het kan.
+                      </span>
+                    </a>
+                    <span className="flex gap-2 text-sm">
+                      <a
+                        href={blik.bekijken}
+                        target="_blank"
+                        rel="noopener"
+                        className="rounded-full border border-border bg-surface px-3 py-1 text-forest-dark transition hover:border-forest"
+                      >
+                        Bekijken
+                      </a>
+                      <a
+                        href={blik.afdrukken}
+                        target="_blank"
+                        rel="noopener"
+                        className="rounded-full border border-border bg-surface px-3 py-1 text-forest-dark transition hover:border-forest"
+                      >
+                        Afdrukken (pdf)
+                      </a>
+                    </span>
+                  </div>
+                )}
                 <Leerbundel blokken={bundel} />
                 <div className="mt-6 space-y-2">
                   {leerstof.map((l) =>
