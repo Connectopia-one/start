@@ -374,4 +374,21 @@ KOPPELING = [
     (T("Bedrijfsstrategie: missie, visie, SWOT en stakeholders", 2), 7, "swot-leeg"),
     (T("Marktonderzoek, doelgroep en de marketingmix", 1), 19, "enquete-cijfer"),
     (T("Producten, merken, prijsstrategie en distributie", 2), 4, "levenscyclus"),
+    # eigen beelden van Connectopia, gemaakt met AI (Kim, 1/12)
+    (T("Productie, toegevoegde waarde en het bbp", 2), 17, "foto-storm-daken"),
+    (T("Economische groei, welvaart en welzijn", 2), 5, "foto-smog-stad"),
+    (T("De markt met volkomen concurrentie en de overheid", 1), 16, "foto-ijskraam-hittegolf"),
+    (T("De arbeidsmarkt en de collectieve afspraken", 2), 9, "foto-cao-onderhandeling"),
+    (T("Ondernemingsvormen en aansprakelijkheid", 1), 7, "foto-eenmanszaak-winkel"),
+    (T("Producten, merken, prijsstrategie en distributie", 1), 18, "foto-yoghurt-rek"),
 ]
+
+# eigen beelden van Connectopia, gemaakt met AI (Kim, 1/12)
+FOTOS = {
+    "foto-storm-daken": "Stormschade aan daken, dakwerkers herstellen ze",
+    "foto-smog-stad": "Een drukke stad met smog in de lucht",
+    "foto-ijskraam-hittegolf": "Een lange rij aan een ijskraam op een hete dag",
+    "foto-cao-onderhandeling": "Vakbonden en werkgevers rond de tafel",
+    "foto-eenmanszaak-winkel": "Een kleine zelfstandige bakkerij",
+    "foto-yoghurt-rek": "Een winkelrek met veel soorten yoghurt van hetzelfde merk",
+}

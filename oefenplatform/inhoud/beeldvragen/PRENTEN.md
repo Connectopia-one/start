@@ -1052,6 +1052,24 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
   - vraag: Een winkel vraagt vijftig klanten een cijfer van 1 tot 10 voor de service. Welk soort onderzoek is dat?
 - Producten, merken, prijsstrategie en distributie — deel 2, vraag 5: `levenscyclus.svg` — De curve van de verkoop van een product door de tijd, met vier fasen zonder namen; bij het steilste stuk staat een vraagteken
   - vraag: Hoe noem je de fase van de productlevenscyclus waarin de verkoop het snelst stijgt?
+- Productie, toegevoegde waarde en het bbp — deel 2, vraag 18: `foto-storm-daken.webp` (foto) — Stormschade aan daken, dakwerkers herstellen ze
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Na een storm worden er veel daken hersteld. Wat doet dat met het bbp?
+- Economische groei, welvaart en welzijn — deel 2, vraag 6: `foto-smog-stad.webp` (foto) — Een drukke stad met smog in de lucht
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Het bbp van een land stijgt sterk, maar de lucht in de steden wordt slechter. Wat kan je besluiten?
+- De markt met volkomen concurrentie en de overheid — deel 1, vraag 17: `foto-ijskraam-hittegolf.webp` (foto) — Een lange rij aan een ijskraam op een hete dag
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Een hittegolf doet de vraag naar ijs stijgen. Wat gebeurt er? Duid alles aan wat juist is.
+- De arbeidsmarkt en de collectieve afspraken — deel 2, vraag 10: `foto-cao-onderhandeling.webp` (foto) — Vakbonden en werkgevers rond de tafel
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Over een cao onderhandelen de vakbonden en de werkgeversorganisaties.
+- Ondernemingsvormen en aansprakelijkheid — deel 1, vraag 8: `foto-eenmanszaak-winkel.webp` (foto) — Een kleine zelfstandige bakkerij
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Welke kenmerken horen bij een eenmanszaak? Duid alles aan wat juist is.
+- Producten, merken, prijsstrategie en distributie — deel 1, vraag 19: `foto-yoghurt-rek.webp` (foto) — Een winkelrek met veel soorten yoghurt van hetzelfde merk
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Een winkel heeft twaalf soorten yoghurt van hetzelfde merk. Wat zegt dat over het assortiment?
 
 ## boost-doorstroom/wiskunde-gevorderd.json
 
@@ -1159,6 +1177,9 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
   - vraag: Een vlag of een logo. Welke cultuuruiting is dat?
 - Het zelfconcept: zelfbeeld en zelfwaardering — deel 1, vraag 6: `toets-9-op-10.svg` — Een rekentoets met 9 op 10 en een leerling die zegt: ik kan niks van rekenen
   - vraag: Iemand kan goed rekenen maar zegt dat hij er niets van kan. Welk zelfbeeld is dat?
+- Cultuur en cultuuruitingen — deel 2, vraag 9: `foto-skaters.webp` (foto) — Een groep skaters in een skatepark
+  - bron: Connectopia, gemaakt met AI, eigen beeld, origineel in de projectmap beelden-gewone-hoofdstukken/eigen-beelden
+  - vraag: Een groep skaters met eigen kledij, taal en plekken. Wat is dat?
 
 ## boost-dubbele-finaliteit/aardrijkskunde.json
 
@@ -1941,7 +1962,7 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
 - Inhoud, functies en context van een kunstuiting — deel 1, vraag 3: `kerk-glasramen.svg` — Hoge, kleurige glasramen in een kerk; elk vakje toont een klein tafereel en er valt gekleurd licht binnen
   - vraag: Een reeks glasramen in een kerk vertelt stap voor stap het leven van een heilige. Welke functie staat voorop?
 - Richtvragen en de middelen van vormgeving — deel 2, vraag 20: `kerk-glasramen.svg` — Hoge, kleurige glasramen in een kerk; elk vakje toont een klein tafereel en er valt gekleurd licht binnen
-  - vraag: Een kerk met veel licht door hoge glasramen. Welk middel uit bijlage 2?
+  - vraag: Een kerk met veel licht door hoge glasramen. Welk middel van vormgeving bij architectuur valt hier op?
 - Samenlevingen, inhoud en context van een kunstuiting — deel 2, vraag 19: `masker-vitrine.svg` — Een houten Afrikaans masker in een glazen vitrine van een museum, met een klein bordje
   - vraag: Een Afrikaans masker in een Europees museum. Wat is er met de context gebeurd?
 - Kunst, cultuur en de kunstvormen — deel 1, vraag 8: `zaal-vol-stoelen.svg` — Een lege tentoonstellingszaal vol honderden oude stoelen, waartussen bezoekers lopen

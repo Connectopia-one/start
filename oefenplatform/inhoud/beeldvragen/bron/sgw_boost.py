@@ -100,4 +100,8 @@ KOPPELING = [
     (T(GRO, 1), 16, "buren-feest"),
     (T(CUL, 1), 5, "vlag-logo"),
     (T(ZEL, 1), 5, "toets-9-op-10"),
+    (T(CUL, 2), 8, "foto-skaters"),
 ]
+
+# eigen beeld van Connectopia, gemaakt met AI (Kim, 1/12)
+FOTOS = {"foto-skaters": "Een groep skaters in een skatepark"}

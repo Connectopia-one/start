@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "1 december 2026",
+    titel: "Nieuwe beelden bij economie en sociale wetenschappen in Boost",
+    tekst:
+      "Zeven vragen in Boost doorstroom kregen een eigen beeld: bij economie onder meer een winkelrek vol yoghurt, een ijskraam op een hete dag, een stad in de smog en daken na een storm, en bij sociale en gedragswetenschappen een groep skaters. Het beeld helpt je de situatie voor je te zien, het antwoord staat er niet op.",
+    link: { tekst: "Naar Boost doorstroom", href: "/niveaus/boost-doorstroom" },
+  },
+  {
+    datum: "1 december 2026",
     titel: "Economie en bedrijfseconomie: elk pittig hoofdstuk telt nu dertig vragen",
     tekst:
       "In Beyond dubbele finaliteit hadden enkele pittige hoofdstukken van economie en van bedrijfseconomie en boekhouden minder dan dertig vragen. Die zijn nu aangevuld, met nieuwe oefeningen over onder meer leningen en btw, marktonderzoek, prijzen en promotie, de balans en de kerncijfers, en bij economie over de conjunctuur, oligopolie, inflatie en de wisselkoers. Zo heeft elk pittig hoofdstuk van beide vakken er dertig, net als bij de andere vakken.",
