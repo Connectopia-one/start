@@ -196,8 +196,80 @@ td.x { color: var(--muted); }
 
 <script>
 // Woorden per hoofdstuk: [Duits, Nederlands, tip]. Gehaald uit de woordvelden van Duits Boost van Connectopia
-// (Kim, 11/11/2026; 🌍 Beyond uit Duits Beyond, 30/11/2026): Basis en Start samen, ✨ Spark, 🚀 Boost en 🌍 Beyond (doorstroom en dubbele finaliteit).
+// (Kim, 11/11/2026; 🌍 Beyond uit Duits Beyond, 30/11/2026; ✨ Spark uit Duits Spark, 1/12/2026): Basis en Start samen, ✨ Spark, 🚀 Boost en 🌍 Beyond (doorstroom en dubbele finaliteit).
 const DATA = {
+  spark: { label: "SPARK · Duits, eerste kennismaking", chapters: [
+    { id: "s-hallo", title: "Hallo en de getallen", terms: [
+      ["Guten Morgen", "goeiemorgen", "Zo groet je 's ochtends."],
+      ["Tschüss", "dag, tot ziens", "Tegen vrienden."],
+      ["Wie heißt du?", "hoe heet je?", "Ich heiße ..."],
+      ["Wie alt bist du?", "hoe oud ben je?", "Ich bin zwölf."],
+      ["wohnen", "wonen", "Ich ... in Gent."],
+      ["zwölf", "twaalf", "Na elf."],
+      ["zwanzig", "twintig", "2 x 10."],
+      ["der Mittwoch", "woensdag", "Het midden van de week."],
+      ["heute", "vandaag", "Niet morgen."],
+      ["die Uhr", "de klok, het uur", "Wie spät ist es?"],
+      ["halb drei", "half drie", "2.30 uur."],
+      ["Danke", "dank je", "Bitte!"]
+    ]},
+    { id: "s-familie", title: "Familie en school", terms: [
+      ["der Vater", "de vader", "Papa."],
+      ["die Mutter", "de moeder", "Mama."],
+      ["der Bruder", "de broer", "Een jongen in je gezin."],
+      ["die Schwester", "de zus", "Een meisje in je gezin."],
+      ["der Hund", "de hond", "Hij blaft."],
+      ["die Katze", "de kat", "Ze miauwt."],
+      ["das Lieblingsfach", "het lievelingsvak", "Het vak dat je het liefst hebt."],
+      ["der Lehrer", "de leraar", "Hij geeft les."],
+      ["das Heft", "het schrift", "Om in te schrijven."],
+      ["der Kuli", "de balpen", "Kort voor Kugelschreiber."],
+      ["der Radiergummi", "de gom", "Om iets uit te vegen."],
+      ["die Pause", "de speeltijd", "Tussen de lessen."]
+    ]},
+    { id: "s-dag", title: "Mijn dag, eten en drinken", terms: [
+      ["aufstehen", "opstaan", "Ich stehe um sieben Uhr auf."],
+      ["jeden Tag", "elke dag", "Altijd weer."],
+      ["zuerst", "eerst", "Daarna: dann."],
+      ["das Frühstück", "het ontbijt", "'s Ochtends."],
+      ["das Brötchen", "het broodje", "Bij de bakker."],
+      ["der Apfelsaft", "het appelsap", "Om te drinken."],
+      ["der Kellner", "de ober", "In het restaurant."],
+      ["die Pommes", "de frietjes", "Met mayo."],
+      ["Ich möchte", "ik wil graag", "Beleefd bestellen."],
+      ["lecker", "lekker", "Mmm!"],
+      ["die Rechnung", "de rekening", "Om te betalen."],
+      ["das Wasser", "het water", "Om te drinken."]
+    ]},
+    { id: "s-vrij", title: "Hobby's en wonen", terms: [
+      ["die Freizeit", "de vrije tijd", "Na school."],
+      ["schwimmen", "zwemmen", "In het zwembad."],
+      ["die Gitarre", "de gitaar", "Een instrument met snaren."],
+      ["lesen", "lezen", "Een boek ..."],
+      ["gern", "graag", "Ich spiele ... Fußball."],
+      ["das Zimmer", "de kamer", "Mein ... ist klein."],
+      ["der Garten", "de tuin", "Buiten, met gras."],
+      ["das Bett", "het bed", "Om in te slapen."],
+      ["der Schrank", "de kast", "Voor je kleren."],
+      ["der Tisch", "de tafel", "Om aan te eten."],
+      ["gemütlich", "gezellig", "Warm en fijn."],
+      ["oben", "boven", "Niet beneden."]
+    ]},
+    { id: "s-kleren", title: "Kleren, kleuren, weer en landen", terms: [
+      ["die Jacke", "de jas", "Als het koud is."],
+      ["die Hose", "de broek", "Rond je benen."],
+      ["die Mütze", "de muts", "Op je hoofd in de winter."],
+      ["rot", "rood", "De kleur van een tomaat."],
+      ["grün", "groen", "De kleur van gras."],
+      ["kalt", "koud", "Niet warm."],
+      ["Es regnet.", "het regent", "Neem een paraplu mee."],
+      ["der Herbst", "de herfst", "De bladeren vallen."],
+      ["Österreich", "Oostenrijk", "Hoofdstad Wien."],
+      ["die Schweiz", "Zwitserland", "Met lidwoord."],
+      ["die Grenze", "de grens", "Tussen twee landen."],
+      ["Ich komme aus Belgien.", "ik kom uit België", "Zo zeg je waar je vandaan komt."]
+    ]},
+  ]},
   boost: { label: "BOOST · Duits, 2de graad", chapters: [
     { id: "d-ich", title: "Ik en mijn familie", terms: [
       ["der Vorname", "de voornaam", "Op een formulier."],
@@ -652,7 +724,7 @@ function Quiz(terms, opts) {
 
 // ---------- der, die of das? ----------
 // Zelfstandige naamwoorden met der, die of das ervoor; het lidwoord verraadt het geslacht.
-const MEERVOUD = new Set(["eltern", "geschwister", "schuhe", "hausaufgaben", "ferien"]);
+const MEERVOUD = new Set(["eltern", "geschwister", "schuhe", "hausaufgaben", "ferien", "pommes"]);
 function lelaWoorden(level) {
   const out = [], seen = new Set();
   DATA[level].chapters.forEach(c => c.terms.forEach(([w, d]) => {

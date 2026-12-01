@@ -535,6 +535,13 @@ export const spelKaarten: SpelKaart[] = [
   {
     spel: "woordenarena-duits",
     school: "middelbaar",
+    niveau: "✨ Spark · Duits",
+    niveauInSpel: "spark",
+    tekst: `Zestig eerste Duitse woorden in vijf hoofdstukken, van hallo zeggen en tellen tot je familie, je dag, je kamer, kleren en het weer. ${zevenSpellenDe}`,
+  },
+  {
+    spel: "woordenarena-duits",
+    school: "middelbaar",
     niveau: "🚀 Boost · Duits",
     niveauInSpel: "boost",
     tekst: `Vierentachtig Duitse woorden uit alle woordvelden, van familie en kleding tot reizen, het weer en de feesten. ${zevenSpellenDe}`,

@@ -48,6 +48,7 @@ export const arenaPerVak: Record<string, Arena> = {
 
   /* ✨ Spark */
   "spark/aardrijkskunde": a(AK, "spark"),
+  "spark/duits": a(DE, "spark"),
   "spark/engels": a(EN, "spark"),
   "spark/frans": a(FR, "spark"),
   "spark/geschiedenis": a(GES, "spark"),
