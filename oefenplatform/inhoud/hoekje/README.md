@@ -19,14 +19,14 @@ de leerbundels. Dit hoekje doet juist het tegenovergestelde: het stapt eruit.
 
 | Vak | Hoofdstukken | Vragen |
 |-----|--------------|--------|
-| De ruimte | Sterren, planeten en afstanden · Zwaartekracht, licht en het heelal · Verder dan de planeten · Tijd, licht en reizen door de ruimte · Zonnestormen, kometen en verre manen | 100 |
-| Coderen en computers | Hoe een computer denkt · Algoritmes, netwerken en geheimschrift · Poorten, netwerken en veiligheid · Beelden, netwerken en slimme machines · Geheimschrift, kleurcodes en slimme trucs | 100 |
-| Geschiedenis van België | Van 1830 tot de Eerste Wereldoorlog · Van de Koningskwestie tot vandaag · Legendes, uitvinders en oude tijden · Van de Romeinen tot de jaren tachtig · Graven, geleerden en wereldtentoonstellingen | 100 |
-| Paradoxen en weetjes | Paradoxen die je hoofd kraken · Wonderlijke weetjes · Getallen, natuur en toeval · Levende wonderen en hardnekkige mythes · Raadsels, raven en rare proefjes | 100 |
+| De ruimte | Sterren, planeten en afstanden · Zwaartekracht, licht en het heelal · Verder dan de planeten · Tijd, licht en reizen door de ruimte · Zonnestormen, kometen en verre manen · Dysonbollen, antimaterie en verre werelden | 120 |
+| Coderen en computers | Hoe een computer denkt · Algoritmes, netwerken en geheimschrift · Poorten, netwerken en veiligheid · Beelden, netwerken en slimme machines · Geheimschrift, kleurcodes en slimme trucs · Wijzers, lekken en geheime bewijzen | 120 |
+| Geschiedenis van België | Van 1830 tot de Eerste Wereldoorlog · Van de Koningskwestie tot vandaag · Legendes, uitvinders en oude tijden · Van de Romeinen tot de jaren tachtig · Graven, geleerden en wereldtentoonstellingen · Gerechtshoven, verdragen en verzet | 120 |
+| Paradoxen en weetjes | Paradoxen die je hoofd kraken · Wonderlijke weetjes · Getallen, natuur en toeval · Levende wonderen en hardnekkige mythes · Raadsels, raven en rare proefjes · Filters, keutels en trucs van je brein | 120 |
 
-Het derde, vierde en vijfde hoofdstuk van elk vak komen grotendeels van Kim
-zelf (26 september, 8 oktober en 26 oktober 2026, de laatste uit haar
-Gemini-reeksen). Wat inhoudelijk al in een vorig deel stond, is telkens
+Het derde tot en met zesde hoofdstuk van elk vak komen grotendeels van Kim
+zelf (26 september, 8 oktober, 26 oktober en 2 december 2026, de laatste twee
+uit haar Gemini-reeksen). Wat inhoudelijk al in een vorig deel stond, is telkens
 vervangen door iets nieuws over hetzelfde thema, zodat er niets dubbel staat.
 Kijk bij het aanvullen dus altijd naar het onderwerp, niet naar de letterlijke
 vraagtekst.

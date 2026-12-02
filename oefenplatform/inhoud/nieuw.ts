@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "2 december 2026",
+    titel: "Uitdagingshoek: een zesde hoofdstuk bij elk thema",
+    tekst:
+      "Elk thema in de uitdagingshoek kreeg er twintig nieuwe vragen bij. Bij de ruimte gaat het onder meer over Dysonbollen, antimaterie en de eerste foto van een zwart gat. Bij coderen over pointers, lekken in software en hoe je kunt bewijzen dat je een geheim kent zonder het te verklappen. Bij de geschiedenis van België over de Grote Raad van Mechelen, de Pacificatie van Gent en het verzet in de wereldoorlogen. En bij paradoxen en weetjes over katten die geen zoet proeven, het nocebo-effect en kubusvormige keutels.",
+    link: { tekst: "Naar de uitdagingshoek", href: "/niveaus/hoekje" },
+  },
+  {
     datum: "1 december 2026",
     titel: "Nieuwe beelden bij economie en sociale wetenschappen in Boost",
     tekst:
