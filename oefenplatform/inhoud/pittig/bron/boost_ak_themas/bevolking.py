@@ -4,7 +4,7 @@ Eigen vragen strikt binnen ak_bevolking, met drie zelfgetekende
 leeftijdshistogrammen om op te klikken. ALG geldt voor doorstroom en dubbele
 finaliteit; DO_ALLEEN gaat over het vruchtbaarheidscijfer, het migratiesaldo
 en de demografische transitie (enkel doorstroom)."""
-from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik
+from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik, met_prent
 from .prent import Prent, BLAUW, ORANJE, DONKER
 
 HIST = Prent("drie-histogrammen", "Drie leeftijdshistogrammen", "drie leeftijdshistogrammen naast elkaar, mannen links en vrouwen rechts, met de letters A, B en C")
@@ -86,9 +86,9 @@ ALG = [
           "Geboorten, sterften en migratie bepalen samen de groei."),
     inv("Een land van 8 miljoen inwoners heeft een geboortecijfer van 15 ‰. Hoeveel kinderen worden er in een jaar geboren?", ["120000", "120 000"],
         "15 per 1000 van 8 miljoen = 120 000."),
-    tabel("Lees de drie histogrammen. Klopt dit?",
+    met_prent(U, tabel("Lees de drie histogrammen. Klopt dit?",
           [("A hoort het best bij een land met veel geboorten.", J), ("B hoort het best bij een land met een lange levensverwachting.", J), ("C toont een land zonder enige verstoring.", F)],
-          "De vorm vertelt het verhaal van geboorten, sterften en gebeurtenissen."),
+          "De vorm vertelt het verhaal van geboorten, sterften en gebeurtenissen.")),
 ]
 
 DO_ALLEEN = [
@@ -130,9 +130,9 @@ DF_ALLEEN = [
     mk("Een dorp verliest elk jaar veel jongeren die in de stad gaan werken. Wat verwacht je in het dorp?",
        ["meer ouderen en minder geboorten", "meer kleine kinderen dan vroeger", "een hoger geboortecijfer", "een snellere natuurlijke aangroei"], 0,
        "Wie vertrekt, is jong; wie blijft, wordt ouder."),
-    tabel("Vergelijk de balken van de drie histogrammen. Klopt dit?",
+    met_prent(U, tabel("Vergelijk de balken van de drie histogrammen. Klopt dit?",
           [("Bij A is de groep van 0 tot 10 jaar de grootste.", J), ("Bij B zijn er meer mensen van 50 tot 60 dan kinderen van 0 tot 10.", J), ("Bij C is de groep van 30 tot 40 jaar de grootste.", F)],
-          "Vergelijk de breedte van de balken."),
+          "Vergelijk de breedte van de balken.")),
     keuze("Wie migreert is vaak [[*jongvolwassen|bejaard|een klein kind]].",
           "Daarom verandert migratie de vorm van een histogram."),
     mk("Hoe kan een land met meer sterften dan geboorten toch groeien?",

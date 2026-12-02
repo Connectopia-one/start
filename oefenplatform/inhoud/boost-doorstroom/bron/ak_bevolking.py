@@ -98,8 +98,8 @@ DEEL1 = [
     dict(
         type="invultekst",
         vraag="Hoe noemen we het vertrekken van inwoners uit hun eigen land?",
-        antwoord=["emigratie", "de emigratie"],
-        uitleg="Emigratie is vertrekken, immigratie is aankomen. Dezelfde persoon is emigrant in het land dat hij verlaat en immigrant in het land waar hij aankomt.",
+        antwoord=["emigratie", "de emigratie", "emigreren", "uitwijking", "de uitwijking"],
+        uitleg="Emigratie is vertrekken, immigratie is aankomen. Het werkwoord is emigreren; het vertrekken zelf heet emigratie. Dezelfde persoon is emigrant in het land dat hij verlaat en immigrant in het land waar hij aankomt.",
     ),
     dict(
         type="meerkeuze",

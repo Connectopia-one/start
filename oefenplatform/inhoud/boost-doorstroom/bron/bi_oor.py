@@ -349,7 +349,7 @@ DEEL2 = [
     dict(
         type="invultekst",
         vraag="Welk zintuig naast het oor helpt je het meest om recht te blijven staan?",
-        antwoord=["ogen", "de ogen", "zicht"],
+        antwoord=["ogen", "de ogen", "je ogen", "oog", "het oog", "zicht", "het zicht", "zien", "het zien", "gezichtsvermogen", "het gezichtsvermogen"],
         uitleg="Je ogen geven een vast punt in de kamer. Doe ze dicht terwijl je op één been staat, en je merkt hoeveel ze meehelpen.",
     ),
     dict(

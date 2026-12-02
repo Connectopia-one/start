@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "2 december 2026",
+    titel: "Ontbrekende tekeningen terug bij de pittige vragen",
+    tekst:
+      "Bij enkele pittige vragen van aardrijkskunde en economie in Boost en van sociale en gedragswetenschappen in Beyond werd gevraagd om een histogram, kaart, schema of grafiek te lezen, maar die tekening stond er niet bij. Ze staat nu boven de vraag. Daarnaast rekenen we bij biologie ook \"zien\" goed als zintuig dat helpt om je evenwicht te houden, en bij aardrijkskunde ook \"emigreren\" voor het vertrekken uit je land. Een antwoordmogelijkheid over kaarten met de bevolkingsdichtheid is duidelijker geschreven.",
+    opVraag: true,
+  },
+  {
+    datum: "2 december 2026",
     titel: "Uitdagingshoek: een zesde hoofdstuk bij elk thema",
     tekst:
       "Elk thema in de uitdagingshoek kreeg er twintig nieuwe vragen bij. Bij de ruimte gaat het onder meer over Dysonbollen, antimaterie en de eerste foto van een zwart gat. Bij coderen over pointers, lekken in software en hoe je kunt bewijzen dat je een geheim kent zonder het te verklappen. Bij de geschiedenis van België over de Grote Raad van Mechelen, de Pacificatie van Gent en het verzet in de wereldoorlogen. En bij paradoxen en weetjes over katten die geen zoet proeven, het nocebo-effect en kubusvormige keutels.",

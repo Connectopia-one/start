@@ -4,7 +4,7 @@ Eigen vragen strikt binnen ak_stad, met een zelfgetekend schema van een stad
 en haar omgeving om op te klikken. ALG geldt voor doorstroom en dubbele
 finaliteit; DO_ALLEEN gaat over de hiërarchie van steden, inbreiding en
 stadslandbouw (enkel doorstroom)."""
-from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik
+from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik, met_prent
 from .prent import Prent, BLAUW, GRIJS, DONKER, LICHTGROEN, ORANJE, ROOD
 
 KAART = Prent("stad-omgeving", "Een stad en haar omgeving", "schema van een stad met een centrum, een ring, een snelweg, akkers en zes letters")
@@ -98,9 +98,9 @@ ALG = [
     volgorde("Rangschik hoe een woondorp ontstaat.",
              ["Een snelweg maakt de stad vlot bereikbaar.", "Stedelingen kopen grond in het dorp.", "Er komen verkavelingen rond de dorpskern.", "Veel inwoners pendelen elke dag naar de stad."],
              "Bereikbaarheid trekt nieuwe bewoners aan, die blijven pendelen."),
-    tabel("Lees het schema van de stad. Klopt dit?",
+    met_prent(U, tabel("Lees het schema van de stad. Klopt dit?",
           [("Het bedrijventerrein ligt aan de snelweg.", J), ("De akkers liggen binnen de ring.", F), ("Het centrum ligt in het midden van de ring.", J)],
-          "Bedrijven zoeken bereikbaarheid, akkers liggen buiten de bebouwing."),
+          "Bedrijven zoeken bereikbaarheid, akkers liggen buiten de bebouwing.")),
     inv("Hoe noem je het verdwijnen van inwoners uit afgelegen dorpen zonder werk of voorzieningen? Schrijf het woord.", ["ontvolking", "de ontvolking", "ontvolking van het platteland"],
         "Jongeren trekken weg voor studie en werk; scholen en winkels sluiten."),
 ]

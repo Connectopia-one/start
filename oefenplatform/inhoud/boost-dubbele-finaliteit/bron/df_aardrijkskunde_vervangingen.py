@@ -73,7 +73,7 @@ VERVANGINGEN.update(
             type="meerkeuze",
             vraag="In welke bronnen vind je de bevolkingsdichtheid van een streek terug? Kruis alles aan wat juist is.",
             opties=[
-                "een thematische kaart met een legende",
+                "een bevolkingskaart met een legende",
                 "een tabel met inwoners en oppervlakte",
                 "een satellietbeeld van de aarde bij nacht",
                 "een klimatogram van het weerstation",
@@ -81,7 +81,7 @@ VERVANGINGEN.update(
                 "een luchtfoto van de bebouwing",
             ],
             antwoord=[0, 1, 2, 5],
-            uitleg="Een kaart geeft ze rechtstreeks, een tabel laat ze berekenen, en lichtvlekken op een nachtbeeld verraden waar veel mensen wonen. Een klimatogram en een determineertabel gaan over heel andere dingen.",
+            uitleg="Een bevolkingskaart geeft ze rechtstreeks, een tabel laat ze berekenen, en lichtvlekken op een nachtbeeld verraden waar veel mensen wonen. Een klimatogram en een determineertabel gaan over heel andere dingen.",
         ),
         "De HDI van een land is een getal tussen 0 en 1.": dict(
             type="waarofniet",

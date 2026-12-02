@@ -1,7 +1,7 @@
 """De markt met volkomen concurrentie en de overheid — pittig (🚀 Boost doorstroom, economie).
 
 Eigen vragen strikt binnen ec_markt, met een zelfgetekende vraag- en aanbodgrafiek om op te klikken."""
-from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik
+from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik, met_prent
 from .prent import Prent, BLAUW, ORANJE, PAARS, ROOD, DONKER
 
 # Qv = 150 − 3P, Qa = 30 + 3P: evenwicht P = 20, Q = 90
@@ -35,9 +35,9 @@ VRAGEN = [
          "Bij 14 euro ligt de vraag op 150 − 42 = 108 (punt C). Het aanbod is maar 72 (punt B): een tekort van 36."),
     klik("De overheid legt een minimumprijs van 26 euro op. Klik op het punt dat toont hoeveel er dan aangeboden wordt.", U, [Z["E"]],
          "Bij 26 euro is het aanbod 30 + 78 = 108 (punt E) en de vraag 72 (punt D): een overschot van 36."),
-    tabel("Klopt dit volgens de grafiek van de huurfietsen?",
+    met_prent(U, tabel("Klopt dit volgens de grafiek van de huurfietsen?",
           [("Bij een maximumprijs van 14 euro ontstaat er een tekort.", J), ("Bij een minimumprijs van 26 euro ontstaat er een tekort.", F), ("Een maximumprijs van 26 euro zou niets veranderen.", J), ("Een minimumprijs van 14 euro zou niets veranderen.", J)],
-          "Een plafond boven het evenwicht en een bodem eronder zijn niet bindend."),
+          "Een plafond boven het evenwicht en een bodem eronder zijn niet bindend.")),
     casus("Lees de functies.\n\nOp de markt voor verse aardbeien geldt: Qv = 900 − 50P en Qa = 100 + 30P (P in euro per kilo, Q in kilo per dag).", [
         inv("Wat is de evenwichtsprijs? Schrijf enkel het getal.", ["10"],
             "900 − 50P = 100 + 30P → 800 = 80P → P = 10."),
@@ -91,8 +91,8 @@ VRAGEN = [
           "Bijna geen echte markt voldoet aan alle voorwaarden."),
     klik("Klik op het punt dat toont hoeveel er aangeboden wordt bij een maximumprijs van 14 euro.", U, [Z["B"]],
          "Bij 14 euro bieden de verhuurders 30 + 42 = 72 fietsen aan."),
-    inv("Hoe groot is het overschot bij een minimumprijs van 26 euro in de grafiek van de huurfietsen? Schrijf enkel het getal.", ["36"],
-        "Aanbod 108 − vraag 72 = 36."),
+    met_prent(U, inv("Hoe groot is het overschot bij een minimumprijs van 26 euro in de grafiek van de huurfietsen? Schrijf enkel het getal.", ["36"],
+        "Aanbod 108 − vraag 72 = 36.")),
     keuze("Een minimumprijs onder de evenwichtsprijs [[*verandert niets|veroorzaakt een tekort|veroorzaakt een overschot]].",
           "De bodem is niet bindend: de marktprijs ligt er al boven."),
     tabel("Beweging langs de curve of verschuiving van de curve?",

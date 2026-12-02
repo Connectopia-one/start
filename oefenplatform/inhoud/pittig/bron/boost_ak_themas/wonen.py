@@ -4,7 +4,7 @@ Eigen vragen strikt binnen ak_wonen, met een zelfgetekende kaart van een
 verzonnen land om op te klikken. ALG geldt voor doorstroom en dubbele
 finaliteit; DO_ALLEEN gaat over de HDI (enkel doorstroom), DF_ALLEEN over de
 scholingsgraad en de beïnvloedende factoren (enkel dubbele finaliteit)."""
-from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik
+from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik, met_prent
 from .prent import Prent, BLAUW, DONKER, GRIJS
 
 # Verzonnen land met zes streken en een legende ---------------------------------
@@ -90,9 +90,9 @@ ALG = [
         "In een delta zet de rivier haar slib af."),
     klik("Klik op een streek met 10 tot 100 inwoners per km².", U, [Z["C"], Z["E"]],
          "C en E hebben de tweede kleur van de legende."),
-    tabel("Lees de kaart van Veldaria. Klopt dit?",
+    met_prent(U, tabel("Lees de kaart van Veldaria. Klopt dit?",
           [("De dichtheid neemt toe van de bergen naar de kust.", J), ("Streek B is dichter bevolkt dan streek D.", F), ("Langs de rivier wonen meer mensen dan in de bergen.", J)],
-          "Bergen in het noorden zijn dun bevolkt, de delta in het zuiden het dichtst."),
+          "Bergen in het noorden zijn dun bevolkt, de delta in het zuiden het dichtst.")),
     mk("Waarom wonen er in Vlaanderen veel mensen per km²?",
        ["vlak land, goede grond en een gunstige ligging", "een heel droog klimaat met amper regen", "veel hooggebergte met koele lucht", "een bodem die lang bevroren is"], 0,
        "Vlak land, goede grond en een ligging aan zee en rivieren trekken mensen aan."),
