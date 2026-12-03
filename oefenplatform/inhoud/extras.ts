@@ -122,6 +122,7 @@ export type Spel = {
 
 export const spellen: Spel[] = [
   { slug: "begrippenarena", icoon: "🏛️", titel: "Begrippenarena Geschiedenis" },
+  { slug: "oefenexamen-geschiedenis", icoon: "📜", titel: "Oefenexamen Geschiedenis" },
   { slug: "woordenarena-engels", icoon: "💂", titel: "Woordenarena Engels" },
   { slug: "begrippenarena-natuur", icoon: "🔬", titel: "Begrippenarena Natuurwetenschappen" },
   { slug: "begrippenarena-wiskunde", icoon: "📐", titel: "Begrippenarena Wiskunde" },
@@ -278,6 +279,13 @@ export const spelKaarten: SpelKaart[] = [
     niveau: "✨ Spark · 1ste graad (1ste en 2de middelbaar)",
     niveauInSpel: "spark",
     tekst: `De wiskundewoorden van de 1ste graad. ${zesSpellen}`,
+  },
+  {
+    spel: "oefenexamen-geschiedenis",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar",
+    tekst:
+      "Een groot oefenexamen geschiedenis met 138 vragen en echte foto's, ook over de tijdlijn en de scharnierpunten. Kies 50 vragen over alles, een snelle ronde of één hoofdstuk, en oefen op het einde je fouten opnieuw.",
   },
   {
     spel: "begrippenarena",
