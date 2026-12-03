@@ -43,7 +43,7 @@ BRON = {
     "etrusken-sarcofaag-echtgenoten": "Foto: Sailko, CC BY-SA 4.0, Wikimedia Commons",
     "farao-chefren-horusvalk": "Foto: Mustang Joe, CC0, Wikimedia Commons",
     "farao-sesostris-iii": "Foto: Marsupium, CC BY 4.0, Wikimedia Commons",
-    "hatsjepsoet-tempel-deir-el-bahari": "Foto: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons",
+    "hatsjepsoet-tempel-deir-el-bahari": "Foto: Warren LeMay, CC0, Wikimedia Commons",
     "knossos-stierspringer-fresco": "Foto: Gleb Simonov, Public domain, Wikimedia Commons",
     "lucy-skelet": "Foto: Andrew from Cleveland, Ohio, USA, CC BY-SA 2.0, Wikimedia Commons",
     "masker-van-agamemnon": "Foto: Gleb Simonov, Public domain, Wikimedia Commons",
