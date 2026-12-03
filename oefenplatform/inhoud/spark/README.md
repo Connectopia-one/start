@@ -50,6 +50,17 @@ De bundels staan in `../leerbundels/geschiedenis/` en komen uit
 Importeer je dit bestand opnieuw, vink dan **"Bestaande vragen vervangen"** aan,
 anders staat alles wat er al in zat een tweede keer in je databank.
 
+## geschiedenis-examenstijl.json
+
+Vier nieuwe hoofdstukken (57 vragen) na het echte examen geschiedenis 1A van de
+Examencommissie op 3 december 2026, dat veel moeilijker bleek dan onze
+leerstof: Kaarten lezen (20), Bronnen vergelijken (10), Beelden en mythes (13)
+en Extra leerstof (14). Kaarten en foto's staan in
+`public/examenvormen/geschiedenis-spark-examenstijl/`; de bronvermelding van
+een foto staat achter de uitleg. Gemaakt door
+`bron/geschiedenis_examenstijl.py`. Importeren met Bulk-import bij
+Geschiedenis; het zijn nieuwe hoofdstukken.
+
 ## natuurwetenschappen.json
 
 Gebaseerd op de officiële vakfiche **natuurwetenschappen eerste graad A-stroom**
