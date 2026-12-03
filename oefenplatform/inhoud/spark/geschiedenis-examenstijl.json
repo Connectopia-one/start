@@ -1,0 +1,898 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Examenstijl — Kaarten lezen",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "koppelen",
+          "vraag": "Bekijk de kaart. Elk gekleurd gebied toont waar een soort mens leefde. Welke soort hoort bij elk gebied?",
+          "paren": [
+            [
+              "Gebied 1 (rood)",
+              "homo sapiens"
+            ],
+            [
+              "Gebied 2 (bruin)",
+              "neanderthaler"
+            ],
+            [
+              "Gebied 3 (geel)",
+              "homo erectus"
+            ]
+          ],
+          "extra": [
+            "australopithecus"
+          ],
+          "uitleg": "Gebied 1 ligt in Afrika en daar vertrekken de pijlen met jaartallen naar de hele wereld: dat is de homo sapiens, ontstaan in Afrika rond 200 000 jaar geleden. Gebied 2, alleen Europa en West-Azië, is de neanderthaler. Gebied 3, over Afrika, Zuid-Europa en Azië maar zonder Amerika en Australië, is de homo erectus. De australopithecus kwam nooit buiten Afrika.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-drie.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk opnieuw de kaart van de verspreiding van de mens. Drie stellingen zijn juist, één is fout. Welke stelling is FOUT?",
+          "opties": [
+            "De neanderthaler leefde ook in Amerika en Australië.",
+            "De homo sapiens bereikte Amerika als laatste werelddeel.",
+            "Alle soorten mensen kwamen oorspronkelijk uit Afrika.",
+            "De homo sapiens bereikte Australië eerder dan Amerika."
+          ],
+          "antwoord": 0,
+          "uitleg": "Het bruine gebied van de neanderthaler beperkt zich tot Europa en West-Azië. De pijlen van de homo sapiens met jaartallen tonen dat de homo sapiens Australië (± 50 000 jaar geleden) eerder bereikte dan Amerika (± 15 000 jaar geleden).",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-drie.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bekijk de kaart over de landbouw. De landbouw begon in [[*de Vruchtbare Sikkel|West-Europa|Noord-Afrika]]. Hoe [[*lichter|donkerder]] de kleur, hoe later de landbouw er begon. De landbouw verspreidde zich van het [[*zuidoosten naar het noordwesten|noorden naar het zuiden|westen naar het oosten]].",
+          "uitleg": "De donkerste kleur ligt in het Midden-Oosten, de Vruchtbare Sikkel. Hoe verder naar het noordwesten, hoe lichter de kleur en hoe later de landbouw er aankwam.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-landbouw.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk de kaart van het oude Egypte. Drie stellingen zijn juist, één is fout. Welke stelling is FOUT?",
+          "opties": [
+            "Opper-Egypte ligt in het noorden, aan de Middellandse Zee.",
+            "Bijna alle steden en tempels liggen langs de Nijl.",
+            "De piramides van Gizeh liggen in Neder-Egypte.",
+            "Abu Simbel ligt het verst naar het zuiden."
+          ],
+          "antwoord": 0,
+          "uitleg": "De Nijl stroomt van het zuiden naar het noorden. Opper-Egypte ligt stroomopwaarts, dus in het zuiden. Neder-Egypte is de delta in het noorden.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-egypte.webp"
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Bekijk de kaart van Mesopotamië. Kun je dit op de kaart zien of niet?",
+          "kolommen": [
+            "Zie je op de kaart",
+            "Zie je niet op de kaart"
+          ],
+          "items": [
+            [
+              "De steden liggen langs de Tigris en de Eufraat",
+              "Zie je op de kaart"
+            ],
+            [
+              "Ur lag vroeger dichter bij de zee dan vandaag",
+              "Zie je op de kaart"
+            ],
+            [
+              "Sumer lag in het zuiden, Assyrië in het noorden",
+              "Zie je op de kaart"
+            ],
+            [
+              "In Ur werd het spijkerschrift uitgevonden",
+              "Zie je niet op de kaart"
+            ],
+            [
+              "Babylon had de hoogste muren",
+              "Zie je niet op de kaart"
+            ]
+          ],
+          "uitleg": "Een kaart toont waar iets ligt. Wie iets uitvond of hoe hoog muren waren, staat er niet op. De stippellijn van de oude kustlijn toont dat de zee vroeger verder landinwaarts lag.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-mesopotamie.webp"
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Bekijk de kaart van de kolonies. Wie stichtte elke kolonie?",
+          "kolommen": [
+            "Feniciërs",
+            "Grieken"
+          ],
+          "items": [
+            [
+              "Carthago",
+              "Feniciërs"
+            ],
+            [
+              "Gades",
+              "Feniciërs"
+            ],
+            [
+              "Utica",
+              "Feniciërs"
+            ],
+            [
+              "Massalia",
+              "Grieken"
+            ],
+            [
+              "Byzantion",
+              "Grieken"
+            ],
+            [
+              "Syracuse",
+              "Grieken"
+            ]
+          ],
+          "uitleg": "De Feniciërs zaten vooral in Noord-Afrika en Zuid-Spanje, de Grieken vooral in Zuid-Italië, op Sicilië, in Zuid-Frankrijk en rond de Zwarte Zee.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-kolonies.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk opnieuw de kaart van de kolonies. Drie stellingen zijn juist, één is fout. Welke stelling is FOUT?",
+          "opties": [
+            "De kolonies lagen vooral diep in het binnenland.",
+            "Rond de Zwarte Zee lagen vooral Griekse kolonies.",
+            "Op Sicilië hadden zowel Grieken als Feniciërs kolonies.",
+            "Zowel Grieken als Feniciërs reisden over zee."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijna alle kolonies op de kaart liggen aan de kust: de kolonisten kwamen over zee en leefden van handel over zee.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-kolonies.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bekijk de kaart van de Perzische oorlogen. In 490 v.C. kwamen de Perzen [[*over zee|over land]] en vochten ze bij [[*Marathon|Thermopylae|Salamis]]. In 480 v.C. kwamen ze over land én over zee, via de [[*Hellespont|Nijl|Tiber]]. De zeeslag van 480 v.C. was bij [[*Salamis|Marathon|Plataea]].",
+          "uitleg": "De pijl van 490 v.C. loopt over de Egeïsche Zee naar Marathon. In 480 v.C. trok het leger over de Hellespont door Thracië, terwijl de vloot langs de kust voer. Bij Salamis werd de Perzische vloot verslagen.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-perzische-oorlogen.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk de kaart van Griekenland in 431 v.C. Wat kun je afleiden?",
+          "opties": [
+            "Athene was sterk op zee, Sparta was sterk op het land.",
+            "Sparta had alle eilanden en dus de grootste vloot.",
+            "Athene had geen bondgenoten.",
+            "Alle Griekse steden hoorden bij Sparta."
+          ],
+          "antwoord": 0,
+          "uitleg": "De bondgenoten van Athene liggen op de eilanden en langs de kusten: Athene had de vloot. Sparta en zijn bondgenoten liggen op de Peloponnesos en in Midden-Griekenland, op het land.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-bonden.webp"
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Bekijk de tocht van Alexander. Zet de veldslagen in de volgorde waarin hij ze uitvocht.",
+          "opties": [
+            "Granikos (334 v.C.)",
+            "Issos (333 v.C.)",
+            "Gaugamela (331 v.C.)",
+            "Hydaspes in India (326 v.C.)"
+          ],
+          "uitleg": "Volg de route en de jaartallen: eerst Klein-Azië (Granikos, Issos), dan Mesopotamië (Gaugamela) en ten slotte India (Hydaspes).",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-alexander-tocht.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bekijk de kaart van het verdeelde rijk. Egypte kwam in handen van de [[*Ptolemaeën|Seleuciden|Antigoniden]]. Het grootste rijk was dat van de [[*Seleuciden|Ptolemaeën|Antigoniden]]. Macedonië werd bestuurd door de [[*Antigoniden|Ptolemaeën|Seleuciden]].",
+          "uitleg": "Na de dood van Alexander in 323 v.C. verdeelden zijn generaals het rijk. De Seleuciden kregen het grote oosten, de Ptolemaeën Egypte, de Antigoniden Macedonië.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-diadochen.webp"
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Bekijk de kaart van de groei van Rome. Wanneer werd dit gebied Romeins?",
+          "kolommen": [
+            "vóór 264 v.C.",
+            "264 – 133 v.C.",
+            "133 – 44 v.C.",
+            "44 v.C. – 117 n.C."
+          ],
+          "items": [
+            [
+              "Italië rond Rome",
+              "vóór 264 v.C."
+            ],
+            [
+              "Sicilië",
+              "264 – 133 v.C."
+            ],
+            [
+              "Griekenland",
+              "264 – 133 v.C."
+            ],
+            [
+              "Gallië",
+              "133 – 44 v.C."
+            ],
+            [
+              "Britannia",
+              "44 v.C. – 117 n.C."
+            ],
+            [
+              "Egypte",
+              "44 v.C. – 117 n.C."
+            ]
+          ],
+          "uitleg": "Lees de legende: elke kleur is een periode. Rome veroverde eerst Italië, dan de gebieden rond de Middellandse Zee en pas daarna de verre gebieden.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-uitbreiding-rome.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk de kaart van de tocht van Hannibal. Waarom koos hij de lange weg over land en niet de korte weg over zee?",
+          "opties": [
+            "De zee rond Italië was in handen van Rome.",
+            "Carthago had geen schepen.",
+            "Over land was de weg korter.",
+            "Hij wilde eerst Griekenland veroveren."
+          ],
+          "antwoord": 0,
+          "uitleg": "Op de kaart zie je dat Sicilië, Sardinië en Corsica al Romeins waren. Over zee zou Hannibal de Romeinse vloot tegenkomen.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-hannibal.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk de kaart van de wegen en de limes. Drie stellingen zijn juist, één is fout. Welke stelling is FOUT?",
+          "opties": [
+            "De legerkampen lagen vooral in het midden van het rijk, rond Rome.",
+            "De grens volgde grotendeels de rivieren Rijn en Donau.",
+            "Wegen verbonden Rome met alle delen van het rijk.",
+            "Ten noorden van de limes woonden Germaanse volkeren."
+          ],
+          "antwoord": 0,
+          "uitleg": "De legerkampen liggen aan de grens, langs de Rijn en de Donau: daar moest het rijk verdedigd worden.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-wegen-limes.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk de kaart van de grootste steden. Hoe groter de cirkel, hoe meer inwoners. Drie stellingen zijn juist, één is fout. Welke stelling is FOUT?",
+          "opties": [
+            "De grote steden lagen vooral in het noorden, ver van de zee.",
+            "Rome was veruit de grootste stad.",
+            "In het oosten lagen meer grote steden dan in het noorden.",
+            "Londinium was een kleine stad."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijna alle grote cirkels liggen rond de Middellandse Zee, vooral in het oosten. In het noorden staan alleen kleine cirkels.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-steden.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bekijk de kaart van het handelsnetwerk van Rome rond 180 n.C. Wat kun je afleiden: voerde Rome vooral in of vooral uit?",
+          "opties": [
+            "Vooral in: graan, olie, wijn en grondstoffen kwamen van overal naar Rome.",
+            "Vooral uit: Rome verkocht zijn producten aan de provincies.",
+            "Evenveel in als uit.",
+            "Rome dreef geen handel."
+          ],
+          "antwoord": 0,
+          "uitleg": "Alle handelsroutes lopen naar Rome, en de producten (graan, olijfolie, wijn, metaal) komen uit de provincies. Ook de blauwe pijlen van buiten het rijk wijzen naar binnen.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-rome-handel-180.webp"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Bekijk opnieuw de kaart van het handelsnetwerk en het kader met de kosten. Is elke uitspraak juist of fout?",
+          "rijen": [
+            "Het rijk gaf meer uit dan het binnenkreeg.",
+            "Het leger kostte meer dan de spelen.",
+            "Egypte leverde vooral zijde.",
+            "Zijde en specerijen kwamen van buiten het rijk."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Het saldo is negatief: de uitgaven waren groter dan de inkomsten. Het leger (37,5 miljoen) kostte meer dan de spelen (26,25 miljoen). Egypte leverde graan; zijde en specerijen kwamen via het oosten van buiten het rijk.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-rome-handel-180.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Op deze kaart staat elke amfoor voor een vondst van amforen. Drie stellingen zijn juist, één is fout. Welke stelling is FOUT?",
+          "opties": [
+            "De meeste amforen werden ver van het water gevonden.",
+            "De vondsten liggen vooral langs de kust en langs rivieren.",
+            "Handel ging vaak over water.",
+            "Ook op de bodem van de zee werden amforen gevonden."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bijna alle amforen staan langs de kust en de rivieren, en de scheepswrakken tonen vondsten op de zeebodem. Vervoer over water was goedkoper dan over land.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-amforen.webp"
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Bekijk de kaart van de invallen. Welk volk deed dit?",
+          "kolommen": [
+            "Visigoten",
+            "Vandalen",
+            "Hunnen",
+            "Angelen en Saksen"
+          ],
+          "items": [
+            [
+              "plunderde Rome in 410",
+              "Visigoten"
+            ],
+            [
+              "nam Carthago in 439",
+              "Vandalen"
+            ],
+            [
+              "trok naar Britannia",
+              "Angelen en Saksen"
+            ],
+            [
+              "kwam het verst uit het oosten",
+              "Hunnen"
+            ]
+          ],
+          "uitleg": "Volg elke pijl en lees de jaartallen. De Hunnen kwamen uit de steppe in het oosten en duwden andere volkeren voor zich uit.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-invallen.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bekijk de kaart van de verspreiding van het christendom. Het christendom ontstond in [[*Jeruzalem|Rome|Athene]]. Rond 100 n.C. waren er vooral christenen in [[*het oosten van het rijk|het westen van het rijk|Germanië]]. Rond 300 n.C. was het christendom verspreid over [[*bijna het hele rijk|alleen Italië|alleen Egypte]].",
+          "uitleg": "De donkerste kleur (rond 100 n.C.) ligt in het oosten, rond Jeruzalem, Antiochië en Klein-Azië. De lichtere kleur (rond 300 n.C.) bedekt bijna het hele rijk.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-christendom.webp"
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl — Bronnen vergelijken",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "casus": "Onderwerp: wie bouwde de piramides van Gizeh?\n\nBron 1. De Griekse schrijver Herodotos (± 440 v.C., 2000 jaar na de bouw) schreef dat farao Cheops 100 000 mannen dwong om twintig jaar aan zijn piramide te werken.\n\nBron 2. Archeologen vonden bij de piramides een dorp van arbeiders met bakkerijen, brouwerijen en ziekenzorg: gebroken botten van arbeiders waren goed verzorgd.\n\nBron 3. Naast de piramides liggen graven van arbeiders met grafgiften, voor de eeuwigheid. Slaven kregen zo'n graf niet.\n\nBron 4. Een Hollywoodfilm uit 1956 toont slaven die met zwepen worden voortgedreven bij de bouw van een piramide.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "rijen": [
+                "Bron 2 en bron 3",
+                "Bron 1 en bron 2",
+                "Bron 1 en bron 4",
+                "Bron 3 en bron 4"
+              ],
+              "antwoord": [
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen",
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ],
+              "uitleg": "Bron 2 en 3 zijn archeologische vondsten die tonen dat de arbeiders verzorgd en geëerd werden. Bron 1 en 4 spreken van dwang en slaven. Herodotos schreef 2000 jaar later, de film is fictie.",
+              "kolommen": [
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke bron is het minst betrouwbaar om te weten hoe de piramides gebouwd werden?",
+              "opties": [
+                "Bron 4, want een film is fictie en werd duizenden jaren later gemaakt.",
+                "Bron 2, want archeologen kunnen zich vergissen.",
+                "Bron 3, want graven zeggen niets.",
+                "Alle bronnen zijn even betrouwbaar."
+              ],
+              "antwoord": 0,
+              "uitleg": "Een film wil vooral boeien. Archeologische vondsten uit de tijd zelf (bron 2 en 3) zijn primaire bronnen."
+            }
+          ]
+        },
+        {
+          "casus": "Onderwerp: de slag bij Kadesj (± 1274 v.C.) tussen Egypte en de Hettieten.\n\nBron 1. Op de tempelmuren van Ramses II staat dat de farao de Hettieten helemaal alleen versloeg, als een god.\n\nBron 2. Hettitische kleitabletten melden dat koning Muwatalli de Egyptenaren terugdreef en het gebied rond Kadesj hield.\n\nBron 3. Na de slag bleef Kadesj in Hettitische handen.\n\nBron 4. Een paar jaar later sloten Egypte en de Hettieten een vredesverdrag, als gelijken. Het verdrag bestaat in beide talen.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "rijen": [
+                "Bron 1 en bron 2",
+                "Bron 2 en bron 3",
+                "Bron 1 en bron 3"
+              ],
+              "antwoord": [
+                "Spreken elkaar tegen",
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ],
+              "uitleg": "Ramses (bron 1) en de Hettieten (bron 2) claimen allebei de overwinning. Bron 3 sluit aan bij de Hettitische versie: Kadesj bleef van hen.",
+              "kolommen": [
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Bron 1 is [[*propaganda|een neutraal verslag|een wetenschappelijk artikel]]: de farao wilde zich laten [[*verheerlijken|bekritiseren|vergeten]].",
+              "uitleg": "Een tempelmuur van de farao zelf toont wat hij wilde dat mensen geloofden. Bron 4 toont dat er eigenlijk geen echte winnaar was."
+            }
+          ]
+        },
+        {
+          "casus": "Onderwerp: de Etruskische vrouw.\n\nBron 1. De Griekse schrijver Theopompos (4de eeuw v.C.) schreef dat Etruskische vrouwen 'zich niet schaamden', met mannen dronken en aan tafel lagen.\n\nBron 2. Op de 'sarcofaag van de echtgenoten' liggen een man en een vrouw samen aan een feestmaal, even groot en vriendelijk lachend.\n\nBron 3. Op Etruskische grafschriften staat vaak de eigen voornaam van de vrouw, en die van haar moeder.\n\nBron 4. Een Griekse vrouw uit een rijke familie at niet samen met de mannen aan het banket.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "rijen": [
+                "Bron 1 en bron 2",
+                "Bron 2 en bron 3",
+                "Bron 1 en bron 4"
+              ],
+              "antwoord": [
+                "Bevestigen elkaar",
+                "Bevestigen elkaar",
+                "Bevestigen elkaar"
+              ],
+              "uitleg": "Bron 1 en 2 tonen allebei vrouwen aan tafel. Bron 2 en 3 tonen dat de vrouw een eigen plaats had. Bron 1 en 4 zijn het eens dat Etruskische en Griekse vrouwen anders leefden. Wat verschilt, is het oordeel: Theopompos vindt het schandalig.",
+              "kolommen": [
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom is bron 1 eenzijdig?",
+              "opties": [
+                "Theopompos was een Griek die de Etrusken beoordeelde met de normen van zijn eigen cultuur.",
+                "Theopompos was zelf een Etrusk.",
+                "Theopompos leefde 2000 jaar later.",
+                "Bron 1 is een voorwerp en geen tekst."
+              ],
+              "antwoord": 0,
+              "uitleg": "Standplaatsgebondenheid: wie schrijft, kijkt vanuit zijn eigen tijd en cultuur. De Etrusken lieten zelf bijna geen leesbare teksten na."
+            }
+          ]
+        },
+        {
+          "casus": "Onderwerp: was Augustus een koning?\n\nBron 1. Augustus schreef zelf: 'Ik gaf de staat terug aan de senaat en het volk van Rome.'\n\nBron 2. De senaat bleef vergaderen en er werden nog elk jaar consuls gekozen.\n\nBron 3. De geschiedschrijver Tacitus (± 100 n.C.) schreef: 'Alle macht lag bij één man.'\n\nBron 4. Augustus had het bevel over alle legers en besliste wie een belangrijk ambt kreeg.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "rijen": [
+                "Bron 1 en bron 2",
+                "Bron 3 en bron 4",
+                "Bron 1 en bron 3"
+              ],
+              "antwoord": [
+                "Bevestigen elkaar",
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ],
+              "uitleg": "Bron 1 en 2 tonen de schijn van de republiek. Bron 3 en 4 tonen de echte macht van Augustus.",
+              "kolommen": [
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "open",
+              "vraag": "Bevestig of nuanceer de stelling 'Augustus herstelde de republiek'. Verwijs naar minstens twee bronnen.",
+              "antwoord": "Ik nuanceer de stelling. Volgens bron 1 en 2 bleven de senaat en de consuls bestaan, dus leek de republiek hersteld. Maar bron 3 en 4 tonen dat Augustus het leger en de ambten in handen had. De republiek bestond alleen nog in schijn.",
+              "opties": [
+                "Ik bevestig / nuanceer de stelling, want",
+                "Dat zie je in bron"
+              ]
+            }
+          ]
+        },
+        {
+          "casus": "Onderwerp: was de Pax Romana een tijd van vrede voor iedereen?\n\nBron 1. De dichter Vergilius prees Augustus omdat hij een einde maakte aan de burgeroorlogen.\n\nBron 2. Tussen 27 v.C. en 180 n.C. waren er binnen het rijk geen grote burgeroorlogen meer.\n\nBron 3. Tacitus laat een Britse leider zeggen over de Romeinen: 'Ze maken een woestijn en noemen het vrede.'\n\nBron 4. In 70 n.C. verwoestten Romeinse legioenen Jeruzalem na een opstand.",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "rijen": [
+                "Bron 1 en bron 2",
+                "Bron 3 en bron 4",
+                "Bron 2 en bron 4"
+              ],
+              "antwoord": [
+                "Bevestigen elkaar",
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ],
+              "uitleg": "Bron 1 en 2 tonen vrede binnen het rijk, voor de Romeinen. Bron 3 en 4 tonen het geweld tegen wie zich verzette.",
+              "kolommen": [
+                "Bevestigen elkaar",
+                "Spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De Pax Romana was vooral vrede voor [[*de Romeinen binnen het rijk|alle volkeren|de Britten]]. Wie zich verzette, kreeg te maken met [[*het leger|de senaat|de spelen]].",
+              "uitleg": "Bron 3 en 4 nuanceren het beeld uit bron 1 en 2."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl — Beelden en mythes",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Dit is de tempel van koningin Hatsjepsoet in Deir el-Bahari. Hoe is het gebouw geschikt?",
+          "opties": [
+            "Symmetrisch: links en rechts van de middelste helling zijn elkaars spiegelbeeld.",
+            "Asymmetrisch: de linkerkant is veel groter.",
+            "Er is geen schikking.",
+            "Rond: alles staat in een cirkel."
+          ],
+          "antwoord": 0,
+          "uitleg": "Trek in gedachten een lijn door de helling in het midden. Links en rechts zijn gelijk. Symmetrie toont orde en evenwicht. (Foto: Vyacheslav Argenberg, CC BY 4.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/hatsjepsoet-tempel-deir-el-bahari.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Dit is een beeld van farao Chefren (± 2500 v.C.) met de valk Horus achter zijn hoofd. Onderwerp: [[*een farao|een priester|een boer]]. Doelpubliek: [[*de goden en de Egyptenaren|de Grieken|kinderen]]. Bedoeling: de farao [[*verheerlijken|bekritiseren|belachelijk maken]]. De farao is [[*geïdealiseerd|realistisch]] afgebeeld.",
+          "uitleg": "Jong, sterk, kalm en beschermd door Horus: zo moest een farao eruitzien. Dat is idealisering. (Foto: Mustang Joe, CC0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/farao-chefren-horusvalk.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Dit is een beeld van farao Sesostris III. Wat valt op als je het vergelijkt met andere farao's?",
+          "opties": [
+            "Hij heeft een ernstig, vermoeid gezicht: minder geïdealiseerd dan gewoonlijk.",
+            "Hij is als kind afgebeeld.",
+            "Hij heeft een dierenkop.",
+            "Hij lacht breed."
+          ],
+          "antwoord": 0,
+          "uitleg": "De kunstenaar koos hier voor een zorgelijk gezicht. Misschien wilde hij tonen dat de farao hard werkte en zich zorgen maakte om zijn volk. (Foto: Marsupium, CC BY 4.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/farao-sesostris-iii.webp"
+        },
+        {
+          "casus": "Rond 1350 v.C. besteeg Amenhotep IV de troon van Egypte. Hij liet de vele goden links liggen, vooral de machtige Amon van Thebe, en liet alleen nog Aton vereren, de zonneschijf. Hij noemde zichzelf voortaan Achnaton, 'nuttig voor Aton', en bouwde een nieuwe hoofdstad: Achetaton, nu Amarna. Op beelden en reliëfs ziet hij er anders uit dan vroegere farao's: een lang gezicht, smalle schouders en een dikke buik. Vaak staat hij met zijn vrouw Nefertiti en hun dochters onder de zonneschijf, waarvan de stralen eindigen in handjes. Na zijn dood kwamen de oude goden terug onder Toetanchamon, en zijn naam werd uitgewist.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Achnaton liet alleen nog [[*Aton|Amon|Osiris]] vereren, de [[*zonneschijf|maan|Nijl]]. Geloven in één god heet [[*monotheïsme|polytheïsme|hellenisme]]. Vooral de [[*priesters van Amon|boeren|soldaten]] verloren daardoor macht. Na zijn dood herstelde [[*Toetanchamon|Ramses II|Cheops]] de oude goden.",
+              "uitleg": "Achnaton koos voor één god, Aton. De priesters van Amon in Thebe verloren hun rijkdom en invloed. Onder Toetanchamon werd alles teruggedraaid. (Foto: Gary Todd from Xinzheng, China, CC0, Wikimedia Commons.)",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/achnaton-beeld.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Achnaton werd heel anders afgebeeld dan Chefren. Wat is het beste besluit?",
+              "opties": [
+                "In de tijd van Achnaton veranderde niet alleen het geloof, maar ook de kunst.",
+                "Achnaton was ziek, dat bewijst het beeld.",
+                "Egyptische kunst veranderde nooit.",
+                "Achnaton was geen farao."
+              ],
+              "antwoord": 0,
+              "uitleg": "Uit een beeld alleen kun je niet besluiten dat hij ziek was: de kunstenaars kozen een nieuwe stijl, net zoals er een nieuw geloof kwam."
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Dit is het beeld van Augustus van Prima Porta. Hij staat als [[*legeraanvoerder|boer|priester]] met zijn arm omhoog, alsof hij [[*de soldaten toespreekt|danst|slaapt]]. Hij is [[*jong en volmaakt|oud en moe]] afgebeeld, hoewel hij toen al ouder was. Dat heet [[*idealisering|realisme]].",
+          "uitleg": "Het beeld moest Augustus tonen als sterke, eeuwig jonge leider: propaganda in steen. (Foto: Daderot, Public domain, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/augustus-prima-porta.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Op deze munt staat Caesar met de woorden 'dictator voor altijd'. Waarom liet hij dat op een munt zetten?",
+          "opties": [
+            "Munten gingen door ieders handen: zo wist iedereen wie de macht had.",
+            "Om de munt meer waard te maken.",
+            "Omdat de senaat dat verplichtte.",
+            "Omdat munten alleen door rijken gebruikt werden."
+          ],
+          "antwoord": 0,
+          "uitleg": "Munten waren het sociale medium van de oudheid. Maar 'dictator voor altijd' maakte de senatoren bang voor een koning: in 44 v.C. werd Caesar vermoord. (Foto: Andrew McCabe, CC BY 2.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/caesar-denarius-dict-perpetuo.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Dit fresco komt uit het paleis van Knossos op Kreta. Wat leer je eruit?",
+          "opties": [
+            "De stier was belangrijk voor de Minoërs.",
+            "De Minoërs waren bang van dieren.",
+            "Het fresco komt uit Egypte.",
+            "Op Kreta woonden geen mensen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Jongeren springen over een stier. Dat past bij de mythe van de Minotaurus, die ook over Kreta en een stier gaat. (Foto: Gleb Simonov, Public domain, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/knossos-stierspringer-fresco.webp"
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Koning Minos van Kreta hield een witte [[stier]] van Poseidon voor zichzelf. Als straf werd zijn vrouw verliefd op het dier. Zo werd de [[Minotaurus]] geboren, half mens, half stier. Daidalos bouwde een [[labyrint]] om het monster op te sluiten. Prins Theseus doodde het, en vond de weg terug dankzij de draad van [[Ariadne]].",
+          "extra": [
+            "hengst",
+            "centaur",
+            "gevangenis",
+            "Medusa",
+            "Hera"
+          ],
+          "uitleg": "Let op de afleiders: een centaur is half mens, half paard. Het labyrint was geen gewone gevangenis, maar een doolhof."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Heinrich Schliemann vond dit gouden masker in 1876 in Mycene en noemde het meteen 'het masker van Agamemnon'. Later bleek het ongeveer 300 jaar ouder dan de Trojaanse oorlog. Wat leer je hieruit?",
+          "opties": [
+            "Schliemann zag wat hij wilde zien: hij was standplaatsgebonden.",
+            "Agamemnon leefde 300 jaar langer.",
+            "Het masker is vals.",
+            "Archeologen vergissen zich nooit."
+          ],
+          "antwoord": 0,
+          "uitleg": "Schliemann wilde bewijzen dat de verhalen van Homeros waar waren. Daardoor koppelde hij zijn vondst te snel aan Agamemnon. (Foto: Gleb Simonov, Public domain, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/masker-van-agamemnon.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Dit is de Etruskische 'sarcofaag van de echtgenoten'. Een man en een vrouw liggen [[*samen aan een feestmaal|apart van elkaar|op het slagveld]]. Dat toont dat Etruskische vrouwen [[*meer vrijheid hadden|minder vrijheid hadden]] dan Griekse vrouwen.",
+          "uitleg": "Bij de Grieken at een nette vrouw niet samen met mannen aan het banket. Bij de Etrusken wel. (Foto: Sailko, CC BY-SA 4.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/etrusken-sarcofaag-echtgenoten.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Op de standaard van Ur zie je onderaan mensen die dieren en goederen brengen, en bovenaan de koning die groter is afgebeeld. De koning is groter omdat hij [[*belangrijker|langer|jonger]] was. Dit noemen we [[*hiërarchische schikking|perspectief|symmetrie]].",
+          "uitleg": "Hoe belangrijker iemand, hoe groter hij werd afgebeeld: zo zie je de rangorde in de samenleving. (Foto: onbekend (Sumerisch, ca. 2600 v.C.), Public domain, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/standaard-van-ur.webp"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Een mythe vertelt niet wat er echt gebeurd is, maar wel wat mensen geloofden. Is elke uitspraak juist of fout?",
+          "rijen": [
+            "Een mythe kan iets vertellen over hoe mensen vroeger dachten.",
+            "Een mythe is een betrouwbare bron voor wat er echt gebeurde.",
+            "In de mythe van de Minotaurus zit misschien een herinnering aan het grote paleis van Knossos.",
+            "Mythevorming kan ook vandaag nog gebeuren, bijvoorbeeld in films."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            true
+          ],
+          "uitleg": "Mythes en verhalen kleuren het beeld van het verleden. Dat noemen we mythevorming."
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl — Extra leerstof",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "koppelen",
+          "vraag": "Welke beschrijving hoort bij welke soort?",
+          "paren": [
+            [
+              "australopithecus",
+              "liep rechtop maar had kleine hersenen; 'Lucy'"
+            ],
+            [
+              "homo habilis",
+              "maakte de eerste eenvoudige stenen werktuigen"
+            ],
+            [
+              "homo erectus",
+              "gebruikte vuur en verliet als eerste Afrika"
+            ],
+            [
+              "neanderthaler",
+              "leefde in de kou van Europa en begroef zijn doden"
+            ]
+          ],
+          "extra": [
+            "maakte als enige kunst"
+          ],
+          "uitleg": "Op de foto zie je Lucy, een australopithecus van ± 3,2 miljoen jaar oud. Ook de homo sapiens en de neanderthaler maakten kunst, dus 'als enige' klopt niet. (Foto: Andrew from Cleveland, Ohio, USA, CC BY-SA 2.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/lucy-skelet.webp"
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de soorten in de volgorde waarin ze verschenen, van de oudste naar de jongste.",
+          "opties": [
+            "australopithecus",
+            "homo habilis",
+            "homo erectus",
+            "homo sapiens"
+          ],
+          "uitleg": "Australopithecus (± 4 miljoen jaar), homo habilis (± 2,4 miljoen), homo erectus (± 1,9 miljoen), homo sapiens (± 300 000 jaar geleden)."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke Egyptische god herken je aan elk kenmerk?",
+          "paren": [
+            [
+              "valkenkop",
+              "Horus"
+            ],
+            [
+              "jakhalskop",
+              "Anubis"
+            ],
+            [
+              "ibiskop",
+              "Thoth"
+            ],
+            [
+              "gewikkeld als een mummie, groene huid",
+              "Osiris"
+            ]
+          ],
+          "extra": [
+            "Zeus"
+          ],
+          "uitleg": "Horus beschermde de farao, Anubis het balsemen, Thoth het schrift, Osiris het dodenrijk. Zeus is een Griekse god."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de graven van de farao's in de volgorde waarin ze gebouwd werden.",
+          "opties": [
+            "mastaba",
+            "trappenpiramide van Djoser",
+            "piramides van Gizeh",
+            "rotsgraven in de Vallei der Koningen"
+          ],
+          "uitleg": "Mastaba's, dan stapelde Imhotep zes mastaba's tot een trappenpiramide, dan de gladde piramides van Gizeh, en in het Nieuwe Rijk verborgen rotsgraven tegen grafrovers."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Hoort het bij de Minoërs of bij de Myceners?",
+          "kolommen": [
+            "Minoërs",
+            "Myceners"
+          ],
+          "items": [
+            [
+              "eiland Kreta",
+              "Minoërs"
+            ],
+            [
+              "paleis van Knossos zonder stevige muren",
+              "Minoërs"
+            ],
+            [
+              "Lineair A, niet ontcijferd",
+              "Minoërs"
+            ],
+            [
+              "burchten met reusachtige muren",
+              "Myceners"
+            ],
+            [
+              "de Leeuwenpoort",
+              "Myceners"
+            ],
+            [
+              "Lineair B, een vroege vorm van Grieks",
+              "Myceners"
+            ]
+          ],
+          "uitleg": "De Minoërs op Kreta voelden zich veilig dankzij hun vloot. De Myceners op het vasteland waren krijgers en bouwden burchten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom stichtten de Grieken tussen 750 en 550 v.C. veel kolonies?",
+          "opties": [
+            "Er was te weinig vruchtbaar land voor een groeiende bevolking, en ze zochten handel.",
+            "Ze werden door de Romeinen verjaagd.",
+            "Ze wilden het christendom verspreiden.",
+            "Griekenland lag onder water."
+          ],
+          "antwoord": 0,
+          "uitleg": "Griekenland is bergachtig. Bevolkingsgroei, onrust en handel deden mensen vertrekken naar nieuwe steden aan de kust."
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een kolonie was een [[*nieuwe, zelfstandige polis|provincie van Athene|legerkamp]], die verbonden bleef met haar [[*moederstad|hoofdstad|koning]]. De Feniciërs stichtten [[*Carthago|Massalia|Byzantion]] en gaven de Grieken het [[*alfabet|spijkerschrift|papier]].",
+          "uitleg": "Massalia en Byzantion waren Griekse kolonies. De Grieken namen het alfabet over van de Feniciërs."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Op deze munt staat de naam van Filips II van Macedonië. Zet de oorzaken en gevolgen in de juiste volgorde.",
+          "opties": [
+            "De Griekse steden zijn verzwakt door oorlogen tegen elkaar",
+            "Filips II bouwt een sterk leger met de falanx",
+            "Filips verslaat Athene en Thebe bij Chaironeia (338 v.C.)",
+            "Het gezag over de Griekse steden ligt bij de Macedonische koning"
+          ],
+          "uitleg": "Eerst de oorzaak (verzwakte poleis), dan het middel (leger, goud, verbonden), dan de veldslag en het gevolg. (Foto: Daderot, Public domain, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/philippus-ii-gouden-stater.webp"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is elke uitspraak over Macedonië juist of fout?",
+          "rijen": [
+            "Macedonië was een koninkrijk, geen polis.",
+            "Na Chaironeia bleven de Griekse steden helemaal vrij.",
+            "Alexander de Grote was de zoon van Filips II.",
+            "Na de dood van Alexander bleef zijn rijk één geheel."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Na 338 v.C. moesten de steden het gezag van Macedonië aanvaarden. Na Alexanders dood in 323 v.C. verdeelden zijn generaals het rijk."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat namen de Romeinen over van de Etrusken?",
+          "opties": [
+            "Het voorspellen van de toekomst uit de ingewanden van offerdieren.",
+            "De democratie.",
+            "Het spijkerschrift.",
+            "De Olympische Spelen."
+          ],
+          "antwoord": 0,
+          "uitleg": "De laatste koningen van Rome waren Etrusken. Rome nam veel van hen over, ook technieken om te bouwen en water af te voeren."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk ambt of orgaan van de Romeinse republiek deed wat?",
+          "paren": [
+            [
+              "consuls",
+              "de twee hoogste leiders, elk één jaar"
+            ],
+            [
+              "senaat",
+              "raad van rijke, ervaren mannen"
+            ],
+            [
+              "volkstribunen",
+              "beschermden de plebejers met hun veto"
+            ],
+            [
+              "dictator",
+              "alle macht in nood, hooguit zes maanden"
+            ]
+          ],
+          "extra": [
+            "keizer voor het leven"
+          ],
+          "uitleg": "In de republiek duurden ambten kort en werden ze gedeeld, zodat niemand te machtig werd. Een keizer voor het leven hoort bij de keizertijd."
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet deze gebeurtenissen uit de crisis van de republiek in de juiste volgorde.",
+          "opties": [
+            "Marius vormt een beroepsleger",
+            "Sulla trekt met zijn leger Rome binnen",
+            "Eerste triumviraat: Caesar, Pompeius en Crassus",
+            "Caesar wordt vermoord",
+            "Octavianus wint bij Actium"
+          ],
+          "uitleg": "Marius (± 107 v.C.), Sulla (82 v.C.), eerste triumviraat (60 v.C.), moord op Caesar (44 v.C.), Actium (31 v.C.). In 27 v.C. werd Octavianus Augustus."
+        },
+        {
+          "type": "sleepzin",
+          "vraag": "Door de veroveringen kochten rijke Romeinen grote domeinen, [[latifundia]], waar [[slaven]] het werk deden. Kleine [[boeren]] konden niet tegen die concurrentie op en trokken arm naar de stad.",
+          "extra": [
+            "villa's",
+            "soldaten",
+            "senatoren",
+            "kolonies"
+          ],
+          "uitleg": "Dat was de sociale crisis van de late republiek. De broers Gracchus probeerden het land te herverdelen."
+        },
+        {
+          "type": "tabel",
+          "vraag": "De crisis van de 3de eeuw (235 – 284 n.C.). Is elke uitspraak juist of fout?",
+          "rijen": [
+            "Er waren op korte tijd heel veel keizers, vaak generaals.",
+            "Germanen en Perzen vielen het rijk binnen.",
+            "De munten bevatten steeds meer zilver.",
+            "Diocletianus verdeelde het bestuur over vier keizers."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "De keizers lieten munten slaan met steeds minder zilver, waardoor de prijzen stegen. Diocletianus voerde de tetrarchie in."
+        }
+      ]
+    }
+  ]
+}
