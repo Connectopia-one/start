@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "3 december 2026",
+    titel: "Nieuw: oefenexamen geschiedenis zoals op de examencomputer",
+    tekst:
+      "Bij de educatieve spellen staat een tweede oefenexamen geschiedenis voor Spark, in twee versies. Het werkt zoals het echte examen van de Examencommissie: lange teksten en bronnen op een eigen pagina, woorden kiezen uit een keuzelijst, kaartjes slepen, bronnen met elkaar vergelijken en één open vraag. Na het indienen zie je je punten per onderdeel en kun je elke vraag nakijken.",
+    link: { tekst: "Naar het oefenexamen", href: "/extras/oefenexamen-geschiedenis-examenstijl" },
+  },
+  {
+    datum: "3 december 2026",
     titel: "Geschiedenis Spark: vier hoofdstukken in de stijl van het examen",
     tekst:
       "Na het examen geschiedenis van de Examencommissie kwamen er bij geschiedenis Spark vier nieuwe hoofdstukken bij, met vragen zoals op het echte examen. Bij Kaarten lezen oefen je op twintig nagetekende kaarten met legendes, ook met de vraag om de enige foute stelling aan te klikken. Bij Bronnen vergelijken lees je vier bronnen over één onderwerp en zeg je of ze elkaar bevestigen of tegenspreken. Bij Beelden en mythes bekijk je beelden van farao's, keizers en Etrusken, en lees je over Achnaton en de Minotaurus. Extra leerstof gaat over de eerste mensen, Egypte, de Minoërs en Myceners, de kolonies, Macedonië, de Etrusken en de Romeinse republiek.",
