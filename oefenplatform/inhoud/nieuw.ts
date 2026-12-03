@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "3 december 2026",
+    titel: "Geschiedenis Spark: bronnen vergelijken met lange bronnen, zoals op het examen",
+    tekst:
+      "Het hoofdstuk Examenstijl — Bronnen vergelijken is helemaal vernieuwd. Je krijgt nu negen bronnendossiers met elk zes lange bronnen over één historische vraag: teksten van schrijvers uit de oudheid, een podcastfragment, een boekenkaft, foto's, kaarten en tabellen. Daarna beantwoord je vragen over die bronnen: bevestigen ze elkaar of spreken ze elkaar tegen, uit welke bron kun je iets afleiden, hoe betrouwbaar is een bron, en één open vraag. Bij Kaarten lezen kwamen er ook vragen bij over wat je wel en niet kunt afleiden uit de kaarten van de eerste mensen.",
+    opVraag: true,
+  },
+  {
+    datum: "3 december 2026",
     titel: "Nieuw: oefenexamen geschiedenis zoals op de examencomputer",
     tekst:
       "Bij de educatieve spellen staat een tweede oefenexamen geschiedenis voor Spark, in twee versies. Het werkt zoals het echte examen van de Examencommissie: lange teksten en bronnen op een eigen pagina, woorden kiezen uit een keuzelijst, kaartjes slepen, bronnen met elkaar vergelijken en één open vraag. Na het indienen zie je je punten per onderdeel en kun je elke vraag nakijken.",

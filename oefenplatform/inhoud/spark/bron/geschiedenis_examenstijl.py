@@ -39,6 +39,7 @@ BRON = {
     "achnaton-beeld": "Foto: Gary Todd from Xinzheng, China, CC0, Wikimedia Commons",
     "augustus-prima-porta": "Foto: Daderot, Public domain, Wikimedia Commons",
     "caesar-denarius-dict-perpetuo": "Foto: Andrew McCabe, CC BY 2.0, Wikimedia Commons",
+    "neanderthaler-schedel": "Foto: Wellcome Collection, CC BY 4.0, Wikimedia Commons",
     "etrusken-sarcofaag-echtgenoten": "Foto: Sailko, CC BY-SA 4.0, Wikimedia Commons",
     "farao-chefren-horusvalk": "Foto: Mustang Joe, CC0, Wikimedia Commons",
     "farao-sesostris-iii": "Foto: Marsupium, CC BY 4.0, Wikimedia Commons",
@@ -78,6 +79,37 @@ H["Examenstijl — Kaarten lezen"] = [
         "De neanderthaler leefde ook in Amerika en Australië.",
         ["De homo sapiens bereikte Amerika als laatste werelddeel.", "Alle soorten mensen kwamen oorspronkelijk uit Afrika.", "De homo sapiens bereikte Australië eerder dan Amerika."],
         "Het bruine gebied van de neanderthaler beperkt zich tot Europa en West-Azië. De pijlen van de homo sapiens met jaartallen tonen dat de homo sapiens Australië (± 50 000 jaar geleden) eerder bereikte dan Amerika (± 15 000 jaar geleden).",
+    )),
+    kaart("migratie-drie", tabel(
+        "Bekijk opnieuw de kaart met de drie gebieden en de pijlen. Wat kun je afleiden uit de kaart, en wat niet?",
+        [("De homo sapiens ontstond in Afrika.", "Kun je afleiden"),
+         ("De homo sapiens bereikte Australië vóór Amerika.", "Kun je afleiden"),
+         ("De neanderthaler leefde nooit in Amerika.", "Kun je afleiden"),
+         ("De homo sapiens kwam in Amerika aan via het noorden van Azië.", "Kun je afleiden"),
+         ("De homo sapiens was slimmer dan de neanderthaler.", "Kun je niet afleiden"),
+         ("De neanderthaler stierf uit door de homo sapiens.", "Kun je niet afleiden")],
+        "Afleiden kan alleen wat je op de kaart ziet: waar de pijlen vertrekken, welke weg ze nemen, de jaartallen en de gekleurde gebieden. Hoe slim een soort was of waarom de neanderthaler uitstierf, staat niet op de kaart.",
+        kolommen=["Kun je afleiden", "Kun je niet afleiden"],
+    )),
+    kaart("migratie-drie", mk(
+        "Welke conclusie kun je het best afleiden uit de kaart met de drie gebieden?",
+        "De homo sapiens verspreidde zich vanuit Afrika stap voor stap over alle werelddelen.",
+        ["De homo erectus bereikte als eerste Amerika.", "De neanderthaler kwam oorspronkelijk uit Australië.", "Alle soorten mensen leefden tegelijk overal op aarde."],
+        "De pijlen vertrekken in Afrika en lopen met steeds kleinere jaartallen naar Azië, Europa, Australië en ten slotte Amerika. Geen enkel ander gebied reikt tot in Amerika.",
+    )),
+    kaart("migratie-drie", keuze(
+        "Lees de jaartallen bij de pijlen. De homo sapiens bereikte [[*Europa|Amerika|Australië]] rond 40 000 jaar geleden. Daar leefde toen al de [[*neanderthaler|australopithecus|homo habilis]]. Amerika werd [[*als laatste|als eerste]] bereikt, rond [[*15 000|200 000|1 miljoen]] jaar geleden.",
+        "Hoe kleiner het getal, hoe recenter. In Europa ontmoette de homo sapiens de neanderthaler, die daar al leefde (het bruine gebied).",
+    )),
+    kaart("migratie-erectus", mk(
+        "Deze kaart toont de tochten van één soort mens. Wat kun je afleiden uit de kaart?",
+        "Deze soort trok rond 1,8 miljoen jaar geleden vanuit Afrika naar Europa en Azië, maar niet naar Amerika of Australië.",
+        ["Deze soort ontstond in China en trok daarna naar Afrika.", "Deze soort bereikte alle werelddelen.", "Deze soort leefde pas 15 000 jaar geleden."],
+        "De pijlen vertrekken in Afrika (± 1,9 miljoen jaar geleden) en eindigen in Europa, China en Java. Er gaat geen pijl naar Amerika of Australië. Dat past bij de homo erectus.",
+    )),
+    kaart("migratie-erectus", keuze(
+        "Welke soort toont deze kaart? Het is de [[*homo erectus|homo sapiens|australopithecus]], want de tocht begon [[*1,9 miljoen|300 000|15 000]] jaar geleden en kwam [[*niet|wel]] tot in Amerika.",
+        "Alleen de homo erectus trok al bijna twee miljoen jaar geleden weg uit Afrika. De homo sapiens vertrok veel later en kwam wel tot in Amerika. De australopithecus bleef in Afrika.",
     )),
     kaart("landbouw", keuze(
         "Bekijk de kaart over de landbouw. De landbouw begon in [[*de Vruchtbare Sikkel|West-Europa|Noord-Afrika]]. Hoe [[*lichter|donkerder]] de kleur, hoe later de landbouw er begon. De landbouw verspreidde zich van het [[*zuidoosten naar het noordwesten|noorden naar het zuiden|westen naar het oosten]].",
@@ -187,77 +219,86 @@ H["Examenstijl — Kaarten lezen"] = [
 ]
 
 # ---------------------------------------------------------------------------
-def vergelijk(intro, bronnen, paren, uitleg, extra=None):
-    """Een casus met genummerde bronnen en een tabel: bevestigen elkaar of spreken elkaar tegen."""
-    tekst = intro + "\n\n" + "\n\n".join(f"Bron {i}. {b}" for i, b in enumerate(bronnen, 1))
-    vragen = [tabel("Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
-                    paren, uitleg, kolommen=["Bevestigen elkaar", "Spreken elkaar tegen"])]
-    vragen += extra or []
-    return casus(tekst, vragen)
+def dossier(d):
+    """Eén bronnendossier zoals op het examen: lange bronteksten in de casus, daarna de vragen.
+    Een vraag over één beeld- of kaartbron krijgt die prent erbij."""
+    import re
+    from geschiedenis_bronnendossiers import V, K
+    delen = [f"Historische vraag: {d['titel']}", d["context"]]
+    prent_van = {}
+    for b in d["bronnen"]:
+        n = int(b["kop"].split()[-1])
+        kop = f"{b['kop']}. {b['meta']}"
+        if "beeld" in b:
+            prent_van[n] = b["beeld"].rsplit(".", 1)[0].lower()
+        if "kaart" in b:
+            prent_van[n] = "kaart-dossier-" + b["kaart"]
+        if b.get("tekst"):
+            delen.append(kop + "\n“" + b["tekst"] + "”")
+        else:
+            delen.append(kop + " (De afbeelding staat bij de vraag over deze bron.)")
+    krediet = {b["beeld"].rsplit(".", 1)[0].lower(): b["bronregel"] for b in d["bronnen"] if b.get("bronregel")}
+
+    getoond = set()
+
+    def zet_prent(vraag, n):
+        naam = prent_van[n]
+        vraag["afbeelding_url"] = f"{MAP}/{naam}.webp"
+        vraag["vraag"] = f"De afbeelding is bron {n}. " + vraag["vraag"]
+        regel = BRON.get(naam) or krediet.get(naam)
+        if regel:
+            vraag["uitleg"] = (vraag.get("uitleg") or "") + f" ({regel}.)"
+        getoond.add(n)
+
+    def noemt(vraag):
+        return set(int(x) for x in re.findall(r"bron (\d)", vraag["vraag"], re.I))
+
+    def met_prent(vraag):
+        nrs = noemt(vraag)
+        kaarten = [n for n, naam in prent_van.items() if naam.startswith("kaart-") and not naam.endswith("boekenkaft")]
+        if len(nrs) == 1 and (n := nrs.pop()) in prent_van:
+            zet_prent(vraag, n)
+        elif not nrs and kaarten and re.search(r"\bkaart\b", vraag["vraag"], re.I):
+            zet_prent(vraag, kaarten[0])
+        return vraag
+
+    lijst = list(d["vragen"])
+    lijst.insert(len(lijst) - 1, ("sleep", "Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?", K, V[d["nr"]]))
+    vragen = []
+    for q in lijst:
+        soort = q[0]
+        if soort == "mc":
+            v = mk(q[1], q[2][0], q[2][1:], "Juist: " + q[2][0] + " Kijk altijd wie de bron maakte, wanneer en waarom.")
+        elif soort == "dd":
+            juist = [m.split("|")[0] for m in re.findall(r"\{([^}]*)\}", q[2])]
+            zin = re.sub(r"\{([^}]*)\}", lambda m: "[[*" + m.group(1) + "]]", q[2])
+            v = keuze(zin, "Juist: " + ", ".join(juist) + ".")
+        elif soort == "sleep":
+            rijen = [(r, q[2][i]) for r, i in q[3]]
+            v = tabel(q[1], rijen, " ".join(f"{r}: {q[2][i]}." for r, i in q[3]), kolommen=list(q[2]))
+        elif soort == "open":
+            model = " ".join(c.rsplit(" (", 1)[0] for c in q[3])
+            punten = " ".join(f"• {c}" for c in q[3])
+            v = open_(q[1] + f" ({q[2]} punten)", model,
+                      ["Bevestigen of nuanceren: ...", "Argument 1 (bron ...): ...", "Argument 2 (bron ...): ...", "Betrouwbaarheid / waarom schrijft de maker zo: ..."],
+                      uitleg="Zo verdeel je de punten: " + punten)
+        vragen.append(met_prent(v))
+    # Elke beeld- of kaartbron moet minstens één keer te zien zijn.
+    for n in sorted(set(prent_van) - getoond):
+        vrij = [v for v in vragen if "afbeelding_url" not in v]
+        def alles(v):
+            return " ".join([v["vraag"], v.get("antwoord") if isinstance(v.get("antwoord"), str) else ""] + v.get("rijen", []) + v.get("kolommen", []))
+        doel = next((v for v in vrij if v["type"] != "open" and str(n) in re.findall(r"bron (\d)", alles(v), re.I)), None)
+        doel = doel or next((v for v in vrij if v["type"] == "open"), None)
+        if doel:
+            zet_prent(doel, n)
+    return casus("\n\n".join(delen), vragen)
 
 
-H["Examenstijl — Bronnen vergelijken"] = [
-    vergelijk(
-        "Onderwerp: wie bouwde de piramides van Gizeh?",
-        ["De Griekse schrijver Herodotos (± 440 v.C., 2000 jaar na de bouw) schreef dat farao Cheops 100 000 mannen dwong om twintig jaar aan zijn piramide te werken.",
-         "Archeologen vonden bij de piramides een dorp van arbeiders met bakkerijen, brouwerijen en ziekenzorg: gebroken botten van arbeiders waren goed verzorgd.",
-         "Naast de piramides liggen graven van arbeiders met grafgiften, voor de eeuwigheid. Slaven kregen zo'n graf niet.",
-         "Een Hollywoodfilm uit 1956 toont slaven die met zwepen worden voortgedreven bij de bouw van een piramide."],
-        [("Bron 2 en bron 3", "Bevestigen elkaar"), ("Bron 1 en bron 2", "Spreken elkaar tegen"), ("Bron 1 en bron 4", "Bevestigen elkaar"), ("Bron 3 en bron 4", "Spreken elkaar tegen")],
-        "Bron 2 en 3 zijn archeologische vondsten die tonen dat de arbeiders verzorgd en geëerd werden. Bron 1 en 4 spreken van dwang en slaven. Herodotos schreef 2000 jaar later, de film is fictie.",
-        [mk("Welke bron is het minst betrouwbaar om te weten hoe de piramides gebouwd werden?",
-            "Bron 4, want een film is fictie en werd duizenden jaren later gemaakt.",
-            ["Bron 2, want archeologen kunnen zich vergissen.", "Bron 3, want graven zeggen niets.", "Alle bronnen zijn even betrouwbaar."],
-            "Een film wil vooral boeien. Archeologische vondsten uit de tijd zelf (bron 2 en 3) zijn primaire bronnen.")],
-    ),
-    vergelijk(
-        "Onderwerp: de slag bij Kadesj (± 1274 v.C.) tussen Egypte en de Hettieten.",
-        ["Op de tempelmuren van Ramses II staat dat de farao de Hettieten helemaal alleen versloeg, als een god.",
-         "Hettitische kleitabletten melden dat koning Muwatalli de Egyptenaren terugdreef en het gebied rond Kadesj hield.",
-         "Na de slag bleef Kadesj in Hettitische handen.",
-         "Een paar jaar later sloten Egypte en de Hettieten een vredesverdrag, als gelijken. Het verdrag bestaat in beide talen."],
-        [("Bron 1 en bron 2", "Spreken elkaar tegen"), ("Bron 2 en bron 3", "Bevestigen elkaar"), ("Bron 1 en bron 3", "Spreken elkaar tegen")],
-        "Ramses (bron 1) en de Hettieten (bron 2) claimen allebei de overwinning. Bron 3 sluit aan bij de Hettitische versie: Kadesj bleef van hen.",
-        [keuze("Bron 1 is [[*propaganda|een neutraal verslag|een wetenschappelijk artikel]]: de farao wilde zich laten [[*verheerlijken|bekritiseren|vergeten]].",
-               "Een tempelmuur van de farao zelf toont wat hij wilde dat mensen geloofden. Bron 4 toont dat er eigenlijk geen echte winnaar was.")],
-    ),
-    vergelijk(
-        "Onderwerp: de Etruskische vrouw.",
-        ["De Griekse schrijver Theopompos (4de eeuw v.C.) schreef dat Etruskische vrouwen 'zich niet schaamden', met mannen dronken en aan tafel lagen.",
-         "Op de 'sarcofaag van de echtgenoten' liggen een man en een vrouw samen aan een feestmaal, even groot en vriendelijk lachend.",
-         "Op Etruskische grafschriften staat vaak de eigen voornaam van de vrouw, en die van haar moeder.",
-         "Een Griekse vrouw uit een rijke familie at niet samen met de mannen aan het banket."],
-        [("Bron 1 en bron 2", "Bevestigen elkaar"), ("Bron 2 en bron 3", "Bevestigen elkaar"), ("Bron 1 en bron 4", "Bevestigen elkaar")],
-        "Bron 1 en 2 tonen allebei vrouwen aan tafel. Bron 2 en 3 tonen dat de vrouw een eigen plaats had. Bron 1 en 4 zijn het eens dat Etruskische en Griekse vrouwen anders leefden. Wat verschilt, is het oordeel: Theopompos vindt het schandalig.",
-        [mk("Waarom is bron 1 eenzijdig?",
-            "Theopompos was een Griek die de Etrusken beoordeelde met de normen van zijn eigen cultuur.",
-            ["Theopompos was zelf een Etrusk.", "Theopompos leefde 2000 jaar later.", "Bron 1 is een voorwerp en geen tekst."],
-            "Standplaatsgebondenheid: wie schrijft, kijkt vanuit zijn eigen tijd en cultuur. De Etrusken lieten zelf bijna geen leesbare teksten na.")],
-    ),
-    vergelijk(
-        "Onderwerp: was Augustus een koning?",
-        ["Augustus schreef zelf: 'Ik gaf de staat terug aan de senaat en het volk van Rome.'",
-         "De senaat bleef vergaderen en er werden nog elk jaar consuls gekozen.",
-         "De geschiedschrijver Tacitus (± 100 n.C.) schreef: 'Alle macht lag bij één man.'",
-         "Augustus had het bevel over alle legers en besliste wie een belangrijk ambt kreeg."],
-        [("Bron 1 en bron 2", "Bevestigen elkaar"), ("Bron 3 en bron 4", "Bevestigen elkaar"), ("Bron 1 en bron 3", "Spreken elkaar tegen")],
-        "Bron 1 en 2 tonen de schijn van de republiek. Bron 3 en 4 tonen de echte macht van Augustus.",
-        [open_("Bevestig of nuanceer de stelling 'Augustus herstelde de republiek'. Verwijs naar minstens twee bronnen.",
-               "Ik nuanceer de stelling. Volgens bron 1 en 2 bleven de senaat en de consuls bestaan, dus leek de republiek hersteld. Maar bron 3 en 4 tonen dat Augustus het leger en de ambten in handen had. De republiek bestond alleen nog in schijn.",
-               ["Ik bevestig / nuanceer de stelling, want", "Dat zie je in bron"])],
-    ),
-    vergelijk(
-        "Onderwerp: was de Pax Romana een tijd van vrede voor iedereen?",
-        ["De dichter Vergilius prees Augustus omdat hij een einde maakte aan de burgeroorlogen.",
-         "Tussen 27 v.C. en 180 n.C. waren er binnen het rijk geen grote burgeroorlogen meer.",
-         "Tacitus laat een Britse leider zeggen over de Romeinen: 'Ze maken een woestijn en noemen het vrede.'",
-         "In 70 n.C. verwoestten Romeinse legioenen Jeruzalem na een opstand."],
-        [("Bron 1 en bron 2", "Bevestigen elkaar"), ("Bron 3 en bron 4", "Bevestigen elkaar"), ("Bron 2 en bron 4", "Spreken elkaar tegen")],
-        "Bron 1 en 2 tonen vrede binnen het rijk, voor de Romeinen. Bron 3 en 4 tonen het geweld tegen wie zich verzette.",
-        [keuze("De Pax Romana was vooral vrede voor [[*de Romeinen binnen het rijk|alle volkeren|de Britten]]. Wie zich verzette, kreeg te maken met [[*het leger|de senaat|de spelen]].",
-               "Bron 3 en 4 nuanceren het beeld uit bron 1 en 2.")],
-    ),
-]
+from geschiedenis_bronnendossiers import D as DOSSIERS  # noqa: E402
+
+H["Examenstijl — Bronnen vergelijken"] = [dossier(d) for d in DOSSIERS]
+
 
 # ---------------------------------------------------------------------------
 H["Examenstijl — Beelden en mythes"] = [
