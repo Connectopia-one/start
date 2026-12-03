@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "3 december 2026",
+    titel: "Geschiedenis Spark: hele tempel van Hatsjepsoet op de foto",
+    tekst:
+      "Bij de vraag over de schikking van de tempel van Hatsjepsoet stond een foto waarop je maar de helft van de tempel zag. Zo kon je niet zien dat het gebouw symmetrisch is. Nu staat er een foto van de hele voorkant, met de helling in het midden.",
+    opVraag: true,
+  },
+  {
+    datum: "3 december 2026",
     titel: "Geschiedenis Spark: bronnen vergelijken met lange bronnen, zoals op het examen",
     tekst:
       "Het hoofdstuk Examenstijl — Bronnen vergelijken is helemaal vernieuwd. Je krijgt nu negen bronnendossiers met elk zes lange bronnen over één historische vraag: teksten van schrijvers uit de oudheid, een podcastfragment, een boekenkaft, foto's, kaarten en tabellen. Daarna beantwoord je vragen over die bronnen: bevestigen ze elkaar of spreken ze elkaar tegen, uit welke bron kun je iets afleiden, hoe betrouwbaar is een bron, en één open vraag. Bij Kaarten lezen kwamen er ook vragen bij over wat je wel en niet kunt afleiden uit de kaarten van de eerste mensen.",
