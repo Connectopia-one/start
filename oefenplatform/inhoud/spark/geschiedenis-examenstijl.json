@@ -41,6 +41,70 @@
           "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-drie.webp"
         },
         {
+          "type": "tabel",
+          "vraag": "Bekijk opnieuw de kaart met de drie gebieden en de pijlen. Wat kun je afleiden uit de kaart, en wat niet?",
+          "rijen": [
+            "De homo sapiens ontstond in Afrika.",
+            "De homo sapiens bereikte Australië vóór Amerika.",
+            "De neanderthaler leefde nooit in Amerika.",
+            "De homo sapiens kwam in Amerika aan via het noorden van Azië.",
+            "De homo sapiens was slimmer dan de neanderthaler.",
+            "De neanderthaler stierf uit door de homo sapiens."
+          ],
+          "antwoord": [
+            "Kun je afleiden",
+            "Kun je afleiden",
+            "Kun je afleiden",
+            "Kun je afleiden",
+            "Kun je niet afleiden",
+            "Kun je niet afleiden"
+          ],
+          "uitleg": "Afleiden kan alleen wat je op de kaart ziet: waar de pijlen vertrekken, welke weg ze nemen, de jaartallen en de gekleurde gebieden. Hoe slim een soort was of waarom de neanderthaler uitstierf, staat niet op de kaart.",
+          "kolommen": [
+            "Kun je afleiden",
+            "Kun je niet afleiden"
+          ],
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-drie.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke conclusie kun je het best afleiden uit de kaart met de drie gebieden?",
+          "opties": [
+            "De homo sapiens verspreidde zich vanuit Afrika stap voor stap over alle werelddelen.",
+            "De homo erectus bereikte als eerste Amerika.",
+            "De neanderthaler kwam oorspronkelijk uit Australië.",
+            "Alle soorten mensen leefden tegelijk overal op aarde."
+          ],
+          "antwoord": 0,
+          "uitleg": "De pijlen vertrekken in Afrika en lopen met steeds kleinere jaartallen naar Azië, Europa, Australië en ten slotte Amerika. Geen enkel ander gebied reikt tot in Amerika.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-drie.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Lees de jaartallen bij de pijlen. De homo sapiens bereikte [[*Europa|Amerika|Australië]] rond 40 000 jaar geleden. Daar leefde toen al de [[*neanderthaler|australopithecus|homo habilis]]. Amerika werd [[*als laatste|als eerste]] bereikt, rond [[*15 000|200 000|1 miljoen]] jaar geleden.",
+          "uitleg": "Hoe kleiner het getal, hoe recenter. In Europa ontmoette de homo sapiens de neanderthaler, die daar al leefde (het bruine gebied).",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-drie.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Deze kaart toont de tochten van één soort mens. Wat kun je afleiden uit de kaart?",
+          "opties": [
+            "Deze soort trok rond 1,8 miljoen jaar geleden vanuit Afrika naar Europa en Azië, maar niet naar Amerika of Australië.",
+            "Deze soort ontstond in China en trok daarna naar Afrika.",
+            "Deze soort bereikte alle werelddelen.",
+            "Deze soort leefde pas 15 000 jaar geleden."
+          ],
+          "antwoord": 0,
+          "uitleg": "De pijlen vertrekken in Afrika (± 1,9 miljoen jaar geleden) en eindigen in Europa, China en Java. Er gaat geen pijl naar Amerika of Australië. Dat past bij de homo erectus.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-erectus.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Welke soort toont deze kaart? Het is de [[*homo erectus|homo sapiens|australopithecus]], want de tocht begon [[*1,9 miljoen|300 000|15 000]] jaar geleden en kwam [[*niet|wel]] tot in Amerika.",
+          "uitleg": "Alleen de homo erectus trok al bijna twee miljoen jaar geleden weg uit Afrika. De homo sapiens vertrok veel later en kwam wel tot in Amerika. De australopithecus bleef in Afrika.",
+          "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-migratie-erectus.webp"
+        },
+        {
           "type": "keuzelijst",
           "vraag": "Bekijk de kaart over de landbouw. De landbouw begon in [[*de Vruchtbare Sikkel|West-Europa|Noord-Afrika]]. Hoe [[*lichter|donkerder]] de kleur, hoe later de landbouw er begon. De landbouw verspreidde zich van het [[*zuidoosten naar het noordwesten|noorden naar het zuiden|westen naar het oosten]].",
           "uitleg": "De donkerste kleur ligt in het Midden-Oosten, de Vruchtbare Sikkel. Hoe verder naar het noordwesten, hoe lichter de kleur en hoe later de landbouw er aankwam.",
@@ -341,167 +405,1369 @@
       "niveau": "spark",
       "vragen": [
         {
-          "casus": "Onderwerp: wie bouwde de piramides van Gizeh?\n\nBron 1. De Griekse schrijver Herodotos (± 440 v.C., 2000 jaar na de bouw) schreef dat farao Cheops 100 000 mannen dwong om twintig jaar aan zijn piramide te werken.\n\nBron 2. Archeologen vonden bij de piramides een dorp van arbeiders met bakkerijen, brouwerijen en ziekenzorg: gebroken botten van arbeiders waren goed verzorgd.\n\nBron 3. Naast de piramides liggen graven van arbeiders met grafgiften, voor de eeuwigheid. Slaven kregen zo'n graf niet.\n\nBron 4. Een Hollywoodfilm uit 1956 toont slaven die met zwepen worden voortgedreven bij de bouw van een piramide.",
+          "casus": "Historische vraag: Wie won de slag bij Kadesj?\n\nIn 1274 v.C. botsten twee grootmachten bij de stad Kadesj, in het huidige Syrië: het Egyptische leger van farao Ramses II en het leger van de Hettieten, onder koning Muwatalli II. De Hettieten hadden hun rijk in het huidige Turkije. Beide rijken wilden de rijke handelssteden in die streek in handen krijgen.\n\nBron 1. Het 'Gedicht over de slag bij Kadesj'. Egyptische tekst in hiërogliefen, kort na de slag in opdracht van Ramses II uitgehouwen op de muren van vijf grote tempels (o.a. Karnak, Luxor en Abu Simbel). Vrij vertaald en ingekort.\n“Zijne Majesteit stond helemaal alleen, geen enkele soldaat was nog bij hem. Toen riep hij: 'Wat is er met u, mijn vader Amon? Heb ik niet altijd gedaan wat u zei?' En Amon antwoordde: 'Vooruit! Ik ben bij u, ik ben uw vader, mijn hand is met u.' Toen stormde Zijne Majesteit op de vijand af als de oorlogsgod Montoe. Hij vond 2500 strijdwagens rondom zich, en hij wierp ze allemaal neer in het stof. Ze vielen voor zijn paarden in de rivier, zoals krokodillen in het water duiken. De vorst van Hatti stond midden in zijn leger en durfde niet te vechten, uit angst voor Zijne Majesteit. Daarna stuurde hij een boodschapper met een brief: 'U bent de zonnegod Re zelf. Laat ons leven, wij zijn uw dienaren.'”\n\nBron 2. Reliëf in de grote tempel van Abu Simbel in Egypte, gemaakt in opdracht van Ramses II, ± 1265 v.C. Ramses staat op zijn strijdwagen en schiet pijlen op de Hettieten. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 3. Kleitablet in spijkerschrift uit Hattusa, de hoofdstad van de Hettieten. Geschreven door koning Hattusili III, de broer van Muwatalli, die als legeraanvoerder zelf meevocht bij Kadesj. Vrij vertaald.\n“Toen mijn broer Muwatalli ten strijde trok tegen de koning van Egypte en tegen het land Amurru, versloeg hij de koning van Egypte en de koning van Amurru. Daarna trok mijn broer naar het land Apa (rond Damascus) en hij nam het in. Toen keerde hij terug naar het land Hatti. Het land Amurru kwam opnieuw onder het gezag van Hatti, en de koning van Amurru werd weer onze dienaar.”\n\nBron 4. Kaart, getekend door een historicus van nu (vereenvoudigd). Ze toont de twee rijken rond 1274 v.C. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 5. Het vredesverdrag van 1259 v.C., vijftien jaar na de slag, tussen Ramses II en Hattusili III. Er bestaan twee versies: een Egyptische in hiërogliefen op een tempelmuur in Karnak, en een Hettitische in spijkerschrift op een kleitablet uit Hattusa. Een kopie hangt vandaag in het gebouw van de Verenigde Naties in New York. Op de foto: het Hettitische kleitablet (Archeologisch Museum, Istanbul). Samenvatting.\n“Beide koningen beloven dat er nooit meer oorlog komt tussen Egypte en Hatti. Als een vijand een van beide landen aanvalt, helpt het andere land. Vluchtelingen worden teruggestuurd naar hun eigen land. In de Egyptische versie staat dat de koning van Hatti om vrede kwam vragen. In de Hettitische versie staat dat de koning van Egypte om vrede vroeg.”\n\nBron 6. Uit een handboek geschiedenis van nu (2020). Samenvatting van wat de meeste historici vandaag denken.\n“Ramses II liep bij Kadesj in een val: de Hettieten vielen een deel van zijn leger onverwacht aan. Hij wist zijn leger te redden en de strijd te laten eindigen in een gelijkspel. Maar Kadesj veroverde hij niet: hij trok terug naar Egypte. De Hettieten hielden de stad en breidden hun gebied in Syrië nog wat uit. Thuis liet Ramses de slag op de muren van vijf tempels afbeelden als een grote overwinning. De meeste historici besluiten dat niemand de slag echt won, maar dat de Hettieten er het meest aan overhielden.”",
           "vragen": [
             {
               "type": "tabel",
-              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "vraag": "Is de bron primair of secundair? Kruis aan.",
               "rijen": [
-                "Bron 2 en bron 3",
-                "Bron 1 en bron 2",
-                "Bron 1 en bron 4",
-                "Bron 3 en bron 4"
+                "bron 1: het gedicht op de tempelmuren",
+                "bron 3: het kleitablet van Hattusili",
+                "bron 4: de kaart",
+                "bron 6: het handboek"
               ],
               "antwoord": [
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen",
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
+                "primair",
+                "primair",
+                "secundair",
+                "secundair"
               ],
-              "uitleg": "Bron 2 en 3 zijn archeologische vondsten die tonen dat de arbeiders verzorgd en geëerd werden. Bron 1 en 4 spreken van dwang en slaven. Herodotos schreef 2000 jaar later, de film is fictie.",
+              "uitleg": "bron 1: het gedicht op de tempelmuren: primair. bron 3: het kleitablet van Hattusili: primair. bron 4: de kaart: secundair. bron 6: het handboek: secundair.",
               "kolommen": [
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
-              ]
-            },
-            {
-              "type": "meerkeuze",
-              "vraag": "Welke bron is het minst betrouwbaar om te weten hoe de piramides gebouwd werden?",
-              "opties": [
-                "Bron 4, want een film is fictie en werd duizenden jaren later gemaakt.",
-                "Bron 2, want archeologen kunnen zich vergissen.",
-                "Bron 3, want graven zeggen niets.",
-                "Alle bronnen zijn even betrouwbaar."
-              ],
-              "antwoord": 0,
-              "uitleg": "Een film wil vooral boeien. Archeologische vondsten uit de tijd zelf (bron 2 en 3) zijn primaire bronnen."
-            }
-          ]
-        },
-        {
-          "casus": "Onderwerp: de slag bij Kadesj (± 1274 v.C.) tussen Egypte en de Hettieten.\n\nBron 1. Op de tempelmuren van Ramses II staat dat de farao de Hettieten helemaal alleen versloeg, als een god.\n\nBron 2. Hettitische kleitabletten melden dat koning Muwatalli de Egyptenaren terugdreef en het gebied rond Kadesj hield.\n\nBron 3. Na de slag bleef Kadesj in Hettitische handen.\n\nBron 4. Een paar jaar later sloten Egypte en de Hettieten een vredesverdrag, als gelijken. Het verdrag bestaat in beide talen.",
-          "vragen": [
-            {
-              "type": "tabel",
-              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
-              "rijen": [
-                "Bron 1 en bron 2",
-                "Bron 2 en bron 3",
-                "Bron 1 en bron 3"
-              ],
-              "antwoord": [
-                "Spreken elkaar tegen",
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
-              ],
-              "uitleg": "Ramses (bron 1) en de Hettieten (bron 2) claimen allebei de overwinning. Bron 3 sluit aan bij de Hettitische versie: Kadesj bleef van hen.",
-              "kolommen": [
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
+                "primair",
+                "secundair"
               ]
             },
             {
               "type": "keuzelijst",
-              "vraag": "Bron 1 is [[*propaganda|een neutraal verslag|een wetenschappelijk artikel]]: de farao wilde zich laten [[*verheerlijken|bekritiseren|vergeten]].",
-              "uitleg": "Een tempelmuur van de farao zelf toont wat hij wilde dat mensen geloofden. Bron 4 toont dat er eigenlijk geen echte winnaar was."
-            }
-          ]
-        },
-        {
-          "casus": "Onderwerp: de Etruskische vrouw.\n\nBron 1. De Griekse schrijver Theopompos (4de eeuw v.C.) schreef dat Etruskische vrouwen 'zich niet schaamden', met mannen dronken en aan tafel lagen.\n\nBron 2. Op de 'sarcofaag van de echtgenoten' liggen een man en een vrouw samen aan een feestmaal, even groot en vriendelijk lachend.\n\nBron 3. Op Etruskische grafschriften staat vaak de eigen voornaam van de vrouw, en die van haar moeder.\n\nBron 4. Een Griekse vrouw uit een rijke familie at niet samen met de mannen aan het banket.",
-          "vragen": [
+              "vraag": "Bron 1 werd gemaakt in opdracht van [[*Ramses II|Muwatalli II|Hattusili III]]. De tekst stond op de muren van [[*tempels|graven|paleizen in Hatti]], waar Egyptenaren en priesters hem konden zien. De bedoeling was vooral om [[*de farao te verheerlijken|de slag neutraal te beschrijven|de Hettieten te bedanken]].",
+              "uitleg": "Juist: Ramses II, tempels, de farao te verheerlijken."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De afbeelding is bron 2. In bron 2 is Ramses veel groter afgebeeld dan alle andere figuren. Waarom deed de kunstenaar dat?",
+              "opties": [
+                "om te tonen dat de farao de belangrijkste en machtigste is",
+                "omdat Ramses in het echt een reus was",
+                "omdat hij vooraan stond en dus dichter bij de kunstenaar",
+                "om de Hettieten groter en gevaarlijker te laten lijken"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: om te tonen dat de farao de belangrijkste en machtigste is Kijk altijd wie de bron maakte, wanneer en waarom. (Foto: Warren LeMay, CC0, Wikimedia Commons.)",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/ramses-kadesj-1.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Hoe betrouwbaar is bron 1 om te weten wie de slag won?",
+              "opties": [
+                "weinig betrouwbaar: de farao liet de tekst maken om zichzelf te verheerlijken",
+                "heel betrouwbaar: het is een primaire bron uit de tijd zelf",
+                "heel betrouwbaar: de tekst staat op vijf tempels",
+                "niet bruikbaar: de tekst gaat niet over Kadesj"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: weinig betrouwbaar: de farao liet de tekst maken om zichzelf te verheerlijken Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Hattusili, de maker van bron 3, was [[*een ooggetuige|een historicus van nu|een Egyptische schrijver]]. Volgens bron 3 ging de overwinning naar [[*de Hettieten|Egypte|niemand]]. Ook Hattusili is [[*standplaatsgebonden|neutraal|een buitenstaander]], want hij schrijft over de daden van zijn eigen broer.",
+              "uitleg": "Juist: een ooggetuige, de Hettieten, standplaatsgebonden."
+            },
             {
               "type": "tabel",
-              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "vraag": "Wat zegt elke bron over de afloop van de slag? Kruis aan.",
               "rijen": [
-                "Bron 1 en bron 2",
-                "Bron 2 en bron 3",
-                "Bron 1 en bron 4"
+                "bron 1",
+                "bron 2",
+                "bron 3",
+                "bron 6"
               ],
               "antwoord": [
-                "Bevestigen elkaar",
-                "Bevestigen elkaar",
-                "Bevestigen elkaar"
+                "Egypte won",
+                "Egypte won",
+                "de Hettieten wonnen",
+                "niemand won echt"
               ],
-              "uitleg": "Bron 1 en 2 tonen allebei vrouwen aan tafel. Bron 2 en 3 tonen dat de vrouw een eigen plaats had. Bron 1 en 4 zijn het eens dat Etruskische en Griekse vrouwen anders leefden. Wat verschilt, is het oordeel: Theopompos vindt het schandalig.",
+              "uitleg": "bron 1: Egypte won. bron 2: Egypte won. bron 3: de Hettieten wonnen. bron 6: niemand won echt.",
               "kolommen": [
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
+                "Egypte won",
+                "de Hettieten wonnen",
+                "niemand won echt"
               ]
             },
             {
               "type": "meerkeuze",
-              "vraag": "Waarom is bron 1 eenzijdig?",
+              "vraag": "De afbeelding is bron 4. Bekijk de kaart (bron 4). Welke uitspraak klopt?",
               "opties": [
-                "Theopompos was een Griek die de Etrusken beoordeelde met de normen van zijn eigen cultuur.",
-                "Theopompos was zelf een Etrusk.",
-                "Theopompos leefde 2000 jaar later.",
-                "Bron 1 is een voorwerp en geen tekst."
+                "Kadesj lag aan de grens tussen de twee rijken en bleef in handen van de Hettieten.",
+                "Kadesj lag midden in Egypte, aan de Nijl.",
+                "Het Hettitische rijk lag ten zuiden van Egypte.",
+                "Kadesj lag in het huidige Griekenland."
               ],
               "antwoord": 0,
-              "uitleg": "Standplaatsgebondenheid: wie schrijft, kijkt vanuit zijn eigen tijd en cultuur. De Etrusken lieten zelf bijna geen leesbare teksten na."
-            }
-          ]
-        },
-        {
-          "casus": "Onderwerp: was Augustus een koning?\n\nBron 1. Augustus schreef zelf: 'Ik gaf de staat terug aan de senaat en het volk van Rome.'\n\nBron 2. De senaat bleef vergaderen en er werden nog elk jaar consuls gekozen.\n\nBron 3. De geschiedschrijver Tacitus (± 100 n.C.) schreef: 'Alle macht lag bij één man.'\n\nBron 4. Augustus had het bevel over alle legers en besliste wie een belangrijk ambt kreeg.",
-          "vragen": [
+              "uitleg": "Juist: Kadesj lag aan de grens tussen de twee rijken en bleef in handen van de Hettieten. Kijk altijd wie de bron maakte, wanneer en waarom.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-dossier-kadesj.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De afbeelding is bron 5. Bron 5 bestaat in twee versies die elkaar tegenspreken over wie om vrede vroeg. Wat leer je daaruit?",
+              "opties": [
+                "Elk rijk vertelde het verhaal zo dat het zelf sterk en eervol leek.",
+                "Een van de twee versies is zeker vervalst in onze tijd.",
+                "Vredesverdragen zijn nooit bruikbare bronnen.",
+                "De Hettieten konden geen hiërogliefen lezen."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Elk rijk vertelde het verhaal zo dat het zelf sterk en eervol leek. Kijk altijd wie de bron maakte, wanneer en waarom.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kadesj-vredesverdrag-kleitablet.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Je legt de Egyptische en de Hettitische bronnen naast elkaar. Welke historische redeneerwijze gebruik je dan vooral?",
+              "opties": [
+                "meerdere perspectieven hanteren",
+                "continuïteit en verandering benoemen",
+                "oorzaak en gevolg benoemen",
+                "chronologisch ordenen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: meerdere perspectieven hanteren Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
             {
               "type": "tabel",
-              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "vraag": "Is de bron bruikbaar om de vraag 'Wie won de slag bij Kadesj?' te beantwoorden?",
               "rijen": [
-                "Bron 1 en bron 2",
-                "Bron 3 en bron 4",
-                "Bron 1 en bron 3"
+                "bron 5: het vredesverdrag (vertelt wat er 15 jaar later gebeurde)",
+                "bron 6: het handboek",
+                "een foto van de rivier bij Kadesj vandaag"
               ],
               "antwoord": [
-                "Bevestigen elkaar",
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
+                "gedeeltelijk antwoord",
+                "volledig antwoord",
+                "geen antwoord"
               ],
-              "uitleg": "Bron 1 en 2 tonen de schijn van de republiek. Bron 3 en 4 tonen de echte macht van Augustus.",
+              "uitleg": "bron 5: het vredesverdrag (vertelt wat er 15 jaar later gebeurde): gedeeltelijk antwoord. bron 6: het handboek: volledig antwoord. een foto van de rivier bij Kadesj vandaag: geen antwoord.",
               "kolommen": [
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
+                "volledig antwoord",
+                "gedeeltelijk antwoord",
+                "geen antwoord"
+              ]
+            },
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 1 en bron 2: wie won de slag?",
+                "bron 1 en bron 3: wie won de slag?",
+                "bron 2 en bron 6: was het een grote Egyptische overwinning?",
+                "bron 3 en bron 6: wie hield het gebied in Syrië?"
+              ],
+              "antwoord": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen",
+                "spreken elkaar tegen",
+                "bevestigen elkaar"
+              ],
+              "uitleg": "bron 1 en bron 2: wie won de slag?: bevestigen elkaar. bron 1 en bron 3: wie won de slag?: spreken elkaar tegen. bron 2 en bron 6: was het een grote Egyptische overwinning?: spreken elkaar tegen. bron 3 en bron 6: wie hield het gebied in Syrië?: bevestigen elkaar.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
               ]
             },
             {
               "type": "open",
-              "vraag": "Bevestig of nuanceer de stelling 'Augustus herstelde de republiek'. Verwijs naar minstens twee bronnen.",
-              "antwoord": "Ik nuanceer de stelling. Volgens bron 1 en 2 bleven de senaat en de consuls bestaan, dus leek de republiek hersteld. Maar bron 3 en 4 tonen dat Augustus het leger en de ambten in handen had. De republiek bestond alleen nog in schijn.",
+              "vraag": "Ramses beweert in bron 1 dat hij de slag won. Bevestigt of nuanceert bron 6 die bewering? Leg uit met minstens twee argumenten uit de andere bronnen. Zeg ook iets over de betrouwbaarheid van bron 1. (6 punten)",
+              "antwoord": "Bron 6 nuanceert (of spreekt tegen) bron 1: Ramses won niet echt, hoogstens werd het een gelijkspel. Argument: Ramses veroverde Kadesj niet; de stad bleef bij de Hettieten (bron 4 en 6). Argument: Hattusili schrijft dat de Hettieten zelfs het land Apa innamen en Amurru terugkregen (bron 3). Of: het vredesverdrag (bron 5) toont dat geen van beide rijken de ander kon verslaan. Betrouwbaarheid: bron 1 (en bron 2) is propaganda in opdracht van Ramses zelf, om hem als held te tonen.",
               "opties": [
-                "Ik bevestig / nuanceer de stelling, want",
-                "Dat zie je in bron"
-              ]
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • Bron 6 nuanceert (of spreekt tegen) bron 1: Ramses won niet echt, hoogstens werd het een gelijkspel. (1 punt) • Argument: Ramses veroverde Kadesj niet; de stad bleef bij de Hettieten (bron 4 en 6). (2 punten) • Argument: Hattusili schrijft dat de Hettieten zelfs het land Apa innamen en Amurru terugkregen (bron 3). Of: het vredesverdrag (bron 5) toont dat geen van beide rijken de ander kon verslaan. (2 punten) • Betrouwbaarheid: bron 1 (en bron 2) is propaganda in opdracht van Ramses zelf, om hem als held te tonen. (1 punt)"
             }
           ]
         },
         {
-          "casus": "Onderwerp: was de Pax Romana een tijd van vrede voor iedereen?\n\nBron 1. De dichter Vergilius prees Augustus omdat hij een einde maakte aan de burgeroorlogen.\n\nBron 2. Tussen 27 v.C. en 180 n.C. waren er binnen het rijk geen grote burgeroorlogen meer.\n\nBron 3. Tacitus laat een Britse leider zeggen over de Romeinen: 'Ze maken een woestijn en noemen het vrede.'\n\nBron 4. In 70 n.C. verwoestten Romeinse legioenen Jeruzalem na een opstand.",
+          "casus": "Historische vraag: Was Julius Caesar een democraat?\n\nJulius Caesar (100 – 44 v.C.) leefde in de laatste eeuw van de Romeinse republiek. In de republiek deelden magistraten de macht: elk ambt werd voor één jaar door twee mannen tegelijk bekleed, en de senaat gaf advies. Alleen in een noodtoestand mocht er voor ten hoogste zes maanden een dictator zijn. Caesar werd in 44 v.C. door een groep senatoren vermoord. Met 'democraat' bedoelen we hier: iemand die de regels van de republiek en de stem van het volk respecteert.\n\nBron 1. Suetonius, 'Over de levens van de keizers', geschreven ± 120 n.C., meer dan 160 jaar na Caesars dood. Suetonius was secretaris van keizer Hadrianus en kon de keizerlijke archieven lezen. Vrij vertaald en ingekort.\n“Zijn andere daden en woorden wegen zwaarder, zodat men denkt dat hij zijn macht misbruikte en terecht werd vermoord. Hij aanvaardde niet alleen te grote eerbewijzen: hij was telkens opnieuw consul, dictator voor het leven en toezichter op de zeden. Hij liet een gouden zetel voor zich plaatsen in de senaat, en een beeld van zichzelf tussen de beelden van de oude koningen van Rome. Hij zei openlijk dat de republiek niets was, 'alleen een naam, zonder lichaam en zonder vorm'. Toch deed hij ook veel voor gewone burgers. Hij gaf landbouwgrond aan twintigduizend arme gezinnen met drie of meer kinderen. Wie schulden had, mocht de interest die hij al betaald had van zijn schuld aftrekken. En hij liet grote feesten en spelen organiseren voor het hele volk.”\n\nBron 2. Zilveren munt (denarius), geslagen in Rome in februari of maart 44 v.C. Op de munt staat het hoofd van Caesar met een lauwerkrans, en de woorden CAESAR DICT PERPETVO: 'Caesar, dictator voor altijd'. Vroeger stonden er op Romeinse munten alleen goden en overleden voorouders, nooit een levende Romein. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 3. Julius Caesar, 'Over de burgeroorlog', geschreven door Caesar zelf, ± 48 v.C. In 49 v.C. stak hij met zijn leger de rivier de Rubicon over naar Italië. Dat was verboden: een veldheer moest zijn leger achterlaten in zijn provincie. Caesar schrijft over zichzelf in de derde persoon. Vrij vertaald.\n“Caesar sprak zijn soldaten toe. Hij vertelde hun welk onrecht zijn vijanden hem altijd hadden aangedaan. Ze hadden de volkstribunen, die het gewone volk moesten beschermen, met geweld uit de stad verjaagd. Caesar zei dat hij zijn provincie niet verlaten had om kwaad te doen. Hij wilde zich verdedigen tegen de beledigingen van zijn vijanden, de volkstribunen hun rechten teruggeven, en zichzelf en het Romeinse volk bevrijden van een kleine groep machthebbers.”\n\nBron 4. Marcus Tullius Cicero, senator en een van de bekendste redenaars van Rome. Hij was een tegenstander van Caesar. Brief aan zijn vriend Atticus, april 44 v.C., een maand na de moord. Vrij vertaald.\n“Ik ben blij met wat er op de 15de maart gebeurd is. Maar o goden, de tiran is dood en toch leeft de tirannie verder! Zijn vrienden houden alles in handen, zijn plannen worden uitgevoerd alsof hij nog leeft. Wij hebben de koning gedood, maar wij zijn nog altijd niet vrij.”\n\nBron 5. Uit een handboek geschiedenis van nu. Samenvatting van wat historici vandaag denken.\n“Caesar was geen democraat zoals wij dat vandaag bedoelen. Hij greep de macht met zijn leger en liet zich dictator voor het leven noemen. Maar hij schafte de senaat en de volksvergadering niet af, en hij was erg populair bij het gewone volk en bij zijn soldaten. Historici noemen hem daarom een 'popularis': een politicus die zijn macht haalde uit de steun van het volk, en niet uit de steun van de rijke senatoren. Zijn tegenstanders in de senaat waren vooral bang hun eigen macht te verliezen.”",
           "vragen": [
             {
+              "type": "keuzelijst",
+              "vraag": "Suetonius was [[*geen ooggetuige|een ooggetuige|een vriend van Caesar]], want hij schreef [[*meer dan 160 jaar|2 jaar|1000 jaar]] na de dood van Caesar. Hij werkte voor [[*de keizer|de senaat|Cicero]], en kon daardoor oude archieven gebruiken.",
+              "uitleg": "Juist: geen ooggetuige, meer dan 160 jaar, de keizer."
+            },
+            {
               "type": "tabel",
-              "vraag": "Vergelijk de bronnen. Bevestigen ze elkaar of spreken ze elkaar tegen?",
+              "vraag": "Is de bron primair of secundair? Kruis aan.",
               "rijen": [
-                "Bron 1 en bron 2",
-                "Bron 3 en bron 4",
-                "Bron 2 en bron 4"
+                "bron 2: de munt van 44 v.C.",
+                "bron 3: tekst van Caesar zelf",
+                "bron 4: brief van Cicero",
+                "bron 5: handboek van nu"
               ],
               "antwoord": [
-                "Bevestigen elkaar",
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
+                "primair",
+                "primair",
+                "primair",
+                "secundair"
               ],
-              "uitleg": "Bron 1 en 2 tonen vrede binnen het rijk, voor de Romeinen. Bron 3 en 4 tonen het geweld tegen wie zich verzette.",
+              "uitleg": "bron 2: de munt van 44 v.C.: primair. bron 3: tekst van Caesar zelf: primair. bron 4: brief van Cicero: primair. bron 5: handboek van nu: secundair.",
               "kolommen": [
-                "Bevestigen elkaar",
-                "Spreken elkaar tegen"
+                "primair",
+                "secundair"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De afbeelding is bron 2. Waarom is de munt (bron 2) een belangrijke bron voor de historische vraag?",
+              "opties": [
+                "Caesar zette als eerste levende Romein zijn hoofd op een munt, zoals een koning: een machtssymbool.",
+                "De munt toont dat Caesar arm was.",
+                "De munt bewijst dat Caesar door het volk verkozen was.",
+                "Op de munt staat de tekst van de wetten van de republiek."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Caesar zette als eerste levende Romein zijn hoofd op een munt, zoals een koning: een machtssymbool. Kijk altijd wie de bron maakte, wanneer en waarom. (Foto: Andrew McCabe, CC BY 2.0, Wikimedia Commons.)",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/caesar-denarius-dict-perpetuo.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom schrijft Caesar in bron 3 dat hij 'het volk wil bevrijden'?",
+              "opties": [
+                "Hij wil zijn verboden daad, de Rubicon oversteken met een leger, goedpraten.",
+                "Hij is een neutrale historicus die de feiten noteert.",
+                "Hij wil de senaat bedanken.",
+                "Hij schrijft een brief aan Cicero."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Hij wil zijn verboden daad, de Rubicon oversteken met een leger, goedpraten. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Spreekt dit element vóór of tegen het idee dat Caesar een democraat was? Kruis aan.",
+              "rijen": [
+                "hij liet zich dictator voor het leven noemen",
+                "hij gaf land aan arme gezinnen",
+                "hij liet een gouden zetel plaatsen in de senaat",
+                "hij wilde de rechten van de volkstribunen verdedigen",
+                "hij stak met een leger de Rubicon over",
+                "hij schafte de volksvergadering niet af"
+              ],
+              "antwoord": [
+                "spreekt tegen",
+                "spreekt vóór",
+                "spreekt tegen",
+                "spreekt vóór",
+                "spreekt tegen",
+                "spreekt vóór"
+              ],
+              "uitleg": "hij liet zich dictator voor het leven noemen: spreekt tegen. hij gaf land aan arme gezinnen: spreekt vóór. hij liet een gouden zetel plaatsen in de senaat: spreekt tegen. hij wilde de rechten van de volkstribunen verdedigen: spreekt vóór. hij stak met een leger de Rubicon over: spreekt tegen. hij schafte de volksvergadering niet af: spreekt vóór.",
+              "kolommen": [
+                "spreekt vóór",
+                "spreekt tegen"
               ]
             },
             {
               "type": "keuzelijst",
-              "vraag": "De Pax Romana was vooral vrede voor [[*de Romeinen binnen het rijk|alle volkeren|de Britten]]. Wie zich verzette, kreeg te maken met [[*het leger|de senaat|de spelen]].",
-              "uitleg": "Bron 3 en 4 nuanceren het beeld uit bron 1 en 2."
+              "vraag": "Cicero (bron 4) was [[*senator|volkstribuun|soldaat van Caesar]] en een tegenstander van Caesar. Daarom noemt hij Caesar een [[*tiran|held|democraat]]. Dat Cicero zo schrijft, komt door zijn [[*standplaatsgebondenheid|ooggetuigenis|vertaling]].",
+              "uitleg": "Juist: senator, tiran, standplaatsgebondenheid."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat bedoelt Cicero met 'de tiran is dood en toch leeft de tirannie verder'?",
+              "opties": [
+                "Caesar is dood, maar zijn aanhangers hebben nog altijd de macht.",
+                "Caesar leeft nog en is ontsnapt.",
+                "De republiek is weer helemaal hersteld.",
+                "Hij is blij dat er een nieuwe koning komt."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Caesar is dood, maar zijn aanhangers hebben nog altijd de macht. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Bron 5 noemt Caesar een 'popularis'. Wat betekent dat?",
+              "opties": [
+                "een politicus die steunt op het gewone volk",
+                "een politicus die steunt op de rijke senatoren",
+                "een beroemde zanger",
+                "een koning uit de Etruskische tijd"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: een politicus die steunt op het gewone volk Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Welke bron is het meest bruikbaar voor deze vraag? Kruis per vraag de beste bron aan.",
+              "rijen": [
+                "Hoe dachten senatoren na de moord over Caesar?",
+                "Welke titel gebruikte Caesar zelf op zijn geld?",
+                "Welke maatregelen nam Caesar voor de arme burgers?"
+              ],
+              "antwoord": [
+                "bron 4",
+                "bron 2",
+                "bron 1"
+              ],
+              "uitleg": "Hoe dachten senatoren na de moord over Caesar?: bron 4. Welke titel gebruikte Caesar zelf op zijn geld?: bron 2. Welke maatregelen nam Caesar voor de arme burgers?: bron 1.",
+              "kolommen": [
+                "bron 1",
+                "bron 2",
+                "bron 4"
+              ]
+            },
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 1 en bron 4: misbruikte Caesar zijn macht?",
+                "bron 3 en bron 4: was Caesar een tiran?",
+                "bron 1 en bron 2: liet Caesar zich dictator voor het leven noemen?",
+                "bron 3 en bron 5: had Caesar de steun van het volk?"
+              ],
+              "antwoord": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen",
+                "bevestigen elkaar",
+                "bevestigen elkaar"
+              ],
+              "uitleg": "bron 1 en bron 4: misbruikte Caesar zijn macht?: bevestigen elkaar. bron 3 en bron 4: was Caesar een tiran?: spreken elkaar tegen. bron 1 en bron 2: liet Caesar zich dictator voor het leven noemen?: bevestigen elkaar. bron 3 en bron 5: had Caesar de steun van het volk?: bevestigen elkaar.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "open",
+              "vraag": "Cicero (bron 4) noemt Caesar een tiran. Bevestigt of nuanceert bron 5 dat beeld? Leg uit met minstens twee argumenten uit de andere bronnen. (6 punten)",
+              "antwoord": "Bron 5 nuanceert bron 4: Caesar was geen democraat, maar ook niet alleen een tiran. Bevestigt deels: hij greep de macht met een leger en werd dictator voor het leven (bron 1, 2, 3). Nuance: hij deed veel voor het gewone volk (land, schulden, spelen: bron 1) en schafte senaat en volksvergadering niet af (bron 5). Cicero is senator en tegenstander: hij is standplaatsgebonden en verliest zelf macht.",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • Bron 5 nuanceert bron 4: Caesar was geen democraat, maar ook niet alleen een tiran. (1 punt) • Bevestigt deels: hij greep de macht met een leger en werd dictator voor het leven (bron 1, 2, 3). (2 punten) • Nuance: hij deed veel voor het gewone volk (land, schulden, spelen: bron 1) en schafte senaat en volksvergadering niet af (bron 5). (2 punten) • Cicero is senator en tegenstander: hij is standplaatsgebonden en verliest zelf macht. (1 punt)"
+            }
+          ]
+        },
+        {
+          "casus": "Historische vraag: Welke rol speelden vrouwen bij de Etrusken?\n\nDe Etrusken leefden tussen ± 900 en ± 100 v.C. in Midden-Italië (het huidige Toscane), ten noorden van Rome. Ze hadden veel invloed op de Romeinen: de laatste koningen van Rome waren Etrusken. Er zijn bijna geen lange Etruskische teksten bewaard. Hun letters kunnen we lezen, maar hun taal begrijpen we maar half. We kennen de Etrusken dus vooral uit hun graven en uit wat Grieken en Romeinen over hen schreven. Ter vergelijking: in Athene bleven vrije vrouwen meestal binnenshuis en aten ze niet samen met de mannen als er gasten waren.\n\nBron 1. Theopompos van Chios, Griekse geschiedschrijver, ± 350 v.C. Voor zover we weten, is hij zelf nooit in Etrurië geweest. Zijn tekst is alleen bewaard omdat de Griekse schrijver Athenaios hem ± 200 n.C. overschreef. Vrij vertaald en ingekort.\n“Bij de Etrusken is het de gewoonte dat de vrouwen hun lichaam heel goed verzorgen. Ze doen naakt aan sport, samen met de mannen en ook onder elkaar, en ze schamen zich daar niet voor. Aan tafel liggen ze niet naast hun eigen man, maar naast wie ze maar willen. Ze drinken wijn, en niet weinig ook, en ze brengen een toost uit op wie ze willen. Ze zijn ook bijzonder mooi. De Etrusken voeden alle kinderen op die geboren worden, zonder te weten wie de vader is.”\n\nBron 2. De 'sarcofaag van de echtgenoten', gevonden in een graf in Cerveteri, ± 520 v.C., gebakken klei, bijna 2 meter lang. Een man en een vrouw liggen samen op een bed bij een feestmaal. Nu in het museum Villa Giulia in Rome. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 3. Titus Livius, Romeinse geschiedschrijver (59 v.C. – 17 n.C.), 'Geschiedenis van Rome'. Hij schrijft over Tanaquil, de Etruskische vrouw van koning Tarquinius Priscus, die ± 600 v.C. leefde, dus 550 jaar vóór Livius. Vrij vertaald en ingekort.\n“Tanaquil kwam uit een voorname familie. Ze was niet van plan om na haar huwelijk minder te zijn dan voordien. Zoals de meeste Etruskische vrouwen kon ze de tekens van de goden in de hemel goed uitleggen. Zij overtuigde haar man om naar Rome te verhuizen, en daar werd hij koning. Toen haar man werd vermoord, nam Tanaquil de leiding. Ze hield zijn dood geheim, sprak zelf het volk toe vanuit een raam van het paleis, en zorgde ervoor dat Servius Tullius, de man van haar dochter, de nieuwe koning werd.”\n\nBron 4. Muurschildering in de 'Tomba dei Leopardi' (graf van de luipaarden) in Tarquinia, ± 470 v.C. Mannen en vrouwen liggen samen op bedden bij een feestmaal, met muzikanten erbij. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 5. Uitleg van een taalkundige van nu over opschriften op Etruskische grafstenen, vazen en spiegels.\n“Op Etruskische grafstenen hebben vrouwen een eigen voornaam, zoals Larthia, Ramtha of Thanchvil. Vaak staat bij een overledene niet alleen de naam van de vader, maar ook die van de moeder. Bij de Romeinen kreeg een meisje meestal alleen de familienaam van haar vader: elke dochter van de familie Julius heette Julia. Rijke Etruskische vrouwen werden ook begraven met eigen spiegels, juwelen en soms een strijdwagen.”\n\nBron 6. Uit een populair tijdschriftartikel van een archeoloog. Hij leidt al twintig jaar opgravingen van rijke Etruskische graven en zoekt geld voor nieuwe opgravingen. (Deze archeoloog en zijn tekst zijn bedacht voor deze oefening.)\n“De Etruskische vrouw was volledig gelijk aan de man. Dat zie je overal: op de prachtige sarcofagen liggen man en vrouw naast elkaar, op de muurschilderingen feesten ze samen, en de rijke vrouwen kregen gouden juwelen en zelfs strijdwagens mee in hun graf. Geen enkele andere oude samenleving was zo modern. De Etrusken waren eigenlijk de eerste feministen van de wereld. Wie dat niet gelooft, moet maar eens een Etruskisch graf van binnen bekijken. Elk nieuw graf dat we opgraven, bewijst het opnieuw.”",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Theopompos (bron 1) was een [[*Griek|Etrusk|Romein]]. Hij was [[*geen ooggetuige|een ooggetuige|een archeoloog]]. In zijn eigen stad bleven vrije vrouwen meestal [[*binnenshuis|op het veld werken|in het leger]]. Wat hij bij de Etrusken beschrijft, vond hij daarom [[*vreemd en schandalig|heel gewoon|bewonderenswaardig]].",
+              "uitleg": "Juist: Griek, geen ooggetuige, binnenshuis, vreemd en schandalig."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom beschrijft Theopompos de Etruskische vrouwen zo negatief?",
+              "opties": [
+                "Hij beoordeelt hen vanuit de Griekse gewoonten van zijn eigen tijd (standplaatsgebondenheid).",
+                "Hij was zelf een Etruskische vrouw.",
+                "Hij had alle Etruskische steden bezocht en alles gecontroleerd.",
+                "Hij wilde de Etrusken helpen om meer toeristen te krijgen."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Hij beoordeelt hen vanuit de Griekse gewoonten van zijn eigen tijd (standplaatsgebondenheid). Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "De afbeelding is bron 2. Zie je dit in de bron? Kruis aan.",
+              "rijen": [
+                "een vrouw met politieke invloed",
+                "man en vrouw even groot, samen aan een feestmaal",
+                "vrouwen met een eigen voornaam",
+                "een vrouw die de tekens van de goden uitlegt"
+              ],
+              "antwoord": [
+                "bron 3 (Tanaquil)",
+                "bron 2 (sarcofaag)",
+                "bron 5 (namen)",
+                "bron 3 (Tanaquil)"
+              ],
+              "uitleg": "een vrouw met politieke invloed: bron 3 (Tanaquil). man en vrouw even groot, samen aan een feestmaal: bron 2 (sarcofaag). vrouwen met een eigen voornaam: bron 5 (namen). een vrouw die de tekens van de goden uitlegt: bron 3 (Tanaquil). (Foto: Sailko, CC BY-SA 4.0, Wikimedia Commons.)",
+              "kolommen": [
+                "bron 2 (sarcofaag)",
+                "bron 3 (Tanaquil)",
+                "bron 5 (namen)"
+              ],
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/etrusken-sarcofaag-echtgenoten.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Livius (bron 3) schreef 550 jaar na Tanaquil. Wat betekent dat voor zijn bron?",
+              "opties": [
+                "Het is een secundaire bron; hij gebruikte oudere verhalen en kan dingen mooier of anders hebben voorgesteld.",
+                "Het is een primaire bron, want hij was erbij.",
+                "Zijn tekst is helemaal verzonnen en dus onbruikbaar.",
+                "Hij kende Tanaquil persoonlijk."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Het is een secundaire bron; hij gebruikte oudere verhalen en kan dingen mooier of anders hebben voorgesteld. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom schrijft de archeoloog in bron 6 zo'n eenzijdige tekst?",
+              "opties": [
+                "Hij onderzoekt alleen graven van rijke families en wil zijn onderzoek en zijn opgravingen zo belangrijk mogelijk laten lijken.",
+                "Hij heeft alle bronnen over gewone en arme vrouwen grondig vergeleken.",
+                "Hij wil aantonen dat de Etrusken onbeschaafd waren.",
+                "Hij is een tegenstander van opgravingen."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Hij onderzoekt alleen graven van rijke families en wil zijn onderzoek en zijn opgravingen zo belangrijk mogelijk laten lijken. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De archeoloog gebruikt het woord 'feministen'. Dat is een woord [[*van onze tijd|uit de Etruskische taal|uit bron 1]]. Zo kijkt hij naar het verleden met [[*de bril van vandaag|de ogen van een Etrusk|een neutrale blik]]. De sarcofagen en schilderingen tonen alleen [[*rijke families|arme boeren|slaven]].",
+              "uitleg": "Juist: van onze tijd, de bril van vandaag, rijke families."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Is de bron bruikbaar om iets te weten over het leven van ALLE Etruskische vrouwen, ook arme vrouwen en slavinnen?",
+              "rijen": [
+                "bron 2: sarcofaag van een rijk echtpaar",
+                "bron 3: verhaal over een koningin",
+                "bron 1: roddels van een Griek die er nooit was"
+              ],
+              "antwoord": [
+                "gedeeltelijk",
+                "gedeeltelijk",
+                "gedeeltelijk"
+              ],
+              "uitleg": "bron 2: sarcofaag van een rijk echtpaar: gedeeltelijk. bron 3: verhaal over een koningin: gedeeltelijk. bron 1: roddels van een Griek die er nooit was: gedeeltelijk.",
+              "kolommen": [
+                "volledig",
+                "gedeeltelijk",
+                "niet"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke uitspraak vat de bronnen het best samen?",
+              "opties": [
+                "Rijke Etruskische vrouwen hadden meer vrijheid en aanzien dan vrouwen in Athene, maar 'volledig gelijk' kunnen we niet bewijzen.",
+                "Etruskische vrouwen hadden geen enkele vrijheid.",
+                "Etruskische vrouwen regeerden over de mannen.",
+                "Over Etruskische vrouwen weten we helemaal niets."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Rijke Etruskische vrouwen hadden meer vrijheid en aanzien dan vrouwen in Athene, maar 'volledig gelijk' kunnen we niet bewijzen. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "De afbeelding is bron 4. Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 2 en bron 4: aten mannen en vrouwen samen aan feestmalen?",
+                "bron 1 en bron 2: lag een vrouw aan tafel naast haar eigen man?",
+                "bron 3 en bron 5: hadden vrouwen een eigen plaats en aanzien?",
+                "bron 4 en bron 6: feestten mannen en vrouwen samen?"
+              ],
+              "antwoord": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen",
+                "bevestigen elkaar",
+                "bevestigen elkaar"
+              ],
+              "uitleg": "bron 2 en bron 4: aten mannen en vrouwen samen aan feestmalen?: bevestigen elkaar. bron 1 en bron 2: lag een vrouw aan tafel naast haar eigen man?: spreken elkaar tegen. bron 3 en bron 5: hadden vrouwen een eigen plaats en aanzien?: bevestigen elkaar. bron 4 en bron 6: feestten mannen en vrouwen samen?: bevestigen elkaar.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ],
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/etrusken-tombe-leopardi-banket.webp"
+            },
+            {
+              "type": "open",
+              "vraag": "De archeoloog (bron 6) zegt dat Etruskische vrouwen 'volledig gelijk' waren aan mannen. Bevestigt of nuanceert de rest van het dossier die bewering? Gebruik minstens twee bronnen en leg uit waarom de archeoloog zo schrijft. (6 punten)",
+              "antwoord": "Het dossier nuanceert bron 6: vrouwen hadden meer vrijheid en aanzien dan bij de Grieken, maar 'volledig gelijk' is overdreven. Bevestigt deels: man en vrouw samen aan tafel en even groot (bron 2, 4), een eigen voornaam (bron 5), Tanaquil had politieke invloed (bron 3). Nuance: de bronnen tonen alleen rijke families; geen enkele vrouw had een eigen ambt; Tanaquil oefende macht uit via mannen; Livius schreef pas 550 jaar later. Waarom zo: de archeoloog onderzoekt alleen rijke graven, wil geld voor zijn opgravingen en kijkt met een woord van nu ('feministen'): standplaatsgebondenheid.",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • Het dossier nuanceert bron 6: vrouwen hadden meer vrijheid en aanzien dan bij de Grieken, maar 'volledig gelijk' is overdreven. (1 punt) • Bevestigt deels: man en vrouw samen aan tafel en even groot (bron 2, 4), een eigen voornaam (bron 5), Tanaquil had politieke invloed (bron 3). (2 punten) • Nuance: de bronnen tonen alleen rijke families; geen enkele vrouw had een eigen ambt; Tanaquil oefende macht uit via mannen; Livius schreef pas 550 jaar later. (2 punten) • Waarom zo: de archeoloog onderzoekt alleen rijke graven, wil geld voor zijn opgravingen en kijkt met een woord van nu ('feministen'): standplaatsgebondenheid. (1 punt)"
+            }
+          ]
+        },
+        {
+          "casus": "Historische vraag: Waren de Perzen 'barbaren'?\n\nHet Perzische Rijk (± 550 – 330 v.C.) was in zijn tijd het grootste rijk ter wereld: van Egypte en Klein-Azië tot aan de Indus. Tussen 490 en 479 v.C. probeerden de Perzische koningen Darius en Xerxes Griekenland te veroveren. Ze verloren onder meer bij Marathon (490 v.C.) en Salamis (480 v.C.). Het meeste dat wij over deze oorlogen weten, komt uit Griekse bronnen.\n\nBron 1. Herodotos, 'Historiën', geschreven ± 430 v.C. Herodotos werd ± 484 v.C. geboren in Halikarnassos, een Griekse stad in het Perzische Rijk. Hij reisde veel, onder meer naar Egypte en Babylon, en woonde later in Athene. Hij wordt de 'vader van de geschiedenis' genoemd. Vrij vertaald en ingekort.\n“Hier volgt het onderzoek van Herodotos uit Halikarnassos. Hij schreef het op opdat wat mensen gedaan hebben niet vergeten zou worden, en opdat de grote en wonderlijke daden, zowel van de Grieken als van de barbaren, niet zonder roem zouden blijven.\n[...] In deze slag bij Marathon sneuvelden ongeveer 6400 man aan de kant van de barbaren, en 192 Atheners. De Atheners waren de eersten van alle Grieken die in looppas op de vijand afstormden, en de eersten die het aandurfden om de Perzische kleding en de mannen die ze droegen recht in de ogen te kijken. Tot dan toe joeg alleen al de naam van de Perzen de Grieken schrik aan.”\n\nBron 2. Inscriptie (opschrift) van koning Darius I, ± 520 v.C., uitgehouwen hoog in de rots van Behistun (in het huidige Iran), in drie talen en drie schriften. Vrij vertaald en ingekort.\n“Ik ben Darius, de grote koning, koning der koningen, koning in Perzië, koning van de landen. Door de gunst van de god Ahura Mazda ben ik koning. [...] Ik was geen leugenaar en ik deed geen kwaad, niet ik en niet mijn familie. Ik heb gehandeld volgens wat juist is. Ik heb de zwakke geen onrecht aangedaan, en ook de machtige niet.”\n\nBron 3. De 'Cyruscilinder', een cilinder van gebakken klei in spijkerschrift, 539 v.C., gemaakt in Babylon nadat de Perzische koning Cyrus de Grote die stad had ingenomen. Vrij vertaald en ingekort.\n“Ik ben Cyrus, koning van de wereld, de grote koning, de machtige koning. [...] Mijn talrijke soldaten trokken vreedzaam Babylon binnen. Ik bevrijdde de inwoners van Babylon van het juk dat hen zwaar woog. De beelden van de goden bracht ik terug naar hun tempels, en de mensen die van hun huis verdreven waren, verzamelde ik en bracht ik terug naar hun woonplaatsen.”\n\nBron 4. Kaart van het Perzische Rijk rond 500 v.C., getekend door een historicus van nu (vereenvoudigd). De Koninklijke Weg was 2700 km lang en had om de dag reizen een rustplaats met verse paarden voor de boodschappers. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 5. Reliëf op de trappen van de koninklijke ontvangstzaal in Persepolis, ± 500 v.C. Afgevaardigden van 23 volkeren uit het rijk brengen geschenken naar de koning: kleding, goud, wapens, dieren. Elk volk is in zijn eigen kledij afgebeeld. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 6. Uitleg uit een woordenboek van nu over het woord 'barbaar'.\n“Het Griekse woord 'barbaros' komt van het geluid 'bar-bar': zo klonk een vreemde taal in Griekse oren. Eerst was een barbaar gewoon iemand die geen Grieks sprak, ook als hij uit een rijk en machtig land kwam. Na de Perzische oorlogen kreeg het woord in Griekenland stilaan een negatieve klank: een barbaar was nu iemand die onder een koning leefde en geen vrijheid kende. Vandaag betekent 'barbaar' bij ons: iemand die wreed en onbeschaafd is.”",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Herodotos was [[*geen ooggetuige|een ooggetuige|een Perzische soldaat]] van de slag bij Marathon, want hij werd [[*pas na de slag|lang voor de slag|tijdens de slag]] geboren. Hij woonde later in [[*Athene|Persepolis|Rome]]. Wanneer hij 'barbaren' schrijft, bedoelt hij [[*mensen die geen Grieks spreken|wrede, onbeschaafde mensen|mensen uit Athene]].",
+              "uitleg": "Juist: geen ooggetuige, pas na de slag, Athene, mensen die geen Grieks spreken."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Jij leest in bron 1 het woord 'barbaren'. Wat is het gevaar?",
+              "opties": [
+                "Je leest het met de betekenis van vandaag (onbeschaafd), terwijl Herodotos vooral 'niet-Grieks' bedoelde.",
+                "Er is geen gevaar: het woord betekende altijd hetzelfde.",
+                "Herodotos had het over de Grieken zelf.",
+                "Het woord bewijst dat de Perzen geen schrift hadden."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Je leest het met de betekenis van vandaag (onbeschaafd), terwijl Herodotos vooral 'niet-Grieks' bedoelde. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Herodotos wil 'de daden van de Grieken én van de barbaren' laten onthouden. Wat leer je daaruit?",
+              "opties": [
+                "Hij wilde ook de daden van de Perzen bewaren, niet alleen die van de Grieken.",
+                "Hij wilde alleen de Grieken verheerlijken.",
+                "Hij schreef in opdracht van de Perzische koning.",
+                "Hij vond de Perzen niet belangrijk genoeg om over te schrijven."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Hij wilde ook de daden van de Perzen bewaren, niet alleen die van de Grieken. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "De afbeelding is bron 5. Welke bron toont dit? Kruis aan.",
+              "rijen": [
+                "Het rijk had wegen met rustplaatsen en verse paarden.",
+                "De koning zegt dat hij de zwakken geen onrecht aandeed.",
+                "De koning liet verdreven mensen terugkeren naar huis.",
+                "Volkeren uit het hele rijk behouden hun eigen kledij."
+              ],
+              "antwoord": [
+                "bron 4",
+                "bron 2",
+                "bron 3",
+                "bron 5"
+              ],
+              "uitleg": "Het rijk had wegen met rustplaatsen en verse paarden.: bron 4. De koning zegt dat hij de zwakken geen onrecht aandeed.: bron 2. De koning liet verdreven mensen terugkeren naar huis.: bron 3. Volkeren uit het hele rijk behouden hun eigen kledij.: bron 5.",
+              "kolommen": [
+                "bron 2",
+                "bron 3",
+                "bron 4",
+                "bron 5"
+              ],
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/persepolis-apadana-schatplichtigen.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Bron 2 en 3 zijn gemaakt in opdracht van Perzische koningen. Wat moet je daarover zeggen bij de betrouwbaarheid?",
+              "opties": [
+                "Ze zijn propaganda: de koningen stellen zichzelf zo goed mogelijk voor.",
+                "Ze zijn volledig neutraal, want ze staan in steen en klei.",
+                "Ze zijn niet bruikbaar, want ze gaan niet over Perzië.",
+                "Ze zijn betrouwbaarder dan elke andere bron, want ze zijn ouder."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Ze zijn propaganda: de koningen stellen zichzelf zo goed mogelijk voor. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De afbeelding is bron 4. Op de kaart (bron 4) zie je dat het Perzische Rijk reikte van [[*Egypte tot de Indus|Spanje tot Italië|Griekenland tot Gallië]]. De hoofdsteden Susa en Persepolis lagen in het [[*oosten|westen|noorden]] van het rijk. Een Koninklijke Weg van 2700 km toont dat het rijk goed [[*georganiseerd|verdeeld|onbewoond]] was.",
+              "uitleg": "Juist: Egypte tot de Indus, oosten, georganiseerd.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-dossier-perzie.webp"
+            },
+            {
+              "type": "tabel",
+              "vraag": "Hoe verandert de betekenis van het woord 'barbaar' (bron 6)? Zet in de juiste tijd.",
+              "rijen": [
+                "iemand die geen Grieks spreekt",
+                "iemand die onder een koning leeft en geen vrijheid kent",
+                "iemand die wreed en onbeschaafd is"
+              ],
+              "antwoord": [
+                "vóór de Perzische oorlogen",
+                "na de Perzische oorlogen",
+                "vandaag"
+              ],
+              "uitleg": "iemand die geen Grieks spreekt: vóór de Perzische oorlogen. iemand die onder een koning leeft en geen vrijheid kent: na de Perzische oorlogen. iemand die wreed en onbeschaafd is: vandaag.",
+              "kolommen": [
+                "vóór de Perzische oorlogen",
+                "na de Perzische oorlogen",
+                "vandaag"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke historische redeneerwijze gebruik je als je uitlegt hoe de betekenis van 'barbaar' veranderd is?",
+              "opties": [
+                "continuïteit en verandering benoemen",
+                "oorzaak en gevolg benoemen",
+                "bewijs gebruiken",
+                "meerdere perspectieven hanteren"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: continuïteit en verandering benoemen Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 1 en bron 3: gedroegen de Perzen zich als wrede barbaren?",
+                "bron 2 en bron 3: stelt de Perzische koning zich voor als rechtvaardig?",
+                "bron 4 en bron 5: bestond het rijk uit veel verschillende volken?"
+              ],
+              "antwoord": [
+                "spreken elkaar tegen",
+                "bevestigen elkaar",
+                "bevestigen elkaar"
+              ],
+              "uitleg": "bron 1 en bron 3: gedroegen de Perzen zich als wrede barbaren?: spreken elkaar tegen. bron 2 en bron 3: stelt de Perzische koning zich voor als rechtvaardig?: bevestigen elkaar. bron 4 en bron 5: bestond het rijk uit veel verschillende volken?: bevestigen elkaar.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "open",
+              "vraag": "Als wij lezen dat de Perzen 'barbaren' waren, denken we aan wrede, onbeschaafde mensen. Bevestigen of nuanceren de bronnen 2 tot 5 dat beeld? Gebruik minstens twee bronnen en leg uit welke invloed jouw eigen standplaatsgebondenheid heeft. (6 punten)",
+              "antwoord": "De bronnen nuanceren (spreken tegen) het beeld van onbeschaafde Perzen. Argumenten: een groot, goed georganiseerd rijk met wegen en boodschappers (bron 4), koningen die verdreven mensen laten terugkeren en de goden van anderen respecteren (bron 3), een inscriptie in drie talen en schriften (bron 2), veel volkeren met eigen kledij (bron 5). Maar: bron 2 en 3 zijn propaganda van de koningen zelf, dus ook niet neutraal. Standplaatsgebondenheid: wij lezen 'barbaar' met de betekenis van nu; voor Herodotos betekende het vooral 'niet-Grieks' (bron 6).",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • De bronnen nuanceren (spreken tegen) het beeld van onbeschaafde Perzen. (1 punt) • Argumenten: een groot, goed georganiseerd rijk met wegen en boodschappers (bron 4), koningen die verdreven mensen laten terugkeren en de goden van anderen respecteren (bron 3), een inscriptie in drie talen en schriften (bron 2), veel volkeren met eigen kledij (bron 5). (2 punten) • Maar: bron 2 en 3 zijn propaganda van de koningen zelf, dus ook niet neutraal. (1 punt) • Standplaatsgebondenheid: wij lezen 'barbaar' met de betekenis van nu; voor Herodotos betekende het vooral 'niet-Grieks' (bron 6). (2 punten)"
+            }
+          ]
+        },
+        {
+          "casus": "Historische vraag: Was Sparta een continentale of een maritieme samenleving?\n\nEen maritieme samenleving is gericht op de zee: ze leeft van scheepvaart, handel overzee en een sterke vloot. Een continentale samenleving is gericht op het land: ze leeft van landbouw en heeft vooral een leger te land. Sparta en Athene waren de twee machtigste Griekse stadstaten. Tussen 431 en 404 v.C. vochten ze tegen elkaar in de Peloponnesische oorlog.\n\nBron 1. Kaart van Griekenland in de 5de eeuw v.C., getekend door een historicus van nu (vereenvoudigd). (De afbeelding staat bij de vraag over deze bron.)\n\nBron 2. Plutarchus, 'Het leven van Lycurgus', geschreven ± 100 n.C. Plutarchus was een Griek die 500 jaar na de klassieke tijd leefde. Lycurgus was volgens de Spartanen de man die hun wetten had gemaakt. Vrij vertaald en ingekort.\n“Lycurgus verbood alle munten van goud en zilver. Hij liet alleen ijzeren geld toe, zo zwaar en zo weinig waard dat je voor een klein bedrag een hele kamer nodig had om het te bewaren en een kar met twee ossen om het te vervoeren. Daardoor verdwenen veel misdaden uit Sparta: wie zou iets stelen dat hij niet kon verbergen? Er kwam ook geen koopman meer naar Sparta met een schip vol vreemde waren. Geen leraar, geen waarzegger en geen goudsmid zette nog voet aan wal, want het Spartaanse ijzergeld was elders niets waard.”\n\nBron 3. Thucydides, 'De Peloponnesische oorlog', geschreven ± 400 v.C. Thucydides was een Atheense generaal en een ooggetuige van de oorlog. Hier geeft hij een toespraak weer van Perikles, de leider van Athene, in 432 v.C. Vrij vertaald en ingekort.\n“De Spartanen en hun bondgenoten bewerken zelf hun land. Ze hebben geen geld, niet als burger en niet als staat. Ze hebben ook geen ervaring met lange oorlogen overzee, want ze vechten alleen korte oorlogen tegen hun buren. Zulke mensen kunnen geen vloot bemannen en niet vaak een leger uitsturen. [...] Wie de zee beheerst, heeft een grote macht. Als wij Atheners op een eiland woonden, wie zou ons dan nog kunnen verslaan?”\n\nBron 4. Xenophon, 'Griekse geschiedenis', geschreven ± 360 v.C. Xenophon was een Athener die later bij de Spartanen ging wonen en hen bewonderde. Samenvatting.\n“In 405 v.C. vernietigde de Spartaanse vlootvoogd Lysander de Atheense vloot bij Aigospotamoi. Van de 180 Atheense schepen ontsnapten er maar een paar. Lysander had zijn vloot kunnen bouwen en de roeiers kunnen betalen met geld dat hij van de Perzische koningszoon Cyrus had gekregen. Na deze nederlaag kon Athene geen graan meer over zee aanvoeren, en in 404 v.C. moest de stad zich overgeven.”\n\nBron 5. Thucydides (zie bron 3), over hoe Sparta eruitzag. Vrij vertaald. Op de foto: wat er vandaag nog overblijft van het oude Sparta.\n“Stel dat de stad Sparta verlaten zou worden en dat alleen de tempels en de fundamenten van de gebouwen overbleven. Dan zouden mensen later nauwelijks geloven dat Sparta zo machtig was als men zegt. Want Sparta is niet als één stad samengebouwd, met prachtige tempels en gebouwen, maar het bestaat uit losse dorpen, zoals vroeger overal in Griekenland. Als Athene hetzelfde zou overkomen, zou men denken dat het twee keer zo machtig was als het werkelijk is.”\n\nBron 6. Uit een handboek geschiedenis van nu.\n“Sparta lag in de vruchtbare vallei van de rivier de Eurotas, zo'n 40 km van de zee. De Spartaanse burgers werkten zelf niet op het land: dat moesten de heloten doen, onvrije boeren die de oogst afstonden. De burgers trainden hun hele leven voor de oorlog te land. Handel en ambacht lieten ze over aan de perioiken, vrije bewoners zonder burgerrechten. Athene daarentegen had de haven Piraeus, een vloot van meer dan 200 oorlogsschepen en leefde van graan dat over zee werd ingevoerd.”",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "De afbeelding is bron 1. Op de kaart (bron 1) ligt Sparta [[*in het binnenland van de Peloponnesos|aan de kust bij Athene|op een eiland]]. Athene heeft de haven [[*Piraeus|Olympia|Delphi]]. Sparta lag ongeveer [[*40 km|4 km|400 km]] van de zee.",
+              "uitleg": "Juist: in het binnenland van de Peloponnesos, Piraeus, 40 km.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-dossier-griekenland.webp"
+            },
+            {
+              "type": "tabel",
+              "vraag": "Wijst dit element op een continentale of op een maritieme samenleving? Kruis aan.",
+              "rijen": [
+                "Sparta gebruikt zwaar ijzergeld dat elders niets waard is",
+                "geen kooplui komen met schepen naar Sparta",
+                "de burgers trainen voor de oorlog te land",
+                "Lysander verslaat de Atheense vloot",
+                "Athene leeft van graan dat over zee komt",
+                "heloten bewerken het land"
+              ],
+              "antwoord": [
+                "continentaal",
+                "continentaal",
+                "continentaal",
+                "maritiem",
+                "maritiem",
+                "continentaal"
+              ],
+              "uitleg": "Sparta gebruikt zwaar ijzergeld dat elders niets waard is: continentaal. geen kooplui komen met schepen naar Sparta: continentaal. de burgers trainen voor de oorlog te land: continentaal. Lysander verslaat de Atheense vloot: maritiem. Athene leeft van graan dat over zee komt: maritiem. heloten bewerken het land: continentaal.",
+              "kolommen": [
+                "continentaal",
+                "maritiem"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom vertelt Plutarchus (bron 2) het verhaal over het ijzergeld?",
+              "opties": [
+                "Om uit te leggen waarom Sparta bijna geen handel dreef en weinig contact had met vreemden.",
+                "Om te tonen dat Sparta de rijkste handelsstad van Griekenland was.",
+                "Om uit te leggen hoe de Spartanen hun schepen bouwden.",
+                "Om te bewijzen dat Sparta zilvermijnen had."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Om uit te leggen waarom Sparta bijna geen handel dreef en weinig contact had met vreemden. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Thucydides (bron 3) was een [[*Atheense|Spartaanse|Perzische]] generaal. Hij laat Perikles spreken tegen [[*de Atheners|de Spartanen|de Perzen]]. Perikles wil zijn publiek [[*moed geven voor de oorlog|bang maken voor de zee|overtuigen om vrede te sluiten]].",
+              "uitleg": "Juist: Atheense, de Atheners, moed geven voor de oorlog."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Is bron 3 betrouwbaar om te weten hoe sterk de Spartanen echt waren?",
+              "opties": [
+                "Gedeeltelijk: Thucydides was ooggetuige, maar Perikles maakt de vijand in een oorlogstoespraak bewust kleiner.",
+                "Volledig: een toespraak is altijd neutraal.",
+                "Niet bruikbaar: de tekst gaat niet over Sparta.",
+                "Volledig: Perikles was zelf een Spartaan."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Gedeeltelijk: Thucydides was ooggetuige, maar Perikles maakt de vijand in een oorlogstoespraak bewust kleiner. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke bron nuanceert het idee dat Sparta helemaal niets met de zee te maken had?",
+              "opties": [
+                "bron 4: de Spartaanse vloot van Lysander",
+                "bron 2: het ijzergeld",
+                "bron 5: de losse dorpen",
+                "bron 6: de heloten"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: bron 4: de Spartaanse vloot van Lysander Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De afbeelding is bron 5. Bron 5: waarom zou je op basis van de ruïnes alleen een verkeerd beeld van Sparta krijgen?",
+              "opties": [
+                "Sparta had weinig grote gebouwen; de macht zat in het leger, niet in prachtige bouwwerken.",
+                "Sparta is helemaal verdwenen in de zee.",
+                "De ruïnes van Sparta zijn van de Romeinen.",
+                "Er zijn nooit opgravingen gebeurd in Griekenland."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Sparta had weinig grote gebouwen; de macht zat in het leger, niet in prachtige bouwwerken. Kijk altijd wie de bron maakte, wanneer en waarom.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/sparta-ruines.webp"
+            },
+            {
+              "type": "tabel",
+              "vraag": "Zet de gebeurtenissen in de juiste volgorde: kruis voor elke gebeurtenis het juiste jaartal aan.",
+              "rijen": [
+                "Athene geeft zich over",
+                "Perikles houdt zijn toespraak",
+                "Lysander vernietigt de Atheense vloot"
+              ],
+              "antwoord": [
+                "404 v.C.",
+                "432 v.C.",
+                "405 v.C."
+              ],
+              "uitleg": "Athene geeft zich over: 404 v.C.. Perikles houdt zijn toespraak: 432 v.C.. Lysander vernietigt de Atheense vloot: 405 v.C..",
+              "kolommen": [
+                "432 v.C.",
+                "405 v.C.",
+                "404 v.C."
+              ]
+            },
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 2 en bron 3: deed Sparta aan handel en had het geld?",
+                "bron 3 en bron 4: kon Sparta een vloot bemannen?",
+                "bron 1 en bron 6: lag Sparta in het binnenland?",
+                "bron 2 en bron 6: lieten de burgers handel aan anderen over of verboden ze die?"
+              ],
+              "antwoord": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen",
+                "bevestigen elkaar",
+                "bevestigen elkaar"
+              ],
+              "uitleg": "bron 2 en bron 3: deed Sparta aan handel en had het geld?: bevestigen elkaar. bron 3 en bron 4: kon Sparta een vloot bemannen?: spreken elkaar tegen. bron 1 en bron 6: lag Sparta in het binnenland?: bevestigen elkaar. bron 2 en bron 6: lieten de burgers handel aan anderen over of verboden ze die?: bevestigen elkaar.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "open",
+              "vraag": "Bevestigt of nuanceert bron 4 het besluit dat Sparta een continentale samenleving was? Leg uit met minstens twee argumenten uit de bronnen. (6 punten)",
+              "antwoord": "Bron 4 nuanceert het besluit: Sparta was continentaal, maar kon maritiem optreden als het nodig was. Continentaal: ligging in het binnenland (bron 1, 6), ijzergeld en geen handel (bron 2), landbouw door heloten en een leger te land (bron 3, 6). Nuance: Lysander bouwde een vloot en won de beslissende zeeslag (bron 4). Maar die vloot was betaald met Perzisch geld: Sparta werd niet echt een zeemacht. Of: Thucydides en Perikles zijn Atheners en standplaatsgebonden.",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • Bron 4 nuanceert het besluit: Sparta was continentaal, maar kon maritiem optreden als het nodig was. (1 punt) • Continentaal: ligging in het binnenland (bron 1, 6), ijzergeld en geen handel (bron 2), landbouw door heloten en een leger te land (bron 3, 6). (2 punten) • Nuance: Lysander bouwde een vloot en won de beslissende zeeslag (bron 4). (2 punten) • Maar die vloot was betaald met Perzisch geld: Sparta werd niet echt een zeemacht. Of: Thucydides en Perikles zijn Atheners en standplaatsgebonden. (1 punt)"
+            }
+          ]
+        },
+        {
+          "casus": "Historische vraag: Hoe kwam Macedonië aan de macht, en hoe viel het?\n\nMacedonië was een koninkrijk ten noorden van de Griekse stadstaten. Veel Grieken zagen de Macedoniërs als half-barbaren. Koning Filips II (regeerde 359 – 336 v.C.) maakte van Macedonië een grootmacht. In 338 v.C. versloeg hij Athene en Thebe bij Chaeronea. Zijn zoon Alexander de Grote veroverde daarna het Perzische Rijk. Na Alexanders dood (323 v.C.) viel zijn rijk uiteen. Macedonië bleef een koninkrijk, tot de Romeinen het in 168 v.C. versloegen.\n\nBron 1. Demosthenes, beroemde Atheense redenaar, toespraak voor de volksvergadering van Athene (de 'Derde Filippica'), 341 v.C. Vrij vertaald en ingekort.\n“Filips is geen Griek en hij heeft niets met de Grieken te maken. Hij is zelfs geen barbaar uit een land waar je met eer over kunt spreken. Nee, hij is een ellendige Macedoniër, uit een land waar je vroeger niet eens een fatsoenlijke slaaf kon kopen. En toch zien we hem elk jaar groter worden. Hij neemt stad na stad in, terwijl wij Grieken elkaar wantrouwen, ruzie maken en toekijken, alsof het onweer is dat voorbijtrekt. Atheners, word wakker!”\n\nBron 2. Isokrates, Atheense leraar en schrijver, open brief 'Aan Filips', 346 v.C. Vrij vertaald en ingekort.\n“Ik raad je aan om de Grieken met elkaar te verzoenen en hen te leiden in een tocht tegen de Perzen. De grote stadstaten, Athene, Sparta, Thebe en Argos, zijn uitgeput door hun eindeloze oorlogen met elkaar. Ze zullen er nooit zelf in slagen om vrede te sluiten. Alleen jij hebt genoeg macht en rijkdom om hen te verenigen. Jij stamt bovendien af van Herakles: je bent dus een echte Griek.”\n\nBron 3. Uit een handboek geschiedenis van nu.\n“Filips II hervormde het Macedonische leger. Zijn soldaten vochten in een falanx: een blok van rijen soldaten met een sarissa, een lans van 5 tot 6 meter lang. Zo konden de vijanden niet dichtbij komen. Daarnaast had hij een sterke ruiterij. Zijn leger was een beroepsleger dat het hele jaar kon oefenen. Hij betaalde het met goud uit de mijnen van de berg Pangaion, die hij had veroverd. De Griekse stadstaten waren intussen verzwakt door de Peloponnesische oorlog (431 – 404 v.C.) en door de oorlogen die daarna volgden tussen Sparta, Thebe en Athene.”\n\nBron 4. Kaart van Macedonië en de Griekse stadstaten, getekend door een historicus van nu (vereenvoudigd). (De afbeelding staat bij de vraag over deze bron.)\n\nBron 5. Het 'Alexandermozaïek', gevonden in een rijke villa in Pompeji (Italië), gemaakt ± 100 v.C. Het is een Romeinse kopie van een Grieks schilderij van ± 300 v.C. Links Alexander de Grote te paard, rechts de Perzische koning Darius III op zijn strijdwagen, die vlucht. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 6. Polybios, Griekse geschiedschrijver (± 200 – 118 v.C.). Hij was zelf een politicus in Griekenland en werd na 168 v.C. als gijzelaar naar Rome gebracht, waar hij bevriend raakte met Romeinse generaals. Hij schrijft over de slag bij Pydna (168 v.C.), waar de Romeinen het Macedonische leger versloegen. Vrij vertaald en ingekort.\n“De Romeinse generaal Aemilius Paullus zei later dat hij nooit iets angstaanjagenders had gezien dan de Macedonische falanx die op hem afkwam, met al die lansen naar voren. Zolang de falanx op vlak terrein bleef, kon niemand hem tegenhouden. Maar de falanx heeft vlak en open terrein nodig. Zodra de soldaten op oneffen grond kwamen, raakten de rijen uit elkaar en ontstonden er gaten. De Romeinse soldaten vochten in kleine, beweeglijke groepen. Ze drongen in die gaten, en dan konden de Macedoniërs met hun lange lansen niets meer beginnen.”",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Bekijk bron 1 en bron 2. Wat vindt elke schrijver van Filips? Kruis aan.",
+              "rijen": [
+                "Filips is een gevaar dat Athene moet tegenhouden.",
+                "Filips kan de Grieken verenigen tegen de Perzen.",
+                "Filips is een echte Griek.",
+                "Filips is geen Griek, maar een ellendige Macedoniër."
+              ],
+              "antwoord": [
+                "Demosthenes (bron 1)",
+                "Isokrates (bron 2)",
+                "Isokrates (bron 2)",
+                "Demosthenes (bron 1)"
+              ],
+              "uitleg": "Filips is een gevaar dat Athene moet tegenhouden.: Demosthenes (bron 1). Filips kan de Grieken verenigen tegen de Perzen.: Isokrates (bron 2). Filips is een echte Griek.: Isokrates (bron 2). Filips is geen Griek, maar een ellendige Macedoniër.: Demosthenes (bron 1).",
+              "kolommen": [
+                "Demosthenes (bron 1)",
+                "Isokrates (bron 2)"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Demosthenes en Isokrates waren allebei Atheners uit dezelfde tijd. Toch denken ze heel anders over Filips. Wat leer je daaruit?",
+              "opties": [
+                "Tijdgenoten uit dezelfde stad kunnen verschillende perspectieven hebben.",
+                "Een van beide teksten is zeker vervalst.",
+                "Atheners waren het altijd met elkaar eens.",
+                "Alleen bronnen uit Macedonië zijn bruikbaar."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Tijdgenoten uit dezelfde stad kunnen verschillende perspectieven hebben. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Demosthenes sprak voor [[*de volksvergadering van Athene|het Macedonische leger|de Romeinse senaat]]. Zijn bedoeling was om de Atheners [[*te overtuigen om in actie te komen|te laten lachen|te leren over de Perzen]]. Daarom [[*overdrijft hij|telt hij nauwkeurig|vertaalt hij]] wanneer hij Filips beschrijft.",
+              "uitleg": "Juist: de volksvergadering van Athene, te overtuigen om in actie te komen, overdrijft hij."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Volgens bron 3: waarom kon Filips de Griekse stadstaten verslaan? Is dit een oorzaak bij Macedonië of bij de Griekse stadstaten?",
+              "rijen": [
+                "de falanx met lange sarissa's",
+                "een beroepsleger dat het hele jaar oefent",
+                "de stadstaten waren uitgeput door oorlogen met elkaar",
+                "goud uit de mijnen van de berg Pangaion"
+              ],
+              "antwoord": [
+                "oorzaak bij Macedonië",
+                "oorzaak bij Macedonië",
+                "oorzaak bij de Grieken",
+                "oorzaak bij Macedonië"
+              ],
+              "uitleg": "de falanx met lange sarissa's: oorzaak bij Macedonië. een beroepsleger dat het hele jaar oefent: oorzaak bij Macedonië. de stadstaten waren uitgeput door oorlogen met elkaar: oorzaak bij de Grieken. goud uit de mijnen van de berg Pangaion: oorzaak bij Macedonië.",
+              "kolommen": [
+                "oorzaak bij Macedonië",
+                "oorzaak bij de Grieken"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De afbeelding is bron 4. Bekijk de kaart (bron 4). Wat toont ze?",
+              "opties": [
+                "Macedonië breidde zich tussen 359 en 336 v.C. sterk uit naar het oosten en het zuiden.",
+                "Macedonië lag op de Peloponnesos.",
+                "Athene veroverde Macedonië in 338 v.C.",
+                "Macedonië was een eiland in de Egeïsche Zee."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Macedonië breidde zich tussen 359 en 336 v.C. sterk uit naar het oosten en het zuiden. Kijk altijd wie de bron maakte, wanneer en waarom.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-dossier-macedonie.webp"
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De afbeelding is bron 5. Het Alexandermozaïek (bron 5) is een [[*secundaire|primaire]] bron over de slag, want het werd [[*meer dan 200 jaar later|tijdens de slag|door Alexander zelf]] gemaakt. Alexander wordt voorgesteld als een [[*dappere held|vluchtende koning|Perzische soldaat]].",
+              "uitleg": "Juist: secundaire, meer dan 200 jaar later, dappere held. (Foto: Lucas, CC BY-SA 2.0, Wikimedia Commons.)",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/alexandermozaiek-issos-1.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Volgens bron 6: waarom verloor de Macedonische falanx bij Pydna van de Romeinen?",
+              "opties": [
+                "Op oneffen terrein vielen er gaten in de falanx, en de beweeglijke Romeinse groepen drongen erin.",
+                "De Macedoniërs hadden geen lansen meer.",
+                "Het regende te hard om te vechten.",
+                "De Romeinen hadden olifanten en strijdwagens."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Op oneffen terrein vielen er gaten in de falanx, en de beweeglijke Romeinse groepen drongen erin. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat maakt Polybios (bron 6) een interessante, maar niet helemaal neutrale bron?",
+              "opties": [
+                "Hij was een Griek, maar leefde als gijzelaar in Rome en was bevriend met Romeinse generaals.",
+                "Hij was een Macedonische koning.",
+                "Hij leefde 1000 jaar na de slag.",
+                "Hij schreef alleen over Egypte."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Hij was een Griek, maar leefde als gijzelaar in Rome en was bevriend met Romeinse generaals. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 1 en bron 2: was Filips een Griek?",
+                "bron 1 en bron 3: waren de Griekse stadstaten verdeeld?",
+                "bron 3 en bron 6: was de falanx een sterk wapen?",
+                "bron 1 en bron 5: hoe kijkt de maker naar de Macedoniërs?"
+              ],
+              "antwoord": [
+                "spreken elkaar tegen",
+                "bevestigen elkaar",
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ],
+              "uitleg": "bron 1 en bron 2: was Filips een Griek?: spreken elkaar tegen. bron 1 en bron 3: waren de Griekse stadstaten verdeeld?: bevestigen elkaar. bron 3 en bron 6: was de falanx een sterk wapen?: bevestigen elkaar. bron 1 en bron 5: hoe kijkt de maker naar de Macedoniërs?: spreken elkaar tegen.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "open",
+              "vraag": "Demosthenes (bron 1) waarschuwt dat Filips groeit 'terwijl wij Grieken elkaar wantrouwen'. Bevestigen de andere bronnen dat de verdeeldheid van de Grieken een belangrijke reden was voor de overwinning van Macedonië? Gebruik minstens twee bronnen en noem ook een andere reden. (6 punten)",
+              "antwoord": "Ja, de andere bronnen bevestigen dat: ook Isokrates (bron 2) schrijft dat de stadstaten uitgeput zijn door hun oorlogen met elkaar. Bron 3 bevestigt het ook: de stadstaten waren verzwakt door de Peloponnesische oorlog en de oorlogen daarna. Andere reden: het sterke Macedonische leger (falanx, sarissa, beroepsleger, ruiterij) betaald met goud uit de Pangaion (bron 3). Demosthenes en Isokrates zijn standplaatsgebonden: de ene wil de Atheners tot actie aanzetten, de andere hoopt op een Griekse tocht tegen Perzië.",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • Ja, de andere bronnen bevestigen dat: ook Isokrates (bron 2) schrijft dat de stadstaten uitgeput zijn door hun oorlogen met elkaar. (2 punten) • Bron 3 bevestigt het ook: de stadstaten waren verzwakt door de Peloponnesische oorlog en de oorlogen daarna. (1 punt) • Andere reden: het sterke Macedonische leger (falanx, sarissa, beroepsleger, ruiterij) betaald met goud uit de Pangaion (bron 3). (2 punten) • Demosthenes en Isokrates zijn standplaatsgebonden: de ene wil de Atheners tot actie aanzetten, de andere hoopt op een Griekse tocht tegen Perzië. (1 punt)"
+            }
+          ]
+        },
+        {
+          "casus": "Historische vraag: Wat bracht de Pax Romana op voor de handel?\n\nDe Pax Romana ('Romeinse vrede') is de periode van ± 27 v.C. tot ± 180 n.C., van keizer Augustus tot keizer Marcus Aurelius. Binnen het rijk waren er toen weinig oorlogen. Het Romeinse Rijk liep van Brittannië tot Egypte en van Spanje tot Mesopotamië. De Romeinen noemden de Middellandse Zee 'mare nostrum': onze zee.\n\nBron 1. Kaart van de belangrijkste handelsstromen in het Romeinse Rijk, ± 150 n.C., getekend door een historicus van nu (vereenvoudigd). De pijlen tonen goederen die naar Rome en Italië gingen (invoer) en wat het rijk verliet (uitvoer). (De afbeelding staat bij de vraag over deze bron.)\n\nBron 2. Aelius Aristides, Griekse redenaar uit Klein-Azië, uit zijn lofrede 'Over Rome'. Hij sprak die rede uit in Rome, ± 155 n.C., in het bijzijn van keizer Antoninus Pius. Vrij vertaald en ingekort.\n“Rondom liggen de werelddelen, en die voeren voortdurend naar jullie wat ze hebben. Alles wat elk volk kweekt en maakt, is hier altijd in overvloed. Er komen zoveel schepen aan, met ladingen van alle seizoenen en uit alle streken, dat de stad lijkt op de gemeenschappelijke werkplaats van de hele aarde. Kleren uit Babylon, sieraden uit het verre India, graan uit Egypte en Afrika: wie al die dingen wil zien, moet ofwel de hele wereld rondreizen, ofwel naar deze stad komen.”\n\nBron 3. Plinius de Oudere, Romeins schrijver en vlootcommandant, uit zijn 'Natuurlijke historie', ± 77 n.C. Vrij vertaald.\n“Volgens de laagste schatting halen India, China en Arabië elk jaar honderd miljoen sestertiën weg uit ons rijk. Zoveel kosten onze luxe en onze vrouwen ons.”\n\nBron 4. Archeologische vondst: de Monte Testaccio in Rome, een heuvel van 35 meter hoog. Hij bestaat bijna helemaal uit de scherven van ± 53 miljoen kruiken (amforen) voor olijfolie, weggegooid tussen ± 0 en 250 n.C. Op veel scherven staat een stempel met de herkomst: de meeste kruiken komen uit de provincie Baetica (Zuid-Spanje), andere uit Noord-Afrika. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 5. De Via Appia bij Rome, een van de eerste grote Romeinse wegen (aangelegd vanaf 312 v.C.). Rond 150 n.C. hadden de Romeinen ± 80 000 km verharde wegen aangelegd. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 6. Uit een handboek geschiedenis van nu.\n“Tijdens de Pax Romana waren de zeerovers van de Middellandse Zee verdreven en waren er weinig oorlogen binnen het rijk. Overal gold hetzelfde geld en hetzelfde recht, en een net van wegen verbond de provincies. Daardoor groeide de handel sterk. Maar niet iedereen werd er rijk van. Een groot deel van het graan dat naar Rome ging, was belasting die de provincies moesten afgeven. De winst ging vooral naar rijke handelaars, grootgrondbezitters en de stad Rome zelf, waar het graan gratis aan de burgers werd uitgedeeld.”",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Het meeste graan kwam uit [[*Egypte en Noord-Afrika|Brittannië|Gallië]]. Tin kwam uit [[*Brittannië|Egypte|Griekenland]]. Olijfolie kwam vooral uit [[*Zuid-Spanje (Baetica)|Germanië|Dacië]]. Zijde en specerijen kwamen van [[*buiten het rijk, uit India en China|Italië zelf|Brittannië]].",
+              "uitleg": "Juist: Egypte en Noord-Afrika, Brittannië, Zuid-Spanje (Baetica), buiten het rijk, uit India en China."
+            },
+            {
+              "type": "tabel",
+              "vraag": "De afbeelding is bron 1. Is dit volgens de kaart invoer naar Rome en Italië, of uitvoer uit het rijk? Kruis aan.",
+              "rijen": [
+                "graan uit Egypte",
+                "goud en zilver naar India",
+                "wijn uit Gallië",
+                "marmer uit Griekenland",
+                "barnsteen van de Oostzee"
+              ],
+              "antwoord": [
+                "invoer naar Rome",
+                "uitvoer uit het rijk",
+                "invoer naar Rome",
+                "invoer naar Rome",
+                "invoer naar Rome"
+              ],
+              "uitleg": "graan uit Egypte: invoer naar Rome. goud en zilver naar India: uitvoer uit het rijk. wijn uit Gallië: invoer naar Rome. marmer uit Griekenland: invoer naar Rome. barnsteen van de Oostzee: invoer naar Rome.",
+              "kolommen": [
+                "invoer naar Rome",
+                "uitvoer uit het rijk"
+              ],
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-dossier-handel.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Aelius Aristides (bron 2) sprak zijn rede uit in het bijzijn van de keizer. Wat moet je daarover zeggen?",
+              "opties": [
+                "Het is een lofrede: hij wil de keizer behagen en stelt Rome waarschijnlijk mooier voor dan het was.",
+                "Hij was een neutrale buitenstaander zonder enig belang.",
+                "Hij was een tegenstander van Rome.",
+                "Hij schreef 1000 jaar na de Pax Romana."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Het is een lofrede: hij wil de keizer behagen en stelt Rome waarschijnlijk mooier voor dan het was. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Wat bedoelt Plinius (bron 3)?",
+              "opties": [
+                "Er vloeit veel Romeins geld naar landen buiten het rijk om luxegoederen te kopen.",
+                "Rome verdient veel geld met de uitvoer naar India.",
+                "India en China betalen belasting aan Rome.",
+                "De Romeinse vrouwen werken in de handel met China."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Er vloeit veel Romeins geld naar landen buiten het rijk om luxegoederen te kopen. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Plinius schrijft 'onze luxe en onze vrouwen'. Welke uitspraak past daarbij?",
+              "opties": [
+                "Plinius kijkt als Romeinse man van zijn tijd naar vrouwen: hij is standplaatsgebonden.",
+                "Plinius bewijst dat alleen vrouwen luxe kochten.",
+                "Plinius was een vrouw.",
+                "Dit zinnetje heeft niets met de bron te maken."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Plinius kijkt als Romeinse man van zijn tijd naar vrouwen: hij is standplaatsgebonden. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De afbeelding is bron 4. De Monte Testaccio (bron 4) is een [[*materiële|geschreven|mondelinge]] bron. Hij toont dat er [[*enorm veel|bijna geen|alleen in de prehistorie]] olijfolie naar Rome werd ingevoerd. Hij [[*bevestigt|spreekt tegen|heeft niets te maken met]] wat Aristides schrijft.",
+              "uitleg": "Juist: materiële, enorm veel, bevestigt.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/monte-testaccio.webp"
+            },
+            {
+              "type": "tabel",
+              "vraag": "Welk maatschappelijk domein? Kruis aan.",
+              "rijen": [
+                "de keizer zorgt voor vrede binnen het rijk",
+                "schepen voeren graan en olie aan",
+                "de stad Rome deelt gratis graan uit aan de burgers",
+                "rijke handelaars worden rijker, gewone boeren in de provincies niet"
+              ],
+              "antwoord": [
+                "politiek",
+                "economisch",
+                "sociaal",
+                "sociaal"
+              ],
+              "uitleg": "de keizer zorgt voor vrede binnen het rijk: politiek. schepen voeren graan en olie aan: economisch. de stad Rome deelt gratis graan uit aan de burgers: sociaal. rijke handelaars worden rijker, gewone boeren in de provincies niet: sociaal.",
+              "kolommen": [
+                "politiek",
+                "economisch",
+                "sociaal"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke historische redeneerwijze gebruik je als je zegt: 'Omdat er vrede was, kon de handel groeien'?",
+              "opties": [
+                "oorzaak en gevolg benoemen (en verbanden leggen tussen domeinen)",
+                "meerdere perspectieven hanteren",
+                "continuïteit en verandering benoemen",
+                "bewijs gebruiken"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: oorzaak en gevolg benoemen (en verbanden leggen tussen domeinen) Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "De afbeelding is bron 5. Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 2 en bron 4: kwamen er enorm veel goederen naar Rome?",
+                "bron 2 en bron 3: was de handel goed voor Rome?",
+                "bron 2 en bron 6: profiteerde iedereen van de handel?",
+                "bron 5 en bron 6: waren er goede wegen?"
+              ],
+              "antwoord": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen",
+                "spreken elkaar tegen",
+                "bevestigen elkaar"
+              ],
+              "uitleg": "bron 2 en bron 4: kwamen er enorm veel goederen naar Rome?: bevestigen elkaar. bron 2 en bron 3: was de handel goed voor Rome?: spreken elkaar tegen. bron 2 en bron 6: profiteerde iedereen van de handel?: spreken elkaar tegen. bron 5 en bron 6: waren er goede wegen?: bevestigen elkaar. (Foto: Fernando de Gorocica, CC BY-SA 4.0, Wikimedia Commons.)",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ],
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/via-appia-1.webp"
+            },
+            {
+              "type": "open",
+              "vraag": "Aristides (bron 2) zegt dat alle rijkdom van de wereld naar Rome stroomt. Bevestigt of nuanceert bron 6 dat beeld? Gebruik minstens twee andere bronnen. (6 punten)",
+              "antwoord": "Bron 6 bevestigt én nuanceert bron 2. Bevestigt: de handel groeide sterk door vrede, wegen en één munt; de kaart (bron 1) en de Monte Testaccio (bron 4) tonen een enorme invoer naar Rome. Nuanceert: veel graan was belasting van de provincies, de winst ging naar een kleine groep (bron 6); Plinius (bron 3) zegt dat er ook veel geld wegvloeit naar India en China. Aristides hield een lofrede voor de keizer: hij overdrijft (betrouwbaarheid).",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • Bron 6 bevestigt én nuanceert bron 2. (1 punt) • Bevestigt: de handel groeide sterk door vrede, wegen en één munt; de kaart (bron 1) en de Monte Testaccio (bron 4) tonen een enorme invoer naar Rome. (2 punten) • Nuanceert: veel graan was belasting van de provincies, de winst ging naar een kleine groep (bron 6); Plinius (bron 3) zegt dat er ook veel geld wegvloeit naar India en China. (2 punten) • Aristides hield een lofrede voor de keizer: hij overdrijft (betrouwbaarheid). (1 punt)"
+            }
+          ]
+        },
+        {
+          "casus": "Historische vraag: Was de neanderthaler een domme holbewoner?\n\nDe neanderthaler (Homo neanderthalensis) leefde van ± 400 000 tot ± 40 000 jaar geleden in Europa en het Midden-Oosten. Hij is genoemd naar het Neandertal in Duitsland, waar in 1856 beenderen werden gevonden. Lange tijd zag men hem als een dom, lomp en aapachtig wezen. Is dat beeld juist?\n\nBron 1. Tekening van de Tsjechische kunstenaar František Kupka in een Frans tijdschrift, 1909. Ze werd gemaakt op basis van het skelet dat in 1908 gevonden werd in La Chapelle-aux-Saints (Frankrijk).\n“(Beschrijving van de tekening.) Een gebogen, zwaar behaarde figuur staat voor een grot. Hij heeft een grote, platte neus, een laag voorhoofd en wenkbrauwbogen die ver uitsteken. Zijn armen hangen lang naar beneden, zijn knieën zijn gebogen en hij houdt een knots en een grote steen vast. Zijn gezicht kijkt dreigend. De figuur lijkt eerder op een gorilla dan op een mens.”\n\nBron 2. Marcellin Boule, Franse wetenschapper, onderzocht het skelet van La Chapelle-aux-Saints en schreef er tussen 1911 en 1913 een groot boek over. Samenvatting van zijn besluiten.\n“De neanderthaler liep niet helemaal rechtop: zijn knieën stonden altijd wat gebogen, zijn rug was krom en zijn hoofd stak naar voren. Zijn grote teen stond wat apart, zoals bij een aap. Zijn hersenen waren grof gebouwd, en hij kon waarschijnlijk niet goed spreken of nadenken. Hij was een wezen met een brutaal uiterlijk, dat vooral aan eten en overleven dacht, en hij is geen voorouder van de moderne mens.”\n\nBron 3. William Straus en Alexander Cave, twee anatomen, onderzochten in 1957 opnieuw het skelet van La Chapelle-aux-Saints. Samenvatting.\n“Het skelet van La Chapelle was van een oude man, die leed aan zware artrose, een ziekte van de gewrichten en de rug. Hij had ook bijna geen tanden meer. Een gezonde neanderthaler liep even rechtop als wij. Als je hem een bad zou geven, een pak zou aantrekken en in de metro van New York zou zetten, zou hij waarschijnlijk niet meer opvallen dan veel andere reizigers.”\n\nBron 4. Overzicht van archeologische vondsten, uit een handboek geschiedenis van nu.\n“Neanderthalers maakten verfijnde stenen werktuigen. Ze maakten lijm uit berkenschors om stenen punten aan houten speren vast te maken: daarvoor moet je de schors heel nauwkeurig verhitten. Ze beheersten het vuur. In Krapina (Kroatië) vond men sieraden van arendsklauwen van ± 130 000 jaar oud. In de Shanidargrot (Irak) begroeven ze hun doden, en een man met een verlamde arm was jarenlang verzorgd door zijn groep. Hun hersenen waren gemiddeld even groot als de onze, of zelfs iets groter.”\n\nBron 5. DNA-onderzoek door de Zweedse wetenschapper Svante Pääbo en zijn team, 2010. In 2022 kreeg hij hiervoor de Nobelprijs. Samenvatting.\n“In het DNA van mensen van wie de voorouders buiten Afrika leefden, zit ongeveer 1 tot 2 procent DNA van de neanderthaler. Dat betekent dat Homo sapiens en neanderthalers samen kinderen hebben gekregen. Een stukje neanderthaler leeft dus vandaag nog in de meeste mensen voort.”\n\nBron 6. Moderne reconstructie van een neanderthaler, gemaakt door wetenschappers en kunstenaars op basis van een echte schedel en het DNA-onderzoek. (De afbeelding staat bij de vraag over deze bron.)",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "De tekening van Kupka (bron 1) is gemaakt in [[*1909|40 000 jaar geleden|2010]]. Ze is gebaseerd op [[*het skelet van La Chapelle|een foto van een neanderthaler|DNA-onderzoek]]. Kupka was [[*een kunstenaar|een neanderthaler|een DNA-onderzoeker]].",
+              "uitleg": "Juist: 1909, het skelet van La Chapelle, een kunstenaar."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom ziet de neanderthaler er in bron 1 uit als een aap?",
+              "opties": [
+                "Kupka volgde de ideeën van wetenschappers uit zijn tijd, zoals Boule, die dachten dat de neanderthaler primitief en dom was.",
+                "Kupka had een neanderthaler gezien in een dierentuin.",
+                "Kupka baseerde zich op het DNA-onderzoek.",
+                "Neanderthalers waren in het echt behaard zoals gorilla's."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Kupka volgde de ideeën van wetenschappers uit zijn tijd, zoals Boule, die dachten dat de neanderthaler primitief en dom was. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Bron 3 toont dat het skelet van La Chapelle van een oude, zieke man was. Wat betekent dat voor bron 2?",
+              "opties": [
+                "Boule baseerde zijn besluiten op één ziek skelet; zijn beeld is dus niet betrouwbaar voor alle neanderthalers.",
+                "Boule had gelijk: alle neanderthalers waren oud.",
+                "Bron 3 bevestigt alles wat Boule schreef.",
+                "Bron 3 gaat over een ander skelet en is dus niet bruikbaar."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Boule baseerde zijn besluiten op één ziek skelet; zijn beeld is dus niet betrouwbaar voor alle neanderthalers. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Is dit een deel van de mythe (het oude, foute beeld) of iets wat het onderzoek aantoont? Kruis aan.",
+              "rijen": [
+                "neanderthalers liepen met gebogen knieën",
+                "neanderthalers maakten sieraden en lijm",
+                "neanderthalers begroeven hun doden",
+                "neanderthalers konden niet nadenken",
+                "neanderthalers kregen kinderen met Homo sapiens"
+              ],
+              "antwoord": [
+                "mythe",
+                "onderzoek toont aan",
+                "onderzoek toont aan",
+                "mythe",
+                "onderzoek toont aan"
+              ],
+              "uitleg": "neanderthalers liepen met gebogen knieën: mythe. neanderthalers maakten sieraden en lijm: onderzoek toont aan. neanderthalers begroeven hun doden: onderzoek toont aan. neanderthalers konden niet nadenken: mythe. neanderthalers kregen kinderen met Homo sapiens: onderzoek toont aan.",
+              "kolommen": [
+                "mythe",
+                "onderzoek toont aan"
+              ]
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Het verschil tussen bron 2 en bron 4 toont het verschil tussen het [[*verleden|heden|toekomst]] en de geschiedenis. Het verleden [[*verandert niet|verandert elke dag|bestaat niet]], maar ons beeld ervan [[*kan veranderen|blijft altijd gelijk|wordt altijd slechter]] wanneer er nieuwe bronnen gevonden worden.",
+              "uitleg": "Juist: verleden, verandert niet, kan veranderen."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom wilden veel Europeanen rond 1900 graag geloven dat de neanderthaler dom en lomp was?",
+              "opties": [
+                "Ze zagen zichzelf als het hoogtepunt van de vooruitgang, en een domme voorganger paste in dat verhaal.",
+                "Ze hadden het DNA van de neanderthaler al onderzocht.",
+                "Neanderthalers leefden toen nog in Frankrijk.",
+                "Ze wilden de neanderthaler beroemd maken als kunstenaar."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Ze zagen zichzelf als het hoogtepunt van de vooruitgang, en een domme voorganger paste in dat verhaal. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Welke bron is primair en welke is secundair voor het leven van de neanderthaler? Kruis aan.",
+              "rijen": [
+                "de arendsklauwen uit Krapina",
+                "de tekening van Kupka (1909)",
+                "het skelet van La Chapelle",
+                "de moderne reconstructie"
+              ],
+              "antwoord": [
+                "primair",
+                "secundair",
+                "primair",
+                "secundair"
+              ],
+              "uitleg": "de arendsklauwen uit Krapina: primair. de tekening van Kupka (1909): secundair. het skelet van La Chapelle: primair. de moderne reconstructie: secundair.",
+              "kolommen": [
+                "primair",
+                "secundair"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke historische redeneerwijze gebruik je vooral in dit dossier?",
+              "opties": [
+                "bewijs gebruiken: nieuwe vondsten tonen dat het oude beeld niet klopt",
+                "oorzaak en gevolg: de neanderthaler stierf uit door de Romeinen",
+                "continuïteit: het beeld van de neanderthaler is nooit veranderd",
+                "chronologie: de neanderthaler leefde na de Romeinen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: bewijs gebruiken: nieuwe vondsten tonen dat het oude beeld niet klopt Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "De afbeelding is bron 6. Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 1 en bron 2: zag de neanderthaler eruit als een aap?",
+                "bron 2 en bron 3: liep de neanderthaler krom?",
+                "bron 4 en bron 6: was de neanderthaler een denkend mens?",
+                "bron 2 en bron 5: is de neanderthaler een voorouder van ons?"
+              ],
+              "antwoord": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen",
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ],
+              "uitleg": "bron 1 en bron 2: zag de neanderthaler eruit als een aap?: bevestigen elkaar. bron 2 en bron 3: liep de neanderthaler krom?: spreken elkaar tegen. bron 4 en bron 6: was de neanderthaler een denkend mens?: bevestigen elkaar. bron 2 en bron 5: is de neanderthaler een voorouder van ons?: spreken elkaar tegen.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ],
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/neanderthaler-reconstructie-modern.webp"
+            },
+            {
+              "type": "open",
+              "vraag": "Het populaire beeld van de neanderthaler is dat van een domme, lompe holbewoner (bron 1 en 2). Hoe nuanceren of weerleggen de bronnen 3, 4 en 5 dat beeld? Leg ook uit waarom het beeld kon veranderen. (6 punten)",
+              "antwoord": "De bronnen weerleggen het oude beeld grotendeels. Bron 3: het skelet was van een oude, zieke man; gezonde neanderthalers liepen rechtop. Bron 4: werktuigen, lijm, vuur, sieraden, begrafenissen, zorg voor zieken, grote hersenen: ze waren slim en sociaal. Bron 5: ze kregen kinderen met Homo sapiens; ze waren dus niet zo anders dan wij. Het beeld veranderde door nieuwe bronnen en nieuwe technieken (DNA); het oude beeld kwam uit de standplaatsgebondenheid van rond 1900 (mythevorming).",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • De bronnen weerleggen het oude beeld grotendeels. (1 punt) • Bron 3: het skelet was van een oude, zieke man; gezonde neanderthalers liepen rechtop. (1 punt) • Bron 4: werktuigen, lijm, vuur, sieraden, begrafenissen, zorg voor zieken, grote hersenen: ze waren slim en sociaal. (2 punten) • Bron 5: ze kregen kinderen met Homo sapiens; ze waren dus niet zo anders dan wij. (1 punt) • Het beeld veranderde door nieuwe bronnen en nieuwe technieken (DNA); het oude beeld kwam uit de standplaatsgebondenheid van rond 1900 (mythevorming). (1 punt)"
+            }
+          ]
+        },
+        {
+          "casus": "Historische vraag: Hoe slim was de neanderthaler?\n\nOver de neanderthaler bestaan veel meningen: in podcasts, boeken, musea en wetenschappelijke tijdschriften. Niet al die bronnen zijn even betrouwbaar. In dit dossier vergelijk je zes heel verschillende soorten bronnen over één vraag: hoe slim was de neanderthaler?\n\nBron 1. Fragment uit een populaire podcast over geschiedenis (2023). De presentator is een komiek, geen wetenschapper. Uitgeschreven. Oefenbron: dit fragment is nagemaakt voor deze bundel, maar zulke podcasts bestaan echt.\n“Presentator: \"Kijk, laten we eerlijk zijn: de neanderthaler, dat was gewoon een holbewoner met een knots. Groot, sterk, harig, maar niet veel tussen de oren. Dat zie je toch meteen aan die schedel: zo'n plat voorhoofd en die dikke bult boven de ogen. Die gasten konden niet praten, die gromden wat. En toen wij kwamen, de slimme Homo sapiens, ja, toen was het gedaan met hen. Wij waren gewoon slimmer, punt. Survival of the smartest!\" (gelach) \"Volgende week: waarom de Romeinen eigenlijk niet konden rekenen.\"”\n\nBron 2. Boekenkaft van 'De Neanderthaler. Een verguisde pionier', door de Nederlandse wetenschapsjournalist Theo Holleman (Amsterdam University Press). Op de kaft: twee schedels naast elkaar, die van een neanderthaler en die van een moderne mens. 'Verguisd' betekent: uitgescholden, slecht over gesproken. Nagetekend. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 3. Oude foto van de schedel van een neanderthaler, ± 50 000 jaar oud, gevonden in 1908 in La Chapelle-aux-Saints (Frankrijk). Let op: de hersenpan is lang en groot, het voorhoofd is lager en er is een dikke wenkbrauwboog. (De afbeelding staat bij de vraag over deze bron.)\n\nBron 4. Samenvatting van een artikel in het wetenschappelijke tijdschrift Science (februari 2018), door een internationaal team onder leiding van Dirk Hoffmann. De onderzoekers maten de ouderdom van rode verf op grotwanden in drie Spaanse grotten (La Pasiega, Maltravieso en Ardales). Vrij vertaald.\n“Met een nieuwe meetmethode bepaalden we de ouderdom van een dun kalklaagje dat over de verf gegroeid is. De verf moet dus ouder zijn dan dat laagje. Een rode lijn, een handafdruk en rode vlakken zijn minstens 64 000 jaar oud. Dat is ruim 20 000 jaar vóór de moderne mens (Homo sapiens) in Europa aankwam. De makers moeten dus neanderthalers geweest zijn. Wie zulke tekens maakt, denkt in symbolen: een teken staat voor iets anders. Lange tijd dacht men dat alleen de moderne mens dat kon. Onze resultaten tonen dat de neanderthaler ook symbolisch kon denken.”\n\nBron 5. William King, Iers geoloog, in een wetenschappelijk artikel uit 1864. Hij gaf de neanderthaler zijn wetenschappelijke naam, Homo neanderthalensis. Hij had alleen een schedeldak en enkele beenderen uit het Neandertal (gevonden in 1856) bestudeerd. Vrij vertaald.\n“De gedachten en verlangens die ooit in dit hoofd woonden, stegen nooit uit boven die van een dier. Deze schedel lijkt zo sterk op die van een chimpansee, dat ik geneigd ben te denken dat dit wezen niet kon nadenken over zichzelf, en geen idee had van een god.”\n\nBron 6. Tabel uit een handboek geschiedenis van nu. Gemiddelde grootte van de hersenen (inhoud van de hersenpan), in kubieke centimeter (cm³).\n“Australopithecus: ± 450 cm³ — Homo habilis: ± 600 cm³ — Homo erectus: ± 900 cm³ — neanderthaler: ± 1500 cm³ — moderne mens (Homo sapiens): ± 1350 cm³. Opmerking van de auteurs: grotere hersenen betekenen niet automatisch dat je slimmer bent. Het hangt er ook van af hoe de hersenen gebouwd zijn en waarvoor ze gebruikt worden.”",
+          "vragen": [
+            {
+              "type": "tabel",
+              "vraag": "Welke soort bron is het? Kruis aan.",
+              "rijen": [
+                "bron 1: het podcastfragment",
+                "bron 2: de boekenkaft",
+                "bron 3: de schedel zelf",
+                "bron 4: het artikel in Science"
+              ],
+              "antwoord": [
+                "mondelinge bron",
+                "beeldbron",
+                "materiële bron",
+                "tekstbron"
+              ],
+              "uitleg": "bron 1: het podcastfragment: mondelinge bron. bron 2: de boekenkaft: beeldbron. bron 3: de schedel zelf: materiële bron. bron 4: het artikel in Science: tekstbron.",
+              "kolommen": [
+                "tekstbron",
+                "beeldbron",
+                "materiële bron",
+                "mondelinge bron"
+              ]
+            },
+            {
+              "type": "tabel",
+              "vraag": "Is de bron primair of secundair voor het leven van de neanderthaler? Kruis aan.",
+              "rijen": [
+                "de schedel (bron 3)",
+                "de rode verf op de grotwand (onderzocht in bron 4)",
+                "het podcastfragment (bron 1)",
+                "de tabel uit het handboek (bron 6)"
+              ],
+              "antwoord": [
+                "primair",
+                "primair",
+                "secundair",
+                "secundair"
+              ],
+              "uitleg": "de schedel (bron 3): primair. de rode verf op de grotwand (onderzocht in bron 4): primair. het podcastfragment (bron 1): secundair. de tabel uit het handboek (bron 6): secundair.",
+              "kolommen": [
+                "primair",
+                "secundair"
+              ]
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De maker van bron 1 is [[*een komiek|een archeoloog|een neanderthaler]]. Hij wil vooral [[*zijn publiek laten lachen|wetenschappelijk bewijs geven|een museum verdedigen]]. Daarom is bron 1 [[*weinig betrouwbaar|heel betrouwbaar|een primaire bron]] om te weten hoe slim de neanderthaler was.",
+              "uitleg": "Juist: een komiek, zijn publiek laten lachen, weinig betrouwbaar."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De afbeelding is bron 2. Op de boekenkaft (bron 2) noemt de schrijver de neanderthaler 'een verguisde pionier'. Wat wil hij daarmee zeggen?",
+              "opties": [
+                "Er werd lang slecht over de neanderthaler gesproken, maar eigenlijk was hij een vernieuwer.",
+                "De neanderthaler was de eerste mens die naar Amerika trok.",
+                "De neanderthaler was een dom en gevaarlijk wezen.",
+                "De schrijver vindt dat neanderthalers nooit bestaan hebben."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Er werd lang slecht over de neanderthaler gesproken, maar eigenlijk was hij een vernieuwer. Kijk altijd wie de bron maakte, wanneer en waarom.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-dossier-boekenkaft.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De afbeelding is bron 2. Waarom staan op de boekenkaft (bron 2) twee schedels naast elkaar?",
+              "opties": [
+                "Om de lezer te laten vergelijken: de neanderthaler lijkt meer op ons dan je denkt.",
+                "Omdat het boek over tweelingen gaat.",
+                "Om te tonen dat de neanderthaler een aap was.",
+                "Omdat de kunstenaar geen andere foto had."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Om de lezer te laten vergelijken: de neanderthaler lijkt meer op ons dan je denkt. Kijk altijd wie de bron maakte, wanneer en waarom.",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/kaart-dossier-boekenkaft.webp"
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "De afbeelding is bron 3. De schedel (bron 3) is een [[*materiële|geschreven|mondelinge]] bron. Je kunt eraan zien dat de neanderthaler [[*grote hersenen|kleine hersenen|geen tanden]] had. Of hij slim was, kun je [[*niet zeker afleiden|wel zeker afleiden|afleiden uit de kleur]] uit alleen een schedel.",
+              "uitleg": "Juist: materiële, grote hersenen, niet zeker afleiden. (Foto: Wellcome Collection, CC BY 4.0, Wikimedia Commons.)",
+              "afbeelding_url": "/examenvormen/geschiedenis-spark-examenstijl/neanderthaler-schedel.webp"
+            },
+            {
+              "type": "keuzelijst",
+              "vraag": "Bron 4 verscheen in [[*een wetenschappelijk tijdschrift|een krant voor kinderen|een podcast]]. De verf is minstens [[*64 000|6400|640]] jaar oud. Toen leefde in Europa [[*alleen de neanderthaler|alleen de Homo sapiens|geen enkele mens]]. Daarom besluiten de onderzoekers dat neanderthalers [[*symbolisch konden denken|niet konden tekenen|uit Spanje kwamen]].",
+              "uitleg": "Juist: een wetenschappelijk tijdschrift, 64 000, alleen de neanderthaler, symbolisch konden denken."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "William King (bron 5) noemde de neanderthaler in 1864 een wezen dat 'niet kon nadenken'. Waarom is zijn besluit weinig betrouwbaar?",
+              "opties": [
+                "Hij had maar een paar beenderen en kende de werktuigen, verf en graven van later onderzoek nog niet.",
+                "Hij leefde zelf in de prehistorie.",
+                "Hij was een komiek, net als de maker van bron 1.",
+                "Hij schreef in een taal die niemand kon lezen."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Hij had maar een paar beenderen en kende de werktuigen, verf en graven van later onderzoek nog niet. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Bron 6 toont dat de hersenen van de neanderthaler groter waren dan de onze. Welk besluit is juist?",
+              "opties": [
+                "Dat spreekt het beeld van de domme neanderthaler tegen, maar het bewijst niet dat hij slimmer was dan wij.",
+                "Dat bewijst dat de neanderthaler slimmer was dan wij.",
+                "Dat bewijst dat de neanderthaler dom was.",
+                "De grootte van de hersenen zegt helemaal niets."
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: Dat spreekt het beeld van de domme neanderthaler tegen, maar het bewijst niet dat hij slimmer was dan wij. Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Uit welke bron kun je dit afleiden? Kruis aan.",
+              "rijen": [
+                "In de 19de eeuw dachten wetenschappers dat de neanderthaler op een aap leek.",
+                "Over de neanderthaler worden vandaag nog grappen gemaakt.",
+                "Neanderthalers maakten tekens met verf, nog voor de moderne mens in Europa was.",
+                "De hersenen van de homo erectus waren kleiner dan die van de neanderthaler."
+              ],
+              "antwoord": [
+                "bron 5",
+                "bron 1",
+                "bron 4",
+                "bron 6"
+              ],
+              "uitleg": "In de 19de eeuw dachten wetenschappers dat de neanderthaler op een aap leek.: bron 5. Over de neanderthaler worden vandaag nog grappen gemaakt.: bron 1. Neanderthalers maakten tekens met verf, nog voor de moderne mens in Europa was.: bron 4. De hersenen van de homo erectus waren kleiner dan die van de neanderthaler.: bron 6.",
+              "kolommen": [
+                "bron 1",
+                "bron 4",
+                "bron 5",
+                "bron 6"
+              ]
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "In 1864 zag men de neanderthaler als een dom dier (bron 5); vandaag spreken onderzoekers van symbolisch denken (bron 4). Welke historische redeneerwijze gebruik je als je dat uitlegt?",
+              "opties": [
+                "continuïteit en verandering benoemen: het beeld van de neanderthaler veranderde door nieuw onderzoek",
+                "oorzaak en gevolg: de neanderthaler werd slimmer tussen 1864 en 2018",
+                "chronologisch ordenen van de grotten",
+                "meerdere perspectieven: Spanjaarden tegenover Ieren"
+              ],
+              "antwoord": 0,
+              "uitleg": "Juist: continuïteit en verandering benoemen: het beeld van de neanderthaler veranderde door nieuw onderzoek Kijk altijd wie de bron maakte, wanneer en waarom."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Vergelijk de bronnen twee aan twee. Bevestigen ze elkaar of spreken ze elkaar tegen over dit punt?",
+              "rijen": [
+                "bron 1 en bron 5: was de neanderthaler dom?",
+                "bron 1 en bron 4: kon de neanderthaler nadenken?",
+                "bron 2 en bron 4: werd de neanderthaler onderschat?",
+                "bron 5 en bron 6: had de neanderthaler een klein, apenachtig brein?"
+              ],
+              "antwoord": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen",
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ],
+              "uitleg": "bron 1 en bron 5: was de neanderthaler dom?: bevestigen elkaar. bron 1 en bron 4: kon de neanderthaler nadenken?: spreken elkaar tegen. bron 2 en bron 4: werd de neanderthaler onderschat?: bevestigen elkaar. bron 5 en bron 6: had de neanderthaler een klein, apenachtig brein?: spreken elkaar tegen.",
+              "kolommen": [
+                "bevestigen elkaar",
+                "spreken elkaar tegen"
+              ]
+            },
+            {
+              "type": "open",
+              "vraag": "De presentator van de podcast (bron 1) zegt dat de neanderthaler 'niet veel tussen de oren' had. Bevestigen of nuanceren de andere bronnen die bewering? Gebruik minstens twee bronnen en zeg ook iets over de betrouwbaarheid van bron 1 en bron 5. (6 punten)",
+              "antwoord": "De andere bronnen nuanceren (spreken tegen) bron 1: de neanderthaler was geen domme holbewoner. Argument: neanderthalers maakten al 64 000 jaar geleden tekens met verf en dachten dus in symbolen (bron 4). Argument: hun hersenen waren even groot of groter dan de onze (bron 3 en 6), en de boekenkaft spreekt van een 'verguisde pionier' (bron 2). Of: bron 5 bevestigt bron 1 wel, maar is oud en gebaseerd op weinig beenderen. Betrouwbaarheid: bron 1 is een komiek die wil amuseren en geen bewijs geeft; bron 5 is 160 jaar oud en kende het latere onderzoek niet. Bron 4 is wetenschappelijk onderzoek en het meest betrouwbaar.",
+              "opties": [
+                "Bevestigen of nuanceren: ...",
+                "Argument 1 (bron ...): ...",
+                "Argument 2 (bron ...): ...",
+                "Betrouwbaarheid / waarom schrijft de maker zo: ..."
+              ],
+              "uitleg": "Zo verdeel je de punten: • De andere bronnen nuanceren (spreken tegen) bron 1: de neanderthaler was geen domme holbewoner. (1 punt) • Argument: neanderthalers maakten al 64 000 jaar geleden tekens met verf en dachten dus in symbolen (bron 4). (2 punten) • Argument: hun hersenen waren even groot of groter dan de onze (bron 3 en 6), en de boekenkaft spreekt van een 'verguisde pionier' (bron 2). Of: bron 5 bevestigt bron 1 wel, maar is oud en gebaseerd op weinig beenderen. (2 punten) • Betrouwbaarheid: bron 1 is een komiek die wil amuseren en geen bewijs geeft; bron 5 is 160 jaar oud en kende het latere onderzoek niet. Bron 4 is wetenschappelijk onderzoek en het meest betrouwbaar. (1 punt)"
             }
           ]
         }
