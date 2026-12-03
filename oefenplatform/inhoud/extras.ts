@@ -123,6 +123,7 @@ export type Spel = {
 export const spellen: Spel[] = [
   { slug: "begrippenarena", icoon: "🏛️", titel: "Begrippenarena Geschiedenis" },
   { slug: "oefenexamen-geschiedenis", icoon: "📜", titel: "Oefenexamen Geschiedenis" },
+  { slug: "oefenexamen-geschiedenis-examenstijl", icoon: "🏛️", titel: "Oefenexamen Geschiedenis zoals op de examencomputer" },
   { slug: "woordenarena-engels", icoon: "💂", titel: "Woordenarena Engels" },
   { slug: "begrippenarena-natuur", icoon: "🔬", titel: "Begrippenarena Natuurwetenschappen" },
   { slug: "begrippenarena-wiskunde", icoon: "📐", titel: "Begrippenarena Wiskunde" },
@@ -279,6 +280,13 @@ export const spelKaarten: SpelKaart[] = [
     niveau: "✨ Spark · 1ste graad (1ste en 2de middelbaar)",
     niveauInSpel: "spark",
     tekst: `De wiskundewoorden van de 1ste graad. ${zesSpellen}`,
+  },
+  {
+    spel: "oefenexamen-geschiedenis-examenstijl",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar",
+    tekst:
+      "Een volledig oefenexamen van 90 minuten in twee versies, opgebouwd zoals het examen geschiedenis van de Examencommissie: lange teksten en bronnen op een eigen pagina, keuzelijsten in zinnen, slepen naar de juiste plaats, bronnen met elkaar vergelijken en één open vraag. Na het indienen zie je je punten per onderdeel en het juiste antwoord bij elke vraag.",
   },
   {
     spel: "oefenexamen-geschiedenis",

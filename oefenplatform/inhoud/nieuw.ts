@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "3 december 2026",
+    titel: "Nieuw: oefenexamen geschiedenis zoals op de examencomputer",
+    tekst:
+      "Bij de educatieve spellen staat een tweede oefenexamen geschiedenis voor Spark, in twee versies. Het werkt zoals het echte examen van de Examencommissie: lange teksten en bronnen op een eigen pagina, woorden kiezen uit een keuzelijst, kaartjes slepen, bronnen met elkaar vergelijken en één open vraag. Na het indienen zie je je punten per onderdeel en kun je elke vraag nakijken.",
+    link: { tekst: "Naar het oefenexamen", href: "/extras/oefenexamen-geschiedenis-examenstijl" },
+  },
+  {
+    datum: "3 december 2026",
     titel: "Nieuw: oefenexamen geschiedenis Spark",
     tekst:
       "Bij de educatieve spellen staat een groot oefenexamen geschiedenis voor Spark, met grote knoppen voor de tablet. Je oefent met echte foto's, de tijdlijn met de scharnierpunten en alle hoofdstukken van de prehistorie tot Rome. Na elke vraag zie je meteen het juiste antwoord.",
