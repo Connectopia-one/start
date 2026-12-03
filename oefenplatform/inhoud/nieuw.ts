@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "3 december 2026",
+    titel: "Geschiedenis Boost: vier nieuwe hoofdstukken in de stijl van het echte examen",
+    tekst:
+      "Voor Boost (middeleeuwen en vroegmoderne tijd) staan er vier nieuwe hoofdstukken klaar, zoals het examen van de Examencommissie het vraagt. Kaarten lezen: van het rijk van Karel de Grote en de kruistochten tot de ontdekkingsreizen en de Nederlanden in 1648. Bronnen vergelijken: negen dossiers met lange bronnen over één historische vraag, telkens met de vraag of bronnen elkaar bevestigen of tegenspreken, en één open vraag. Kunst en beeldvorming: schilderijen, gebouwen en prenten interpreteren (onderwerp, doelpubliek, bedoeling). Tijd, betekenis en vergelijken: hoe kijken we vandaag naar het verleden? Bij de bundels van geschiedenis Boost vind je er ook stappenplannen, een uitgebreide tijdlijn en een oefenexamen in twee versies bij.",
+    opVraag: true,
+  },
+  {
+    datum: "3 december 2026",
     titel: "Geschiedenis Spark: bronnen vergelijken met lange bronnen, zoals op het examen",
     tekst:
       "Het hoofdstuk Examenstijl — Bronnen vergelijken is helemaal vernieuwd. Je krijgt nu negen bronnendossiers met elk zes lange bronnen over één historische vraag: teksten van schrijvers uit de oudheid, een podcastfragment, een boekenkaft, foto's, kaarten en tabellen. Daarna beantwoord je vragen over die bronnen: bevestigen ze elkaar of spreken ze elkaar tegen, uit welke bron kun je iets afleiden, hoe betrouwbaar is een bron, en één open vraag. Bij Kaarten lezen kwamen er ook vragen bij over wat je wel en niet kunt afleiden uit de kaarten van de eerste mensen.",
