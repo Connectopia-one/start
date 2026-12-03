@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "3 december 2026",
+    titel: "Nieuw: oefenexamen geschiedenis Spark",
+    tekst:
+      "Bij de educatieve spellen staat een groot oefenexamen geschiedenis voor Spark, met grote knoppen voor de tablet. Je oefent met echte foto's, de tijdlijn met de scharnierpunten en alle hoofdstukken van de prehistorie tot Rome. Na elke vraag zie je meteen het juiste antwoord.",
+    link: { tekst: "Naar het oefenexamen", href: "/extras/oefenexamen-geschiedenis" },
+  },
+  {
     datum: "2 december 2026",
     titel: "Ontbrekende tekeningen terug bij de pittige vragen",
     tekst:
