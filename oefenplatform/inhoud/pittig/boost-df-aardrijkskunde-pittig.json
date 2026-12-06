@@ -500,10 +500,10 @@
           "afbeelding_url": "/examenvormen/aardrijkskunde-boost/land-dichtheid.svg",
           "zones": [
             [
-              42.0,
-              64.1,
-              14.0,
-              21.9
+              41.0,
+              62.5,
+              28.0,
+              25.0
             ]
           ],
           "uitleg": "F heeft de donkerste kleur: meer dan 300 inwoners per km², rond de riviermonding."
@@ -514,10 +514,10 @@
           "afbeelding_url": "/examenvormen/aardrijkskunde-boost/land-dichtheid.svg",
           "zones": [
             [
-              19.0,
+              13.5,
               14.8,
-              14.0,
-              21.9
+              26.5,
+              21.1
             ]
           ],
           "uitleg": "A ligt in de bergen, minder dan 10 inwoners per km², en de rivier stroomt niet door A."
@@ -554,7 +554,8 @@
                 false,
                 true
               ],
-              "uitleg": "Een gemiddelde zegt niets over de spreiding."
+              "uitleg": "Een gemiddelde zegt niets over de spreiding. De delta ligt in streek F, waar de rivier in zee uitmondt.",
+              "afbeelding_url": "/examenvormen/aardrijkskunde-boost/land-dichtheid.svg"
             }
           ]
         },
@@ -768,15 +769,15 @@
           "afbeelding_url": "/examenvormen/aardrijkskunde-boost/land-dichtheid.svg",
           "zones": [
             [
-              20.0,
-              40.6,
-              14.0,
-              21.9
+              15.0,
+              39.1,
+              25.0,
+              23.4
             ],
             [
-              21.0,
+              17.0,
               65.6,
-              14.0,
+              23.0,
               21.9
             ]
           ],

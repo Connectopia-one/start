@@ -32,7 +32,17 @@ for i, tt in enumerate(["minder dan 10", "10 tot 100", "100 tot 300", "meer dan 
     LAND.rect(760, 130 + i * 40, 30, 26, KLEUR[i], DONKER, 2, 1)
     LAND.tekst(800, 149 + i * 40, tt, 15, "start")
 U = "land-dichtheid.svg"
-Z = {t: Prent.rond(lx - 60 if t in "DF" else lx, ly, 70) for t, (d, k, (lx, ly)) in STREKEN.items()}
+# Klikvak = de hele streek (de grootste rechthoek binnen de schuine randen), niet
+# enkel een cirkel rond de letter: wie naast de rivier in F klikt, zit ook in F
+# (melding 6 december 2026).
+Z = {
+    "A": Prent.zone(135, 95, 265, 135),
+    "B": Prent.zone(420, 95, 270, 125),
+    "C": Prent.zone(150, 250, 250, 150),
+    "D": Prent.zone(410, 230, 280, 160),
+    "E": Prent.zone(170, 420, 230, 140),
+    "F": Prent.zone(410, 400, 280, 160),
+}
 
 ALG = [
     klik("Klik op de streek met de hoogste bevolkingsdichtheid.", U, [Z["F"]],
@@ -44,9 +54,9 @@ ALG = [
             "4 800 000 / 60 000 = 80 inwoners per km²."),
         inv("Hoe groot is de bevolkingsdichtheid van streek F?", ["360"],
             "1 800 000 / 5000 = 360 inwoners per km²; dat past bij de klasse 'meer dan 300'."),
-        tabel("Klopt dit over Veldaria?",
+        met_prent(U, tabel("Klopt dit over Veldaria?",
               [("Het gemiddelde van het land verbergt grote verschillen tussen de streken.", J), ("In elke streek wonen ongeveer 80 mensen per km².", F), ("De delta trekt veel mensen aan door water en vruchtbare grond.", J)],
-              "Een gemiddelde zegt niets over de spreiding."),
+              "Een gemiddelde zegt niets over de spreiding. De delta ligt in streek F, waar de rivier in zee uitmondt.")),
     ]),
     sorteer("Maakt deze factor een gebied eerder dicht- of dunbevolkt?", ["eerder dichtbevolkt", "eerder dunbevolkt"],
             [("een vruchtbare delta", "eerder dichtbevolkt"), ("een woestijnklimaat", "eerder dunbevolkt"), ("een hooggebergte", "eerder dunbevolkt"), ("een vlakke kustvlakte met havens", "eerder dichtbevolkt"), ("bevroren bodem een groot deel van het jaar", "eerder dunbevolkt")],

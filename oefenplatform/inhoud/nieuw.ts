@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "6 december 2026",
+    titel: "Kaart van Veldaria: klikken werkt nu op de hele streek",
+    tekst:
+      "Bij de pittige vragen van aardrijkskunde in Boost over het verzonnen land Veldaria moest je dicht bij de letter klikken om juist te zijn. Nu telt een klik overal in de streek. De vraag over de delta toont voortaan ook de kaart, zodat je ziet waar de rivier in zee uitmondt.",
+    opVraag: true,
+  },
+  {
     datum: "3 december 2026",
     titel: "Geschiedenis Boost: vier nieuwe hoofdstukken in de stijl van het echte examen",
     tekst:
