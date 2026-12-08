@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Header } from "@/components/Header";
 import { getSessionProfile } from "@/lib/auth";
-import { extrasTekst, spellen, vindSpel } from "@/inhoud/extras";
+import { extrasTekst, groepVanSpel, spellen, vindSpel } from "@/inhoud/extras";
 
 export function generateStaticParams() {
   return spellen.map((spel) => ({ spel: spel.slug }));
@@ -35,9 +35,9 @@ export default async function SpelPage({
 
   const session = await getSessionProfile();
   /* ?niveau=spark laat een begrippenarena meteen op dat niveau openen
-     (Kim, 9 november 2026). Enkel letters, dan kan er niets geks mee. */
+     (Kim, 9 november 2026). Enkel letters, - en _, dan kan er niets geks mee. */
   const niveau = (await searchParams).niveau;
-  const veilig = niveau && /^[a-z-]+$/.test(niveau) ? niveau : null;
+  const veilig = niveau && /^[a-z_-]+$/.test(niveau) ? niveau : null;
   const bron = `/spellen/${spel.slug}.html${veilig ? `?niveau=${veilig}` : ""}`;
 
   return (
@@ -45,7 +45,7 @@ export default async function SpelPage({
       <Header naam={session?.profile?.full_name} rol={session?.profile?.role} />
       <main className="flex w-full flex-1 flex-col">
         <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-3 px-6 py-3 text-sm">
-          <Link href="/extras/spellen" className="text-forest-dark hover:underline">
+          <Link href={`/extras/spellen/${groepVanSpel(spel.slug)}`} className="text-forest-dark hover:underline">
             &larr; {extrasTekst.terugNaarSpellen}
           </Link>
           <a

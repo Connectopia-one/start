@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "8 december 2026",
+    titel: "De educatieve spellen netjes in vier groepen",
+    tekst:
+      "De pagina met educatieve spellen was een lange lijst geworden. Nu kies je eerst uit vier grote knoppen: begrippen- en woordenarena's, quizzen, spelletjes en de Uitdagingshoek. Bij de arena's staat elk vak nog maar één keer, met een knopje per niveau. Latijn heeft nu ook een eigen rij. De rustige spelletjes, zonder klok, geluid of punten, staan samen onder Spelletjes.",
+    link: { tekst: "Naar de spellen", href: "/extras/spellen" },
+  },
+  {
+    datum: "8 december 2026",
     titel: "Hetzelfde woord twee keer in een zin slepen",
     tekst:
       "Bij een paar sleepvragen moest hetzelfde woord of getal in twee lege vakken, maar je kon het maar één keer gebruiken. Zo kon je bijvoorbeeld 2 H₂ + O₂ → 2 H₂O niet juist invullen. Nu liggen er dan twee kaartjes klaar. Het ging om zes vragen bij chemie, natuurwetenschappen, wiskunde en economie. Ook een vraag over het periodiek systeem is duidelijker geschreven.",

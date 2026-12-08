@@ -65,7 +65,7 @@ export const soorten: {
     icoon: "🎲",
     titel: "Educatieve spellen",
     tekst:
-      "De begrippenarena's, het wiskundespel en meer. Alleen, met het gezin of met de hele klas op het digibord.",
+      "Begrippen- en woordenarena's per vak, quizzen, rustige spelletjes en de Uitdagingshoek. Alleen, met het gezin of met de hele klas op het digibord.",
     leeg: "Hier komen binnenkort spellen bij.",
   },
   {
@@ -118,12 +118,15 @@ export type Spel = {
   slug: string;
   icoon: string;
   titel: string;
+  /* Prikkelarm: geen klok, geen geluid, geen punten. Komt onder het kopje
+     "Rustige spelletjes". */
+  rustig?: boolean;
 };
 
 export const spellen: Spel[] = [
   { slug: "begrippenarena", icoon: "🏛️", titel: "Begrippenarena Geschiedenis" },
-  { slug: "oefenexamen-geschiedenis", icoon: "📜", titel: "Oefenexamen Geschiedenis" },
-  { slug: "oefenexamen-geschiedenis-examenstijl", icoon: "🏛️", titel: "Oefenexamen Geschiedenis zoals op de examencomputer" },
+  { slug: "oefenexamen-geschiedenis", icoon: "📜", titel: "Geschiedenisquiz" },
+  { slug: "oefenexamen-geschiedenis-examenstijl", icoon: "🖥️", titel: "Geschiedenisquiz zoals op de examencomputer" },
   { slug: "woordenarena-engels", icoon: "💂", titel: "Woordenarena Engels" },
   { slug: "begrippenarena-natuur", icoon: "🔬", titel: "Begrippenarena Natuurwetenschappen" },
   { slug: "begrippenarena-wiskunde", icoon: "📐", titel: "Begrippenarena Wiskunde" },
@@ -138,10 +141,10 @@ export const spellen: Spel[] = [
   { slug: "wiskunde-dimensie", icoon: "🤖", titel: "De Wiskunde-dimensie" },
   /* Prikkelarme spellen voor het lager (Kim, 9 november 2026): geen klok,
      geen geluid, geen punten, een rustige tip bij een fout. */
-  { slug: "breukenpizza", icoon: "🍕", titel: "Breukenpizza" },
-  { slug: "foutenspeurder", icoon: "🔍", titel: "Foutenspeurder" },
-  { slug: "tijdlijn", icoon: "🕰️", titel: "Tijdlijn leggen" },
-  { slug: "kaartpuzzel", icoon: "🗺️", titel: "Kaartpuzzel" },
+  { slug: "breukenpizza", icoon: "🍕", titel: "Breukenpizza", rustig: true },
+  { slug: "foutenspeurder", icoon: "🔍", titel: "Foutenspeurder", rustig: true },
+  { slug: "tijdlijn", icoon: "🕰️", titel: "Tijdlijn leggen", rustig: true },
+  { slug: "kaartpuzzel", icoon: "🗺️", titel: "Kaartpuzzel", rustig: true },
 ];
 
 /*
@@ -159,6 +162,9 @@ export type SpelKaart = {
   niveau: string;
   niveauInSpel?: string;
   tekst: string;
+  /* Mag weg; wat er op het kleine knopje staat achter de knop met de
+     arena's. Zonder dit maakt de site het zelf uit `niveau`. */
+  knopje?: string;
 };
 
 const zesSpellen =
@@ -286,14 +292,14 @@ export const spelKaarten: SpelKaart[] = [
     school: "middelbaar",
     niveau: "✨ Spark · 1ste en 2de middelbaar",
     tekst:
-      "Een volledig oefenexamen van 90 minuten in twee versies, opgebouwd zoals het examen geschiedenis van de Examencommissie: lange teksten en bronnen op een eigen pagina, keuzelijsten in zinnen, slepen naar de juiste plaats, bronnen met elkaar vergelijken en één open vraag. Na het indienen zie je je punten per onderdeel en het juiste antwoord bij elke vraag.",
+      "Een volledige quiz van 90 minuten in twee versies, opgebouwd zoals het examen geschiedenis van de Examencommissie: lange teksten en bronnen op een eigen pagina, keuzelijsten in zinnen, slepen naar de juiste plaats, bronnen met elkaar vergelijken en één open vraag. Na het indienen zie je je punten per onderdeel en het juiste antwoord bij elke vraag.",
   },
   {
     spel: "oefenexamen-geschiedenis",
     school: "middelbaar",
     niveau: "✨ Spark · 1ste en 2de middelbaar",
     tekst:
-      "Een groot oefenexamen geschiedenis met 138 vragen en echte foto's, ook over de tijdlijn en de scharnierpunten. Kies 50 vragen over alles, een snelle ronde of één hoofdstuk, en oefen op het einde je fouten opnieuw.",
+      "Een grote quiz geschiedenis met 138 vragen en echte foto's, ook over de tijdlijn en de scharnierpunten. Kies 50 vragen over alles, een snelle ronde of één hoofdstuk, en oefen op het einde je fouten opnieuw.",
   },
   {
     spel: "begrippenarena",
@@ -641,6 +647,134 @@ export const spelKaarten: SpelKaart[] = [
     tekst: `Bijna zeventig begrippen, van het hotel van Hilbert en de verjaardagsparadox tot overlevingsbias en het duivenhokprincipe. ${zevenSpellenHoek}`,
   },
 ];
+
+/*
+  De pagina /extras/spellen (Kim, 8 december 2026: "het is nu wat
+  chaotisch"). Bovenaan staan vier grote knoppen, elk met een eigen pagina:
+
+    🏛️ Begrippen- en woordenarena's   /extras/spellen/arenas
+    ❓ Quizzen                          /extras/spellen/quizzen
+    🧩 Spelletjes                       /extras/spellen/spelletjes
+    🔭 Uitdagingshoek                   /extras/spellen/uitdagingshoek
+
+  Welke kaart achter welke knop komt, rekent de site zelf uit: een
+  begrippen- of woordenarena gaat naar de arena's (of naar de Uitdagingshoek
+  als hij voor iedereen is), een spel waarvan de slug met "oefenexamen"
+  begint naar de quizzen, al de rest naar de spelletjes. Achter de knop met
+  de arena's staat elk vak één keer, met een knopje per niveau.
+*/
+export type SpelGroep = "arenas" | "quizzen" | "spelletjes" | "uitdagingshoek";
+
+export const spelGroepen: {
+  slug: SpelGroep;
+  icoon: string;
+  titel: string;
+  kort: string;
+  tekst: string;
+}[] = [
+  {
+    slug: "arenas",
+    icoon: "🏛️",
+    titel: "Begrippen- en woordenarena's",
+    kort: "Per vak, van het lager tot Beyond",
+    tekst:
+      "Kies je vak en tik op je niveau. Elke arena heeft zes of zeven spellen: een quiz, memory, raad het begrip, galgje, flitskaarten, bingo en soms een extra spel. Alleen, met het gezin of met de hele klas op het digibord.",
+  },
+  {
+    slug: "quizzen",
+    icoon: "❓",
+    titel: "Quizzen",
+    kort: "Grote quizzen over een heel vak",
+    tekst:
+      "Grote quizzen over een heel vak, met echte foto's en bronnen. Na afloop zie je wat goed ging en kun je elke vraag nakijken.",
+  },
+  {
+    slug: "spelletjes",
+    icoon: "🧩",
+    titel: "Spelletjes",
+    kort: "Rustige spelletjes en meer",
+    tekst:
+      "Losse spelletjes om met de leerstof te spelen. De rustige spelletjes hebben geen klok, geen geluid en geen punten.",
+  },
+  {
+    slug: "uitdagingshoek",
+    icoon: "🔭",
+    titel: "Uitdagingshoek",
+    kort: "De ruimte, coderen, België, paradoxen",
+    tekst:
+      "Begrippenarena's bij de Uitdagingshoek, voor iedereen die meer wil weten, op elke leeftijd.",
+  },
+];
+
+export const spelletjesKopjes = {
+  rustig: "Rustige spelletjes",
+  rustigUitleg: "Geen klok, geen geluid, geen punten. Bij een fout krijg je een rustige tip.",
+  meer: "Meer spelletjes",
+};
+
+export function groepVan(kaart: { spel: string; school: School }): SpelGroep {
+  if (kaart.spel.startsWith("oefenexamen")) return "quizzen";
+  if (kaart.spel.includes("arena")) {
+    return kaart.school === "iedereen" ? "uitdagingshoek" : "arenas";
+  }
+  return "spelletjes";
+}
+
+/* Waar het knopje "Terug" boven een spel naartoe gaat. */
+export function groepVanSpel(slug: string): SpelGroep {
+  const kaart = spelKaarten.find((k) => k.spel === slug);
+  return kaart ? groepVan(kaart) : "arenas";
+}
+
+/* De rijen achter de knop met de arena's, in deze volgorde. Latijn zit in
+   de Begrippenarena Geschiedenis, maar krijgt een eigen rij. Een arena die
+   hier niet in staat, komt vanzelf onderaan. */
+export const arenaRijen: { sleutel: string; icoon: string; naam: string }[] = [
+  { sleutel: "begrippenarena-wiskunde", icoon: "📐", naam: "Wiskunde" },
+  { sleutel: "begrippenarena-nederlands", icoon: "📚", naam: "Nederlands" },
+  { sleutel: "woordenarena-frans", icoon: "🥖", naam: "Frans" },
+  { sleutel: "woordenarena-engels", icoon: "💂", naam: "Engels" },
+  { sleutel: "woordenarena-duits", icoon: "🥨", naam: "Duits" },
+  { sleutel: "latijn", icoon: "🏺", naam: "Latijn" },
+  { sleutel: "begrippenarena", icoon: "🏛️", naam: "Geschiedenis" },
+  { sleutel: "begrippenarena-aardrijkskunde", icoon: "🌋", naam: "Aardrijkskunde" },
+  { sleutel: "begrippenarena-natuur", icoon: "🔬", naam: "Natuurwetenschappen" },
+  { sleutel: "begrippenarena-techniek", icoon: "⚙️", naam: "Techniek" },
+  { sleutel: "begrippenarena-economie", icoon: "📊", naam: "Economie" },
+  { sleutel: "begrippenarena-mens", icoon: "🤝", naam: "Mens en samenleving" },
+];
+
+export function arenaRijVan(kaart: SpelKaart): string {
+  if (kaart.niveauInSpel?.startsWith("latijn")) return "latijn";
+  return kaart.spel;
+}
+
+/* Het korte woord op een knopje: "Spark", "Boost DF · Toegepaste economie",
+   "Beyond · statistiek". Wat tussen haakjes staat en algemene woorden zoals
+   "1ste en 2de middelbaar" vallen weg. Wil je zelf kiezen wat er staat,
+   zet dan `knopje` bij de kaart. */
+export function knopjeVan(kaart: SpelKaart): string {
+  if (kaart.knopje) return kaart.knopje;
+  const delen = kaart.niveau.split("·").map((d) => d.replace(/\s*\(.*?\)/g, "").trim());
+  const hoofd = delen[0]
+    .replace("🧱 Basis en 🌱 Start", "Basis en Start")
+    .replace(/[🌱✨🚀🌍🔭]\uFE0F?\s*/gu, "")
+    .replace("dubbele finaliteit", "DF")
+    .replace(/^Uitdagingshoek$/, "")
+    .trim();
+  const algemeen = /graad|middelbaar|leerjaar|^ook |rustig spel|vier niveaus|doorstroom|^Duits$|^Latijn$/;
+  const rest = delen.slice(1).filter((d) => d && !algemeen.test(d));
+  return [hoofd, ...rest].filter(Boolean).join(" · ");
+}
+
+/* De kleur van een knopje, volgens het niveau. */
+export function niveauVanKaart(kaart: SpelKaart): "lager" | "spark" | "boost" | "beyond" | "iedereen" {
+  if (kaart.niveau.startsWith("✨")) return "spark";
+  if (kaart.niveau.startsWith("🚀")) return "boost";
+  if (kaart.niveau.startsWith("🌍")) return "beyond";
+  if (kaart.school === "lager") return "lager";
+  return "iedereen";
+}
 
 export function vindSpel(slug: string) {
   return spellen.find((spel) => spel.slug === slug);
