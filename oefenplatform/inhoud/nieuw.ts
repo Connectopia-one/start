@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "8 december 2026",
+    titel: "Geschiedenis Beyond: vier nieuwe hoofdstukken in de stijl van het echte examen",
+    tekst:
+      "Ook voor Beyond (19de en 20ste eeuw) staan er nu vier hoofdstukken klaar, zoals het examen van de Examencommissie het vraagt. Kaarten en grafieken lezen: Europa na het Congres van Wenen, de bondgenootschappen van 1914, Afrika in 1914, de stemmen voor de nazi's en de rubber uit Congo. Bronnen vergelijken: negen dossiers met lange bronnen over één historische vraag, van het Congres van Wenen en kinderarbeid tot Mobutu en de herinnering aan de Holocaust, telkens met een open vraag. Kunst en beeldvorming: kunststromingen van de romantiek tot de abstracte kunst, affiches en propaganda. Tijd, betekenis en vergelijken: scharnierpunten, ideologieën, democratie en hoe we vandaag naar het verleden kijken. Bij de bundels van geschiedenis Beyond vind je er ook stappenplannen, een uitgebreide tijdlijn en een oefenexamen in twee versies bij.",
+    opVraag: true,
+  },
+  {
+    datum: "8 december 2026",
     titel: "Zeven nieuwe rustige spelletjes en vier nieuwe quizzen",
     tekst:
       "Voor het lager: Klokkijken, Winkeltje (juist betalen en wisselgeld teruggeven) en Woordsoorten sorteren. Voor het middelbaar: de Getallenlijn, de Wereldkaartpuzzel, Welke grafiek past bij het verhaal? en een puzzel met het periodiek systeem. Ze zijn allemaal rustig: geen klok, geen geluid en geen punten. Bij de quizzen kwamen er voor Spark een techniekquiz, een aardrijkskundequiz, een natuurquiz en een wiskundequiz zoals op de examencomputer bij.",
