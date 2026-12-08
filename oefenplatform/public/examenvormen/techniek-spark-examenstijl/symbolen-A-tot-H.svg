@@ -1,0 +1,56 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 820 320' width='820' height='320' font-family='Nunito, Arial, sans-serif'>
+<rect width='820' height='320' fill='#ffffff'/>
+<rect x='25' y='30' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<line x1='70' y1='90' x2='92' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='128' y1='90' x2='150' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='110' cy='90' r='18' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<line x1='97.3' y1='77.3' x2='122.7' y2='102.7' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='97.3' y1='102.7' x2='122.7' y2='77.3' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<text x='40' y='54' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">A</text>
+<rect x='225' y='30' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<rect x='305' y='87' width='10' height='6' rx='0' fill='#ffffff' stroke='#222222' stroke-width='0'/>
+<line x1='270' y1='90' x2='304' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='316' y1='90' x2='350' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='304' y1='66' x2='304' y2='114' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='316' y1='78' x2='316' y2='102' stroke='#222222' stroke-width='7' stroke-linecap='round'/>
+<text x='292' y='62' font-size='18' text-anchor='middle' fill='#222222' font-weight="700">+</text>
+<text x='240' y='54' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">B</text>
+<rect x='425' y='30' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<rect x='493' y='87' width='34' height='6' rx='0' fill='#ffffff' stroke='#222222' stroke-width='0'/>
+<line x1='470' y1='90' x2='492' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='492' cy='90' r='4' fill='#222222' stroke='#222222' stroke-width='2'/>
+<circle cx='528' cy='90' r='4' fill='#222222' stroke='#222222' stroke-width='2'/>
+<line x1='528' y1='90' x2='550' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='492' y1='90' x2='526' y2='70' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<text x='440' y='54' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">C</text>
+<rect x='625' y='30' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<line x1='670' y1='90' x2='692' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='728' y1='90' x2='750' y2='90' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='710' cy='90' r='18' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<text x='710' y='97' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">A</text>
+<text x='640' y='54' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">D</text>
+<rect x='25' y='180' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<line x1='70' y1='240' x2='92' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='128' y1='240' x2='150' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='110' cy='240' r='18' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<text x='110' y='247' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">V</text>
+<text x='40' y='204' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">E</text>
+<rect x='225' y='180' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<line x1='270' y1='240' x2='286' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<rect x='286' y='230' width='48' height='20' rx='0' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<line x1='334' y1='240' x2='350' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<text x='240' y='204' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">F</text>
+<rect x='425' y='180' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<line x1='470' y1='240' x2='496' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='524' y1='240' x2='550' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<polygon points='496,226 496,254 522,240' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<line x1='522' y1='226' x2='522' y2='254' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='512' y1='222' x2='524' y2='210' stroke='#222222' stroke-width='2' stroke-linecap='round'/>
+<line x1='520' y1='226' x2='532' y2='214' stroke='#222222' stroke-width='2' stroke-linecap='round'/>
+<text x='440' y='204' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">G</text>
+<rect x='625' y='180' width='170' height='120' rx='10' fill='#ffffff' stroke='#999999' stroke-width='2'/>
+<line x1='670' y1='240' x2='692' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='728' y1='240' x2='750' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<path d='M 692 240 A 18 18 0 0 1 728 240 Z' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<text x='640' y='204' font-size='22' text-anchor='start' fill='#5e2d91' font-weight="700">H</text>
+</svg>

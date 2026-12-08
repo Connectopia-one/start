@@ -1,0 +1,20 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 470' width='600' height='470' font-family='Nunito, Arial, sans-serif'>
+<rect width='600' height='470' fill='#ffffff'/>
+<rect x='150' y='30' width='300' height='420' rx='30' fill='#f2c230' stroke='#222222' stroke-width='4'/>
+<rect x='185' y='65' width='230' height='95' rx='8' fill='#c9d6b8' stroke='#222222' stroke-width='4'/>
+<text x='395' y='140' font-size='64' text-anchor='end' fill='#222222' font-weight="700">0.25</text>
+<circle cx='300' cy='290' r='70' fill='#333333' stroke='#222222' stroke-width='4'/>
+<text x='408' y='112' font-size='26' text-anchor='start' fill='#222222' font-weight="700">A</text>
+<text x='200.0' y='297.0' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">V=</text>
+<text x='229.28932188134524' y='226.28932188134524' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">V~</text>
+<text x='370.71067811865476' y='226.28932188134524' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">A=</text>
+<text x='400.0' y='297.0' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">Ω</text>
+<text x='300.0' y='197.0' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">OFF</text>
+<circle cx='220' cy='410' r='14' fill='#111111' stroke='#222222' stroke-width='3'/>
+<circle cx='300' cy='410' r='14' fill='#111111' stroke='#222222' stroke-width='3'/>
+<circle cx='380' cy='410' r='14' fill='#c0262d' stroke='#222222' stroke-width='3'/>
+<text x='220' y='444' font-size='15' text-anchor='middle' fill='#222222' font-weight="700">COM</text>
+<text x='300' y='444' font-size='15' text-anchor='middle' fill='#222222' font-weight="700">V Ω</text>
+<text x='380' y='444' font-size='15' text-anchor='middle' fill='#222222' font-weight="700">10 A</text>
+<line x1='300' y1='290' x2='342.42640687119285' y2='247.57359312880715' stroke='#ffffff' stroke-width='8' stroke-linecap='round'/>
+</svg>

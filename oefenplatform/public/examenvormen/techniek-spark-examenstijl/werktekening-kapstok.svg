@@ -1,0 +1,36 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 900 460' width='900' height='460' font-family='Nunito, Arial, sans-serif'>
+<rect width='900' height='460' fill='#ffffff'/>
+<rect x='60' y='90' width='660.0' height='132.0' rx='0' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<circle cx='159.0' cy='167.0' r='10' fill='#ffffff' stroke='#222222' stroke-width='2'/>
+<circle cx='313.0' cy='167.0' r='10' fill='#ffffff' stroke='#222222' stroke-width='2'/>
+<circle cx='467.00000000000006' cy='167.0' r='10' fill='#ffffff' stroke='#222222' stroke-width='2'/>
+<circle cx='621.0' cy='167.0' r='10' fill='#ffffff' stroke='#222222' stroke-width='2'/>
+<circle cx='93.0' cy='117.5' r='5' fill='#ffffff' stroke='#222222' stroke-width='2'/>
+<line x1='84.0' y1='117.5' x2='102.0' y2='117.5' stroke='#222222' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 3'/>
+<line x1='93.0' y1='108.5' x2='93.0' y2='126.5' stroke='#222222' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 3'/>
+<circle cx='687.0' cy='117.5' r='5' fill='#ffffff' stroke='#222222' stroke-width='2'/>
+<line x1='678.0' y1='117.5' x2='696.0' y2='117.5' stroke='#222222' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 3'/>
+<line x1='687.0' y1='108.5' x2='687.0' y2='126.5' stroke='#222222' stroke-width='1' stroke-linecap='round' stroke-dasharray='4 3'/>
+<line x1='60' y1='230.0' x2='60' y2='275.0' stroke='#222222' stroke-width='1' stroke-linecap='round'/>
+<line x1='720.0' y1='230.0' x2='720.0' y2='275.0' stroke='#222222' stroke-width='1' stroke-linecap='round'/>
+<line x1='60' y1='267.0' x2='720.0' y2='267.0' stroke='#222222' stroke-width='1.5' stroke-linecap='round'/>
+<polygon points='60,267.0 72,262.0 72,272.0' fill='#222222'/>
+<polygon points='720.0,267.0 708.0,262.0 708.0,272.0' fill='#222222'/>
+<text x='390.0' y='259.0' font-size='20' text-anchor='middle' fill='#222222'>600</text>
+<line x1='728.0' y1='90' x2='768.0' y2='90' stroke='#222222' stroke-width='1' stroke-linecap='round'/>
+<line x1='728.0' y1='222.0' x2='768.0' y2='222.0' stroke='#222222' stroke-width='1' stroke-linecap='round'/>
+<line x1='760.0' y1='90' x2='760.0' y2='222.0' stroke='#222222' stroke-width='1.5' stroke-linecap='round'/>
+<polygon points='760.0,90 755.0,102 765.0,102' fill='#222222'/>
+<polygon points='760.0,222.0 755.0,210.0 765.0,210.0' fill='#222222'/>
+<text x='786.0' y='163.0' font-size='20' text-anchor='middle' transform='rotate(-90 786.0 163.0)'>120</text>
+<rect x='470' y='330' width='370' height='110' rx='0' fill='#ffffff' stroke='#222222' stroke-width='2'/>
+<line x1='470' y1='365' x2='840' y2='365' stroke='#222222' stroke-width='1.5' stroke-linecap='round'/>
+<line x1='470' y1='400' x2='840' y2='400' stroke='#222222' stroke-width='1.5' stroke-linecap='round'/>
+<line x1='650' y1='365' x2='650' y2='440' stroke='#222222' stroke-width='1.5' stroke-linecap='round'/>
+<text x='655' y='356' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">Wandkapstok – rugplank</text>
+<text x='480' y='390' font-size='17' text-anchor='start' fill='#222222'>Materiaal: grenen</text>
+<text x='660' y='390' font-size='17' text-anchor='start' fill='#222222'>Dikte: 18</text>
+<text x='480' y='427' font-size='17' text-anchor='start' fill='#222222'>Schaal 1:5</text>
+<text x='660' y='427' font-size='17' text-anchor='start' fill='#222222'>Maten in ?</text>
+<text x='60' y='60' font-size='22' text-anchor='start' fill='#2f4a22' font-weight="700">Werktekening (vooraanzicht)</text>
+</svg>

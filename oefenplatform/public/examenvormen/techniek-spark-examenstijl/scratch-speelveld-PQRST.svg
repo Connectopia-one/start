@@ -1,0 +1,45 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 540' width='720' height='540' font-family='Nunito, Arial, sans-serif'>
+<rect width='720' height='540' fill='#ffffff'/>
+<rect x='0' y='0' width='720' height='540' rx='0' fill='#ffffff' stroke='#222222' stroke-width='0'/>
+<line x1='0.0' y1='0' x2='0.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='60.0' y1='0' x2='60.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='120.0' y1='0' x2='120.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='180.0' y1='0' x2='180.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='240.0' y1='0' x2='240.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='300.0' y1='0' x2='300.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='360.0' y1='0' x2='360.0' y2='540' stroke='#555555' stroke-width='2.5' stroke-linecap='round'/>
+<line x1='420.0' y1='0' x2='420.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='480.0' y1='0' x2='480.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='540.0' y1='0' x2='540.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='600.0' y1='0' x2='600.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='660.0' y1='0' x2='660.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='720.0' y1='0' x2='720.0' y2='540' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='540.0' x2='720' y2='540.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='480.0' x2='720' y2='480.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='420.0' x2='720' y2='420.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='360.0' x2='720' y2='360.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='300.0' x2='720' y2='300.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='240.0' x2='720' y2='240.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='180.0' x2='720' y2='180.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='120.0' x2='720' y2='120.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='60.0' x2='720' y2='60.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<line x1='0' y1='0.0' x2='720' y2='0.0' stroke='#cccccc' stroke-width='1' stroke-linecap='round'/>
+<text x='710' y='262.0' font-size='20' text-anchor='end' fill='#222222' font-weight="700">x</text>
+<text x='370.0' y='22' font-size='20' text-anchor='start' fill='#222222' font-weight="700">y</text>
+<text x='540.0' y='292.0' font-size='15' text-anchor='middle' fill='#222222'>120</text>
+<text x='180.0' y='292.0' font-size='15' text-anchor='middle' fill='#222222'>-120</text>
+<text x='366.0' y='155.0' font-size='15' text-anchor='start' fill='#222222'>80</text>
+<text x='366.0' y='395.0' font-size='15' text-anchor='start' fill='#222222'>-80</text>
+<text x='660.0' y='292.0' font-size='15' text-anchor='middle' fill='#222222'>200</text>
+<text x='366.0' y='35.0' font-size='15' text-anchor='start' fill='#222222'>160</text>
+<circle cx='540.0' cy='150.0' r='18' fill='#ffffff' stroke='#d96e25' stroke-width='3'/>
+<text x='540.0' y='157.0' font-size='19' text-anchor='middle' fill='#d96e25' font-weight="700">P</text>
+<circle cx='180.0' cy='150.0' r='18' fill='#ffffff' stroke='#d96e25' stroke-width='3'/>
+<text x='180.0' y='157.0' font-size='19' text-anchor='middle' fill='#d96e25' font-weight="700">Q</text>
+<circle cx='540.0' cy='390.0' r='18' fill='#ffffff' stroke='#d96e25' stroke-width='3'/>
+<text x='540.0' y='397.0' font-size='19' text-anchor='middle' fill='#d96e25' font-weight="700">R</text>
+<circle cx='180.0' cy='390.0' r='18' fill='#ffffff' stroke='#d96e25' stroke-width='3'/>
+<text x='180.0' y='397.0' font-size='19' text-anchor='middle' fill='#d96e25' font-weight="700">S</text>
+<circle cx='660.0' cy='30.0' r='18' fill='#ffffff' stroke='#d96e25' stroke-width='3'/>
+<text x='660.0' y='37.0' font-size='19' text-anchor='middle' fill='#d96e25' font-weight="700">T</text>
+</svg>
