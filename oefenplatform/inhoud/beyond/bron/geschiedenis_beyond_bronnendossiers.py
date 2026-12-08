@@ -137,7 +137,7 @@ D.append(dict(nr=3, kleur="#5c6b2e", periode="moderne tijd: industrialisatie en 
    ["Nuanceren (eigenlijk weerleggen): men wist het al in de jaren 1840. (1 punt)",
     "Men wist het: Ducpétiaux beschreef het in 1843 (bron 1), de regering liet een enquête uitvoeren en fabrikanten gaven zelf toe dat de dagen lang waren (bron 2); andere landen hadden al wetten (bron 4). (2 punten)",
     "Echte redenen: economisch liberalisme en concurrentie, gezinnen hadden het loon nodig (bron 2); arbeiders hadden geen stemrecht; pas na de rellen van 1886 kwam er actie (bron 5). (2 punten)",
-    "Betrouwbaarheid of bruikbaarheid: bron 3 is Brits en wil schokken, dus niet representatief voor België; bron 6 is van na 1917 en nauwelijks bruikbaar; bron 2 is een samenvatting van een historicus. (1 punt)"]),
+    "Betrouwbaarheid of bruikbaarheid: bron 3 is Brits en wil schokken, dus niet representatief voor België; bron 6 is van na 1917 en nauwelijks bruikbaar; bron 2 is een samenvatting, voor deze oefening geschreven. (1 punt)"]),
  ]))
 
 D.append(dict(nr=4, kleur="#8a5a14", periode="moderne tijd: modern imperialisme",
