@@ -1,0 +1,49 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 940 670' width='940' height='670' font-family='Nunito, Arial, sans-serif'>
+<rect width='940' height='670' fill='#ffffff'/>
+<rect x='20' y='20' width='450' height='310' rx='12' fill='#f9f9f9' stroke='#bbbbbb' stroke-width='2'/>
+<text x='440' y='60' font-size='28' text-anchor='middle' fill='#5e2d91' font-weight="700">A</text>
+<path d='M 40 60 c 25 -22 55 -22 80 0 l 346 0 l 0 44 l -426 0 Z' fill='#ffbf00' stroke='#00000033' stroke-width='1.5'/>
+<text x='52' y='90' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">wanneer op groene vlag wordt geklikt</text>
+<path d='M 40 100 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='52' y='127' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">ga naar x: 0 y: 0</text>
+<path d='M 40 142 l 15 0 l 6 7 l 18 0 l 6 -7 l 139 0 l 0 40 l -139 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#ffab19' stroke='#00000033' stroke-width='1.5'/>
+<text x='52' y='169' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">herhaal 4 keer</text>
+<path d='M 60 184 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='72' y='211' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">verander x met 50</text>
+<path d='M 48 182 l 0 64 l 160 0 l 0 -20' fill='none' stroke='#ffab19' stroke-width='16'/>
+<rect x='490' y='20' width='450' height='310' rx='12' fill='#f9f9f9' stroke='#bbbbbb' stroke-width='2'/>
+<text x='910' y='60' font-size='28' text-anchor='middle' fill='#5e2d91' font-weight="700">B</text>
+<path d='M 510 60 c 25 -22 55 -22 80 0 l 346 0 l 0 44 l -426 0 Z' fill='#ffbf00' stroke='#00000033' stroke-width='1.5'/>
+<text x='522' y='90' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">wanneer op groene vlag wordt geklikt</text>
+<path d='M 510 100 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='522' y='127' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">ga naar x: 0 y: 0</text>
+<path d='M 510 142 l 15 0 l 6 7 l 18 0 l 6 -7 l 139 0 l 0 40 l -139 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#ffab19' stroke='#00000033' stroke-width='1.5'/>
+<text x='522' y='169' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">herhaal 4 keer</text>
+<path d='M 530 184 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='542' y='211' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">verander y met 50</text>
+<path d='M 518 182 l 0 64 l 160 0 l 0 -20' fill='none' stroke='#ffab19' stroke-width='16'/>
+<rect x='20' y='350' width='450' height='310' rx='12' fill='#f9f9f9' stroke='#bbbbbb' stroke-width='2'/>
+<text x='440' y='390' font-size='28' text-anchor='middle' fill='#5e2d91' font-weight="700">C</text>
+<path d='M 40 390 c 25 -22 55 -22 80 0 l 346 0 l 0 44 l -426 0 Z' fill='#ffbf00' stroke='#00000033' stroke-width='1.5'/>
+<text x='52' y='420' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">wanneer op groene vlag wordt geklikt</text>
+<path d='M 40 430 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='52' y='457' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">ga naar x: 0 y: 0</text>
+<path d='M 40 472 l 15 0 l 6 7 l 18 0 l 6 -7 l 139 0 l 0 40 l -139 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#ffab19' stroke='#00000033' stroke-width='1.5'/>
+<text x='52' y='499' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">herhaal 4 keer</text>
+<path d='M 60 514 l 15 0 l 6 7 l 18 0 l 6 -7 l 183 0 l 0 40 l -183 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='72' y='541' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">verander x met -50</text>
+<path d='M 48 512 l 0 64 l 160 0 l 0 -20' fill='none' stroke='#ffab19' stroke-width='16'/>
+<rect x='490' y='350' width='450' height='310' rx='12' fill='#f9f9f9' stroke='#bbbbbb' stroke-width='2'/>
+<text x='910' y='390' font-size='28' text-anchor='middle' fill='#5e2d91' font-weight="700">D</text>
+<path d='M 510 390 c 25 -22 55 -22 80 0 l 346 0 l 0 44 l -426 0 Z' fill='#ffbf00' stroke='#00000033' stroke-width='1.5'/>
+<text x='522' y='420' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">wanneer op groene vlag wordt geklikt</text>
+<path d='M 510 430 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='522' y='457' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">ga naar x: 0 y: 0</text>
+<path d='M 510 472 l 15 0 l 6 7 l 18 0 l 6 -7 l 139 0 l 0 40 l -139 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#ffab19' stroke='#00000033' stroke-width='1.5'/>
+<text x='522' y='499' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">herhaal 2 keer</text>
+<path d='M 530 514 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='542' y='541' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">verander x met 50</text>
+<path d='M 530 556 l 15 0 l 6 7 l 18 0 l 6 -7 l 172 0 l 0 40 l -172 0 l -6 7 l -18 0 l -6 -7 l -15 0 Z' fill='#4c97ff' stroke='#00000033' stroke-width='1.5'/>
+<text x='542' y='583' font-size='18' text-anchor='start' fill='#ffffff' font-weight="700">verander y met 50</text>
+<path d='M 518 512 l 0 106 l 160 0 l 0 -20' fill='none' stroke='#ffab19' stroke-width='16'/>
+</svg>

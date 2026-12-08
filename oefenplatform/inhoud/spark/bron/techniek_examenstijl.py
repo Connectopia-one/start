@@ -462,7 +462,7 @@ H["Examenstijl — Werktekening, aanzichten en functiedriehoek"] = [
     )),
     beeldbij("aanzichten-figuur-2-voorwerp", teken(
         "Teken van dit voorwerp het vooraanzicht (VA), het bovenaanzicht (BA) en het linkerzijaanzicht (LZA). Teken elk blokje als een vakje van het raster. Zet het BA onder het VA en het LZA rechts van het VA.",
-        "VA: 3 vakjes breed; links 3 hoog, midden 1 hoog, rechts 2 hoog. LZA: 3 vakjes breed en 3 hoog, met rechtsboven één vakje weg (de achterste rij is 2 hoog... zie de verbetertekening). BA: een vierkant van 3 op 3 met lijnen waar de hoogte verandert. Vergelijk met de verbetertekening in de uitleg.",
+        "VA: 3 vakjes breed; links 3 hoog, midden 1 hoog, rechts 2 hoog. BA: een vierkant van 3 op 3 met lijnen waar de hoogte verandert. LZA: vergelijk met de verbetertekening in de uitleg.",
         "Verbetertekening: oefenplatform.connectopia.one/examenvormen/techniek-spark-examenstijl/aanzichten-figuur-2-oplossing.svg. VA van links naar rechts: 3, 1 en 2 hoog. BA: de linkerkolom is apart afgelijnd omdat die hoger is, en rechtsonder het blokje dat 2 hoog is.",
     )),
     tabel(

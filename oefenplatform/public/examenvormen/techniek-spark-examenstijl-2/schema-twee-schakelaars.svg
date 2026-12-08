@@ -1,0 +1,42 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 720 380' width='720' height='380' font-family='Nunito, Arial, sans-serif'>
+<rect width='720' height='380' fill='#ffffff'/>
+<polyline points='80,160 80,60 620,60 620,120' fill='none' stroke='#222222' stroke-width='3' stroke-linejoin='round'/>
+<polyline points='620,280 620,330 80,330 80,240' fill='none' stroke='#222222' stroke-width='3' stroke-linejoin='round'/>
+<line x1='360' y1='60' x2='360' y2='150' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='360' y1='230' x2='360' y2='330' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='360' cy='60' r='5' fill='#222222' stroke='#222222' stroke-width='2'/>
+<circle cx='360' cy='330' r='5' fill='#222222' stroke='#222222' stroke-width='2'/>
+<rect x='77' y='195' width='6' height='10' rx='0' fill='#ffffff' stroke='#222222' stroke-width='0'/>
+<line x1='80' y1='160' x2='80' y2='194' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='80' y1='206' x2='80' y2='240' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='56' y1='194' x2='104' y2='194' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='68' y1='206' x2='92' y2='206' stroke='#222222' stroke-width='7' stroke-linecap='round'/>
+<text x='114' y='190' font-size='18' text-anchor='middle' fill='#222222' font-weight="700">+</text>
+<text x='46' y='206' font-size='18' text-anchor='end' fill='#222222'>6 V</text>
+<rect x='203' y='57' width='34' height='6' rx='0' fill='#ffffff' stroke='#222222' stroke-width='0'/>
+<line x1='180' y1='60' x2='202' y2='60' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='202' cy='60' r='4' fill='#222222' stroke='#222222' stroke-width='2'/>
+<circle cx='238' cy='60' r='4' fill='#222222' stroke='#222222' stroke-width='2'/>
+<line x1='238' y1='60' x2='260' y2='60' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='202' y1='60' x2='238' y2='60' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<text x='220' y='94' font-size='20' text-anchor='middle' fill='#222222' font-weight="700">S1</text>
+<line x1='360' y1='150' x2='360' y2='172' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='360' y1='208' x2='360' y2='230' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='360' cy='190' r='18' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<line x1='347.3' y1='177.3' x2='372.7' y2='202.7' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='347.3' y1='202.7' x2='372.7' y2='177.3' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<text x='394' y='197' font-size='20' text-anchor='start' fill='#222222' font-weight="700">L1</text>
+<rect x='617' y='143' width='6' height='34' rx='0' fill='#ffffff' stroke='#222222' stroke-width='0'/>
+<line x1='620' y1='120' x2='620' y2='142' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='620' cy='142' r='4' fill='#222222' stroke='#222222' stroke-width='2'/>
+<circle cx='620' cy='178' r='4' fill='#222222' stroke='#222222' stroke-width='2'/>
+<line x1='620' y1='178' x2='620' y2='200' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='620' y1='142' x2='600' y2='176' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<text x='642' y='166' font-size='20' text-anchor='start' fill='#222222' font-weight="700">S2</text>
+<line x1='620' y1='200' x2='620' y2='222' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='620' y1='258' x2='620' y2='280' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<circle cx='620' cy='240' r='18' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<line x1='607.3' y1='227.3' x2='632.7' y2='252.7' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='607.3' y1='252.7' x2='632.7' y2='227.3' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<text x='654' y='247' font-size='20' text-anchor='start' fill='#222222' font-weight="700">L2</text>
+</svg>

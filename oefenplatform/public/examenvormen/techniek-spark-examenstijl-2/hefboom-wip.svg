@@ -1,0 +1,11 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 340' width='600' height='340' font-family='Nunito, Arial, sans-serif'>
+<rect width='600' height='340' fill='#ffffff'/>
+<line x1='60' y1='260' x2='540' y2='200' stroke='#8a5a2b' stroke-width='8' stroke-linecap='round'/>
+<polygon points='300,230 270,290 330,290' fill='#2f4a22'/>
+<rect x='80' y='200' width='60' height='50' rx='0' fill='#bbbbbb' stroke='#222222' stroke-width='2'/>
+<text x='110' y='232' font-size='16' text-anchor='middle' fill='#222222' font-weight="700">40 kg</text>
+<path d='M 520 150 L 520 195' stroke='#d96e25' stroke-width='6' marker-end='url(#p)'/>
+<defs><marker id='p' markerWidth='10' markerHeight='10' refX='5' refY='5' orient='auto'><path d='M0,0 L10,5 L0,10 Z' fill='#d96e25'/></marker></defs>
+<text x='520' y='140' font-size='18' text-anchor='middle' fill='#d96e25' font-weight="700">kracht</text>
+<text x='300' y='320' font-size='18' text-anchor='middle' fill='#2f4a22' font-weight="700">steunpunt</text>
+</svg>
