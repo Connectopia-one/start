@@ -1,0 +1,17 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 660 340' width='660' height='340' font-family='Nunito, Arial, sans-serif'>
+<rect width='660' height='340' fill='#ffffff'/>
+<text x='30' y='95' font-size='24' text-anchor='start' fill='#222222' font-weight="700">A</text>
+<text x='30' y='175' font-size='24' text-anchor='start' fill='#222222' font-weight="700">B</text>
+<text x='30' y='295' font-size='24' text-anchor='start' fill='#222222' font-weight="700">C</text>
+<line x1='60' y1='88' x2='200' y2='88' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='60' y1='168' x2='200' y2='168' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='60' y1='288' x2='400' y2='288' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<line x1='290' y1='128' x2='340' y2='128' stroke='#222222' stroke-width='3' stroke-linecap='round'/>
+<polyline points='340,128 340,208 400,208' fill='none' stroke='#222222' stroke-width='3' stroke-linejoin='round'/>
+<polyline points='490,248 580,248' fill='none' stroke='#222222' stroke-width='3' stroke-linejoin='round'/>
+<text x='600' y='256' font-size='24' text-anchor='start' fill='#222222' font-weight="700">Q</text>
+<rect x='200' y='83' width='90' height='90' rx='0' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<text x='245' y='137' font-size='28' text-anchor='middle' fill='#222222' font-weight="700">≥1</text>
+<rect x='400' y='203' width='90' height='90' rx='0' fill='#ffffff' stroke='#222222' stroke-width='3'/>
+<text x='445' y='257' font-size='28' text-anchor='middle' fill='#222222' font-weight="700">&amp;</text>
+</svg>

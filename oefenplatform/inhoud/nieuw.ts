@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "8 december 2026",
+    titel: "Techniek Spark: zeven nieuwe hoofdstukken in de stijl van het echte examen",
+    tekst:
+      "Wie het examen techniek van de Examencommissie aflegde, kreeg andere vragen dan we tot nu toe oefenden: echte pictogrammen herkennen, schakelschema's lezen, een waarheidstabel invullen, aanzichten kiezen en tekenen, een voedingsetiket lezen en Scratch-scripts vergelijken. Daarom staan er nu zeven nieuwe hoofdstukken met 108 vragen: pictogrammen en veilig werken; energie, stroomkringen en schakelingen; logische poorten, sensoren en IPO; werktekening, aanzichten en functiedriehoek; materialen, krachten en overbrengingen; voeding, etiket en verpakking; Scratch, algoritmen en STEM. Met echte foto's en pictogrammen, zoals op het examen.",
+    opVraag: true,
+  },
+  {
+    datum: "8 december 2026",
     titel: "Geschiedenis Beyond: vier nieuwe hoofdstukken in de stijl van het echte examen",
     tekst:
       "Ook voor Beyond (19de en 20ste eeuw) staan er nu vier hoofdstukken klaar, zoals het examen van de Examencommissie het vraagt. Kaarten en grafieken lezen: Europa na het Congres van Wenen, de bondgenootschappen van 1914, Afrika in 1914, de stemmen voor de nazi's en de rubber uit Congo. Bronnen vergelijken: negen dossiers met lange bronnen over één historische vraag, van het Congres van Wenen en kinderarbeid tot Mobutu en de herinnering aan de Holocaust, telkens met een open vraag. Kunst en beeldvorming: kunststromingen van de romantiek tot de abstracte kunst, affiches en propaganda. Tijd, betekenis en vergelijken: scharnierpunten, ideologieën, democratie en hoe we vandaag naar het verleden kijken. Bij de bundels van geschiedenis Beyond vind je er ook stappenplannen, een uitgebreide tijdlijn en een oefenexamen in twee versies bij.",
