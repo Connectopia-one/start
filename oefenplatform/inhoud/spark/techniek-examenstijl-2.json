@@ -1,0 +1,1768 @@
+{
+  "hoofdstukken": [
+    {
+      "titel": "Examenstijl reeks 2 — Pictogrammen en veilig werken",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Op een fles staat dit pictogram. Welk product zit er waarschijnlijk in?",
+          "opties": [
+            "ontkalker voor de waterkoker",
+            "afwasmiddel met citroengeur",
+            "zonnebloemolie",
+            "kraantjeswater"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een ontkalker is een sterk zuur: het lost kalk op en tast ook huid en ogen aan. Daarom het pictogram bijtend (corrosief). (Pictogram: VN (GHS), publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/ghs-bijtend.webp"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Je hebt ontstopper (bijtend) op je hand gemorst. Wat doe je?",
+          "rijen": [
+            "Je spoelt je hand meteen lang met veel koud water.",
+            "Je veegt het af aan je kleren en werkt verder.",
+            "Je verwittigt de leerkracht of een volwassene.",
+            "Je smeert er zalf op zonder eerst te spoelen."
+          ],
+          "antwoord": [
+            true,
+            false,
+            true,
+            false
+          ],
+          "uitleg": "Bij een bijtende stof eerst minstens 15 minuten spoelen met water, daarna hulp vragen. Kleren met de stof erop doe je uit. (Pictogram: VN (GHS), publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/ghs-bijtend.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk pictogram staat op een spuitbus haarlak? De bus staat onder druk en het drijfgas brandt.",
+          "opties": [
+            "A en G: ontvlambaar en gassen onder druk",
+            "B en C: bijtend en giftig",
+            "H: explosief",
+            "D: gevaarlijk voor het milieu"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een spuitbus bevat gas onder druk (gasfles) en het drijfgas is brandbaar (vlam). Daarom nooit in de zon of in een vuur leggen. (Pictogram: VN (GHS), publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/ghs-negen-A-tot-I.webp"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk pictogram hoort bij welke stof?",
+          "paren": [
+            [
+              "H",
+              "vuurwerk"
+            ],
+            [
+              "C",
+              "rattengif"
+            ],
+            [
+              "E",
+              "afwasmiddel dat de ogen irriteert"
+            ],
+            [
+              "D",
+              "olie die vissen doodt"
+            ],
+            [
+              "F",
+              "stof die op lange termijn kanker kan veroorzaken"
+            ]
+          ],
+          "extra": [
+            "A",
+            "I"
+          ],
+          "uitleg": "Ontploffende bom: explosief. Doodshoofd: giftig. Uitroepteken: irriterend of schadelijk. Dode vis en boom: milieu. Silhouet met ster: gevaar voor de gezondheid op lange termijn. (Pictogram: VN (GHS), publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/ghs-negen-A-tot-I.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Drie uitspraken zijn juist, één is fout. Welke uitspraak is FOUT?",
+          "opties": [
+            "Een rode ruit betekent dat je het product gerust in de gootsteen mag gieten.",
+            "De GHS-pictogrammen zijn een rode ruit met een zwarte tekening op een witte achtergrond.",
+            "Een product kan meerdere gevarenpictogrammen hebben.",
+            "GHS-pictogrammen zijn over de hele wereld dezelfde, zodat iedereen ze begrijpt."
+          ],
+          "antwoord": 0,
+          "uitleg": "Producten met een gevarenpictogram breng je naar het containerpark (klein gevaarlijk afval), nooit in de gootsteen. (Pictogram: VN (GHS), publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/ghs-negen-A-tot-I.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je gaat in de technieklas met de decoupeerzaag een plank zagen. Welke persoonlijke beschermingsmiddelen draag je zeker?",
+          "opties": [
+            "een veiligheidsbril en gehoorbescherming",
+            "een veiligheidsharnas",
+            "een reddingsvest",
+            "een mondmasker tegen gassen en een helm"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij zagen vliegen splinters en stof rond (bril) en maakt de machine veel lawaai (oorkappen). Lange haren bind je samen. (Pictogrammen: ISO 7010, publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/pbm-A-tot-I.webp"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Wat is juist over gebodsborden (blauwe cirkels)?",
+          "rijen": [
+            "Een blauwe cirkel betekent: dit moet je doen.",
+            "Een blauwe cirkel met een bril betekent: veiligheidsbril verplicht.",
+            "Een blauwe cirkel is een waarschuwing voor gevaar.",
+            "Je mag een gebodsbord negeren als je maar even werkt."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Blauw rond = gebod (verplicht). Geel driehoekig = waarschuwing. Rood rond met streep = verbod. Groen = redding of nooduitgang. (Pictogrammen: ISO 7010, publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/pbm-A-tot-I.webp"
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is het een gebod, een verbod of een waarschuwing?",
+          "kolommen": [
+            "Gebod",
+            "Verbod",
+            "Waarschuwing"
+          ],
+          "items": [
+            [
+              "blauwe cirkel met handschoenen",
+              "Gebod"
+            ],
+            [
+              "gele driehoek met bliksemschicht",
+              "Waarschuwing"
+            ],
+            [
+              "rode cirkel met een doorstreepte sigaret",
+              "Verbod"
+            ],
+            [
+              "blauwe cirkel met oorkappen",
+              "Gebod"
+            ],
+            [
+              "gele driehoek met een vlam",
+              "Waarschuwing"
+            ],
+            [
+              "rode cirkel met een doorstreepte gsm",
+              "Verbod"
+            ]
+          ],
+          "uitleg": "De vorm en de kleur zeggen al wat het bord wil: blauw rond moet, rood rond mag niet, geel driehoekig let op."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een strijkijzer heeft een kunststof behuizing en het symbool C (vierkant in een vierkant). Wat betekent dat?",
+          "opties": [
+            "Het toestel heeft dubbele isolatie en heeft geen aarding nodig.",
+            "Het toestel mag niet in een stopcontact.",
+            "Het toestel moet altijd geaard worden.",
+            "Het toestel werkt op batterijen."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij dubbele isolatie kan de buitenkant nooit onder spanning komen, ook niet als binnenin een draad loskomt. Daarom heeft de stekker geen aardingspen nodig. (Pictogrammen: ISO 7010 en IEC 60417, publiek domein, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/elektriciteit-A-tot-D.webp"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Wat betekent het pictogram op de verpakking?",
+          "paren": [
+            [
+              "A",
+              "de producent betaalt mee voor de inzameling en recyclage (groene punt)"
+            ],
+            [
+              "B",
+              "de verpakking is recycleerbaar"
+            ],
+            [
+              "F",
+              "de verpakking mag in de microgolfoven"
+            ],
+            [
+              "G",
+              "het product mag in de diepvries"
+            ]
+          ],
+          "extra": [
+            "het product is biologisch"
+          ],
+          "uitleg": "Let op: de groene punt betekent niet dat de verpakking recycleerbaar is, maar dat de producent bijdraagt aan het inzamelsysteem. (Pictogrammen: publiek domein, Wikimedia Commons; kunststofcodes: Tomia, CC BY 2.5.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/verpakking-A-tot-H.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Op een bakje staat het pictogram met een glas en een vork (E). Wat betekent dat?",
+          "opties": [
+            "Het bakje is geschikt om voedsel in te bewaren (voedselveilig).",
+            "Het bakje is van glas.",
+            "Het bakje moet bij het glas.",
+            "Je mag er niet uit drinken."
+          ],
+          "antwoord": 0,
+          "uitleg": "Het glas-en-vorksymbool betekent: geschikt voor contact met voedingsmiddelen. Het materiaal geeft geen schadelijke stoffen af aan het eten. (Pictogrammen: publiek domein, Wikimedia Commons; kunststofcodes: Tomia, CC BY 2.5.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/verpakking-A-tot-H.webp"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Een product met het pictogram 'gevaarlijk voor het milieu' breng je naar het [[*containerpark|restafval|pmd]]. Een lege fles bleekwater breng je naar het [[*containerpark|glas|papier en karton]], want er blijven restjes in zitten.",
+          "uitleg": "Verpakkingen met gevaarlijke resten zijn klein gevaarlijk afval (KGA). Die horen niet in het gewone afval of de pmd-zak."
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl reeks 2 — Energie, stroomkringen en schakelingen",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "sleepzin",
+          "vraag": "Een fietsdynamo draait tegen het wiel. Hij zet [[bewegingsenergie]] om in [[elektrische energie]]. Het fietslampje zet die om in [[stralingsenergie]] (licht). Het lampje wordt ook een beetje warm: dat is niet-nuttige [[warmte]].",
+          "extra": [
+            "chemische energie",
+            "kernenergie",
+            "potentiële energie"
+          ],
+          "uitleg": "Dynamo: beweging wordt elektriciteit. Lamp: elektriciteit wordt licht (nuttig) en warmte (verlies)."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke energieomzetting hoort bij welk toestel?",
+          "paren": [
+            [
+              "zonnepaneel",
+              "stralingsenergie wordt elektrische energie"
+            ],
+            [
+              "broodrooster",
+              "elektrische energie wordt warmte"
+            ],
+            [
+              "batterij in een zaklamp",
+              "chemische energie wordt elektrische energie"
+            ],
+            [
+              "elektrische step",
+              "elektrische energie wordt bewegingsenergie"
+            ],
+            [
+              "luidspreker",
+              "elektrische energie wordt geluidsenergie"
+            ]
+          ],
+          "extra": [
+            "warmte wordt chemische energie"
+          ],
+          "uitleg": "Kijk wat het toestel moet doen: dat is de nuttige energie die eruit komt."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Een ledlamp geeft voor dezelfde hoeveelheid licht veel minder warmte dan een gloeilamp. Wat is juist?",
+          "rijen": [
+            "Een ledlamp heeft een hoger rendement dan een gloeilamp.",
+            "Bij een ledlamp gaat minder energie verloren als warmte.",
+            "Een gloeilamp zet het meeste van de elektrische energie om in licht.",
+            "Een ledlamp verbruikt meer energie voor hetzelfde licht."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Rendement = hoeveel van de energie nuttig wordt. Een gloeilamp maakt vooral warmte (ongeveer 95 %), een ledlamp veel meer licht."
+        },
+        {
+          "casus": "Bekijk de grafiek. Een gezin verbruikt per jaar 20 000 kWh energie (aardgas en elektriciteit samen).",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Waaraan gebruikt dit gezin de meeste energie?",
+              "opties": [
+                "verwarming",
+                "toestellen",
+                "warm water",
+                "verlichting"
+              ],
+              "antwoord": 0,
+              "uitleg": "De hoogste staaf: verwarming, 52 %. Meer dan de helft van de energie gaat naar het verwarmen van de woning.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/grafiek-energieverbruik.svg"
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel kWh gaat naar warm water? Typ enkel het getal.",
+              "antwoord": [
+                "3600",
+                "3 600"
+              ],
+              "uitleg": "18 % van 20 000 kWh = 0,18 · 20 000 = 3600 kWh.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/grafiek-energieverbruik.svg"
+            },
+            {
+              "type": "tabel",
+              "vraag": "Wat kun je afleiden uit de grafiek?",
+              "rijen": [
+                "Verlichting is maar een klein deel van het verbruik.",
+                "Verwarming en warm water samen zijn 70 % van het verbruik.",
+                "Dit gezin heeft ledlampen.",
+                "Het gezin verbruikt in de winter meer dan in de zomer."
+              ],
+              "antwoord": [
+                "Kun je afleiden",
+                "Kun je afleiden",
+                "Kun je niet afleiden",
+                "Kun je niet afleiden"
+              ],
+              "uitleg": "52 + 18 = 70 %. Welke lampen het gezin heeft of hoe het verbruik verandert per seizoen, staat niet in de grafiek.",
+              "kolommen": [
+                "Kun je afleiden",
+                "Kun je niet afleiden"
+              ],
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/grafiek-energieverbruik.svg"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Met welke maatregel bespaart dit gezin volgens de grafiek het meest?",
+              "opties": [
+                "het dak en de muren beter isoleren",
+                "alle lampen vervangen door ledlampen",
+                "minder koken",
+                "de gsm 's nachts niet opladen"
+              ],
+              "antwoord": 0,
+              "uitleg": "Wie het grootste deel van het verbruik verkleint, bespaart het meest. Isolatie werkt op de verwarming (52 %).",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/grafiek-energieverbruik.svg"
+            }
+          ]
+        },
+        {
+          "type": "tabel",
+          "vraag": "Drie gelijke lampjes staan in serie op een batterij van 9 V. Wat is juist?",
+          "rijen": [
+            "Door elk lampje gaat even veel stroom.",
+            "Over elk lampje staat 3 V.",
+            "Draai je L2 los, dan blijven L1 en L3 branden.",
+            "Schakelaar S zet alle drie de lampjes tegelijk aan en uit."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "In serie: één weg voor de stroom, dus overal dezelfde stroomsterkte. De spanning verdeelt zich: 9 V : 3 = 3 V per lampje. Valt één lampje weg, dan is de kring open.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/schema-serie-drie-lampen.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je zet een vierde gelijk lampje in serie in deze kring. Wat gebeurt er met de andere lampjes?",
+          "opties": [
+            "Ze branden zwakker.",
+            "Ze branden feller.",
+            "Ze branden even fel.",
+            "Ze gaan alle drie uit."
+          ],
+          "antwoord": 0,
+          "uitleg": "De 9 V moet nu over vier lampjes verdeeld worden en de stroom wordt kleiner. Daarom branden alle lampjes zwakker.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/schema-serie-drie-lampen.svg"
+        },
+        {
+          "type": "hotspot",
+          "vraag": "Je wil enkel de stroom door lamp L3 meten. Klik op een plaats waar je de ampèremeter zet.",
+          "zones": [
+            [
+              74.3,
+              9.2,
+              6.6,
+              13.2
+            ],
+            [
+              86.2,
+              68.4,
+              6.6,
+              13.2
+            ]
+          ],
+          "uitleg": "N ligt in de tak van L3. Ook in M gaat alleen de stroom van L3, want de takken van L1 en L2 zijn daar al afgesplitst. In K meet je de totale stroom, in L de stroom van L2.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/schema-parallel-drie-lampen-KLMN.svg"
+        },
+        {
+          "type": "hotspot",
+          "vraag": "Klik op de plaats waar je de totale stroom van de drie lampjes samen meet.",
+          "zones": [
+            [
+              21.7,
+              9.2,
+              6.6,
+              13.2
+            ]
+          ],
+          "uitleg": "K ligt tussen de batterij en de eerste splitsing: daar gaat de stroom van alle lampjes samen door.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/schema-parallel-drie-lampen-KLMN.svg"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Bekijk het schema. Welke lampjes branden?",
+          "rijen": [
+            "S1 open, S2 open",
+            "S1 gesloten, S2 open",
+            "S1 gesloten, S2 gesloten",
+            "S1 open, S2 gesloten"
+          ],
+          "antwoord": [
+            "Geen lampje",
+            "Enkel L1",
+            "L1 en L2",
+            "Geen lampje"
+          ],
+          "uitleg": "S1 staat in de hoofdleiding: is S1 open, dan brandt niets. S2 staat enkel in de tak van L2: die schakelt alleen L2.",
+          "kolommen": [
+            "Geen lampje",
+            "Enkel L1",
+            "Enkel L2",
+            "L1 en L2"
+          ],
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/schema-twee-schakelaars.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil de spanning over het lampje meten. In welk schema staat de voltmeter goed?",
+          "opties": [
+            "B: de voltmeter staat parallel met het lampje.",
+            "A: de voltmeter staat in serie in de bovenste draad.",
+            "C: de voltmeter staat in serie in de onderste draad.",
+            "In alle drie de schema's."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een voltmeter meet het spanningsverschil tussen twee punten en zet je dus parallel over het onderdeel. Een ampèremeter zet je in serie.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/voltmeter-drie-schemas.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Lees de multimeter af. Wat meet hij?",
+          "opties": [
+            "een spanning van 4,48 V",
+            "een stroomsterkte van 4,48 A",
+            "een weerstand van 4,48 Ω",
+            "een spanning van 448 V"
+          ],
+          "antwoord": 0,
+          "uitleg": "De draaiknop staat op V= (gelijkspanning) en op het scherm staat 4.48 met V erbij. Dat past bij een batterij van 4,5 V.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/multimeter-volt.svg"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk onderdeel staat bij welke letter?",
+          "paren": [
+            [
+              "P",
+              "batterij"
+            ],
+            [
+              "Q",
+              "schakelaar"
+            ],
+            [
+              "R",
+              "weerstand"
+            ],
+            [
+              "S",
+              "LED"
+            ],
+            [
+              "T",
+              "zoemer"
+            ],
+            [
+              "U",
+              "ampèremeter"
+            ]
+          ],
+          "extra": [
+            "voltmeter",
+            "lampje"
+          ],
+          "uitleg": "Lange en korte streep: batterij. Onderbroken lijn met een scharnier: schakelaar. Rechthoekje: weerstand. Driehoek met streep en pijltjes: LED. Halve cirkel: zoemer. A in een cirkel: ampèremeter.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/schema-componenten-PQRSTU.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom staat er een weerstand R in serie met de LED?",
+          "opties": [
+            "Om de stroom te beperken, zodat de LED niet stukgaat.",
+            "Om de LED feller te laten branden.",
+            "Om de batterij op te laden.",
+            "Om de zoemer luider te maken."
+          ],
+          "antwoord": 0,
+          "uitleg": "Een LED verdraagt maar een kleine stroom. De weerstand remt de stroom af. Een LED laat bovendien maar in één richting stroom door.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/schema-componenten-PQRSTU.svg"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Wat gebeurt er in deze situatie?",
+          "paren": [
+            [
+              "Je steekt een waterkoker, een strijkijzer en een verwarming in één verdeelstekker.",
+              "overbelasting: de automatische zekering springt af"
+            ],
+            [
+              "Twee blote draden van een kapot snoer raken elkaar.",
+              "kortsluiting: de automatische zekering springt af"
+            ],
+            [
+              "Je raakt een kapot toestel aan en er loopt stroom via je lichaam naar de grond.",
+              "lekstroom: de verliesstroomschakelaar springt af"
+            ]
+          ],
+          "extra": [
+            "de batterij wordt opgeladen"
+          ],
+          "uitleg": "Bij overbelasting en kortsluiting wordt de stroom te groot: de automatische zekering beschermt de leidingen. Bij lekstroom beschermt de verliesstroomschakelaar jou."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat doe je eerst als de automatische zekering van de keuken is afgesprongen?",
+          "opties": [
+            "Je haalt een paar toestellen uit het stopcontact en zet de zekering daarna weer op.",
+            "Je zet de zekering meteen terug op en laat alles ingeplugd.",
+            "Je vervangt de zekering door een dikkere draad.",
+            "Je belt de brandweer."
+          ],
+          "antwoord": 0,
+          "uitleg": "De zekering sprong af omdat de stroom te groot was. Eerst de oorzaak wegnemen, anders springt ze meteen opnieuw. Springt ze steeds af, dan roep je een elektricien."
+        },
+        {
+          "type": "tekenen",
+          "vraag": "Teken het schema: een batterij, een lampje en een zoemer in serie, met één schakelaar. Zet er een voltmeter bij die de spanning over het lampje meet.",
+          "antwoord": "Batterij, schakelaar, lampje en zoemer staan na elkaar in één kring. De voltmeter staat parallel over het lampje: één draad vóór en één draad na het lampje."
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl reeks 2 — Logische poorten, sensoren en IPO",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "tabel",
+          "vraag": "Vul de waarheidstabel in voor deze schakeling: (A EN B) EN C.",
+          "rijen": [
+            "A = 0, B = 0, C = 0",
+            "A = 0, B = 0, C = 1",
+            "A = 0, B = 1, C = 0",
+            "A = 0, B = 1, C = 1",
+            "A = 1, B = 0, C = 0",
+            "A = 1, B = 0, C = 1",
+            "A = 1, B = 1, C = 0",
+            "A = 1, B = 1, C = 1"
+          ],
+          "antwoord": [
+            "Q = 0",
+            "Q = 0",
+            "Q = 0",
+            "Q = 0",
+            "Q = 0",
+            "Q = 0",
+            "Q = 0",
+            "Q = 1"
+          ],
+          "uitleg": "Twee EN-poorten na elkaar: Q is enkel 1 als A, B en C alle drie 1 zijn. In alle andere gevallen is Q = 0.",
+          "kolommen": [
+            "Q = 0",
+            "Q = 1"
+          ],
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-A-EN-B-EN-C.svg"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Vul de waarheidstabel in voor deze schakeling: (A OF B) EN (NIET C).",
+          "rijen": [
+            "A = 0, B = 0, C = 0",
+            "A = 0, B = 0, C = 1",
+            "A = 0, B = 1, C = 0",
+            "A = 0, B = 1, C = 1",
+            "A = 1, B = 0, C = 0",
+            "A = 1, B = 0, C = 1",
+            "A = 1, B = 1, C = 0",
+            "A = 1, B = 1, C = 1"
+          ],
+          "antwoord": [
+            "Q = 0",
+            "Q = 0",
+            "Q = 1",
+            "Q = 0",
+            "Q = 1",
+            "Q = 0",
+            "Q = 1",
+            "Q = 0"
+          ],
+          "uitleg": "De NIET-poort keert C om. Q is dus 1 als minstens één van A en B 1 is én C = 0.",
+          "kolommen": [
+            "Q = 0",
+            "Q = 1"
+          ],
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-A-OF-B-EN-NIET-C.svg"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Vul de waarheidstabel in voor deze schakeling: NIET (A EN B).",
+          "rijen": [
+            "A = 0, B = 0",
+            "A = 0, B = 1",
+            "A = 1, B = 0",
+            "A = 1, B = 1"
+          ],
+          "antwoord": [
+            "Q = 1",
+            "Q = 1",
+            "Q = 1",
+            "Q = 0"
+          ],
+          "uitleg": "Eerst de EN-poort (0 0 0 1), daarna keert de NIET-poort alles om: 1 1 1 0.",
+          "kolommen": [
+            "Q = 0",
+            "Q = 1"
+          ],
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-NIET-A-EN-B.svg"
+        },
+        {
+          "casus": "Een wasmachine (Q) start enkel als de deur dicht is (A), er water is (B) en iemand op de startknop drukt (C). Dicht, water en gedrukt = 1.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke schakeling past bij deze wasmachine?",
+              "opties": [
+                "(A EN B) EN C",
+                "(A OF B) OF C",
+                "(A OF B) EN C",
+                "NIET (A EN B EN C)"
+              ],
+              "antwoord": 0,
+              "uitleg": "Alle drie de voorwaarden moeten tegelijk voldaan zijn: dat is een EN-schakeling.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-A-EN-B-EN-C.svg"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "De deur is dicht en er is water, maar niemand drukt op de knop. Wat is Q?",
+              "opties": [
+                "Q = 0: de wasmachine start niet",
+                "Q = 1: de wasmachine start"
+              ],
+              "antwoord": 0,
+              "uitleg": "C = 0, dus de laatste EN-poort geeft 0.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-A-EN-B-EN-C.svg"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Waarom is dit een veilige schakeling?",
+              "opties": [
+                "De machine kan niet starten als de deur open is.",
+                "De machine start sneller.",
+                "De machine verbruikt minder water.",
+                "De machine start ook zonder water."
+              ],
+              "antwoord": 0,
+              "uitleg": "Met A in de EN-schakeling kan het water er nooit uitlopen en kan niemand in de draaiende trommel grijpen.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-A-EN-B-EN-C.svg"
+            }
+          ]
+        },
+        {
+          "casus": "Een ventilator in de badkamer (Q) gaat aan als het licht aan is (A) of als het vochtig is (B), maar niet als het raam open staat (C). Aan, vochtig en open = 1.",
+          "vragen": [
+            {
+              "type": "meerkeuze",
+              "vraag": "Het licht is uit, het is vochtig en het raam is dicht. Draait de ventilator?",
+              "opties": [
+                "ja, Q = 1",
+                "nee, Q = 0"
+              ],
+              "antwoord": 0,
+              "uitleg": "A = 0, B = 1, C = 0. A OF B = 1, NIET C = 1, dus Q = 1 EN 1 = 1.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-A-OF-B-EN-NIET-C.svg"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Het licht is aan en het raam staat open. Draait de ventilator?",
+              "opties": [
+                "nee, Q = 0",
+                "ja, Q = 1"
+              ],
+              "antwoord": 0,
+              "uitleg": "C = 1, dus NIET C = 0. Een EN-poort met een 0 geeft altijd 0.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/poorten-A-OF-B-EN-NIET-C.svg"
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Gegeven deze waarheidstabel: 0 0 → 0, 0 1 → 1, 1 0 → 1, 1 1 → 1. Welke poort is het?",
+          "opties": [
+            "een OF-poort",
+            "een EN-poort",
+            "een NIET-poort",
+            "NIET (A EN B)"
+          ],
+          "antwoord": 0,
+          "uitleg": "De uitgang is 1 zodra minstens één ingang 1 is: dat is een OF-poort."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een trapverlichting gaat aan met een knop beneden OF een knop boven. Welke poort hoort daarbij?",
+          "opties": [
+            "een OF-poort",
+            "een EN-poort",
+            "een NIET-poort",
+            "geen poort, enkel een lamp"
+          ],
+          "antwoord": 0,
+          "uitleg": "Eén van beide knoppen is genoeg: dat is OF. Bij EN zou je beide knoppen tegelijk moeten indrukken."
+        },
+        {
+          "type": "sorteren",
+          "vraag": "Is het invoer, verwerking of uitvoer bij een slimme thermostaat?",
+          "kolommen": [
+            "Invoer",
+            "Verwerking",
+            "Uitvoer"
+          ],
+          "items": [
+            [
+              "temperatuursensor",
+              "Invoer"
+            ],
+            [
+              "aanraakscherm waarop je 20 °C instelt",
+              "Invoer"
+            ],
+            [
+              "chip die vergelijkt: is het kouder dan 20 °C?",
+              "Verwerking"
+            ],
+            [
+              "signaal naar de cv-ketel om te starten",
+              "Uitvoer"
+            ],
+            [
+              "scherm dat de temperatuur toont",
+              "Uitvoer"
+            ]
+          ],
+          "uitleg": "Let op: een aanraakscherm is invoer als je erop drukt en uitvoer als het iets toont."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke sensor gebruik je?",
+          "paren": [
+            [
+              "Een deur gaat vanzelf open als er iemand voor staat.",
+              "bewegingssensor"
+            ],
+            [
+              "Een plantenbak geeft water als de grond droog is.",
+              "vochtsensor"
+            ],
+            [
+              "De verwarming springt aan als het kouder is dan 19 °C.",
+              "temperatuursensor"
+            ],
+            [
+              "Een straatlamp gaat aan als het donker wordt.",
+              "lichtsensor"
+            ],
+            [
+              "Een babyfoon verwittigt als de baby huilt.",
+              "geluidssensor (microfoon)"
+            ]
+          ],
+          "extra": [
+            "drukknop"
+          ],
+          "uitleg": "Een sensor zet iets uit de omgeving (licht, warmte, vocht, beweging, geluid) om in een signaal dat verwerkt kan worden."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Dit stroomdiagram moet een straatlamp aansturen, maar de lamp brandt overdag en is 's nachts uit. Wat is de fout?",
+          "opties": [
+            "'lamp AAN' en 'lamp UIT' zijn omgewisseld: bij 'ja' (donker) moet de lamp AAN.",
+            "De lichtsensor moet een temperatuursensor zijn.",
+            "De vraag moet zijn: 'is het warm?'",
+            "Er ontbreekt een eindpunt, daarom werkt het niet."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij 'is het donker? ja' hoort 'lamp AAN'. De lus terug naar 'lees de lichtsensor' is wel goed: de lamp moet blijven controleren.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/flowchart-straatlamp-fout.svg"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk deel van het IPO-model is het in dit stroomdiagram?",
+          "paren": [
+            [
+              "lees de lichtsensor",
+              "invoer"
+            ],
+            [
+              "is het donker?",
+              "verwerking"
+            ],
+            [
+              "lamp AAN of lamp UIT",
+              "uitvoer"
+            ]
+          ],
+          "extra": [
+            "opslag"
+          ],
+          "uitleg": "De sensor brengt informatie binnen, de ruit (keuze) verwerkt, de lamp voert iets uit.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/flowchart-straatlamp-fout.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke toestellen zijn uitvoer (output) bij een computer? (meerdere antwoorden mogelijk)",
+          "opties": [
+            "printer",
+            "beeldscherm",
+            "luidspreker",
+            "muis",
+            "webcam",
+            "toetsenbord"
+          ],
+          "antwoord": [
+            0,
+            1,
+            2
+          ],
+          "uitleg": "Uitvoer geeft informatie naar buiten: afdrukken, tonen, geluid maken. Muis, webcam en toetsenbord brengen informatie binnen."
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl reeks 2 — Werktekening, aanzichten en functiedriehoek",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "invultekst",
+          "vraag": "Hoe breed is de onderzetter in het echt, in centimeter? Typ enkel het getal.",
+          "antwoord": [
+            "10"
+          ],
+          "uitleg": "Op de werktekening staat 100, en maten op een werktekening zijn in mm: 100 mm = 10 cm. De schaal verandert de maat die erbij staat niet.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/werktekening-onderzetter.svg"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "De tekening staat op schaal 1:2. De onderzetter is op papier dus [[*50 mm|100 mm|200 mm]] breed. De lijn met lange en korte streepjes door het midden van het gat is een [[*hartlijn (symmetrieas)|maatlijn|zichtbare rand]]. Het teken Ø betekent [[*diameter|straal|omtrek]].",
+          "uitleg": "Schaal 1:2: twee keer kleiner, dus 100 : 2 = 50 mm. Een streep-stippellijn duidt het midden of de as aan. Ø 40 betekent een diameter van 40 mm.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/werktekening-onderzetter.svg"
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Bereken de omtrek van de vierkante onderzetter in millimeter. Typ enkel het getal.",
+          "antwoord": [
+            "400"
+          ],
+          "uitleg": "Omtrek vierkant: P = 4 · z = 4 · 100 = 400 mm.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/werktekening-onderzetter.svg"
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Bereken de omtrek van het ronde gat in millimeter, met π = 3,14. Typ het getal met een komma.",
+          "antwoord": [
+            "125,6",
+            "125.6",
+            "125,60"
+          ],
+          "uitleg": "P = π · d = 3,14 · 40 = 125,6 mm. (Of 2 · π · r = 2 · 3,14 · 20.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/werktekening-onderzetter.svg"
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Een rechthoekige fotokader is 30 cm lang en 20 cm breed. Je wil er een lijst rond kleven. Hoeveel cm lijst heb je nodig? Typ enkel het getal.",
+          "antwoord": [
+            "100"
+          ],
+          "uitleg": "Omtrek rechthoek = 2 · (l + b) = 2 · (30 + 20) = 100 cm."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekening is het linkerzijaanzicht (LZA) van het voorwerp?",
+          "opties": [
+            "D",
+            "A",
+            "B",
+            "C"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij het LZA kijk je van links naar het voorwerp. Achteraan is het drie blokjes hoog, vooraan twee. In de Europese projectie staat het LZA rechts van het VA, met de voorkant rechts.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/aanzichten-figuur-3-keuze.svg"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke tekening is welk aanzicht?",
+          "paren": [
+            [
+              "A",
+              "bovenaanzicht (BA)"
+            ],
+            [
+              "C",
+              "vooraanzicht (VA)"
+            ],
+            [
+              "D",
+              "linkerzijaanzicht (LZA)"
+            ]
+          ],
+          "extra": [
+            "rechterzijaanzicht"
+          ],
+          "uitleg": "VA: van voren, links 2 hoog, midden 1, rechts 3. BA: van boven zie je 3 bij 2 vakjes. B is het VA in spiegelbeeld: dat is geen aanzicht dat je hier tekent.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/aanzichten-figuur-3-keuze.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke tekening is het bovenaanzicht (BA) van het voorwerp?",
+          "opties": [
+            "C",
+            "A",
+            "B",
+            "D"
+          ],
+          "antwoord": 0,
+          "uitleg": "Van boven zie je een rechthoek van 2 bij 3 blokjes. De lijnen binnenin tonen waar de hoogte verandert.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/aanzichten-figuur-4-keuze.svg"
+        },
+        {
+          "type": "tekenen",
+          "vraag": "Bekijk de tekening van het voorwerp. Teken het vooraanzicht (VA), het bovenaanzicht (BA) en het linkerzijaanzicht (LZA) op het rooster. Zet ze in de juiste plaats: BA onder het VA, LZA rechts van het VA.",
+          "antwoord": "Verbetertekening: oefenplatform.connectopia.one/examenvormen/techniek-spark-examenstijl-2/aanzichten-figuur-4-oplossing.svg",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/aanzichten-figuur-4-voorwerp.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke uitslag (ontvouwing) kun je NIET plooien tot een kubus?",
+          "opties": [
+            "C",
+            "A",
+            "B",
+            "D"
+          ],
+          "antwoord": 0,
+          "uitleg": "Bij C komen bij het plooien twee vlakjes op dezelfde plaats en blijft één kant open. A (kruis), B (trap) en D zijn wel uitslagen van een kubus.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/ontvouwingen-ABCD.svg"
+        },
+        {
+          "type": "tabel",
+          "vraag": "Vul de functiedriehoek van een plantenbak voor op het balkon in. Waar hoort elke uitspraak?",
+          "rijen": [
+            "planten laten groeien op het balkon",
+            "watervast hout of kunststof",
+            "een bak met gaatjes in de bodem",
+            "zagen, schroeven en buitenbeits aanbrengen"
+          ],
+          "antwoord": [
+            "Functie",
+            "Materiaal",
+            "Vorm",
+            "Bewerking"
+          ],
+          "uitleg": "Functie: waarvoor dient het? Materiaal: waaruit? Vorm: hoe ziet het eruit? Bewerking: welke technieken gebruik je om het te maken?",
+          "kolommen": [
+            "Functie",
+            "Materiaal",
+            "Vorm",
+            "Bewerking"
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Een fietshelm moet je hoofd beschermen bij een val. Daarom is de binnenkant van piepschuim dat de klap opvangt. Wat bepaalt hier wat?",
+          "opties": [
+            "De functie bepaalt het materiaal.",
+            "Het materiaal bepaalt de functie.",
+            "De kleur bepaalt de vorm.",
+            "De prijs bepaalt de functie."
+          ],
+          "antwoord": 0,
+          "uitleg": "Wat het voorwerp moet doen (beschermen) bepaalt welk materiaal je kiest (schokdempend piepschuim) en welke vorm (rond, het hoofd volgend)."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke modelvoorstelling gebruik je?",
+          "paren": [
+            [
+              "Je wil snel je idee voor een vogelhuisje aan je groep tonen.",
+              "schets"
+            ],
+            [
+              "De schrijnwerker moet het vogelhuisje precies op maat zagen.",
+              "werktekening"
+            ],
+            [
+              "Je wil het huisje uit één stuk karton snijden en plooien.",
+              "uitslag (ontvouwing)"
+            ],
+            [
+              "Je wil het huisje in 3D tonen met alle hoogtelijnen verticaal.",
+              "isometrisch perspectief"
+            ]
+          ],
+          "extra": [
+            "foto"
+          ],
+          "uitleg": "Elke voorstelling heeft een doel: idee uitleggen (schets), maken (werktekening met maten in mm), uitsnijden (uitslag), ruimtelijk tonen (isometrie)."
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl reeks 2 — Materialen, krachten en overbrengingen",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "sorteren",
+          "vraag": "Ferrometaal of non-ferrometaal?",
+          "kolommen": [
+            "Ferrometaal",
+            "Non-ferrometaal"
+          ],
+          "items": [
+            [
+              "gietijzeren pan",
+              "Ferrometaal"
+            ],
+            [
+              "koperen buis",
+              "Non-ferrometaal"
+            ],
+            [
+              "stalen nagel",
+              "Ferrometaal"
+            ],
+            [
+              "aluminium blikje",
+              "Non-ferrometaal"
+            ],
+            [
+              "zinken dakgoot",
+              "Non-ferrometaal"
+            ],
+            [
+              "roestvrijstalen lepel",
+              "Ferrometaal"
+            ]
+          ],
+          "uitleg": "Ferrometalen bevatten ijzer: ijzer, gietijzer en staal (ook roestvrij staal). Koper, aluminium, zink, lood en tin zijn non-ferro."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "In het containerpark scheiden ze blikjes. Stalen blikjes en aluminium blikjes komen op dezelfde band. Hoe halen ze de stalen blikjes eruit?",
+          "opties": [
+            "met een grote magneet die de stalen blikjes aantrekt",
+            "met water: staal drijft",
+            "met een lampje: staal geleidt",
+            "met de hand, op kleur"
+          ],
+          "antwoord": 0,
+          "uitleg": "Staal is een ferrometaal: een magneet trekt het aan. Aluminium niet. Beide metalen geleiden wel stroom."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Een roestvrijstalen lepel wordt niet altijd aangetrokken door een magneet. Wat is juist?",
+          "rijen": [
+            "Roestvrij staal bevat ijzer en is dus een ferrometaal.",
+            "Ferro komt van het Latijnse woord ferrum, ijzer.",
+            "Alle metalen worden aangetrokken door een magneet.",
+            "Koper is een ferrometaal omdat het een metaal is."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            false
+          ],
+          "uitleg": "Ferro of non-ferro hangt af van het ijzer in het metaal. Sommige soorten roestvrij staal zijn (bijna) niet magnetisch, maar ze blijven ferro omdat ze ijzer bevatten."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je maakt een houten tuinbank die heel het jaar buiten staat. Welke lijm en welke afwerking kies je?",
+          "opties": [
+            "watervaste houtlijm (D3 of D4) en een lak of beits voor buiten",
+            "gewone houtlijm (D2) en waterverf",
+            "papierlijm en schuurpapier",
+            "secondelijm en geen afwerking"
+          ],
+          "antwoord": 0,
+          "uitleg": "Buiten moet alles tegen regen kunnen: watervaste houtlijm en een beschermende laag (beits, lak, olie). Schuren alleen beschermt niet."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke lijm kies je?",
+          "paren": [
+            [
+              "twee stukken hout voor een kast binnen",
+              "gewone houtlijm (D2)"
+            ],
+            [
+              "een houten bloembak voor buiten",
+              "watervaste houtlijm (D3)"
+            ],
+            [
+              "een tekening op karton",
+              "papierlijm of lijmstift"
+            ],
+            [
+              "een rubberen zool op een schoen",
+              "contactlijm"
+            ]
+          ],
+          "extra": [
+            "behangplaksel"
+          ],
+          "uitleg": "Kies lijm volgens het materiaal en de plaats: binnen of buiten, vocht of niet, hout, papier of rubber."
+        },
+        {
+          "casus": "Het kleine tandwiel (12 tanden) is de drijver. Het grote tandwiel (36 tanden) is de volger.",
+          "vragen": [
+            {
+              "type": "keuzelijst",
+              "vraag": "Het grote tandwiel draait [[*trager|sneller|even snel]] dan het kleine, maar met [[*meer|minder|even veel]] kracht. Het draait in de [[*andere|zelfde]] richting.",
+              "uitleg": "Klein drijft groot aan: vertraging. Je wint kracht, je verliest snelheid. Twee tandwielen die in elkaar grijpen draaien in tegengestelde richting.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/tandwielen-12-36.svg"
+            },
+            {
+              "type": "invultekst",
+              "vraag": "Het kleine tandwiel draait 90 toeren per minuut. Hoeveel toeren per minuut draait het grote? Typ enkel het getal.",
+              "antwoord": [
+                "30"
+              ],
+              "uitleg": "36 : 12 = 3. Het grote tandwiel draait drie keer trager: 90 : 3 = 30 toeren per minuut.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/tandwielen-12-36.svg"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Je wisselt om: het grote tandwiel wordt de drijver. Wat gebeurt er?",
+              "opties": [
+                "Het kleine tandwiel draait drie keer sneller, maar met minder kracht.",
+                "Het kleine tandwiel draait drie keer trager.",
+                "Er verandert niets.",
+                "Beide draaien in dezelfde richting."
+              ],
+              "antwoord": 0,
+              "uitleg": "Groot drijft klein aan: versnelling. Zo werkt het bij een fiets in de hoogste versnelling: groot tandwiel vooraan, klein achteraan.",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/tandwielen-12-36.svg"
+            }
+          ]
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je fietst een steile helling op. Welke versnelling kies je?",
+          "opties": [
+            "klein tandwiel vooraan en groot tandwiel achteraan",
+            "groot tandwiel vooraan en klein tandwiel achteraan",
+            "het maakt niet uit",
+            "zo groot mogelijk vooraan en achteraan"
+          ],
+          "antwoord": 0,
+          "uitleg": "Klein drijft groot aan: het achterwiel draait trager, maar je hebt meer kracht. Zo trap je makkelijker bergop. (Foto: Alextredz, CC BY-SA 4.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/fietsketting-tandwielen.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Bij welke riemoverbrenging draaien de twee wielen in dezelfde richting?",
+          "opties": [
+            "A: de open riem",
+            "B: de gekruiste riem",
+            "bij allebei",
+            "bij geen van beide"
+          ],
+          "antwoord": 0,
+          "uitleg": "Een open riem: zelfde draairichting. Een gekruiste riem keert de draairichting om. Tandwielen die in elkaar grijpen keren ook om.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/riemoverbrenging-AB.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je wil de zak van 40 kg optillen met zo weinig mogelijk kracht. Waar duw je op de plank?",
+          "opties": [
+            "zo ver mogelijk van het steunpunt",
+            "zo dicht mogelijk bij het steunpunt",
+            "precies boven het steunpunt",
+            "dat maakt niet uit"
+          ],
+          "antwoord": 0,
+          "uitleg": "Hoe langer de arm waarop je duwt, hoe minder kracht je nodig hebt. Daarom heeft een koevoet een lange steel.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/hefboom-wip.svg"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke kracht werkt er vooral?",
+          "paren": [
+            [
+              "de ketting van een schommel",
+              "trekkracht"
+            ],
+            [
+              "de poten van een tafel",
+              "drukkracht"
+            ],
+            [
+              "een springplank als je erop staat",
+              "buigkracht"
+            ],
+            [
+              "een handdoek die je uitwringt",
+              "torsie (wringen)"
+            ],
+            [
+              "een schaar die papier knipt",
+              "afschuiving"
+            ]
+          ],
+          "extra": [
+            "magnetische kracht"
+          ],
+          "uitleg": "Trekken: uitrekken. Drukken: samendrukken. Buigen: doorbuigen in het midden. Torsie: wringen. Afschuiving: twee krachten die langs elkaar heen werken."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Een mobilhome trekt een auto aan een stang. Wat is juist?",
+          "rijen": [
+            "Bij het optrekken wordt de stang uitgerekt: trekkracht.",
+            "Bij het remmen duwt de auto tegen de stang: drukkracht.",
+            "Een ketting is even goed als een stang, ook bij het remmen.",
+            "Hoe zwaarder de auto, hoe groter de kracht op de stang."
+          ],
+          "antwoord": [
+            true,
+            true,
+            false,
+            true
+          ],
+          "uitleg": "Een ketting kan enkel trekken. Bij het remmen zou de auto tegen de mobilhome botsen. Een zwaardere last vraagt een grotere kracht. (Foto: Eduard47, CC BY-SA 4.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/mobilhome-trekt-auto.webp"
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Met de schuifmaat meet je de diameter van een rond stokje: 8 mm. Hoe groot is de straal in mm? Typ enkel het getal.",
+          "antwoord": [
+            "4"
+          ],
+          "uitleg": "De straal is de helft van de diameter: 8 : 2 = 4 mm. (Foto: Jeremyida002, CC BY-SA 4.0, Wikimedia Commons.)",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/schuifmaat.webp"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Drie uitspraken zijn juist, één is fout. Welke uitspraak is FOUT?",
+          "opties": [
+            "Kunststof is altijd het duurzaamste materiaal.",
+            "Hout is een hernieuwbare grondstof.",
+            "Metalen kun je vaak opnieuw smelten en recycleren.",
+            "Kunststoffen worden meestal gemaakt van aardolie."
+          ],
+          "antwoord": 0,
+          "uitleg": "Kunststof gaat lang mee, maar wordt gemaakt uit aardolie en breekt in de natuur moeilijk af. Duurzaamheid hangt af van grondstof, levensduur en recyclage."
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl reeks 2 — Voeding, etiket en verpakking",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "hotspot",
+          "vraag": "Klik op de ingrediëntenlijst.",
+          "zones": [
+            [
+              3.8,
+              17.5,
+              48.0,
+              21.9
+            ]
+          ],
+          "uitleg": "De ingrediëntenlijst begint met 'Ingrediënten:'. Het ingrediënt met het grootste aandeel staat eerst.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "hotspot",
+          "vraag": "Klik op de gebruiksaanwijzing.",
+          "zones": [
+            [
+              3.8,
+              43.1,
+              49.1,
+              9.7
+            ]
+          ],
+          "uitleg": "'Gebruik: goed schudden voor gebruik' vertelt hoe je het product gebruikt.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "hotspot",
+          "vraag": "Klik op de houdbaarheidsdatum.",
+          "zones": [
+            [
+              54.9,
+              49.4,
+              41.3,
+              11.2
+            ]
+          ],
+          "uitleg": "Op dit etiket staat 'Te gebruiken tot: zie dop'. De datum zelf staat op de dop.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "hotspot",
+          "vraag": "Klik op de bewaarvoorschriften.",
+          "zones": [
+            [
+              3.8,
+              55.6,
+              49.1,
+              9.7
+            ]
+          ],
+          "uitleg": "Bewaren in de koelkast tussen 2 °C en 6 °C en na opening binnen 3 dagen opdrinken.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welke allergenen staan op dit etiket? (meerdere antwoorden mogelijk)",
+          "opties": [
+            "melk",
+            "noten",
+            "aardbeien",
+            "suiker",
+            "pectine"
+          ],
+          "antwoord": [
+            0,
+            1
+          ],
+          "uitleg": "Allergenen staan in de ingrediëntenlijst in een opvallende letter, hier in HOOFDLETTERS: MELK en NOTEN ('kan sporen bevatten van').",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Waarom staat er 'te gebruiken tot' en niet 'ten minste houdbaar tot'?",
+          "opties": [
+            "Drinkyoghurt bederft snel. Na die datum kan het gevaarlijk zijn om ervan te drinken.",
+            "Drinkyoghurt kan nooit bederven.",
+            "Dat is enkel voor producten uit het buitenland.",
+            "Na die datum smaakt het alleen wat minder."
+          ],
+          "antwoord": 0,
+          "uitleg": "'Te gebruiken tot' staat op snel bederfelijke producten (melk, vlees, vis). 'Ten minste houdbaar tot' betekent dat het daarna nog veilig kan zijn, maar minder lekker.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "invultekst",
+          "vraag": "Hoeveel gram suiker zit er in de hele fles van 500 mL? Typ enkel het getal.",
+          "antwoord": [
+            "59",
+            "59,0"
+          ],
+          "uitleg": "Per 100 mL 11,8 g suikers. 500 mL is 5 keer zoveel: 5 · 11,8 = 59 g suiker, ongeveer 15 suikerklontjes.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Welk micro-organisme zorgt ervoor dat melk yoghurt wordt?",
+          "opties": [
+            "melkzuurbacteriën",
+            "gisten",
+            "schimmels",
+            "virussen"
+          ],
+          "antwoord": 0,
+          "uitleg": "Melkzuurbacteriën zetten de melksuiker om in melkzuur. Daardoor wordt de melk dik en zuur. Dat is fermentatie, een vorm van biotechnologie.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Bij het maken van zuurkool zetten [[*melkzuurbacteriën|gisten|schimmels]] de suikers uit de kool om in melkzuur. Je sluit de pot snel af, zodat er geen [[*zuurstof|stikstof|koolstofdioxide]] bij kan. Het melkzuur zorgt ervoor dat de zuurkool [[*langer houdbaar|zoeter|sneller bedorven]] is.",
+          "uitleg": "Melkzuurbacteriën werken zonder zuurstof. Zuurstof zou schimmels en rotting kansen geven. Het zure milieu remt ziekteverwekkers af."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welk micro-organisme gebruik je?",
+          "paren": [
+            [
+              "brood laten rijzen",
+              "gist"
+            ],
+            [
+              "yoghurt maken",
+              "melkzuurbacteriën"
+            ],
+            [
+              "zuurkool maken",
+              "melkzuurbacteriën"
+            ],
+            [
+              "blauwe kaas maken",
+              "schimmel"
+            ]
+          ],
+          "extra": [
+            "virus"
+          ],
+          "uitleg": "Gist maakt CO2 waardoor deeg rijst. Melkzuurbacteriën maken melkzuur. Bij blauwe kaas zorgt een schimmel voor de blauwe adertjes."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Wat doet het FAVV?",
+          "paren": [
+            [
+              "Een inspecteur controleert de keuken van een restaurant.",
+              "hygiëne controleren"
+            ],
+            [
+              "Een partij kip met salmonella wordt uit de winkel gehaald.",
+              "producten terugroepen"
+            ],
+            [
+              "Er wordt nagekeken of de allergenen correct op het etiket staan.",
+              "etiketten controleren"
+            ]
+          ],
+          "extra": [
+            "prijzen van voeding bepalen"
+          ],
+          "uitleg": "Het FAVV (Federaal Agentschap voor de Veiligheid van de Voedselketen) bewaakt de veiligheid van ons voedsel van boer tot bord. Het bepaalt geen prijzen."
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Wat betekent het nummer 'BE 1234 EG' onderaan het etiket?",
+          "opties": [
+            "Het is het erkenningsnummer van het bedrijf dat de yoghurt maakte: zo kan het FAVV het product opvolgen.",
+            "Het is de prijs.",
+            "Het is het aantal calorieën.",
+            "Het is de houdbaarheidsdatum."
+          ],
+          "antwoord": 0,
+          "uitleg": "Bedrijven die dierlijke producten verwerken hebben een erkenning. Met dat nummer weet je waar het product vandaan komt (traceerbaarheid).",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "De fles is van [[*PET|glas|karton]] en hoort na gebruik in de [[*pmd-zak|glasbak|restafvalzak]]. Het teken ℮ naast 500 mL betekent dat de inhoud [[*volgens Europese regels gemeten is|biologisch is|in Europa gemaakt is]].",
+          "uitleg": "PET en PP (de dop) zijn kunststoffen die je in de pmd-zak doet. Het ℮-teken is een Europees teken voor de gemiddelde inhoud.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/etiket-drinkyoghurt.svg"
+        },
+        {
+          "casus": "Lena neemt elke schooldag boterhammen mee. Ze twijfelt tussen een plastic brooddoos (4 euro, gaat 3 jaar mee) en elke dag een nieuwe plastic broodzak.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Een schooljaar heeft ongeveer 180 schooldagen. Hoeveel broodzakken gebruikt Lena in 3 schooljaren? Typ enkel het getal.",
+              "antwoord": [
+                "540"
+              ],
+              "uitleg": "180 · 3 = 540 broodzakken, tegenover 1 brooddoos. (Foto: Bukk, CC0, Wikimedia Commons.)",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/brooddoos.webp"
+            },
+            {
+              "type": "meerkeuze",
+              "vraag": "Welke verpakking is het duurzaamst?",
+              "opties": [
+                "de brooddoos, want je gebruikt ze heel vaak opnieuw",
+                "de broodzak, want die is dunner",
+                "allebei even duurzaam",
+                "de broodzak, want hij is gratis"
+              ],
+              "antwoord": 0,
+              "uitleg": "Herbruikbaar wint van wegwerp: minder grondstoffen, minder afval. De brooddoos is ook ter plaatse af te wassen. (Foto: Bukk, CC0, Wikimedia Commons.)",
+              "afbeelding_url": "/examenvormen/techniek-spark-examenstijl/brooddoos.webp"
+            }
+          ]
+        },
+        {
+          "type": "keuzelijst",
+          "vraag": "Water meenemen: het duurzaamst is [[*een herbruikbare drinkfles|elke dag een nieuw plastic flesje]]. Koekjes: het duurzaamst is [[*één grote doos|elk koekje apart verpakt]]. Boodschappen: het duurzaamst is [[*een stevige herbruikbare tas|elke keer een nieuwe plastic zak]].",
+          "uitleg": "Minder verpakking en hergebruik zijn duurzamer dan wegwerp en veel kleine verpakkingen."
+        }
+      ]
+    },
+    {
+      "titel": "Examenstijl reeks 2 — Scratch, algoritmen en STEM",
+      "niveau": "spark",
+      "vragen": [
+        {
+          "type": "meerkeuze",
+          "vraag": "Met welk script staat de sprite op het einde op x: 200 y: 0?",
+          "opties": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "antwoord": 0,
+          "uitleg": "A: vier keer x + 50 = 200, y blijft 0. B gaat naar boven (y: 200), C naar links (x: -200), D schuin naar x: 100 y: 100.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/scratch-bewegen-ABCD.svg"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Waar staat de sprite op het einde van elk script?",
+          "paren": [
+            [
+              "B",
+              "x: 0 y: 200"
+            ],
+            [
+              "C",
+              "x: -200 y: 0"
+            ],
+            [
+              "D",
+              "x: 100 y: 100"
+            ]
+          ],
+          "extra": [
+            "x: 200 y: 200"
+          ],
+          "uitleg": "Tel per herhaling op. D herhaalt 2 keer: x + 50 + 50 = 100 en y + 50 + 50 = 100.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/scratch-bewegen-ABCD.svg"
+        },
+        {
+          "type": "invultekst",
+          "vraag": "De sprite moet eerst groter worden en daarna terug even groot als bij het begin. Welk getal moet er op de puntjes staan? Typ enkel het getal.",
+          "antwoord": [
+            "-25"
+          ],
+          "uitleg": "Eerst 100 + 4 · 25 = 200 %. Om terug op 100 % te komen, moet je 4 keer 25 % kleiner maken: verander grootte met -25.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/scratch-script-grootte-puntjes.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Hoe groot is de sprite net na de eerste herhaling (voor 'wacht 1 sec.')?",
+          "opties": [
+            "200 %",
+            "125 %",
+            "100 %",
+            "400 %"
+          ],
+          "antwoord": 0,
+          "uitleg": "Start: maak grootte 100 %. Dan 4 keer +25: 100 + 100 = 200 %.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/scratch-script-grootte-puntjes.svg"
+        },
+        {
+          "type": "hotspot",
+          "vraag": "De sprite voert uit: ga naar x: 0 y: 0, verander x met 80, verander y met -120. Klik op de plaats waar de sprite op het einde staat.",
+          "zones": [
+            [
+              63.6,
+              79.3,
+              6.1,
+              8.1
+            ]
+          ],
+          "uitleg": "x = 0 + 80 = 80 (rechts), y = 0 − 120 = −120 (onder). Dat is punt Y.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/scratch-speelveld-VWXYZ.svg"
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Welke coördinaten horen bij welk punt?",
+          "paren": [
+            [
+              "V",
+              "x: 200 y: 0"
+            ],
+            [
+              "W",
+              "x: 0 y: 120"
+            ],
+            [
+              "X",
+              "x: -160 y: -40"
+            ],
+            [
+              "Z",
+              "x: -40 y: 160"
+            ]
+          ],
+          "extra": [
+            "x: 120 y: 0"
+          ],
+          "uitleg": "Eerst x (links negatief, rechts positief), dan y (onder negatief, boven positief).",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/scratch-speelveld-VWXYZ.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "De sprite staat op punt W. Met welk blok gaat hij naar punt V?",
+          "opties": [
+            "ga naar x: 200 y: 0",
+            "ga naar x: 0 y: 200",
+            "verander x met 200",
+            "verander y met 120"
+          ],
+          "antwoord": 0,
+          "uitleg": "V ligt op x: 200 y: 0. Met 'verander x met 200' blijft y op 120, dan kom je niet in V.",
+          "afbeelding_url": "/examenvormen/techniek-spark-examenstijl-2/scratch-speelveld-VWXYZ.svg"
+        },
+        {
+          "type": "meerkeuze",
+          "vraag": "Je maakt een Scratch-spel waarin een bal over het scherm stuitert. Je tekent de bal als een eenvoudige cirkel en laat de wind en de luchtweerstand weg. Welk principe gebruik je?",
+          "opties": [
+            "abstractie",
+            "decompositie",
+            "debuggen",
+            "patroonherkenning"
+          ],
+          "antwoord": 0,
+          "uitleg": "Abstractie: je laat details weg die voor je probleem niet belangrijk zijn en houdt enkel over wat nodig is."
+        },
+        {
+          "type": "tabel",
+          "vraag": "Is het een voorbeeld van abstractie?",
+          "rijen": [
+            "Een metrokaart toont enkel de lijnen en haltes, niet de straten en huizen.",
+            "Je splitst je spel op in: beweging, botsingen en punten.",
+            "In een recept staat 'kook pasta', zonder uit te leggen hoe je water kookt.",
+            "Je zoekt waarom je figuur blijft hangen en verbetert het script."
+          ],
+          "antwoord": [
+            "Abstractie",
+            "Geen abstractie",
+            "Abstractie",
+            "Geen abstractie"
+          ],
+          "uitleg": "Opsplitsen is decompositie, fouten zoeken is debuggen. Bij abstractie laat je bewust details weg.",
+          "kolommen": [
+            "Abstractie",
+            "Geen abstractie"
+          ]
+        },
+        {
+          "type": "volgorde",
+          "vraag": "Zet de blokken in de juiste volgorde zodat de sprite een gelijkzijdige driehoek tekent.",
+          "opties": [
+            "wanneer op groene vlag wordt geklikt",
+            "pen neer",
+            "herhaal 3 keer",
+            "neem 100 stappen",
+            "draai 120 graden"
+          ],
+          "uitleg": "Een driehoek heeft 3 zijden. Na elke zijde draai je 360° : 3 = 120°. 'Pen neer' komt vóór je begint te bewegen."
+        },
+        {
+          "type": "koppelen",
+          "vraag": "Bij welke letter van STEM hoort het?",
+          "paren": [
+            [
+              "Je ontwerpt en bouwt een brug uit ijslollystokjes.",
+              "E (engineering)"
+            ],
+            [
+              "Je onderzoekt waarom ijzer roest.",
+              "S (science)"
+            ],
+            [
+              "Je berekent hoeveel gewicht de brug kan dragen.",
+              "M (mathematics)"
+            ],
+            [
+              "Je gebruikt een 3D-printer om een onderdeel te maken.",
+              "T (technology)"
+            ]
+          ],
+          "extra": [],
+          "uitleg": "Engineering = ontwerpen en maken. Science = verklaren en onderzoeken. Mathematics = rekenen en meten. Technology = technische hulpmiddelen en systemen gebruiken."
+        },
+        {
+          "casus": "Lees de tekst.\n\nWaterput op school (tekst geschreven voor deze oefening, verzonnen cijfers). Een school wil minder kraantjeswater gebruiken. De leerlingen meten een jaar lang hoeveel water de school verbruikt: 400 000 liter. 45 % daarvan gaat naar het doorspoelen van toiletten, 30 % naar de keuken en 25 % naar het schoonmaken. Ze stellen voor om regenwater van het dak op te vangen in een regenput. Een sensor meet hoe vol de put is. Is de put bijna leeg, dan schakelt een klep over op kraantjeswater.",
+          "vragen": [
+            {
+              "type": "invultekst",
+              "vraag": "Hoeveel liter water gaat naar het doorspoelen van de toiletten? Typ enkel het getal.",
+              "antwoord": [
+                "180000",
+                "180 000",
+                "180.000"
+              ],
+              "uitleg": "45 % van 400 000 = 0,45 · 400 000 = 180 000 liter."
+            },
+            {
+              "type": "tabel",
+              "vraag": "Wat kun je afleiden uit de tekst?",
+              "rijen": [
+                "Het grootste deel van het water gaat naar de toiletten.",
+                "De keuken verbruikt meer dan het schoonmaken.",
+                "Volgend jaar regent het genoeg om de put te vullen.",
+                "De school betaalt 2 euro per 1000 liter."
+              ],
+              "antwoord": [
+                "Kun je afleiden",
+                "Kun je afleiden",
+                "Kun je niet afleiden",
+                "Kun je niet afleiden"
+              ],
+              "uitleg": "Enkel wat in de tekst staat, kun je afleiden. Over regen of prijzen zegt de tekst niets.",
+              "kolommen": [
+                "Kun je afleiden",
+                "Kun je niet afleiden"
+              ]
+            },
+            {
+              "type": "koppelen",
+              "vraag": "Welk deel van het IPO-model is het bij de regenput?",
+              "paren": [
+                [
+                  "de sensor die meet hoe vol de put is",
+                  "invoer"
+                ],
+                [
+                  "de chip die beslist: bijna leeg?",
+                  "verwerking"
+                ],
+                [
+                  "de klep die overschakelt",
+                  "uitvoer"
+                ]
+              ],
+              "extra": [],
+              "uitleg": "Sensor meet, chip beslist, klep (actuator) voert uit."
+            },
+            {
+              "type": "sorteren",
+              "vraag": "Bij welke STEM-discipline hoort het?",
+              "kolommen": [
+                "Science",
+                "Technology",
+                "Engineering",
+                "Mathematics"
+              ],
+              "items": [
+                [
+                  "de waterkringloop en regen begrijpen",
+                  "Science"
+                ],
+                [
+                  "het verbruik in procent uitrekenen",
+                  "Mathematics"
+                ],
+                [
+                  "de regenput met klep ontwerpen en plaatsen",
+                  "Engineering"
+                ],
+                [
+                  "een sensor en een elektrische klep gebruiken",
+                  "Technology"
+                ]
+              ],
+              "uitleg": "Bij een STEM-project werken alle disciplines samen aan één probleem."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
