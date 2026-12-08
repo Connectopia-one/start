@@ -72,7 +72,7 @@ H[R2 + "Pictogrammen en veilig werken"] = [
     beeld("ghs-negen-A-tot-I", koppel(
         "Welk pictogram hoort bij welke stof?",
         [["H", "vuurwerk"], ["C", "rattengif"], ["E", "afwasmiddel dat de ogen irriteert"], ["D", "olie die vissen doodt"], ["F", "stof die op lange termijn kanker kan veroorzaken"]],
-        ["A", "I"],
+        ["brandalcohol", "zuurstoffles die brand bevordert"],
         "Ontploffende bom: explosief. Doodshoofd: giftig. Uitroepteken: irriterend of schadelijk. Dode vis en boom: milieu. Silhouet met ster: gevaar voor de gezondheid op lange termijn.",
     )),
     beeld("ghs-negen-A-tot-I", mk(
