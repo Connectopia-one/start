@@ -158,12 +158,30 @@ export function isJuistNieuw(
       return Boolean(t) && gelijk(t!.juist);
     }
     case "sleepzin":
-      return gelijk(Array.isArray(vraag.antwoord) ? vraag.antwoord.map(Number) : []);
+      return sleepzinJuist(vraag.opties, vraag.antwoord, lijst);
     case "hotspot":
       return inZone(gegeven, leesZones(vraag.antwoord));
     default:
       return null;
   }
+}
+
+/**
+ * Sleepzin nakijken op het woord, niet op het nummer van het kaartje. Komt een
+ * woord twee keer in de zin voor (2 H₂ + O₂ → 2 H₂O), dan liggen er twee
+ * kaartjes met "2" en mag elk van de twee in elk van die vakken
+ * (melding 7 december 2026).
+ */
+export function sleepzinVakJuist(woorden: unknown, juist: number, gekozen: number | undefined): boolean {
+  const w = Array.isArray(woorden) ? woorden.map((x) => String(x).trim()) : [];
+  if (gekozen === undefined || gekozen < 0) return false;
+  if (gekozen === juist) return true;
+  return w[gekozen] !== undefined && w[gekozen] === w[juist];
+}
+
+function sleepzinJuist(woorden: unknown, antwoord: unknown, lijst: number[] | null): boolean {
+  const juist = Array.isArray(antwoord) ? antwoord.map(Number) : [];
+  return Boolean(lijst) && juist.length > 0 && lijst!.length === juist.length && juist.every((k, i) => sleepzinVakJuist(woorden, k, lijst![i]));
 }
 
 /** Is er bij deze vorm al iets aangeduid? null: geen nieuwe vorm. */
@@ -374,13 +392,14 @@ function maakSleepzin(vraagIn: string, extraIn: string[], v: Record<string, unkn
     return { vraag: vraagIn, opties: woorden, antwoord };
   }
   if (vakken.some((w) => !w || w === "_")) throw new Error("Zet in elk leeg vak het juiste woord: [[Brussel]].");
-  const woorden: string[] = [];
-  for (const w of vakken) if (!woorden.includes(w)) woorden.push(w);
+  // Eén kaartje per vak: staat hetzelfde woord in twee vakken, dan liggen er
+  // ook twee kaartjes, want een kaartje ligt maar op één plaats tegelijk.
+  const woorden = [...vakken];
   for (const e of extraIn.filter(Boolean)) if (!woorden.includes(e)) woorden.push(e);
   return {
     vraag: vraagIn.replace(VAK, "[[_]]"),
     opties: woorden,
-    antwoord: vakken.map((w) => woorden.indexOf(w)),
+    antwoord: vakken.map((_, i) => i),
   };
 }
 

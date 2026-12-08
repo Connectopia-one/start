@@ -19,6 +19,7 @@ import {
   inZone,
   leesKoppeling,
   leesSleepzin,
+  sleepzinVakJuist,
   leesZones,
   volgordeJuist,
 } from "@/lib/examenvormen";
@@ -339,7 +340,7 @@ export function SleepZin({
         {stukken.map((s, i) => {
           if (s.soort === "tekst") return <Formule key={i} tekst={s.tekst} />;
           const k = gekozen[s.nummer] ?? -1;
-          const fout = nagekeken && k !== juist[s.nummer];
+          const fout = nagekeken && !sleepzinVakJuist(woorden, juist[s.nummer], k);
           return (
             <button
               key={i}

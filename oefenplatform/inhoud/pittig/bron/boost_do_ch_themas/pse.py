@@ -11,7 +11,7 @@ VRAGEN += [
         tabel("Wat weet je over element X?",
               [("Het staat in periode 3.", J), ("Het staat in groep VIA.", J), ("Het is een metaal.", F), ("Het vormt een ion met lading 2−.", J)],
               "Drie schillen, zes valentie-elektronen: zwavel, een niet-metaal dat er twee opneemt."),
-        mk("Met welk element lijkt X chemisch het meest?",
+        mk("Op welk element lijkt X chemisch het meest?",
            ["zuurstof", "chloor", "fosfor", "argon"], 0,
            "Zuurstof staat in dezelfde groep VIA en heeft ook zes valentie-elektronen."),
     ]),

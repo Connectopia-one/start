@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "8 december 2026",
+    titel: "Hetzelfde woord twee keer in een zin slepen",
+    tekst:
+      "Bij een paar sleepvragen moest hetzelfde woord of getal in twee lege vakken, maar je kon het maar één keer gebruiken. Zo kon je bijvoorbeeld 2 H₂ + O₂ → 2 H₂O niet juist invullen. Nu liggen er dan twee kaartjes klaar. Het ging om zes vragen bij chemie, natuurwetenschappen, wiskunde en economie. Ook een vraag over het periodiek systeem is duidelijker geschreven.",
+    opVraag: true,
+  },
+  {
     datum: "6 december 2026",
     titel: "Kaart van Veldaria: klikken werkt nu op de hele streek",
     tekst:
