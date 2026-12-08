@@ -25,8 +25,9 @@ export default async function TeamBeheerPage({
       <main className="mx-auto w-full max-w-2xl flex-1 px-6 py-10">
         <h1 className="font-display text-2xl font-semibold text-ink">Team</h1>
         <p className="mt-1 text-sm text-ink-dim">
-          Accounts voor werknemers die mee lesgeven: zij kunnen foto&apos;s toevoegen en de
-          inlichtingenfiches van de kinderen bekijken, maar geen klasjes of lesmateriaal beheren.
+          Accounts voor werknemers die mee lesgeven: zij zien de kamplijsten, duiden de
+          aanwezigheden aan, voegen foto&apos;s toe en bekijken de
+          inlichtingenfiches van de kinderen, maar geen klasjes of lesmateriaal beheren.
         </p>
 
         {fout && <p className="mt-4 rounded-md bg-danger/10 px-3 py-2 text-sm text-danger">{fout}</p>}

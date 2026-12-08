@@ -239,21 +239,30 @@ export async function naarKampen(formData: FormData) {
   );
   if (groepen.length === 0) terug("Er is geen kampdag gevonden.", true);
 
+  /* Ook de dagen in het archief tellen mee: anders maakte deze knop een
+     gearchiveerde kampdag gewoon opnieuw aan (Kim, 8 december 2026: "de
+     herfst moet ergens ook in een archief voor ons komen"). Een dag in het
+     archief laten we met rust. */
   const { data: bestaandData } = await db
     .from("activiteiten")
-    .select("id, naam")
-    .eq("archief", false);
+    .select("id, naam, archief");
+  const alleBestaand = (bestaandData ?? []) as {
+    id: string;
+    naam: string;
+    archief: boolean;
+  }[];
   const bestaand = new Map(
-    ((bestaandData ?? []) as { id: string; naam: string }[]).map((a) => [
-      a.naam,
-      a.id,
-    ]),
+    alleBestaand.filter((a) => !a.archief).map((a) => [a.naam, a.id]),
+  );
+  const inArchief = new Set(
+    alleBestaand.filter((a) => a.archief).map((a) => a.naam),
   );
 
   let gekoppeld = 0;
   let zonder = 0;
   let laatste = "";
   for (const groep of groepen) {
+    if (inArchief.has(groep.naam) && !bestaand.has(groep.naam)) continue;
     let id = bestaand.get(groep.naam);
     if (!id) {
       const { data: nieuw, error } = await db

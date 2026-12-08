@@ -141,7 +141,18 @@ export type Groep = {
  * de databank laten jou álle kinderen zien, en zonder deze filter kwamen de
  * betalende gezinnen hier mee op het scherm.
  */
-export async function haalGroepen(): Promise<Groep[]> {
+export async function haalGroepen(
+  /**
+   * Alleen de groepen met volle opvolging tonen. Zo staat het voor een
+   * begeleider. Kim op 8 december 2026: "daar hebben ze enkel de
+   * plusklaskinderen nodig", en "enkel plusklas Hasselt". Dat is vandaag de
+   * enige code met het vinkje volle opvolging (Beheer, Plusklas-codes). De
+   * databank laat een begeleider ook enkel die kinderen lezen; zie
+   * supabase/begeleider-enkel-volle-opvolging.sql. Jij als beheerder ziet
+   * alle groepen, zoals voordien.
+   */
+  enkelVolleOpvolging = false,
+): Promise<Groep[]> {
   const supabase = await createClient();
 
   const [{ data: kinderenData }, codes, cijfers] = await Promise.all([
@@ -194,6 +205,8 @@ export async function haalGroepen(): Promise<Groep[]> {
   const zonder = [...(perSleutel.get(ZONDER_GROEP) ?? []), ...wees].sort(
     (a, b) => a.naam.localeCompare(b.naam, "nl-BE"),
   );
+
+  if (enkelVolleOpvolging) return groepen.filter((g) => g.volledigeOpvolging);
 
   if (zonder.length) {
     groepen.push({

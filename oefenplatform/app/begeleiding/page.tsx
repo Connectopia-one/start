@@ -30,7 +30,7 @@ export default async function BegeleidingPage({
 }) {
   const session = await requireBegeleider();
   const { groep: gevraagd } = await searchParams;
-  const groepen = await haalGroepen();
+  const groepen = await haalGroepen(session.profile?.role !== "beheerder");
 
   // De gevraagde groep, anders de eerste die kinderen heeft, anders de eerste.
   const gekozen =

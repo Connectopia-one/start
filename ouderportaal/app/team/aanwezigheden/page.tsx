@@ -2,6 +2,7 @@ import Link from "next/link";
 import { requireStaff } from "@/lib/auth";
 import { createClient } from "@/lib/supabase/server";
 import { Header } from "@/components/Header";
+import { nieuweKampdagenAanmaken } from "@/lib/kampdagen";
 import {
   ACTIVITEITVELDEN,
   datumTekst,
@@ -24,6 +25,10 @@ export default async function TeamAanwezigheden() {
   const session = await requireStaff();
   const naam = session.profile?.full_name ?? session.email ?? "";
   const rol = session.profile?.role ?? "ouder";
+
+  /* Een kampdag uit de inschrijvingen die nog nergens staat, komt er nu
+     vanzelf bij; zie lib/kampdagen.ts. */
+  await nieuweKampdagenAanmaken();
 
   const supabase = await createClient();
   const [{ data: activiteitenData }, { data: deelnamesData }] =
@@ -63,10 +68,11 @@ export default async function TeamAanwezigheden() {
       <Header naam={naam} rol={rol} terugHref="/team" terugLabel="Team" />
       <main className="mx-auto w-full max-w-2xl flex-1 px-6 py-10">
         <h1 className="font-display text-2xl font-semibold text-ink">
-          Aanwezigheden
+          Kamplijsten en aanwezigheden
         </h1>
         <p className="mt-1 text-sm text-ink-dim">
-          Kies de dag en vink aan wie er was. Wat je niet aanduidt, geldt als
+          Kies de dag: je ziet wie er komt, met allergieën, medicatie en de
+          fiche. Vink aan wie er was. Wat je niet aanduidt, geldt als
           aanwezig.
         </p>
 

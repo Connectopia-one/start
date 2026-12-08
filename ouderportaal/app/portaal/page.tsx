@@ -120,7 +120,7 @@ export default async function PortaalPage() {
             <Link href="/team" className="font-medium underline">
               Ga naar het teamscherm
             </Link>{" "}
-            om foto&apos;s toe te voegen en fiches te bekijken.
+            voor de kamplijsten, de aanwezigheden, foto&apos;s en fiches.
           </div>
         )}
 
