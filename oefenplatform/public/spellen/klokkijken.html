@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Klokkijken</title>
+<!--
+  Klokkijken — een prikkelarm spel van Connectopia (Kim, 8 december 2026).
+
+  Twee manieren: de klok aflezen (kies wat de klok zegt) of zelf de wijzers
+  zetten. Vier niveaus: hele uren, halve uren, kwartieren en per vijf
+  minuten. De uren worden gezegd zoals in de Vlaamse klas: "kwart over drie",
+  "tien voor half vier", "vijf over half vier".
+  Geen klok die meeloopt, geen geluid, geen punten. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+  :root { --bg:#fbf6ea; --kaart:#fffdf7; --ink:#2f3a2a; --zacht:#6b7363; --groen:#2f4a22;
+    --groen-licht:#e3ead9; --rand:#e4dcc8; --tip:#f3ecd8; --nog:#f1e6d0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; font-size:18px; line-height:1.6; }
+  main { max-width:860px; margin:0 auto; padding:22px 18px 40px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; color:var(--groen); }
+  p { margin:0 0 10px; }
+  .zacht { color:var(--zacht); }
+  .rij { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { font:inherit; color:var(--ink); background:var(--kaart); border:2px solid var(--rand);
+    border-radius:14px; padding:10px 18px; cursor:pointer; }
+  button:hover { border-color:var(--groen); }
+  button:focus-visible { outline:3px solid var(--groen); outline-offset:2px; }
+  button.hoofd { background:var(--groen); color:#fff; border-color:var(--groen); font-weight:700; }
+  button:disabled { opacity:.35; cursor:default; }
+  button.goed { background:var(--groen-licht); border-color:#a9bf92; font-weight:700; }
+  button.nog { background:var(--nog); }
+  .blok { background:var(--kaart); border:1px solid var(--rand); border-radius:20px; padding:18px; margin-top:16px; }
+  .label { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--zacht); font-weight:700; margin-bottom:6px; }
+  .vraag { font-size:1.3rem; font-weight:700; text-align:center; margin:4px 0 12px; }
+  .bericht { margin-top:14px; padding:12px 16px; border-radius:14px; background:var(--tip); }
+  .bericht:empty { display:none; }
+  .teller { font-size:.9rem; color:var(--zacht); }
+  .keuzes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:10px; }
+  .keuzes button { text-align:left; }
+  footer { margin-top:28px; font-size:.85rem; color:var(--zacht); }
+
+  .klok { width:min(300px,80vw); height:auto; display:block; margin:0 auto; }
+  .zet { display:grid; grid-template-columns:1fr 1fr; gap:12px; max-width:420px; margin:12px auto 0; }
+  .zet .groep { text-align:center; }
+  .zet .groep .rij { justify-content:center; }
+  .digitaal { text-align:center; font-weight:700; color:var(--groen); font-size:1.1rem; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+{
+const NIVEAUS = {
+  uur: { titel: "Hele uren", uitleg: "drie uur, zeven uur", stap: 60 },
+  half: { titel: "Halve uren", uitleg: "half vier", stap: 30 },
+  kwart: { titel: "Kwartieren", uitleg: "kwart over, kwart voor", stap: 15 },
+  vijf: { titel: "Per vijf minuten", uitleg: "tien voor half vier", stap: 5 },
+};
+const UREN = ["twaalf","een","twee","drie","vier","vijf","zes","zeven","acht","negen","tien","elf","twaalf"];
+const RONDE = 8;
+const $app = document.getElementById("app");
+const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const uurNaam = h => UREN[((h % 12) + 12) % 12 || 12];
+
+function inWoorden(h, m) {
+  const nu = uurNaam(h), straks = uurNaam(h + 1);
+  switch (m) {
+    case 0: return `${nu} uur`;
+    case 5: return `vijf over ${nu}`;
+    case 10: return `tien over ${nu}`;
+    case 15: return `kwart over ${nu}`;
+    case 20: return `tien voor half ${straks}`;
+    case 25: return `vijf voor half ${straks}`;
+    case 30: return `half ${straks}`;
+    case 35: return `vijf over half ${straks}`;
+    case 40: return `tien over half ${straks}`;
+    case 45: return `kwart voor ${straks}`;
+    case 50: return `tien voor ${straks}`;
+    case 55: return `vijf voor ${straks}`;
+  }
+}
+const digitaal = (h, m) => `${h === 0 ? 12 : h}:${String(m).padStart(2, "0")}`;
+
+function klokSvg(h, m) {
+  let s = `<svg class="klok" viewBox="0 0 220 220" role="img" aria-label="Een klok"><circle cx="110" cy="110" r="102" fill="#fffdf7" stroke="#2f4a22" stroke-width="5"/>`;
+  for (let i = 0; i < 60; i++) {
+    const a = i * Math.PI / 30, groot = i % 5 === 0;
+    const r1 = groot ? 86 : 92, r2 = 98;
+    s += `<line x1="${110 + r1 * Math.sin(a)}" y1="${110 - r1 * Math.cos(a)}" x2="${110 + r2 * Math.sin(a)}" y2="${110 - r2 * Math.cos(a)}" stroke="#2f4a22" stroke-width="${groot ? 3 : 1}"/>`;
+  }
+  for (let i = 1; i <= 12; i++) {
+    const a = i * Math.PI / 6;
+    s += `<text x="${110 + 72 * Math.sin(a)}" y="${110 - 72 * Math.cos(a) + 7}" text-anchor="middle" font-size="20" font-weight="700" fill="#2f3a2a" font-family="Nunito, sans-serif">${i}</text>`;
+  }
+  const au = ((h % 12) + m / 60) * 30, am = m * 6;
+  s += `<line x1="110" y1="110" x2="${110 + 48 * Math.sin(au * Math.PI / 180)}" y2="${110 - 48 * Math.cos(au * Math.PI / 180)}" stroke="#2f4a22" stroke-width="8" stroke-linecap="round"/>`;
+  s += `<line x1="110" y1="110" x2="${110 + 78 * Math.sin(am * Math.PI / 180)}" y2="${110 - 78 * Math.cos(am * Math.PI / 180)}" stroke="#c17f2b" stroke-width="5" stroke-linecap="round"/>`;
+  s += `<circle cx="110" cy="110" r="7" fill="#2f4a22"/></svg>`;
+  return s;
+}
+
+function willekeurigeTijd(stap) {
+  const h = 1 + Math.floor(Math.random() * 12);
+  const m = stap * Math.floor(Math.random() * (60 / stap));
+  return { h, m };
+}
+
+function start() {
+  $app.innerHTML = `
+    <h1>Klokkijken</h1>
+    <p class="zacht">Lees de klok af of zet zelf de wijzers. De korte wijzer wijst het uur aan, de lange wijzer de minuten. Neem je tijd.</p>
+    <div class="blok">
+      <div class="label">Wat wil je doen?</div>
+      <div class="rij" id="manier">
+        <button class="hoofd" data-m="lees" aria-pressed="true">Lees de klok</button>
+        <button data-m="zet" aria-pressed="false">Zet de wijzers</button>
+      </div>
+      <div class="label" style="margin-top:16px">Kies een niveau</div>
+      <div class="keuzes">${Object.entries(NIVEAUS).map(([k, v]) =>
+        `<button data-n="${k}"><b>${v.titel}</b><br><small class="zacht">${v.uitleg}</small></button>`).join("")}</div>
+    </div>
+    <footer>Een spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;
+  let manier = "lees";
+  $app.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
+    manier = b.dataset.m;
+    $app.querySelectorAll("[data-m]").forEach(x => { const aan = x === b; x.classList.toggle("hoofd", aan); x.setAttribute("aria-pressed", aan); });
+  });
+  $app.querySelectorAll("[data-n]").forEach(b => b.onclick = () => ronde(manier, b.dataset.n));
+}
+
+function ronde(manier, niveau) {
+  const stap = NIVEAUS[niveau].stap;
+  let nr = 0, vorige = "";
+  function volgende() {
+    nr++;
+    if (nr > RONDE) return klaar();
+    let t;
+    do { t = willekeurigeTijd(stap); } while (digitaal(t.h, t.m) === vorige);
+    vorige = digitaal(t.h, t.m);
+    manier === "lees" ? lees(t) : zet(t);
+  }
+  function kop() {
+    return `<div class="rij" style="justify-content:space-between">
+      <div><h1>${manier === "lees" ? "Lees de klok" : "Zet de wijzers"}</h1><div class="teller">${NIVEAUS[niveau].titel} · opgave ${nr} van ${RONDE}</div></div>
+      <button data-terug>Stoppen</button></div>`;
+  }
+  function lees(t) {
+    const juist = inWoorden(t.h, t.m);
+    const kand = new Set([juist]);
+    const pogingen = [[t.h + 1, t.m], [t.h - 1, t.m], [t.h, (t.m + 30) % 60], [t.h, (t.m + 15) % 60], [t.h, (t.m + 45) % 60], [t.h + 2, t.m], [t.h, (60 - t.m) % 60]];
+    if (stap === 60) pogingen.unshift([t.h + 6, 0], [t.h + 3, 0]);
+    for (const [h, m] of schud(pogingen)) { if (kand.size >= 4) break; if (m % stap === 0) kand.add(inWoorden(h, m)); }
+    while (kand.size < 4) { const r = willekeurigeTijd(stap); kand.add(inWoorden(r.h, r.m)); }
+    const opties = schud([...kand]);
+    $app.innerHTML = `${kop()}
+      <div class="blok">
+        <p class="vraag">Hoe laat is het?</p>
+        ${klokSvg(t.h, t.m)}
+        <div class="keuzes" style="margin-top:14px">${opties.map((o, i) => `<button data-o="${i}">${o}</button>`).join("")}</div>
+        <div class="bericht" id="ber" aria-live="polite"></div>
+        <div class="rij" style="justify-content:flex-end;margin-top:12px"><button class="hoofd" id="vg" hidden>Volgende</button></div>
+      </div>`;
+    $app.querySelector("[data-terug]").onclick = start;
+    $app.querySelectorAll("[data-o]").forEach(b => b.onclick = () => {
+      const o = opties[+b.dataset.o];
+      if (o === juist) {
+        $app.querySelectorAll("[data-o]").forEach(x => x.disabled = x !== b);
+        b.classList.add("goed"); b.disabled = false;
+        document.getElementById("ber").textContent = `Juist: het is ${juist}. Op een digitale klok zie je ${digitaal(t.h, t.m)} of ${String(t.h === 12 ? 0 : t.h + 12).padStart(2, "0")}:${String(t.m).padStart(2, "0")}.`;
+        const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+      } else {
+        b.classList.add("nog"); b.disabled = true;
+        document.getElementById("ber").textContent = t.m === 0 || stap === 60
+          ? "Nog niet. Kijk eerst naar de korte wijzer: naar welk getal wijst hij?"
+          : "Nog niet. Kijk eerst naar de lange wijzer: staat hij op de bovenste helft of op de onderste helft van de klok? Daarna kijk je naar de korte wijzer.";
+      }
+    });
+  }
+  function zet(t) {
+    let h = 12, m = 0;
+    $app.innerHTML = `${kop()}
+      <div class="blok">
+        <p class="vraag">Zet de klok op <span style="color:var(--groen)">${inWoorden(t.h, t.m)}</span></p>
+        <div id="klok"></div>
+        <div class="zet">
+          <div class="groep"><div class="label">Korte wijzer (uur)</div><div class="rij"><button data-u="-1" aria-label="Uur terug">◀</button><button data-u="1" aria-label="Uur verder">▶</button></div></div>
+          <div class="groep"><div class="label">Lange wijzer (minuten)</div><div class="rij"><button data-mm="-1" aria-label="Minuten terug">◀</button><button data-mm="1" aria-label="Minuten verder">▶</button></div></div>
+        </div>
+        <div class="bericht" id="ber" aria-live="polite"></div>
+        <div class="rij" style="justify-content:flex-end;margin-top:12px"><button class="hoofd" id="kijk">Kijk na</button><button class="hoofd" id="vg" hidden>Volgende</button></div>
+      </div>`;
+    const teken = () => { document.getElementById("klok").innerHTML = klokSvg(h, m); };
+    teken();
+    $app.querySelector("[data-terug]").onclick = start;
+    $app.querySelectorAll("[data-u]").forEach(b => b.onclick = () => { h = ((h - 1 + +b.dataset.u + 12) % 12) + 1; teken(); document.getElementById("ber").textContent = ""; });
+    $app.querySelectorAll("[data-mm]").forEach(b => b.onclick = () => {
+      m += +b.dataset.mm * stap;
+      if (m >= 60) { m -= 60; h = (h % 12) + 1; }
+      if (m < 0) { m += 60; h = ((h + 10) % 12) + 1; }
+      teken(); document.getElementById("ber").textContent = "";
+    });
+    document.getElementById("kijk").onclick = () => {
+      const ber = document.getElementById("ber");
+      if (h === t.h && m === t.m) {
+        ber.textContent = `Juist! Zo staat de klok op ${inWoorden(t.h, t.m)}.`;
+        document.getElementById("kijk").hidden = true;
+        $app.querySelectorAll("[data-u],[data-mm]").forEach(x => x.disabled = true);
+        const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+      } else if (m !== t.m) {
+        ber.textContent = t.m === 0 ? "Nog niet. Bij een heel uur staat de lange wijzer helemaal bovenaan, op de 12."
+          : t.m === 30 ? "Nog niet. Bij half staat de lange wijzer helemaal onderaan, op de 6."
+          : t.m === 15 ? "Nog niet. Bij kwart over staat de lange wijzer op de 3."
+          : t.m === 45 ? "Nog niet. Bij kwart voor staat de lange wijzer op de 9."
+          : "Nog niet. Kijk eerst naar de lange wijzer. Elk getal op de klok is vijf minuten.";
+      } else {
+        ber.textContent = t.m >= 20 ? "De lange wijzer staat goed. Let op: bij 'half vier' of 'kwart voor vier' gaat het al naar vier uur toe. Welk uur komt eraan?"
+          : "De lange wijzer staat goed. Zet nu de korte wijzer bij het juiste uur.";
+      }
+    };
+  }
+  function klaar() {
+    $app.innerHTML = `<h1>Klaar!</h1>
+      <div class="blok"><p>Je hebt ${RONDE} klokken gedaan. Goed bezig.</p>
+      <div class="rij"><button class="hoofd" id="nog">Nog een rondje</button><button id="ander">Ander niveau kiezen</button></div></div>`;
+    document.getElementById("nog").onclick = () => ronde(manier, niveau);
+    document.getElementById("ander").onclick = start;
+  }
+  volgende();
+}
+start();
+}
+</script>
+</body>
+</html>

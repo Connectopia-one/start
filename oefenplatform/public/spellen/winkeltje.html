@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Winkeltje</title>
+<!--
+  Winkeltje — een prikkelarm spel van Connectopia (Kim, 8 december 2026).
+
+  Twee manieren: zelf betalen (tik muntjes en briefjes aan tot je het juiste
+  bedrag hebt) of wisselgeld teruggeven. Twee niveaus: hele euro's (Basis) en
+  met centen (Start). De munten en briefjes zijn getekend, niet nagemaakt.
+  Geen klok, geen geluid, geen punten. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+  :root { --bg:#fbf6ea; --kaart:#fffdf7; --ink:#2f3a2a; --zacht:#6b7363; --groen:#2f4a22;
+    --groen-licht:#e3ead9; --rand:#e4dcc8; --tip:#f3ecd8; --nog:#f1e6d0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; font-size:18px; line-height:1.6; }
+  main { max-width:860px; margin:0 auto; padding:22px 18px 40px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; color:var(--groen); }
+  p { margin:0 0 10px; }
+  .zacht { color:var(--zacht); }
+  .rij { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { font:inherit; color:var(--ink); background:var(--kaart); border:2px solid var(--rand);
+    border-radius:14px; padding:10px 18px; cursor:pointer; }
+  button:hover { border-color:var(--groen); }
+  button:focus-visible { outline:3px solid var(--groen); outline-offset:2px; }
+  button.hoofd { background:var(--groen); color:#fff; border-color:var(--groen); font-weight:700; }
+  button:disabled { opacity:.35; cursor:default; }
+  button.goed { background:var(--groen-licht); border-color:#a9bf92; font-weight:700; }
+  button.nog { background:var(--nog); }
+  .blok { background:var(--kaart); border:1px solid var(--rand); border-radius:20px; padding:18px; margin-top:16px; }
+  .label { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--zacht); font-weight:700; margin-bottom:6px; }
+  .vraag { font-size:1.3rem; font-weight:700; text-align:center; margin:4px 0 12px; }
+  .bericht { margin-top:14px; padding:12px 16px; border-radius:14px; background:var(--tip); }
+  .bericht:empty { display:none; }
+  .teller { font-size:.9rem; color:var(--zacht); }
+  .keuzes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:10px; }
+  .keuzes button { text-align:left; }
+  footer { margin-top:28px; font-size:.85rem; color:var(--zacht); }
+
+  .product { display:flex; align-items:center; gap:14px; justify-content:center; font-size:1.2rem; }
+  .product .ico { font-size:3rem; }
+  .prijs { font-weight:800; color:var(--groen); font-size:1.4rem; }
+  .geld { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:12px; }
+  .geld button { padding:6px; border-radius:50%; background:transparent; border:2px solid transparent; }
+  .geld button.brief { border-radius:10px; }
+  .geld button:hover { border-color:var(--groen); }
+  .bakje { min-height:74px; border:2px dashed var(--rand); border-radius:16px; padding:8px; display:flex; flex-wrap:wrap; gap:6px; align-items:center; justify-content:center; margin-top:10px; }
+  .bakje button { padding:2px; border:0; background:transparent; border-radius:50%; }
+  .bakje .leeg { color:var(--zacht); font-size:.95rem; }
+  .totaal { text-align:center; margin-top:8px; font-weight:700; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+{
+const PRODUCTEN = [
+  ["🍎", "een appel"], ["🍌", "een banaan"], ["🥖", "een stokbrood"], ["🧃", "een brikje fruitsap"],
+  ["📒", "een schrift"], ["✏️", "een potlood"], ["🧸", "een knuffel"], ["⚽", "een bal"],
+  ["🍫", "een reep chocolade"], ["🧀", "een stuk kaas"], ["📚", "een boek"], ["🎨", "een doos kleurpotloden"],
+  ["🪁", "een vlieger"], ["🧦", "een paar sokken"], ["🥛", "een fles melk"], ["🍪", "een pak koekjes"],
+];
+const NIVEAUS = {
+  euro: { titel: "Hele euro's", uitleg: "Basis · bedragen tot 20 euro", geld: [100, 200, 500, 1000, 2000] },
+  cent: { titel: "Met centen", uitleg: "Start · bijvoorbeeld 3,45 euro", geld: [5, 10, 20, 50, 100, 200, 500, 1000, 2000] },
+};
+const RONDE = 6;
+const $app = document.getElementById("app");
+const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const kies = a => a[Math.floor(Math.random() * a.length)];
+const euro = c => (c % 100 === 0 ? `${c / 100} euro` : `${Math.floor(c / 100)},${String(c % 100).padStart(2, "0")} euro`);
+
+function stukSvg(c) {
+  if (c >= 500) {
+    const kleur = { 500: "#c9c3b5", 1000: "#e8b4a6", 2000: "#a9c4e0" }[c];
+    return `<svg width="86" height="48" viewBox="0 0 86 48" aria-hidden="true"><rect x="1" y="1" width="84" height="46" rx="6" fill="${kleur}" stroke="#6b7363"/><rect x="8" y="8" width="70" height="32" rx="4" fill="none" stroke="#fffdf7" stroke-width="2"/><text x="43" y="31" text-anchor="middle" font-size="18" font-weight="800" fill="#2f3a2a" font-family="Nunito, sans-serif">${c / 100} €</text></svg>`;
+  }
+  const r = { 5: 15, 10: 16, 20: 18, 50: 20, 100: 20, 200: 22 }[c];
+  const geel = c <= 50 && c >= 10, koper = c === 5;
+  const binnen = c >= 100 ? (c === 100 ? "#c9b26a" : "#c9c3b5") : null;
+  const buiten = c >= 100 ? (c === 100 ? "#c9c3b5" : "#c9b26a") : (koper ? "#c98a5e" : "#d8bf6a");
+  const tekst = c >= 100 ? `${c / 100}€` : `${c}c`;
+  return `<svg width="${2 * r + 4}" height="${2 * r + 4}" viewBox="0 0 ${2 * r + 4} ${2 * r + 4}" aria-hidden="true"><circle cx="${r + 2}" cy="${r + 2}" r="${r}" fill="${buiten}" stroke="#6b7363"/>${binnen ? `<circle cx="${r + 2}" cy="${r + 2}" r="${r * 0.62}" fill="${binnen}"/>` : ""}<text x="${r + 2}" y="${r + 7}" text-anchor="middle" font-size="${r > 17 ? 13 : 11}" font-weight="800" fill="#2f3a2a" font-family="Nunito, sans-serif">${tekst}</text></svg>`;
+}
+
+function start() {
+  $app.innerHTML = `
+    <h1>Winkeltje</h1>
+    <p class="zacht">Betaal juist wat iets kost, of geef het juiste wisselgeld terug. Neem je tijd.</p>
+    <div class="blok">
+      <div class="label">Wat wil je doen?</div>
+      <div class="rij">
+        <button class="hoofd" data-m="betaal" aria-pressed="true">Juist betalen</button>
+        <button data-m="wissel" aria-pressed="false">Wisselgeld teruggeven</button>
+      </div>
+      <div class="label" style="margin-top:16px">Kies een niveau</div>
+      <div class="keuzes">${Object.entries(NIVEAUS).map(([k, v]) =>
+        `<button data-n="${k}"><b>${v.titel}</b><br><small class="zacht">${v.uitleg}</small></button>`).join("")}</div>
+    </div>
+    <footer>Een spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;
+  let manier = "betaal";
+  $app.querySelectorAll("[data-m]").forEach(b => b.onclick = () => {
+    manier = b.dataset.m;
+    $app.querySelectorAll("[data-m]").forEach(x => { const aan = x === b; x.classList.toggle("hoofd", aan); x.setAttribute("aria-pressed", aan); });
+  });
+  $app.querySelectorAll("[data-n]").forEach(b => b.onclick = () => ronde(manier, b.dataset.n));
+}
+
+function maakOpgave(niveau, manier) {
+  const [ico, naam] = kies(PRODUCTEN);
+  let prijs, betaald = 0;
+  if (niveau === "euro") {
+    prijs = 100 * (1 + Math.floor(Math.random() * (manier === "wissel" ? 18 : 20)));
+    if (manier === "wissel") betaald = [500, 1000, 2000].find(b => b > prijs);
+  } else {
+    prijs = 5 * (20 + Math.floor(Math.random() * (manier === "wissel" ? 340 : 380)));
+    if (manier === "wissel") betaald = [200, 500, 1000, 2000].find(b => b > prijs);
+  }
+  return { ico, naam, prijs, betaald };
+}
+
+function ronde(manier, niveau) {
+  let nr = 0;
+  function volgende() {
+    nr++;
+    if (nr > RONDE) return klaar();
+    speel(maakOpgave(niveau, manier));
+  }
+  function speel(o) {
+    const doel = manier === "betaal" ? o.prijs : o.betaald - o.prijs;
+    let bakje = [];
+    const vraag = manier === "betaal"
+      ? `Betaal juist ${euro(o.prijs)}.`
+      : `Hoeveel wisselgeld krijgt de klant terug? Leg het in het bakje.`;
+    $app.innerHTML = `
+      <div class="rij" style="justify-content:space-between">
+        <div><h1>${manier === "betaal" ? "Juist betalen" : "Wisselgeld teruggeven"}</h1><div class="teller">${NIVEAUS[niveau].titel} · opgave ${nr} van ${RONDE}</div></div>
+        <button data-terug>Stoppen</button></div>
+      <div class="blok">
+        <div class="product"><span class="ico" aria-hidden="true">${o.ico}</span><span>${o.naam[0].toUpperCase() + o.naam.slice(1)} kost <span class="prijs">${euro(o.prijs)}</span></span></div>
+        ${manier === "wissel" ? `<p style="text-align:center;margin-top:8px">De klant betaalt met ${euro(o.betaald)}: ${stukSvg(o.betaald).replace('aria-hidden="true"', 'style="vertical-align:middle"')}</p>` : ""}
+        <p class="vraag" style="font-size:1.1rem">${vraag}</p>
+        <div class="label">Tik op een muntje of briefje om het in het bakje te leggen</div>
+        <div class="geld">${NIVEAUS[niveau].geld.map(c => `<button data-c="${c}" class="${c >= 500 ? "brief" : ""}" aria-label="${euro(c)} erbij">${stukSvg(c)}</button>`).join("")}</div>
+        <div class="label" style="margin-top:14px">Bakje (tik om terug te nemen)</div>
+        <div class="bakje" id="bakje"></div>
+        <div class="totaal" id="totaal"></div>
+        <div class="bericht" id="ber" aria-live="polite"></div>
+        <div class="rij" style="justify-content:flex-end;margin-top:12px"><button id="leeg">Bakje leegmaken</button><button class="hoofd" id="kijk">Kijk na</button><button class="hoofd" id="vg" hidden>Volgende</button></div>
+      </div>`;
+    const teken = () => {
+      const som = bakje.reduce((a, b) => a + b, 0);
+      document.getElementById("bakje").innerHTML = bakje.length
+        ? bakje.map((c, i) => `<button data-i="${i}" aria-label="${euro(c)} terugnemen">${stukSvg(c)}</button>`).join("")
+        : `<span class="leeg">Nog leeg</span>`;
+      document.getElementById("totaal").textContent = `In het bakje: ${euro(som)}`;
+      document.querySelectorAll("#bakje [data-i]").forEach(b => b.onclick = () => { bakje.splice(+b.dataset.i, 1); document.getElementById("ber").textContent = ""; teken(); });
+    };
+    teken();
+    $app.querySelector("[data-terug]").onclick = start;
+    $app.querySelectorAll("[data-c]").forEach(b => b.onclick = () => { if (bakje.length < 30) { bakje.push(+b.dataset.c); bakje.sort((a, c) => c - a); } document.getElementById("ber").textContent = ""; teken(); });
+    document.getElementById("leeg").onclick = () => { bakje = []; document.getElementById("ber").textContent = ""; teken(); };
+    document.getElementById("kijk").onclick = () => {
+      const som = bakje.reduce((a, b) => a + b, 0), ber = document.getElementById("ber");
+      if (som === doel) {
+        ber.textContent = manier === "betaal"
+          ? `Juist, dat is precies ${euro(o.prijs)}.`
+          : `Juist! ${euro(o.betaald)} min ${euro(o.prijs)} is ${euro(doel)}. Tip: je kan ook optellen vanaf de prijs tot je aan ${euro(o.betaald)} komt.`;
+        ["kijk", "leeg"].forEach(id => document.getElementById(id).hidden = true);
+        $app.querySelectorAll("[data-c],#bakje button").forEach(x => x.disabled = true);
+        const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+      } else if (som < doel) {
+        ber.textContent = `Er ligt ${euro(som)} in het bakje. Dat is nog ${euro(doel - som)} te weinig.`;
+      } else {
+        ber.textContent = `Er ligt ${euro(som)} in het bakje. Dat is ${euro(som - doel)} te veel. Tik op een muntje in het bakje om het terug te nemen.`;
+      }
+    };
+  }
+  function klaar() {
+    $app.innerHTML = `<h1>Klaar!</h1>
+      <div class="blok"><p>Je hebt ${RONDE} keer afgerekend. Goed bezig.</p>
+      <div class="rij"><button class="hoofd" id="nog">Nog een rondje</button><button id="ander">Ander niveau kiezen</button></div></div>`;
+    document.getElementById("nog").onclick = () => ronde(manier, niveau);
+    document.getElementById("ander").onclick = start;
+  }
+  volgende();
+}
+start();
+}
+</script>
+</body>
+</html>

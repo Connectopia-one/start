@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wiskundequiz Spark zoals op de examencomputer</title>
+<!--
+  Gemaakt met inhoud/quizzen/maak_quizzen.py: pas de vragen daar aan, niet hier.
+  Een quiz van Connectopia vzw die werkt zoals op de examencomputer: je
+  beantwoordt alle vragen, kan vrij terug en vooruit, en dient op het einde
+  in. Pas dan zie je je resultaat en de uitleg bij elke vraag.
+  Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+:root{--g:#2f4a22;--o:#d96e25;--bg:#f4f5f2;--ink:#1f2a1a;--kaart:#fff;--rand:#d5dad0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--rand);padding:10px max(3vw,14px);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.top h1{font-size:17px;margin:0;font-weight:800;color:var(--g);flex:1}
+.nav{display:flex;flex-wrap:wrap;gap:5px;padding:10px max(3vw,14px);background:#fff;border-bottom:1px solid var(--rand)}
+.nav button{width:36px;height:36px;border-radius:8px;border:1.5px solid var(--rand);background:#fff;font-size:14px;font-weight:700}
+.nav button.ja{background:#e3ead9;border-color:#a9bf92}
+.nav button.nu{outline:3px solid var(--o);outline-offset:1px}
+main{max-width:900px;margin:0 auto;padding:18px max(3vw,14px) 40px}
+.kaart{background:var(--kaart);border:1px solid var(--rand);border-radius:14px;padding:clamp(16px,2.5vw,26px)}
+.cat{font-size:14px;color:#666;font-weight:700}
+.vraag{font-size:clamp(19px,2.2vw,23px);font-weight:700;line-height:1.35;margin:10px 0 8px}
+.st{font-size:clamp(18px,2vw,21px);background:#f1f3ee;border-radius:10px;padding:10px 14px;margin:6px 0 10px}
+.opt{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:1.5px solid var(--rand);background:#fff;border-radius:10px;padding:10px 14px;margin:8px 0;font-size:18px}
+.opt .bol{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid #888}
+.opt.aan{border-color:var(--g);background:#eef3e8}.opt.aan .bol{border-color:var(--g);background:radial-gradient(var(--g) 45%,transparent 50%)}
+.invul{display:flex;align-items:center;gap:10px;margin-top:10px}
+.invul input{width:160px;font-size:20px;padding:10px 12px;border:1.5px solid var(--rand);border-radius:10px}
+.knoppen{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:18px}
+.knop{min-height:48px;border-radius:10px;padding:10px 20px;font-weight:800;border:1.5px solid var(--g);background:#fff;color:var(--g)}
+.knop.v{background:var(--g);color:#fff}
+.knop.o{background:var(--o);border-color:var(--o);color:#fff}
+.start h2{font-size:clamp(24px,3.6vw,34px);color:var(--g);margin:8px 0}
+.start ul{padding-left:20px;color:#444}
+.keuzes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin-top:14px}
+.kz{border:1.5px solid var(--rand);background:#fff;border-radius:14px;padding:14px 18px;text-align:left}
+.kz b{display:block;font-size:19px;color:var(--g)}.kz span{font-size:15px;color:#666}
+.kz.v{background:var(--g);border-color:var(--g)}.kz.v b,.kz.v span{color:#fff}
+.groot{font-size:clamp(50px,8vw,84px);font-weight:900;color:var(--g);text-align:center;margin:6px 0}
+.rij{display:flex;align-items:center;gap:12px;margin:8px 0}
+.rij .n{width:min(46%,320px);font-weight:700}
+.rij .m{flex:1;height:16px;background:#e6e9e2;border-radius:8px;overflow:hidden}.rij .m i{display:block;height:100%;background:var(--g)}
+.rij .s{width:64px;text-align:right;font-weight:800}
+.na{border:1px solid var(--rand);border-radius:12px;background:#fff;padding:12px 16px;margin:10px 0}
+.na.ok{border-left:6px solid #5f8f45}.na.nok{border-left:6px solid #c98a5e}
+.na .q{font-weight:700}.na .a{margin:4px 0;font-size:16px}.na .u{font-size:16px;color:#444;background:#f1f3ee;border-radius:8px;padding:8px 12px;margin-top:6px}
+footer{margin-top:24px;font-size:14px;color:#777}
+</style></head><body>
+<div class="top"><h1 id="titel"></h1><span id="stand"></span></div>
+<div class="nav" id="nav" hidden></div>
+<main id="app"></main>
+<script>
+{
+const D={"titel": "Wiskundequiz Spark zoals op de examencomputer", "kop": "Wiskunde Spark, zoals op de examencomputer", "delen": ["Negatieve getallen en procenten", "Getallenleer", "Probleemoplossend denken", "Redeneren", "Meetkunde", "Metend rekenen", "Relaties en verandering", "Data en kansen", "Verzamelingen"], "kleuren": ["#2f4a22", "#5e2d91", "#d96e25", "#1f6f8b", "#a8325e", "#7a5a1e", "#c8462a", "#3d7a5e", "#6a4c93"], "Q": [{"t": "getal", "h": 0, "q": "Het is 's ochtends −3 °C. Tegen de middag is het 7 graden warmer. Hoe warm is het dan?", "ok": ["4"], "e": "°C", "u": "−3 + 7 = 4."}, {"t": "getal", "h": 0, "q": "Bereken: −7 − (−3)", "ok": ["-4"], "e": "", "u": "Een negatief getal aftrekken is het tegengestelde optellen: −7 + 3 = −4."}, {"t": "mk", "h": 0, "q": "Een jas van 60 euro krijgt 20 % korting. Wat betaal je?", "o": ["48 euro", "40 euro", "12 euro", "58 euro"], "a": 0, "u": "20 % van 60 is 12. 60 − 12 = 48 euro."}, {"t": "mk", "h": 0, "q": "Juist of fout?", "s": "Een korting van 25 % is hetzelfde als vermenigvuldigen met 0,75.", "o": ["juist", "fout"], "a": 0, "u": "Na 25 % korting betaal je nog 75 % van de prijs, en 75 % is 0,75.", "jf": 1}, {"t": "getal", "h": 1, "q": "Bereken: √49", "ok": ["7"], "e": "", "u": "7 · 7 = 49."}, {"t": "getal", "h": 1, "q": "Wat is het kleinste gemeenschappelijk veelvoud van 4 en 6?", "ok": ["12"], "e": "", "u": "Veelvouden van 4: 4, 8, 12. Veelvouden van 6: 6, 12. Het kleinste gemeenschappelijke is 12."}, {"t": "mk", "h": 1, "q": "Welk getal is een priemgetal?", "o": ["13", "15", "21", "27"], "a": 0, "u": "13 is enkel deelbaar door 1 en door zichzelf. 15 = 3 · 5, 21 = 3 · 7, 27 = 3 · 9."}, {"t": "getal", "h": 1, "q": "Bereken: (2³)²", "ok": ["64"], "e": "", "u": "2³ = 8 en 8² = 64. Of: 2 tot de zesde macht."}, {"t": "getal", "h": 2, "q": "Een fles water kost 1,20 euro. Hoeveel kosten er zeven?", "ok": ["8,40", "8,4"], "e": "euro", "u": "7 · 1,20 = 8,40 euro."}, {"t": "getal", "h": 2, "q": "Een recept voor 4 personen vraagt 300 g rijst. Hoeveel gram heb je nodig voor 6 personen?", "ok": ["450"], "e": "g", "u": "Voor 1 persoon is dat 75 g. Voor 6 personen: 6 · 75 = 450 g."}, {"t": "mk", "h": 2, "q": "Je hebt drie truien en twee broeken. Hoeveel verschillende combinaties kan je aantrekken?", "o": ["6", "5", "8", "3"], "a": 0, "u": "Bij elke trui passen twee broeken: 3 · 2 = 6."}, {"t": "getal", "h": 2, "q": "Langs een pad van 20 m komt om de 4 meter een paal, ook aan het begin en aan het einde. Hoeveel palen zijn er?", "ok": ["6"], "e": "palen", "u": "20 : 4 = 5 stukken. Met een paal aan beide kanten heb je er één meer: 6."}, {"t": "mk", "h": 3, "q": "Iemand zegt: alle priemgetallen zijn oneven. Welk getal weerlegt dat?", "o": ["2", "9", "1", "15"], "a": 0, "u": "2 is een priemgetal en is even. Eén tegenvoorbeeld is genoeg."}, {"t": "mk", "h": 3, "q": "Juist of fout?", "s": "Het product van twee even getallen is altijd even.", "o": ["juist", "fout"], "a": 0, "u": "Een even getal is 2 keer iets. Een product met een even getal blijft dus deelbaar door 2.", "jf": 1}, {"t": "mk", "h": 3, "q": "Als een getal deelbaar is door 6, dan is het deelbaar door 3. Klopt de omgekeerde uitspraak ook?", "o": ["nee, 9 is deelbaar door 3 maar niet door 6", "ja, altijd", "ja, behalve voor 0", "nee, 12 is deelbaar door 6 maar niet door 3"], "a": 0, "u": "De omgekeerde uitspraak is: als een getal deelbaar is door 3, dan ook door 6. Het tegenvoorbeeld 9 toont dat dat niet klopt."}, {"t": "mk", "h": 3, "q": "Juist of fout?", "s": "Het kwadraat van een getal is altijd groter dan het getal zelf.", "o": ["juist", "fout"], "a": 1, "u": "Kijk naar 1: 1² = 1. Of naar 0,5: 0,5² = 0,25, dat is kleiner.", "jf": 1}, {"t": "getal", "h": 4, "q": "Hoeveel graden is de som van de hoeken van een driehoek?", "ok": ["180"], "e": "°", "u": "In elke driehoek samen 180°."}, {"t": "getal", "h": 4, "q": "Twee rechten snijden elkaar. Eén hoek is 70°. Hoe groot is de overstaande hoek?", "ok": ["70"], "e": "°", "u": "Overstaande hoeken zijn even groot."}, {"t": "getal", "h": 4, "q": "Drie hoeken van een vierhoek zijn 90°, 100° en 85°. Hoe groot is de vierde hoek?", "ok": ["85"], "e": "°", "u": "De hoeken van een vierhoek zijn samen 360°. 360 − 90 − 100 − 85 = 85."}, {"t": "mk", "h": 4, "q": "Hoeveel symmetrieassen heeft een gelijkzijdige driehoek?", "o": ["3", "1", "0", "6"], "a": 0, "u": "Elke as loopt van een hoekpunt naar het midden van de overstaande zijde."}, {"t": "getal", "h": 5, "q": "Hoeveel minuten is 2,5 uur?", "ok": ["150"], "e": "minuten", "u": "2 uur is 120 minuten, een half uur is 30 minuten."}, {"t": "getal", "h": 5, "q": "Wat is het volume van een kubus met een ribbe van 4 cm?", "ok": ["64"], "e": "cm³", "u": "4 · 4 · 4 = 64 cm³."}, {"t": "getal", "h": 5, "q": "Een ruit heeft diagonalen van 8 cm en 6 cm. Wat is de oppervlakte?", "ok": ["24"], "e": "cm²", "u": "Oppervlakte ruit = diagonaal · diagonaal : 2 = 8 · 6 : 2 = 24 cm²."}, {"t": "mk", "h": 5, "q": "Hoeveel is 2,5 m² in dm²?", "o": ["250 dm²", "25 dm²", "2500 dm²", "0,25 dm²"], "a": 0, "u": "1 m² is 100 dm², dus 2,5 m² is 250 dm²."}, {"t": "getal", "h": 6, "q": "Los op: x + 7 = 12. Wat is x?", "ok": ["5"], "e": "", "u": "Trek aan beide kanten 7 af: x = 5."}, {"t": "getal", "h": 6, "q": "Bereken 2a − b als a = 3 en b = −4.", "ok": ["10"], "e": "", "u": "2 · 3 − (−4) = 6 + 4 = 10."}, {"t": "mk", "h": 6, "q": "Werk uit: 2(3x − 5) + 4x", "o": ["10x − 10", "10x − 5", "6x − 1", "2x − 10"], "a": 0, "u": "2 · 3x = 6x en 2 · (−5) = −10. Dan 6x + 4x = 10x."}, {"t": "getal", "h": 6, "q": "Een rij begint met 3, 7, 11, 15. Welk getal komt er daarna?", "ok": ["19"], "e": "", "u": "Er komt telkens 4 bij."}, {"t": "getal", "h": 7, "q": "Bereken het gemiddelde van 4, 6 en 8.", "ok": ["6"], "e": "", "u": "(4 + 6 + 8) : 3 = 18 : 3 = 6."}, {"t": "getal", "h": 7, "q": "Wat is de mediaan van 3, 7, 9, 12, 20?", "ok": ["9"], "e": "", "u": "De getallen staan al gerangschikt. De middelste is 9."}, {"t": "getal", "h": 7, "q": "Een groep is 20 % van het geheel. Hoeveel graden krijgt die in een cirkeldiagram?", "ok": ["72"], "e": "°", "u": "20 % van 360° is 72°."}, {"t": "mk", "h": 7, "q": "Vier vrienden verdienen 10, 12, 14 en 500 euro per week. Welke maat geeft het eerlijkste beeld van wat een gewone vriend verdient?", "o": ["de mediaan", "het gemiddelde", "het grootste getal", "de som"], "a": 0, "u": "Eén uitschieter trekt het gemiddelde sterk omhoog. De mediaan heeft daar geen last van."}, {"t": "mk", "h": 8, "q": "Wat is de unie van {1, 2} en {2, 5}?", "o": ["{1, 2, 5}", "{2}", "{1, 5}", "{1, 2, 2, 5}"], "a": 0, "u": "In de unie zit alles wat in minstens één van beide verzamelingen zit. Elk element schrijf je maar één keer."}, {"t": "getal", "h": 8, "q": "Hoeveel elementen heeft de verzameling {3, 5, 5, 7}?", "ok": ["3"], "e": "", "u": "Dubbele elementen tel je maar één keer: 3, 5 en 7."}, {"t": "mk", "h": 8, "q": "A = {1, 2, 3, 4, 5} en B = {4, 5, 6}. Wat is B \\ A?", "o": ["{6}", "{1, 2, 3}", "{4, 5}", "{1, 2, 3, 6}"], "a": 0, "u": "B \\ A is wat in B zit maar niet in A. Dat is enkel 6."}, {"t": "getal", "h": 8, "q": "Van 30 leerlingen volgen er 18 Frans, 14 Duits en 5 allebei. Hoeveel volgen er geen van beide?", "ok": ["3"], "e": "leerlingen", "u": "Frans of Duits: 18 + 14 − 5 = 27. Dan volgen 30 − 27 = 3 leerlingen geen van beide."}]};
+const Q=D.Q,DELEN=D.delen;
+const app=document.getElementById("app"),nav=document.getElementById("nav"),stand=document.getElementById("stand");
+document.getElementById("titel").textContent=D.titel;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const schud=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+const getal=s=>{s=String(s).trim().replace(/\s/g,"").replace(/−/g,"-").replace(",",".");return s===""||isNaN(+s)?null:+s};
+let lijst=[],antw=[],opts=[],i=0;
+function start(){
+  nav.hidden=true;stand.textContent="";
+  app.innerHTML=`<div class="start"><h2>${esc(D.kop)}</h2>
+   <ul><li>Je beantwoordt alle vragen. Je kan altijd terug naar een vraag en je antwoord aanpassen.</li>
+   <li>Bij sommige vragen typ je zelf een getal. Een kommagetal schrijf je met een komma.</li>
+   <li>Pas als je indient, zie je je resultaat en de uitleg bij elke vraag. Geen klok: neem je tijd.</li></ul>
+   <div class="keuzes"><button class="kz v" data-m="vol"><b>Volledige quiz</b><span>${Q.length} vragen</span></button>
+   <button class="kz" data-m="kort"><b>Korte versie</b><span>${2*DELEN.length} vragen, twee per onderdeel</span></button></div>
+   <footer>Een quiz van Connectopia vzw. Er wordt niets bewaard.</footer></div>`;
+  app.querySelectorAll(".kz").forEach(b=>b.onclick=()=>{
+    if(b.dataset.m==="vol")lijst=DELEN.flatMap((_,h)=>schud(Q.filter(q=>q.h===h)));
+    else lijst=DELEN.flatMap((_,h)=>schud(Q.filter(q=>q.h===h)).slice(0,2));
+    antw=lijst.map(()=>null);opts=lijst.map(q=>q.t==="mk"&&!q.jf?schud(q.o.map((_,k)=>k)):q.o?q.o.map((_,k)=>k):null);i=0;toon();
+  });
+}
+function beantwoord(k){return antw[k]!==null&&antw[k]!==""}
+function tekenNav(){
+  nav.hidden=false;
+  nav.innerHTML=lijst.map((_,k)=>`<button class="${beantwoord(k)?"ja":""} ${k===i?"nu":""}" data-n="${k}" aria-label="Vraag ${k+1}${beantwoord(k)?", beantwoord":""}">${k+1}</button>`).join("");
+  nav.querySelectorAll("button").forEach(b=>b.onclick=()=>{bewaar();i=+b.dataset.n;toon()});
+  stand.textContent=`${antw.filter((_,k)=>beantwoord(k)).length} van ${lijst.length} beantwoord`;
+}
+function bewaar(){const inp=document.getElementById("inv");if(inp)antw[i]=inp.value.trim()||null}
+function toon(){
+  const q=lijst[i];tekenNav();
+  let veld;
+  if(q.t==="mk")veld=opts[i].map(k=>`<button class="opt ${antw[i]===k?"aan":""}" data-k="${k}"><span class="bol"></span><span>${esc(q.o[k])}</span></button>`).join("");
+  else veld=`<label class="invul"><input id="inv" inputmode="decimal" autocomplete="off" value="${esc(antw[i]??"")}" aria-label="Jouw antwoord"> <span>${esc(q.e||"")}</span></label>`;
+  app.innerHTML=`<div class="kaart"><div class="cat">Vraag ${i+1} van ${lijst.length} · ${esc(DELEN[q.h])}</div>
+   <p class="vraag">${esc(q.q)}</p>${q.s?`<p class="st">${esc(q.s)}</p>`:""}${veld}
+   <div class="knoppen"><button class="knop" id="vorig" ${i===0?"disabled":""}>Vorige</button>
+   <span style="display:flex;gap:10px">${i<lijst.length-1?`<button class="knop v" id="volg">Volgende</button>`:""}<button class="knop o" id="indien">Indienen</button></span></div></div>`;
+  app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{antw[i]=+b.dataset.k;toon()});
+  const inp=document.getElementById("inv");if(inp){inp.oninput=()=>{antw[i]=inp.value.trim()||null;tekenNav()};inp.onkeydown=e=>{if(e.key==="Enter"&&i<lijst.length-1){bewaar();i++;toon()}}}
+  document.getElementById("vorig").onclick=()=>{bewaar();i--;toon()};
+  const vg=document.getElementById("volg");if(vg)vg.onclick=()=>{bewaar();i++;toon()};
+  document.getElementById("indien").onclick=()=>{bewaar();vraagIndienen()};
+}
+function vraagIndienen(){
+  const open=lijst.map((_,k)=>k).filter(k=>!beantwoord(k));
+  app.innerHTML=`<div class="kaart"><p class="vraag">Wil je je quiz indienen?</p>
+   <p>${open.length?`Je hebt nog ${open.length} ${open.length===1?"vraag":"vragen"} niet beantwoord: ${open.map(k=>k+1).join(", ")}.`:"Je hebt alle vragen beantwoord."} Na het indienen kan je niets meer aanpassen.</p>
+   <div class="knoppen"><button class="knop" id="terug">Terug naar de vragen</button><button class="knop o" id="ja">Ja, indienen</button></div></div>`;
+  document.getElementById("terug").onclick=()=>{if(open.length)i=open[0];toon()};
+  document.getElementById("ja").onclick=resultaat;
+}
+function juist(k){
+  const q=lijst[k],a=antw[k];
+  if(a===null)return false;
+  if(q.t==="mk")return a===q.a;
+  const g=getal(a);return g!==null&&q.ok.some(o=>Math.abs(getal(o)-g)<1e-9);
+}
+function toonAntw(k){
+  const q=lijst[k],a=antw[k];
+  if(a===null||a==="")return "niet beantwoord";
+  return q.t==="mk"?q.o[a]:`${a}${q.e?" "+q.e:""}`;
+}
+function resultaat(){
+  nav.hidden=true;stand.textContent="";
+  const goed=lijst.filter((_,k)=>juist(k)).length;
+  const per=DELEN.map((d,h)=>{const ks=lijst.map((q,k)=>q.h===h?k:-1).filter(k=>k>=0);return{d,t:ks.length,g:ks.filter(juist).length}}).filter(p=>p.t);
+  app.innerHTML=`<div class="kaart"><p class="groot">${goed} / ${lijst.length}</p>
+   <div style="max-width:700px;margin:10px auto">${per.map(p=>`<div class="rij"><span class="n">${esc(p.d)}</span><span class="m"><i style="width:${p.g/p.t*100}%"></i></span><span class="s">${p.g} / ${p.t}</span></div>`).join("")}</div>
+   <div class="knoppen" style="justify-content:center"><button class="knop o" id="opnieuw">Nog eens</button><button class="knop" id="begin">Terug naar het begin</button></div></div>
+   <h2 style="color:var(--g);margin-top:26px">Alle vragen nagekeken</h2>
+   ${lijst.map((q,k)=>{const ok=juist(k);return `<div class="na ${ok?"ok":"nok"}"><div class="q">${k+1}. ${esc(q.q)}${q.s?" "+esc(q.s):""}</div>
+     <div class="a">Jouw antwoord: ${esc(toonAntw(k))}${ok?" · juist":""}</div>${ok?"":`<div class="a">Juist antwoord: <b>${esc(q.t==="mk"?q.o[q.a]:q.ok[0]+(q.e?" "+q.e:""))}</b></div>`}
+     <div class="u">${esc(q.u)}</div></div>`}).join("")}`;
+  document.getElementById("opnieuw").onclick=()=>{antw=lijst.map(()=>null);i=0;toon()};
+  document.getElementById("begin").onclick=start;window.scrollTo(0,0);
+}
+start();
+}
+</script></body></html>

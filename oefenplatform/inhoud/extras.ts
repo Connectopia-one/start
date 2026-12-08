@@ -145,6 +145,19 @@ export const spellen: Spel[] = [
   { slug: "foutenspeurder", icoon: "🔍", titel: "Foutenspeurder", rustig: true },
   { slug: "tijdlijn", icoon: "🕰️", titel: "Tijdlijn leggen", rustig: true },
   { slug: "kaartpuzzel", icoon: "🗺️", titel: "Kaartpuzzel", rustig: true },
+  /* Nieuwe rustige spelletjes (Kim, 8 december 2026). */
+  { slug: "klokkijken", icoon: "🕒", titel: "Klokkijken", rustig: true },
+  { slug: "winkeltje", icoon: "🛒", titel: "Winkeltje", rustig: true },
+  { slug: "woordsoorten", icoon: "🔤", titel: "Woordsoorten sorteren", rustig: true },
+  { slug: "getallenlijn", icoon: "📏", titel: "Getallenlijn", rustig: true },
+  { slug: "periodiek-systeem", icoon: "⚗️", titel: "Periodiek systeem puzzel", rustig: true },
+  { slug: "grafiekverhaal", icoon: "📈", titel: "Welke grafiek past bij het verhaal?", rustig: true },
+  { slug: "wereldkaart", icoon: "🌍", titel: "Wereldkaartpuzzel", rustig: true },
+  /* Nieuwe quizzen (Kim, 8 december 2026). */
+  { slug: "techniekquiz-spark", icoon: "⚙️", titel: "Techniekquiz" },
+  { slug: "aardrijkskundequiz-spark", icoon: "🌋", titel: "Aardrijkskundequiz" },
+  { slug: "natuurquiz-spark", icoon: "🔬", titel: "Natuurquiz" },
+  { slug: "wiskundequiz-spark-examenstijl", icoon: "🖥️", titel: "Wiskundequiz zoals op de examencomputer" },
 ];
 
 /*
@@ -278,6 +291,27 @@ export const spelKaarten: SpelKaart[] = [
     tekst:
       "Zoek de provincies van België of de landen van Europa op een lege kaart. Tik je mis, dan hoor je in welke richting je moet zoeken.",
   },
+  {
+    spel: "klokkijken",
+    school: "lager",
+    niveau: "🧱 Basis · rustig spel",
+    tekst:
+      "Lees de klok of zet zelf de wijzers goed. Begin met hele uren en ga verder met half, kwart en per vijf minuten. Je ziet ook hoe het op een digitale klok staat.",
+  },
+  {
+    spel: "winkeltje",
+    school: "lager",
+    niveau: "🧱 Basis en 🌱 Start · rustig spel",
+    tekst:
+      "Betaal juist met munten en briefjes, of geef de klant het juiste wisselgeld terug. Met hele euro's of ook met centen.",
+  },
+  {
+    spel: "woordsoorten",
+    school: "lager",
+    niveau: "🌱 Start · 5de en 6de leerjaar · rustig spel",
+    tekst:
+      "Tik in een zin alle zelfstandige naamwoorden, werkwoorden of lidwoorden aan. Op het tweede niveau ook de persoonsvorm, voorzetsels, bijwoorden en telwoorden.",
+  },
 
   /* Middelbare school */
   {
@@ -286,6 +320,34 @@ export const spelKaarten: SpelKaart[] = [
     niveau: "✨ Spark · 1ste graad (1ste en 2de middelbaar)",
     niveauInSpel: "spark",
     tekst: `De wiskundewoorden van de 1ste graad. ${zesSpellen}`,
+  },
+  {
+    spel: "wiskundequiz-spark-examenstijl",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar",
+    tekst:
+      "Een wiskundequiz opgebouwd zoals op de examencomputer: je springt vrij tussen de vragen, typt soms zelf een getal en dient pas op het einde in. Dan zie je je resultaat per onderdeel en de uitleg bij elke vraag. Geen klok.",
+  },
+  {
+    spel: "techniekquiz-spark",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar",
+    tekst:
+      "Een quiz techniek met 55 vragen, van materialen en stroomkringen tot overbrengingen en algoritmen. Kies een grote quiz, een snelle ronde of één onderdeel, en oefen op het einde je fouten opnieuw.",
+  },
+  {
+    spel: "aardrijkskundequiz-spark",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar",
+    tekst:
+      "Een quiz aardrijkskunde met 50 vragen over kaarten lezen, klimaat, vulkanen, landbouw, energie en terreinonderzoek. Kies een grote quiz, een snelle ronde of één onderdeel.",
+  },
+  {
+    spel: "natuurquiz-spark",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar",
+    tekst:
+      "Een quiz natuurwetenschappen met 50 vragen over cellen, het lichaam, voortplanting, ecosystemen, stoffen en onderzoeken. Kies een grote quiz, een snelle ronde of één onderdeel.",
   },
   {
     spel: "oefenexamen-geschiedenis-examenstijl",
@@ -617,6 +679,34 @@ export const spelKaarten: SpelKaart[] = [
     niveauInSpel: "se_beyond",
     tekst: `Ruim vijftig begrippen, van identiteit en reanimatie tot belastingen, de markt, je loonfiche, krediet, beleggen en verzekeren. ${zevenSpellenMens}`,
   },
+  {
+    spel: "getallenlijn",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar · rustig spel",
+    tekst:
+      "Zet een getal op de juiste plaats op de getallenlijn: negatieve getallen, kommagetallen of breuken. Je mag zo vaak bijschuiven als je wil.",
+  },
+  {
+    spel: "wereldkaart",
+    school: "middelbaar",
+    niveau: "✨ Spark · 1ste en 2de middelbaar · rustig spel",
+    tekst:
+      "Zoek de werelddelen en oceanen op een lege wereldkaart, en leer waar de evenaar, de keerkringen, de poolcirkels en de nulmeridiaan liggen.",
+  },
+  {
+    spel: "grafiekverhaal",
+    school: "middelbaar",
+    niveau: "✨ Spark en 🚀 Boost · rustig spel",
+    tekst:
+      "Lees een kort verhaal, bijvoorbeeld over een fietstocht of een bad dat volloopt, en kies de grafiek die erbij past. Bij elke grafiek een tip om ze te lezen.",
+  },
+  {
+    spel: "periodiek-systeem",
+    school: "middelbaar",
+    niveau: "🚀 Boost · chemie · rustig spel",
+    tekst:
+      "Zet elementen op hun plaats in het periodiek systeem, of raad welk element op een plaats staat. Eerst de eerste twintig, daarna ook bekende metalen zoals ijzer, koper en goud.",
+  },
 
   {
     spel: "begrippenarena-uitdagingshoek",
@@ -660,7 +750,7 @@ export const spelKaarten: SpelKaart[] = [
   Welke kaart achter welke knop komt, rekent de site zelf uit: een
   begrippen- of woordenarena gaat naar de arena's (of naar de Uitdagingshoek
   als hij voor iedereen is), een spel waarvan de slug met "oefenexamen"
-  begint naar de quizzen, al de rest naar de spelletjes. Achter de knop met
+  begint of "quiz" bevat naar de quizzen, al de rest naar de spelletjes. Achter de knop met
   de arena's staat elk vak één keer, met een knopje per niveau.
 */
 export type SpelGroep = "arenas" | "quizzen" | "spelletjes" | "uitdagingshoek";
@@ -686,7 +776,7 @@ export const spelGroepen: {
     titel: "Quizzen",
     kort: "Grote quizzen over een heel vak",
     tekst:
-      "Grote quizzen over een heel vak, met echte foto's en bronnen. Na afloop zie je wat goed ging en kun je elke vraag nakijken.",
+      "Grote quizzen over een heel vak, soms met echte foto's en bronnen. Na afloop zie je wat goed ging en kun je elke vraag nakijken.",
   },
   {
     slug: "spelletjes",
@@ -713,7 +803,7 @@ export const spelletjesKopjes = {
 };
 
 export function groepVan(kaart: { spel: string; school: School }): SpelGroep {
-  if (kaart.spel.startsWith("oefenexamen")) return "quizzen";
+  if (kaart.spel.startsWith("oefenexamen") || kaart.spel.includes("quiz")) return "quizzen";
   if (kaart.spel.includes("arena")) {
     return kaart.school === "iedereen" ? "uitdagingshoek" : "arenas";
   }

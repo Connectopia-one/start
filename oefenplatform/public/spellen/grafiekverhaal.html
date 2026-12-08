@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welke grafiek past bij het verhaal?</title>
+<!--
+  Welke grafiek past bij het verhaal? — een prikkelarm spel van Connectopia
+  (Kim, 8 december 2026). Voor Spark en Boost.
+
+  Je leest een kort verhaal en kiest uit vier grafieken de grafiek die erbij
+  past. Op de grafieken staan geen getallen: het gaat om de vorm (stijgt,
+  daalt, blijft gelijk, eerst snel en dan trager).
+  Een verhaal bijzetten: zet een blokje bij in VERHALEN. Punten zijn [x, y]
+  met x en y van 0 tot 10. De eerste reeks bij "grafieken" is de juiste.
+  Geen klok, geen geluid, geen punten. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+  :root { --bg:#fbf6ea; --kaart:#fffdf7; --ink:#2f3a2a; --zacht:#6b7363; --groen:#2f4a22;
+    --groen-licht:#e3ead9; --rand:#e4dcc8; --tip:#f3ecd8; --nog:#f1e6d0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; font-size:18px; line-height:1.6; }
+  main { max-width:860px; margin:0 auto; padding:22px 18px 40px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; color:var(--groen); }
+  p { margin:0 0 10px; }
+  .zacht { color:var(--zacht); }
+  .rij { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { font:inherit; color:var(--ink); background:var(--kaart); border:2px solid var(--rand);
+    border-radius:14px; padding:10px 18px; cursor:pointer; }
+  button:hover { border-color:var(--groen); }
+  button:focus-visible { outline:3px solid var(--groen); outline-offset:2px; }
+  button.hoofd { background:var(--groen); color:#fff; border-color:var(--groen); font-weight:700; }
+  button:disabled { opacity:.35; cursor:default; }
+  button.goed { background:var(--groen-licht); border-color:#a9bf92; font-weight:700; }
+  button.nog { background:var(--nog); }
+  .blok { background:var(--kaart); border:1px solid var(--rand); border-radius:20px; padding:18px; margin-top:16px; }
+  .label { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--zacht); font-weight:700; margin-bottom:6px; }
+  .vraag { font-size:1.3rem; font-weight:700; text-align:center; margin:4px 0 12px; }
+  .bericht { margin-top:14px; padding:12px 16px; border-radius:14px; background:var(--tip); }
+  .bericht:empty { display:none; }
+  .teller { font-size:.9rem; color:var(--zacht); }
+  .keuzes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:10px; }
+  .keuzes button { text-align:left; }
+  footer { margin-top:28px; font-size:.85rem; color:var(--zacht); }
+
+  .verhaal { font-size:1.15rem; background:#fffdf7; border-left:5px solid var(--groen); padding:10px 16px; border-radius:10px; }
+  .grafieken { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:12px; }
+  .grafieken button { padding:8px; text-align:center; }
+  .grafieken svg { width:100%; height:auto; display:block; }
+  .grafieken .letter { font-weight:800; color:var(--groen); }
+  @media (max-width:520px) { .grafieken { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+{
+const VERHALEN = [
+  { verhaal: "Lotte fietst naar school. Ze vertrekt thuis en fietst de hele weg even snel, tot ze aankomt.", x: "tijd", y: "afstand van huis",
+    grafieken: [[[0,0],[10,8.5]], [[0,8.5],[10,0]], [[0,4],[10,4]], [[0,0],[5,8.5],[10,8.5]]],
+    tip: "De afstand van huis wordt elke minuut evenveel groter. Dan krijg je een rechte die stijgt." },
+  { verhaal: "Een bad loopt vol. Dan gaat de kraan dicht en zit er een tijdje iemand in bad. Daarna gaat de stop eruit.", x: "tijd", y: "hoogte van het water",
+    grafieken: [[[0,0],[3,7],[7,7],[10,0]], [[0,0],[4,7],[10,7]], [[0,0],[5,7],[10,0]], [[0,7],[3,0],[7,0],[10,7]]],
+    tip: "Er zijn drie stukken: eerst stijgt het water, dan blijft het even hoog, en dan daalt het." },
+  { verhaal: "Een kaars brandt rustig helemaal op.", x: "tijd", y: "hoogte van de kaars",
+    grafieken: [[[0,8],[10,0.6]], [[0,0.6],[10,8]], [[0,5],[10,5]], [[0,8],[3,8],[5,0.6],[10,0.6]]],
+    tip: "Een brandende kaars wordt rustig en gelijkmatig korter." },
+  { verhaal: "Jonas wandelt naar de bakker, blijft er even binnen om brood te kopen en wandelt dan terug naar huis.", x: "tijd", y: "afstand van huis",
+    grafieken: [[[0,0],[4,6],[6,6],[10,0]], [[0,0],[4,6],[6,6],[10,9]], [[0,0],[5,6],[10,0]], [[0,0],[6,6],[10,6]]],
+    tip: "Terug naar huis wandelen betekent dat de afstand van huis weer kleiner wordt, tot nul." },
+  { verhaal: "Een auto staat stil aan een rood licht. Het licht springt op groen: de auto trekt op en rijdt daarna aan een constante snelheid.", x: "tijd", y: "snelheid",
+    grafieken: [[[0,0],[2,0],[5,7],[10,7]], [[0,0],[10,7]], [[0,7],[10,7]], [[0,0],[2,0],[5,7],[8,0],[10,0]]],
+    tip: "Stilstaan is snelheid nul. Optrekken laat de snelheid stijgen. Constante snelheid is een horizontaal stuk." },
+  { verhaal: "Je giet hete thee in een tas en laat ze op tafel staan. In het begin koelt ze snel af, later steeds trager.", x: "tijd", y: "temperatuur van de thee",
+    grafieken: [[[0,9],[1,6.6],[2,5.1],[3,4.1],[5,3.1],[7,2.7],[10,2.5]], [[0,9],[10,1]], [[0,2.5],[1,4.9],[2,6.4],[3,7.4],[5,8.4],[7,8.8],[10,9]], [[0,9],[3,8.8],[6,8],[8,6],[10,2]]],
+    tip: "Snel afkoelen is een steil stuk naar beneden. Daarna wordt de lijn steeds vlakker." },
+  { verhaal: "Mila steekt elke zaterdag 2 euro in haar spaarpot. Ze haalt er nooit iets uit.", x: "weken", y: "geld in de spaarpot",
+    grafieken: [[[0,0],[2,0],[2,2],[4,2],[4,4],[6,4],[6,6],[8,6],[8,8],[10,8]], [[0,8],[2,8],[2,6],[4,6],[4,4],[6,4],[6,2],[8,2],[8,0],[10,0]], [[0,4],[10,4]], [[0,0],[3,7],[6,2],[10,8]]],
+    tip: "Het geld komt er telkens in één keer bij, één keer per week. Tussendoor blijft het gelijk. Zo krijg je trapjes." },
+  { verhaal: "Je gooit een bal recht omhoog. Hij gaat steeds trager omhoog, staat heel even stil op het hoogste punt en valt dan terug op de grond.", x: "tijd", y: "hoogte van de bal",
+    grafieken: [[[0,0],[1,3.6],[2,6.4],[3,8.4],[4,9.6],[5,10],[6,9.6],[7,8.4],[8,6.4],[9,3.6],[10,0]], [[0,0],[10,9]], [[0,0],[5,9],[10,9]], [[0,9],[5,0],[10,9]]],
+    tip: "De bal gaat eerst omhoog en komt daarna terug naar beneden. Bovenaan wordt de lijn rond, omdat hij daar trager gaat." },
+  { verhaal: "Een zwembad wordt leeggepompt. De pomp haalt er elke minuut evenveel water uit, tot het zwembad leeg is.", x: "tijd", y: "water in het zwembad",
+    grafieken: [[[0,8.5],[8,0],[10,0]], [[0,0],[8,8.5],[10,8.5]], [[0,8.5],[1,5.5],[3,2.5],[6,0.8],[10,0.2]], [[0,8.5],[10,8.5]]],
+    tip: "Elke minuut evenveel minder water: dat is een rechte lijn die daalt. Is het zwembad leeg, dan blijft het op nul." },
+  { verhaal: "Een lift vertrekt op het gelijkvloers en gaat naar de vijfde verdieping. Daar wacht hij even. Dan zakt hij naar de tweede verdieping en blijft daar staan.", x: "tijd", y: "hoogte van de lift",
+    grafieken: [[[0,0],[3,8],[5,8],[7,3.2],[10,3.2]], [[0,0],[3,8],[5,8],[8,0],[10,0]], [[0,0],[3,3.2],[5,3.2],[7,8],[10,8]], [[0,0],[5,8],[10,3.2]]],
+    tip: "De lift wacht twee keer: op de vijfde en op de tweede verdieping. Wachten is een horizontaal stuk." },
+  { verhaal: "Een gsm ligt aan de lader. Na een tijd is de batterij vol, en de gsm blijft gewoon aan de lader liggen.", x: "tijd", y: "batterij (%)",
+    grafieken: [[[0,1.5],[6,9.5],[10,9.5]], [[0,1.5],[10,9.5]], [[0,9.5],[10,1.5]], [[0,1.5],[6,9.5],[10,4]]],
+    tip: "Een volle batterij kan niet voller worden. Vanaf dan blijft de lijn gelijk." },
+  { verhaal: "Een plantje op de vensterbank groeit elke week een beetje.", x: "weken", y: "hoogte van de plant",
+    grafieken: [[[0,0.5],[10,8]], [[0,8],[10,0.5]], [[0,4],[10,4]], [[0,0.5],[5,8],[10,0.5]]],
+    tip: "Groeien betekent dat de hoogte toeneemt. De lijn stijgt." },
+  { verhaal: "Sem loopt een rondje rond de school. Hij start aan de poort en komt na het rondje weer aan de poort aan.", x: "tijd", y: "afstand van de poort",
+    grafieken: [[[0,0],[2,6],[4,8],[7,6],[10,0]], [[0,0],[2,6],[4,8],[7,8],[10,8]], [[0,8],[3,2],[6,0],[10,8]], [[0,0],[10,8]]],
+    tip: "Een rondje eindigt waar je begon: op het einde is de afstand van de poort weer nul." },
+  { verhaal: "Een ijsblokje ligt in een glas water op tafel en smelt langzaam.", x: "tijd", y: "grootte van het ijsblokje",
+    grafieken: [[[0,7],[10,0.4]], [[0,0.4],[10,7]], [[0,7],[10,7]], [[0,0.4],[5,7],[10,0.4]]],
+    tip: "Smelten maakt het ijsblokje kleiner, dus de lijn daalt." },
+];
+const RONDE = 8, LET = "ABCD";
+const $app = document.getElementById("app");
+const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+
+function grafiek(punten, v) {
+  const L = 34, R = 230, T = 12, O = 140;
+  const px = x => L + x / 10 * (R - L - 10), py = y => O - y / 10 * (O - T - 6);
+  return `<svg viewBox="0 0 240 178" aria-hidden="true">
+    <line x1="${L}" y1="${O}" x2="${R}" y2="${O}" stroke="#2f3a2a" stroke-width="2"/><path d="M${R + 2} ${O} l-8 -5 v10z" fill="#2f3a2a"/>
+    <line x1="${L}" y1="${O}" x2="${L}" y2="${T - 4}" stroke="#2f3a2a" stroke-width="2"/><path d="M${L} ${T - 6} l-5 8 h10z" fill="#2f3a2a"/>
+    <polyline points="${punten.map(([x, y]) => `${px(x)},${py(y)}`).join(" ")}" fill="none" stroke="#c17f2b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="${(L + R) / 2}" y="${O + 22}" text-anchor="middle" font-size="13" fill="#2f3a2a" font-family="Nunito, sans-serif">${v.x}</text>
+    <text x="14" y="${(T + O) / 2}" text-anchor="middle" font-size="13" fill="#2f3a2a" font-family="Nunito, sans-serif" transform="rotate(-90 14 ${(T + O) / 2})">${v.y}</text>
+  </svg>`;
+}
+
+function start() {
+  $app.innerHTML = `
+    <h1>Welke grafiek past bij het verhaal?</h1>
+    <p class="zacht">Lees het verhaal en kies de grafiek die erbij past. Kijk naar de vorm: stijgt de lijn, daalt ze, of blijft ze gelijk? Neem je tijd.</p>
+    <div class="blok">
+      <p>Er staan ${VERHALEN.length} verhalen klaar. Je krijgt er telkens ${RONDE}.</p>
+      <div class="rij"><button class="hoofd" id="begin">Beginnen</button></div>
+    </div>
+    <footer>Een spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;
+  document.getElementById("begin").onclick = ronde;
+}
+
+function ronde() {
+  const reeks = schud(VERHALEN).slice(0, RONDE);
+  let nr = 0;
+  function volgende() {
+    nr++;
+    if (nr > reeks.length) return klaar();
+    speel(reeks[nr - 1]);
+  }
+  function speel(v) {
+    const volgorde = schud([0, 1, 2, 3]);
+    $app.innerHTML = `
+      <div class="rij" style="justify-content:space-between">
+        <div><h1>Welke grafiek past?</h1><div class="teller">verhaal ${nr} van ${reeks.length}</div></div>
+        <button data-terug>Stoppen</button></div>
+      <div class="blok">
+        <p class="verhaal">${v.verhaal}</p>
+        <div class="grafieken">${volgorde.map((g, i) => `<button data-g="${g}" aria-label="Grafiek ${LET[i]}"><span class="letter">${LET[i]}</span>${grafiek(v.grafieken[g], v)}</button>`).join("")}</div>
+        <div class="bericht" id="ber" aria-live="polite"></div>
+        <div class="rij" style="justify-content:flex-end;margin-top:12px"><button class="hoofd" id="vg" hidden>Volgende</button></div>
+      </div>`;
+    $app.querySelector("[data-terug]").onclick = start;
+    $app.querySelectorAll("[data-g]").forEach(b => b.onclick = () => {
+      const ber = document.getElementById("ber");
+      if (+b.dataset.g === 0) {
+        $app.querySelectorAll("[data-g]").forEach(x => x.disabled = x !== b);
+        b.classList.add("goed");
+        ber.textContent = `Juist! ${v.tip}`;
+        const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+      } else {
+        b.classList.add("nog"); b.disabled = true;
+        ber.textContent = `Die past nog niet. ${v.tip}`;
+      }
+    });
+  }
+  function klaar() {
+    $app.innerHTML = `<h1>Klaar!</h1>
+      <div class="blok"><p>Je hebt bij ${reeks.length} verhalen een grafiek gekozen. Goed bezig.</p>
+      <div class="rij"><button class="hoofd" id="nog">Nog een rondje</button><button id="ander">Naar het begin</button></div></div>`;
+    document.getElementById("nog").onclick = ronde;
+    document.getElementById("ander").onclick = start;
+  }
+  volgende();
+}
+start();
+}
+</script>
+</body>
+</html>

@@ -41,6 +41,13 @@ export const nieuwTekst = {
 export const updates: Update[] = [
   {
     datum: "8 december 2026",
+    titel: "Zeven nieuwe rustige spelletjes en vier nieuwe quizzen",
+    tekst:
+      "Voor het lager: Klokkijken, Winkeltje (juist betalen en wisselgeld teruggeven) en Woordsoorten sorteren. Voor het middelbaar: de Getallenlijn, de Wereldkaartpuzzel, Welke grafiek past bij het verhaal? en een puzzel met het periodiek systeem. Ze zijn allemaal rustig: geen klok, geen geluid en geen punten. Bij de quizzen kwamen er voor Spark een techniekquiz, een aardrijkskundequiz, een natuurquiz en een wiskundequiz zoals op de examencomputer bij.",
+    link: { tekst: "Naar de spellen", href: "/extras/spellen" },
+  },
+  {
+    datum: "8 december 2026",
     titel: "De educatieve spellen netjes in vier groepen",
     tekst:
       "De pagina met educatieve spellen was een lange lijst geworden. Nu kies je eerst uit vier grote knoppen: begrippen- en woordenarena's, quizzen, spelletjes en de Uitdagingshoek. Bij de arena's staat elk vak nog maar één keer, met een knopje per niveau. Latijn heeft nu ook een eigen rij. De rustige spelletjes, zonder klok, geluid of punten, staan samen onder Spelletjes.",

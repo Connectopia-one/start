@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Periodiek systeem puzzel</title>
+<!--
+  Periodiek systeem puzzel — een prikkelarm spel van Connectopia (Kim, 8 december 2026).
+
+  Twee manieren: zoek de plaats van een element in het lege periodiek
+  systeem, of zeg welk element in een aangeduid vakje staat. De hoofdgroepen
+  heten zoals in de Vlaamse klas: IA tot en met VIIIA. Gevonden elementen
+  blijven staan, zodat het systeem zich langzaam vult.
+  Gegevens: atoomnummer, groep en periode van elk element, nagekeken met het
+  periodiek systeem van IUPAC (iupac.org).
+  Geen klok, geen geluid, geen punten. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+  :root { --bg:#fbf6ea; --kaart:#fffdf7; --ink:#2f3a2a; --zacht:#6b7363; --groen:#2f4a22;
+    --groen-licht:#e3ead9; --rand:#e4dcc8; --tip:#f3ecd8; --nog:#f1e6d0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; font-size:18px; line-height:1.6; }
+  main { max-width:860px; margin:0 auto; padding:22px 18px 40px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; color:var(--groen); }
+  p { margin:0 0 10px; }
+  .zacht { color:var(--zacht); }
+  .rij { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { font:inherit; color:var(--ink); background:var(--kaart); border:2px solid var(--rand);
+    border-radius:14px; padding:10px 18px; cursor:pointer; }
+  button:hover { border-color:var(--groen); }
+  button:focus-visible { outline:3px solid var(--groen); outline-offset:2px; }
+  button.hoofd { background:var(--groen); color:#fff; border-color:var(--groen); font-weight:700; }
+  button:disabled { opacity:.35; cursor:default; }
+  button.goed { background:var(--groen-licht); border-color:#a9bf92; font-weight:700; }
+  button.nog { background:var(--nog); }
+  .blok { background:var(--kaart); border:1px solid var(--rand); border-radius:20px; padding:18px; margin-top:16px; }
+  .label { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--zacht); font-weight:700; margin-bottom:6px; }
+  .vraag { font-size:1.3rem; font-weight:700; text-align:center; margin:4px 0 12px; }
+  .bericht { margin-top:14px; padding:12px 16px; border-radius:14px; background:var(--tip); }
+  .bericht:empty { display:none; }
+  .teller { font-size:.9rem; color:var(--zacht); }
+  .keuzes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:10px; }
+  .keuzes button { text-align:left; }
+  footer { margin-top:28px; font-size:.85rem; color:var(--zacht); }
+
+  main { max-width:960px; }
+  .ps { display:grid; grid-template-columns:repeat(18, minmax(0,1fr)); gap:3px; margin-top:6px; }
+  .ps .kop { font-size:.7rem; text-align:center; color:var(--zacht); font-weight:700; }
+  .ps .cel { aspect-ratio:1; border-radius:6px; border:1.5px solid var(--rand); background:#fffdf7; font-size:clamp(.55rem,1.8vw,.95rem); font-weight:800;
+    display:flex; flex-direction:column; align-items:center; justify-content:center; padding:0; line-height:1.05; color:var(--groen); }
+  .ps .cel small { font-size:.6em; font-weight:600; color:var(--zacht); }
+  .ps .cel.ovg { border-style:dashed; border-color:#cdbf9d; }
+  .ps .cel.grijs { background:#dfdacd; border-color:#dfdacd; cursor:default; }
+  .ps .cel.gevonden { background:var(--groen-licht); border-color:#a9bf92; }
+  .ps .cel.aan { outline:4px solid #c17f2b; outline-offset:1px; background:#fff3dc; }
+  .ps .cel.mis { background:#f5d9b8; border-color:#c17f2b; }
+  .ps .leeg { aspect-ratio:1; }
+  .perlabel { font-size:.7rem; color:var(--zacht); }
+  .element { font-size:1.6rem; font-weight:800; text-align:center; color:var(--groen); }
+  @media (max-width:520px) { .ps { gap:1.5px; } .ps .cel { border-radius:3px; border-width:1px; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+{
+/* symbool, naam, atoomnummer, groep (1-18), periode */
+const EL = [
+  ["H","waterstof",1,1,1],["He","helium",2,18,1],
+  ["Li","lithium",3,1,2],["Be","beryllium",4,2,2],["B","boor",5,13,2],["C","koolstof",6,14,2],["N","stikstof",7,15,2],["O","zuurstof",8,16,2],["F","fluor",9,17,2],["Ne","neon",10,18,2],
+  ["Na","natrium",11,1,3],["Mg","magnesium",12,2,3],["Al","aluminium",13,13,3],["Si","silicium",14,14,3],["P","fosfor",15,15,3],["S","zwavel",16,16,3],["Cl","chloor",17,17,3],["Ar","argon",18,18,3],
+  ["K","kalium",19,1,4],["Ca","calcium",20,2,4],["Fe","ijzer",26,8,4],["Ni","nikkel",28,10,4],["Cu","koper",29,11,4],["Zn","zink",30,12,4],["Br","broom",35,17,4],["Kr","krypton",36,18,4],
+  ["Ag","zilver",47,11,5],["Sn","tin",50,14,5],["I","jood",53,17,5],["Xe","xenon",54,18,5],
+  ["Pt","platina",78,10,6],["Au","goud",79,11,6],["Hg","kwik",80,12,6],["Pb","lood",82,14,6],
+].map(([s, n, z, g, p]) => ({ s, n, z, g, p }));
+const HOOFD = { 1: "IA", 2: "IIA", 13: "IIIA", 14: "IVA", 15: "VA", 16: "VIA", 17: "VIIA", 18: "VIIIA" };
+const FAMILIE = el => el.s === "H" ? "Waterstof staat in groep IA, maar is geen alkalimetaal: het is een niet-metaal."
+  : el.g === 1 ? `${cap(el.n)} is een alkalimetaal (groep IA).`
+  : el.g === 2 ? `${cap(el.n)} is een aardalkalimetaal (groep IIA).`
+  : el.g === 17 ? `${cap(el.n)} is een halogeen (groep VIIA).`
+  : el.g === 18 ? `${cap(el.n)} is een edelgas (groep VIIIA).`
+  : el.g >= 3 && el.g <= 12 ? `${cap(el.n)} is een overgangsmetaal: het staat in het middenblok, niet in een hoofdgroep.`
+  : `${cap(el.n)} staat in groep ${HOOFD[el.g]} en periode ${el.p}.`;
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const RONDE = 10;
+const $app = document.getElementById("app");
+const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const opPlaats = (g, p) => EL.find(e => e.g === g && e.p === p);
+const bestaat = (g, p) => p === 1 ? (g === 1 || g === 18) : p <= 3 ? (g <= 2 || g >= 13) : true;
+
+function tabel(gevonden, aan, mis) {
+  let s = `<div class="ps" aria-label="Periodiek systeem">`;
+  for (let g = 1; g <= 18; g++) s += `<div class="kop">${HOOFD[g] || ""}</div>`;
+  for (let p = 1; p <= 6; p++) for (let g = 1; g <= 18; g++) {
+    if (!bestaat(g, p)) { s += `<div class="leeg"></div>`; continue; }
+    const el = opPlaats(g, p);
+    const kl = ["cel"];
+    if (g >= 3 && g <= 12) kl.push("ovg");
+    if (!el) kl.push("grijs");
+    if (el && gevonden.has(el.s)) kl.push("gevonden");
+    if (aan && aan.g === g && aan.p === p) kl.push("aan");
+    if (mis && mis.g === g && mis.p === p) kl.push("mis");
+    const inhoud = el && gevonden.has(el.s) ? `${el.s}<small>${el.z}</small>` : (aan && aan.g === g && aan.p === p ? "?" : "");
+    s += el ? `<button class="${kl.join(" ")}" data-g="${g}" data-p="${p}" aria-label="Vakje groep ${g}, periode ${p}">${inhoud}</button>`
+            : `<div class="${kl.join(" ")}" aria-hidden="true"></div>`;
+  }
+  return s + `</div><p class="perlabel" style="margin-top:6px">Rijen = periodes 1 tot 6 (van boven naar onder). De vakjes met een stippellijn in het midden zijn overgangsmetalen. Grijze vakjes doen niet mee.</p>`;
+}
+
+function start() {
+  $app.innerHTML = `
+    <h1>Periodiek systeem puzzel</h1>
+    <p class="zacht">Zoek waar een element staat, of zeg welk element in een vakje hoort. Wat je vindt, blijft staan. Neem je tijd.</p>
+    <div class="blok">
+      <div class="label">Wat wil je doen?</div>
+      <div class="keuzes">
+        <button data-m="zoek"><b>Zoek de plaats</b><br><small class="zacht">Je krijgt een element en tikt het juiste vakje aan</small></button>
+        <button data-m="welk"><b>Welk element staat hier?</b><br><small class="zacht">Eén vakje licht op, jij kiest het element</small></button>
+      </div>
+      <div class="label" style="margin-top:16px">Welke elementen?</div>
+      <div class="rij" id="set">
+        <button class="hoofd" data-s="20" aria-pressed="true">De eerste 20</button>
+        <button data-s="alle" aria-pressed="false">Ook bekende metalen (34)</button>
+      </div>
+    </div>
+    <footer>Een spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;
+  let set = "20";
+  $app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
+    set = b.dataset.s;
+    $app.querySelectorAll("[data-s]").forEach(x => { const a = x === b; x.classList.toggle("hoofd", a); x.setAttribute("aria-pressed", a); });
+  });
+  $app.querySelectorAll("[data-m]").forEach(b => b.onclick = () => ronde(b.dataset.m, set));
+}
+
+function ronde(manier, set) {
+  const pool = EL.filter(e => set === "alle" || e.z <= 20);
+  const reeks = schud(pool).slice(0, RONDE);
+  const gevonden = new Set();
+  let nr = 0;
+  function volgende() {
+    nr++;
+    if (nr > reeks.length) return klaar();
+    manier === "zoek" ? zoek(reeks[nr - 1]) : welk(reeks[nr - 1]);
+  }
+  function kop(titel) {
+    return `<div class="rij" style="justify-content:space-between">
+      <div><h1>${titel}</h1><div class="teller">element ${nr} van ${reeks.length}</div></div>
+      <button data-terug>Stoppen</button></div>`;
+  }
+  function klaarMetVraag(el, ber) {
+    gevonden.add(el.s);
+    ber.textContent = `Juist! ${cap(el.n)} (${el.s}) heeft atoomnummer ${el.z}. ${FAMILIE(el)}`;
+    const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+  }
+  function zoek(el) {
+    let pogingen = 0, mis = null;
+    const teken = () => {
+      $app.innerHTML = `${kop("Zoek de plaats")}
+        <div class="blok">
+          <p class="vraag" style="margin-bottom:0">Waar staat dit element?</p>
+          <div class="element">${el.s} · ${el.n}</div>
+          ${tabel(gevonden, null, mis)}
+          <div class="bericht" id="ber" aria-live="polite"></div>
+          <div class="rij" style="justify-content:flex-end;margin-top:12px"><button class="hoofd" id="vg" hidden>Volgende</button></div>
+        </div>`;
+      $app.querySelector("[data-terug]").onclick = start;
+      $app.querySelectorAll(".ps button.cel").forEach(b => b.onclick = () => {
+        const g = +b.dataset.g, p = +b.dataset.p, ber = document.getElementById("ber");
+        if (g === el.g && p === el.p) {
+          mis = null; gevonden.add(el.s); teken();
+          $app.querySelectorAll(".ps button.cel").forEach(x => x.disabled = true);
+          klaarMetVraag(el, document.getElementById("ber"));
+          return;
+        }
+        pogingen++; mis = { g, p }; teken();
+        const andere = opPlaats(g, p);
+        const b2 = document.getElementById("ber");
+        const wie = andere ? `Daar staat ${andere.n} (${andere.s}).` : "Dat is een ander vakje.";
+        b2.textContent = pogingen === 1 ? `${wie} Tip: ${cap(el.n)} heeft atoomnummer ${el.z}. Tel vanaf waterstof, rij per rij.`
+          : `${wie} ${cap(el.n)} staat in periode ${el.p} (rij ${el.p})${HOOFD[el.g] ? ` en in groep ${HOOFD[el.g]}` : `, in het middenblok van de overgangsmetalen`}.`;
+      });
+    };
+    teken();
+  }
+  function welk(el) {
+    const kand = schud(pool.filter(e => e !== el && (Math.abs(e.z - el.z) <= 3 || e.g === el.g || e.p === el.p))).slice(0, 3);
+    while (kand.length < 3) { const r = pool[Math.floor(Math.random() * pool.length)]; if (r !== el && !kand.includes(r)) kand.push(r); }
+    const opties = schud([el, ...kand]);
+    $app.innerHTML = `${kop("Welk element staat hier?")}
+      <div class="blok">
+        <p class="vraag">Welk element hoort in het oranje vakje?</p>
+        ${tabel(gevonden, el, null)}
+        <div class="keuzes" style="margin-top:12px">${opties.map((o, i) => `<button data-o="${i}"><b>${o.s}</b> · ${o.n}</button>`).join("")}</div>
+        <div class="bericht" id="ber" aria-live="polite"></div>
+        <div class="rij" style="justify-content:flex-end;margin-top:12px"><button class="hoofd" id="vg" hidden>Volgende</button></div>
+      </div>`;
+    $app.querySelector("[data-terug]").onclick = start;
+    $app.querySelectorAll("[data-o]").forEach(b => b.onclick = () => {
+      const o = opties[+b.dataset.o], ber = document.getElementById("ber");
+      if (o === el) {
+        $app.querySelectorAll("[data-o]").forEach(x => x.disabled = x !== b);
+        b.classList.add("goed");
+        klaarMetVraag(el, ber);
+      } else {
+        b.classList.add("nog"); b.disabled = true;
+        ber.textContent = `${cap(o.n)} staat in periode ${o.p}${HOOFD[o.g] ? `, groep ${HOOFD[o.g]}` : ", bij de overgangsmetalen"}. Het oranje vakje staat in periode ${el.p}${HOOFD[el.g] ? `, groep ${HOOFD[el.g]}` : ""}.`;
+      }
+    });
+  }
+  function klaar() {
+    $app.innerHTML = `<h1>Klaar!</h1>
+      <div class="blok"><p>Je hebt ${reeks.length} elementen een plaats gegeven.</p>
+      ${tabel(gevonden, null, null)}
+      <div class="rij" style="margin-top:12px"><button class="hoofd" id="nog">Nog een rondje</button><button id="ander">Iets anders kiezen</button></div></div>`;
+    $app.querySelectorAll(".ps button").forEach(x => x.disabled = true);
+    document.getElementById("nog").onclick = () => ronde(manier, set);
+    document.getElementById("ander").onclick = start;
+  }
+  volgende();
+}
+start();
+}
+</script>
+</body>
+</html>

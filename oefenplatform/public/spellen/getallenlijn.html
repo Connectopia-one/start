@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getallenlijn</title>
+<!--
+  Getallenlijn — een prikkelarm spel van Connectopia (Kim, 8 december 2026).
+
+  Je krijgt een getal en zet het pijltje op de juiste plaats op de
+  getallenlijn: tik op de lijn of schuif met de knoppen. Vier niveaus:
+  negatieve getallen, kommagetallen, breuken en alles door elkaar (Spark).
+  Geen klok, geen geluid, geen punten. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+  :root { --bg:#fbf6ea; --kaart:#fffdf7; --ink:#2f3a2a; --zacht:#6b7363; --groen:#2f4a22;
+    --groen-licht:#e3ead9; --rand:#e4dcc8; --tip:#f3ecd8; --nog:#f1e6d0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; font-size:18px; line-height:1.6; }
+  main { max-width:860px; margin:0 auto; padding:22px 18px 40px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; color:var(--groen); }
+  p { margin:0 0 10px; }
+  .zacht { color:var(--zacht); }
+  .rij { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { font:inherit; color:var(--ink); background:var(--kaart); border:2px solid var(--rand);
+    border-radius:14px; padding:10px 18px; cursor:pointer; }
+  button:hover { border-color:var(--groen); }
+  button:focus-visible { outline:3px solid var(--groen); outline-offset:2px; }
+  button.hoofd { background:var(--groen); color:#fff; border-color:var(--groen); font-weight:700; }
+  button:disabled { opacity:.35; cursor:default; }
+  button.goed { background:var(--groen-licht); border-color:#a9bf92; font-weight:700; }
+  button.nog { background:var(--nog); }
+  .blok { background:var(--kaart); border:1px solid var(--rand); border-radius:20px; padding:18px; margin-top:16px; }
+  .label { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--zacht); font-weight:700; margin-bottom:6px; }
+  .vraag { font-size:1.3rem; font-weight:700; text-align:center; margin:4px 0 12px; }
+  .bericht { margin-top:14px; padding:12px 16px; border-radius:14px; background:var(--tip); }
+  .bericht:empty { display:none; }
+  .teller { font-size:.9rem; color:var(--zacht); }
+  .keuzes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr)); gap:10px; }
+  .keuzes button { text-align:left; }
+  footer { margin-top:28px; font-size:.85rem; color:var(--zacht); }
+
+  svg.lijn { width:100%; height:auto; display:block; touch-action:manipulation; cursor:pointer; background:#fffdf7; border-radius:14px; }
+  .getal { font-size:2rem; font-weight:800; color:var(--groen); text-align:center; }
+  .frac { display:inline-flex; flex-direction:column; align-items:center; vertical-align:middle; line-height:1.05; }
+  .frac span:first-child { border-bottom:3px solid currentColor; padding:0 4px; }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+{
+const RONDE = 8;
+const $app = document.getElementById("app");
+const kies = a => a[Math.floor(Math.random() * a.length)];
+const r2 = x => Math.round(x * 1000) / 1000;
+const komma = x => String(r2(x)).replace(".", ",").replace(/^-/, "−");
+const ggd = (a, b) => b ? ggd(b, a % b) : Math.abs(a);
+
+/* Elke opgave: van, tot, streepjes (afstand tussen de streepjes),
+   stap (hoe ver het pijltje per tik schuift), waarde, en hoe het getal
+   eruitziet (tekst of breuk). */
+const NIVEAUS = {
+  negatief: { titel: "Negatieve getallen", uitleg: "van −10 tot 10", maak() {
+    const halve = Math.random() < 0.3;
+    let w; do { w = (Math.floor(Math.random() * 19) - 9) + (halve ? (Math.random() < 0.5 ? 0.5 : -0.5) : 0); } while (w === 0 || Math.abs(w) > 10);
+    return { van: -10, tot: 10, streep: 1, label: 2, stap: 0.5, waarde: w, toon: komma(w), tip: "Hoe verder naar links, hoe kleiner het getal. Een negatief getal ligt links van nul." };
+  }},
+  komma: { titel: "Kommagetallen", uitleg: "zoals 1,35 of 4,7", maak() {
+    const begin = Math.floor(Math.random() * 5);
+    const w = r2(begin + (1 + Math.floor(Math.random() * 39)) * 0.05);
+    return { van: begin, tot: begin + 2, streep: 0.1, label: 0.5, stap: 0.05, waarde: w, toon: komma(w), tip: "Tussen twee hele getallen liggen tien streepjes van een tiende. Tel eerst de tienden, en zet het pijltje dan net ertussen als er nog een 5 achter staat." };
+  }},
+  breuk: { titel: "Breuken", uitleg: "zoals 3/4 of 5/3", maak() {
+    const d = kies([2, 3, 4, 5, 6, 8]);
+    let t; do { t = 1 + Math.floor(Math.random() * (2 * d - 1)); } while (t % d === 0);
+    const g = ggd(t, d);
+    return { van: 0, tot: 2, streep: 1 / d, label: 1, stap: 1 / d, waarde: t / d, breuk: [t / g, d / g], d, tip: `Elk stuk tussen 0 en 1 is hier in ${d} gelijke delen verdeeld. Tel vanaf 0 het aantal delen dat de teller zegt.` };
+  }},
+  alles: { titel: "Alles door elkaar", uitleg: "negatief, met komma en breuken", maak() {
+    const soort = kies(["neg-komma", "neg-breuk", "komma"]);
+    if (soort === "neg-breuk") {
+      const d = kies([2, 4]);
+      let t; do { t = Math.floor(Math.random() * (4 * d + 1)) - 2 * d; } while (t === 0 || t % d === 0);
+      const g = ggd(t, d);
+      return { van: -2, tot: 2, streep: 1 / d, label: 1, stap: 1 / d, waarde: t / d, breuk: [t / g, d / g], d, tip: "Een negatieve breuk ligt links van nul. Tel vanaf nul naar links." };
+    }
+    if (soort === "neg-komma") {
+      let w; do { w = r2((Math.floor(Math.random() * 41) - 20) * 0.1); } while (w === 0 || Number.isInteger(w));
+      return { van: -2, tot: 2, streep: 0.1, label: 0.5, stap: 0.1, waarde: w, toon: komma(w), tip: "Een negatief kommagetal ligt links van nul. −0,3 ligt dichter bij nul dan −1,3." };
+    }
+    return NIVEAUS.komma.maak();
+  }},
+};
+
+function toonGetal(o) {
+  if (!o.breuk) return o.toon;
+  const [t, n] = o.breuk;
+  return `${t < 0 ? "−" : ""}<span class="frac"><span>${Math.abs(t)}</span><span>${n}</span></span>`;
+}
+
+function lijnSvg(o, pijl, nagekeken) {
+  const B = 720, H = 150, L = 40, R = B - 40, Y = 90;
+  const x = v => L + (v - o.van) / (o.tot - o.van) * (R - L);
+  let s = `<svg class="lijn" id="lijn" viewBox="0 0 ${B} ${H}" role="img" aria-label="Getallenlijn van ${o.van} tot ${o.tot}">`;
+  s += `<line x1="${L - 20}" y1="${Y}" x2="${R + 20}" y2="${Y}" stroke="#2f4a22" stroke-width="3"/>`;
+  s += `<path d="M${R + 22} ${Y} l-10 -6 v12z" fill="#2f4a22"/>`;
+  const n = Math.round((o.tot - o.van) / o.streep);
+  for (let i = 0; i <= n; i++) {
+    const v = o.van + i * o.streep, xx = x(v);
+    const label = Math.abs(v / o.label - Math.round(v / o.label)) < 1e-6;
+    s += `<line x1="${xx}" y1="${Y - (label ? 14 : 8)}" x2="${xx}" y2="${Y + (label ? 14 : 8)}" stroke="#2f4a22" stroke-width="${label ? 2.5 : 1.3}"/>`;
+    if (label) s += `<text x="${xx}" y="${Y + 38}" text-anchor="middle" font-size="20" font-weight="700" fill="#2f3a2a" font-family="Nunito, sans-serif">${komma(v)}</text>`;
+  }
+  if (nagekeken) {
+    const xj = x(o.waarde);
+    s += `<circle cx="${xj}" cy="${Y}" r="9" fill="#7fa063" stroke="#2f4a22" stroke-width="2"/>`;
+  }
+  if (pijl !== null) {
+    const xp = x(pijl);
+    s += `<path d="M${xp} ${Y - 6} l-11 -26 h22z" fill="#c17f2b" stroke="#8a5a1d" stroke-width="1.5"/>`;
+  }
+  return s + `</svg>`;
+}
+
+function start() {
+  $app.innerHTML = `
+    <h1>Getallenlijn</h1>
+    <p class="zacht">Zet het pijltje op de juiste plaats. Tik op de lijn of schuif met de knoppen. Neem je tijd.</p>
+    <div class="blok">
+      <div class="label">Kies een niveau</div>
+      <div class="keuzes">${Object.entries(NIVEAUS).map(([k, v]) =>
+        `<button data-n="${k}"><b>${v.titel}</b><br><small class="zacht">${v.uitleg}</small></button>`).join("")}</div>
+    </div>
+    <footer>Een spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;
+  $app.querySelectorAll("[data-n]").forEach(b => b.onclick = () => ronde(b.dataset.n));
+}
+
+function ronde(niveau) {
+  let nr = 0, vorige = null;
+  function volgende() {
+    nr++;
+    if (nr > RONDE) return klaar();
+    let o; do { o = NIVEAUS[niveau].maak(); } while (o.waarde === vorige);
+    vorige = o.waarde;
+    speel(o);
+  }
+  function speel(o) {
+    let pijl = null, klaarMet = false;
+    $app.innerHTML = `
+      <div class="rij" style="justify-content:space-between">
+        <div><h1>Getallenlijn</h1><div class="teller">${NIVEAUS[niveau].titel} · opgave ${nr} van ${RONDE}</div></div>
+        <button data-terug>Stoppen</button></div>
+      <div class="blok">
+        <p class="vraag" style="margin-bottom:4px">Waar ligt dit getal?</p>
+        <div class="getal">${toonGetal(o)}</div>
+        <div id="svg"></div>
+        <div class="rij" style="justify-content:center;margin-top:8px">
+          <button id="links" aria-label="Pijltje naar links">◀ links</button><button id="rechts" aria-label="Pijltje naar rechts">rechts ▶</button>
+        </div>
+        <div class="bericht" id="ber" aria-live="polite"></div>
+        <div class="rij" style="justify-content:flex-end;margin-top:12px"><button class="hoofd" id="kijk">Kijk na</button><button class="hoofd" id="vg" hidden>Volgende</button></div>
+      </div>`;
+    const ber = document.getElementById("ber");
+    const teken = () => {
+      document.getElementById("svg").innerHTML = lijnSvg(o, pijl, klaarMet);
+      const svg = document.getElementById("lijn");
+      svg.onclick = e => {
+        if (klaarMet) return;
+        const r = svg.getBoundingClientRect();
+        const xs = (e.clientX - r.left) / r.width * 720;
+        let v = o.van + (xs - 40) / 640 * (o.tot - o.van);
+        v = Math.max(o.van, Math.min(o.tot, Math.round(v / o.stap) * o.stap));
+        pijl = r2(v); ber.textContent = ""; teken();
+      };
+    };
+    teken();
+    $app.querySelector("[data-terug]").onclick = start;
+    const schuif = d => { if (klaarMet) return; if (pijl === null) pijl = r2((o.van + o.tot) / 2); pijl = r2(Math.max(o.van, Math.min(o.tot, pijl + d * o.stap))); ber.textContent = ""; teken(); };
+    document.getElementById("links").onclick = () => schuif(-1);
+    document.getElementById("rechts").onclick = () => schuif(1);
+    document.getElementById("kijk").onclick = () => {
+      if (pijl === null) { ber.textContent = "Tik eerst op de lijn om het pijltje te zetten."; return; }
+      if (Math.abs(pijl - o.waarde) < o.stap / 2 - 1e-9) {
+        klaarMet = true; teken();
+        ber.textContent = "Juist, daar ligt het! Het groene bolletje toont de plaats.";
+        ["kijk", "links", "rechts"].forEach(id => document.getElementById(id).hidden = true);
+        const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+      } else {
+        ber.textContent = `Nog niet: het getal ligt meer naar ${pijl > o.waarde ? "links" : "rechts"}. ${o.tip}`;
+      }
+    };
+  }
+  function klaar() {
+    $app.innerHTML = `<h1>Klaar!</h1>
+      <div class="blok"><p>Je hebt ${RONDE} getallen een plaats gegeven. Goed bezig.</p>
+      <div class="rij"><button class="hoofd" id="nog">Nog een rondje</button><button id="ander">Ander niveau kiezen</button></div></div>`;
+    document.getElementById("nog").onclick = () => ronde(niveau);
+    document.getElementById("ander").onclick = start;
+  }
+  volgende();
+}
+start();
+}
+</script>
+</body>
+</html>

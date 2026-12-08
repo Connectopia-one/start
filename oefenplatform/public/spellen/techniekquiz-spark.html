@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Techniekquiz Spark</title>
+<!--
+  Gemaakt met inhoud/quizzen/maak_quizzen.py: pas de vragen daar aan, niet hier.
+  Een quiz van Connectopia vzw. Na elke vraag zie je meteen het juiste
+  antwoord met een korte uitleg. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+:root{--g:#2f4a22;--o:#d96e25;--bg:#fbf6ea;--ink:#1f2a1a;--kaart:#fffdf7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;display:flex;align-items:center;gap:12px;padding:10px max(3vw,14px)}
+.top h1{font-size:19px;margin:0;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .sc{font-weight:800;white-space:nowrap}
+.tb{background:#fff;color:var(--g);border:0;border-radius:12px;padding:8px 14px;font-weight:800;min-height:44px}
+.bar{height:6px;background:#dfe6d7}.bar i{display:block;height:100%;background:var(--o);width:0}
+main{max-width:1000px;margin:0 auto;padding:18px max(3vw,14px) 40px}
+.start h2{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:10px 0 6px;color:var(--g)}
+.start p{color:#555;margin:0 0 18px}
+.keuzes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.kz{border:2px solid #e4dcc8;background:var(--kaart);border-radius:18px;padding:14px 18px;text-align:left}
+.kz b{display:block;font-size:19px;color:var(--g)}.kz span{font-size:15px;color:#666}
+.kz.hoofd{background:var(--g);border-color:var(--g)}.kz.hoofd b,.kz.hoofd span{color:#fff}
+.kz:hover{border-color:var(--g)}
+.kaart{background:var(--kaart);border:2px solid var(--kl,#2f4a22);border-radius:22px;padding:clamp(16px,2.5vw,26px)}
+.cat{display:inline-block;color:#fff;background:var(--kl);border-radius:10px;padding:3px 12px;font-weight:800;font-size:14px}
+.nr{float:right;color:#777;font-size:15px}
+.vraag{font-size:clamp(20px,2.4vw,25px);font-weight:800;line-height:1.3;margin:14px 0 8px}
+.st{font-size:clamp(19px,2.2vw,23px);font-weight:700;background:#f3eedf;border-radius:14px;padding:10px 16px;margin:6px 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+@media(max-width:640px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;min-height:68px;border:2px solid #d8d0bb;background:#fff;border-radius:16px;padding:10px 16px;font-size:clamp(17px,2vw,20px);font-weight:700}
+.opt .l{flex:none;width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.opt:hover:not(:disabled){border-color:var(--g)}
+.opt.ok{background:#e3f0da;border-color:#5f8f45}.opt.ok .l{background:#5f8f45}
+.opt.fout{background:#f8e4d6;border-color:#c98a5e}.opt.fout .l{background:#c98a5e}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px}
+.fb p{margin:0 0 6px;font-size:20px;font-weight:800}
+.fb p.j{color:#3d6b2a}.fb p.n{color:#9a5a2a}
+.fb .u{font-size:17px;font-weight:400;color:#333;background:#f3eedf;border-radius:12px;padding:10px 14px;margin:6px 0 12px}
+.volg{background:var(--o);color:#fff;border:0;border-radius:16px;padding:14px 30px;font-size:20px;font-weight:800;min-height:56px}
+.eind{text-align:center}
+.eind .groot{font-size:clamp(54px,9vw,96px);font-weight:900;color:var(--g);line-height:1;margin:10px 0}
+.eind .msg{font-size:22px;color:#555}
+.rij{display:flex;align-items:center;gap:12px;margin:8px 0;text-align:left}
+.rij .n{width:min(46%,320px);font-weight:700}
+.rij .m{flex:1;height:18px;background:#ece6d6;border-radius:9px;overflow:hidden}.rij .m i{display:block;height:100%}
+.rij .s{width:70px;text-align:right;font-weight:800}
+.knoppen{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.knoppen button{min-height:56px;border-radius:16px;padding:12px 24px;font-size:19px;font-weight:800;border:2px solid var(--g);background:#fff;color:var(--g)}
+.knoppen button.v{background:var(--o);border-color:var(--o);color:#fff}
+footer{margin-top:28px;font-size:14px;color:#777}
+</style></head><body>
+<div class="top"><h1 id="titel"></h1><span class="sc" id="sc"></span><button class="tb" id="stop" hidden>Stoppen</button></div>
+<div class="bar"><i id="bar"></i></div>
+<main id="app"></main>
+<script>
+{
+const D={"titel": "Techniekquiz Spark", "kop": "Klaar voor de techniekquiz?", "delen": ["Materialen", "Energie", "Stroomkring", "Sensoren en logica", "Krachten en constructies", "Verbinden en veilig werken", "Meten en tekenen", "Overbrengingen", "Voeding en verpakking", "Het technisch proces", "Algoritmen"], "kleuren": ["#2f4a22", "#5e2d91", "#d96e25", "#1f6f8b", "#a8325e", "#7a5a1e", "#c8462a", "#3d7a5e", "#6a4c93", "#8a6d1f", "#2b5c8a"], "Q": [{"h": 0, "q": "Wat is een grondstof?", "o": ["iets wat je uit de natuur haalt, zoals ijzererts of klei", "een product dat in de winkel ligt", "een materiaal dat in een fabriek gemaakt is uit verschillende metalen", "een onderdeel van een machine"], "a": 0, "u": "Uit een grondstof maak je een materiaal, en van dat materiaal een product: van ijzererts maak je staal, van staal een spijker."}, {"h": 0, "q": "Welk materiaal is een legering?", "o": ["brons", "hout", "glas", "gewapend beton"], "a": 0, "u": "Een legering is een mengsel van metalen. Brons is koper met tin."}, {"h": 0, "q": "Juist of fout?", "s": "Plastic is een kunstmatig materiaal.", "o": ["juist", "fout"], "a": 0, "u": "Plastic of kunststof wordt gemaakt in een fabriek, meestal uit aardolie. Het komt zo niet in de natuur voor.", "jf": 1}, {"h": 0, "q": "Juist of fout?", "s": "Een magneet trekt aluminium aan.", "o": ["juist", "fout"], "a": 1, "u": "Aluminium is een non-ferrometaal. Een magneet trekt ijzer, nikkel en kobalt aan, aluminium niet.", "jf": 1}, {"h": 0, "q": "Bij welke groep eigenschappen hoort het smeltpunt?", "o": ["fysische eigenschappen", "mechanische eigenschappen", "technologische eigenschappen", "economische eigenschappen"], "a": 0, "u": "Smeltpunt, warmtegeleiding en elektrische geleiding zijn fysische eigenschappen. Hardheid en sterkte zijn mechanische."}, {"h": 1, "q": "Welke energievorm zit er in een opgeladen batterij?", "o": ["chemische energie", "bewegingsenergie", "stralingsenergie", "elektromagnetische straling"], "a": 0, "u": "In een batterij zit chemische energie. Als je hem gebruikt, wordt die omgezet in elektrische energie."}, {"h": 1, "q": "Welke omzetting gebeurt in een windmolen?", "o": ["bewegingsenergie wordt elektrische energie", "elektrische energie wordt bewegingsenergie", "warmte wordt licht", "chemische energie wordt warmte"], "a": 0, "u": "De wind laat de wieken draaien. Die beweging wordt in de generator omgezet in elektrische energie."}, {"h": 1, "q": "Juist of fout?", "s": "Aardgas is een hernieuwbare energiebron.", "o": ["juist", "fout"], "a": 1, "u": "Aardgas is een fossiele brandstof. Het ontstond in miljoenen jaren en raakt op.", "jf": 1}, {"h": 1, "q": "Een gsm wordt warm tijdens het opladen. Hoe noem je die warmte?", "o": ["niet-nuttige energie", "nuttige energie", "chemische energie", "opgeslagen bewegingsenergie"], "a": 0, "u": "Je wil de batterij opladen. De warmte die daarbij vrijkomt, kan je niet gebruiken: dat is niet-nuttige energie."}, {"h": 1, "q": "Juist of fout?", "s": "Zon en wind zijn hernieuwbare energiebronnen.", "o": ["juist", "fout"], "a": 0, "u": "Zon en wind raken niet op. Een nadeel is wel dat ze er niet altijd zijn.", "jf": 1}, {"h": 2, "q": "Wat is een serieschakeling?", "o": ["de componenten staan achter elkaar in één kring", "elke lamp heeft een eigen tak naar de batterij en terug", "er zit geen batterij in de kring", "de stroom loopt in twee richtingen"], "a": 0, "u": "In een serieschakeling loopt de stroom door alle componenten na elkaar. Gaat er één stuk, dan stopt alles."}, {"h": 2, "q": "Juist of fout?", "s": "In een parallelschakeling blijven de andere lampjes branden als er één stukgaat.", "o": ["juist", "fout"], "a": 0, "u": "Elk lampje heeft een eigen tak. Een kapotte tak onderbreekt de andere takken niet.", "jf": 1}, {"h": 2, "q": "Wat is de eenheid van elektrische spanning?", "o": ["volt", "ampère", "watt", "ohm"], "a": 0, "u": "Spanning meet je in volt (V). Stroomsterkte in ampère, vermogen in watt."}, {"h": 2, "q": "Juist of fout?", "s": "In een open stroomkring loopt er stroom.", "o": ["juist", "fout"], "a": 1, "u": "Een open kring is onderbroken, bijvoorbeeld door een open schakelaar. Er loopt dan geen stroom.", "jf": 1}, {"h": 2, "q": "Waarvoor dient de aardingsdraad?", "o": ["om een lekstroom veilig naar de grond af te voeren", "om de stroom sneller door het toestel te laten lopen, zodat het meer vermogen heeft", "om het toestel aan en uit te zetten", "om de spanning te verhogen"], "a": 0, "u": "Als er stroom lekt naar de metalen behuizing, voert de aarding die af. Zo krijg je geen schok."}, {"h": 3, "q": "Wat doet een sensor?", "o": ["hij meet een verandering in de omgeving", "hij laat iets bewegen, oplichten of geluid maken", "hij bewaart gegevens", "hij levert de stroom"], "a": 0, "u": "Een sensor meet bijvoorbeeld licht, warmte of beweging en geeft een signaal door aan het systeem."}, {"h": 3, "q": "Juist of fout?", "s": "Een lamp die gaat branden, is een actuator.", "o": ["juist", "fout"], "a": 0, "u": "Een actuator doet iets: een lamp licht op, een motor draait, een zoemer geeft geluid.", "jf": 1}, {"h": 3, "q": "Wat betekent de P in het IPO-model?", "o": ["proces", "programma", "product", "pauze"], "a": 0, "u": "IPO staat voor input, proces en output: wat binnenkomt, wat het systeem ermee doet en wat eruit komt."}, {"h": 3, "q": "Een alarm moet afgaan als het donker is én er beweging is. Welke poort gebruik je?", "o": ["een EN-poort", "een OF-poort", "een NIET-poort", "geen poort, enkel een draad"], "a": 0, "u": "Een EN-poort geeft pas een 1 als beide ingangen 1 zijn: donker én beweging."}, {"h": 3, "q": "Juist of fout?", "s": "Een OF-poort geeft alleen een 1 als beide ingangen 1 zijn.", "o": ["juist", "fout"], "a": 1, "u": "Dat doet een EN-poort. Een OF-poort geeft een 1 zodra minstens één ingang 1 is.", "jf": 1}, {"h": 4, "q": "Welke kracht werkt er op de kabels waaraan een brug hangt?", "o": ["trekkracht", "drukkracht", "torsie", "schuifkracht"], "a": 0, "u": "De kabels worden uitgerokken door het gewicht van de brug. Dat is trekkracht."}, {"h": 4, "q": "Welke vorm houdt in een constructie het best zijn vorm?", "o": ["een driehoek", "een rechthoek", "een vierkant", "een cirkel van losse balken"], "a": 0, "u": "Een driehoek kan niet scheeftrekken zonder dat een zijde langer of korter wordt. Een rechthoek trekt makkelijk scheef."}, {"h": 4, "q": "Juist of fout?", "s": "Beton kan veel drukkracht verdragen maar weinig trekkracht.", "o": ["juist", "fout"], "a": 0, "u": "Daarom zit er staal in gewapend beton: het staal vangt de trekkracht op.", "jf": 1}, {"h": 4, "q": "Je draait een schroef vast. Welke kracht werkt vooral op de schroevendraaier?", "o": ["torsie", "trekkracht", "drukkracht", "buigkracht"], "a": 0, "u": "Torsie is een draaiende of wringende kracht."}, {"h": 4, "q": "Juist of fout?", "s": "Stijfheid en sterkte betekenen precies hetzelfde.", "o": ["juist", "fout"], "a": 1, "u": "Stijfheid zegt hoe weinig iets vervormt. Sterkte zegt hoeveel kracht iets kan verdragen voor het breekt.", "jf": 1}, {"h": 5, "q": "Welke verbinding kan je makkelijk weer losmaken?", "o": ["een schroefverbinding", "een lasverbinding", "een lijmverbinding", "een verbinding met klinknagels"], "a": 0, "u": "Een schroef draai je er weer uit. Lassen, lijmen en klinken zijn vaste verbindingen."}, {"h": 5, "q": "Twee draden aan elkaar zetten met gesmolten tin heet ...", "o": ["solderen", "lassen", "lijmen", "nieten"], "a": 0, "u": "Bij solderen smelt enkel het tin, niet de draden zelf."}, {"h": 5, "q": "Waarom bind je lang haar samen als je aan een machine werkt?", "o": ["zodat het niet tussen draaiende delen komt", "zodat je beter ziet wat je aan het doen bent", "omdat het warm is in de werkplaats", "zodat de machine minder lawaai maakt"], "a": 0, "u": "Los haar kan gegrepen worden door een draaiende boor of zaag. Om dezelfde reden draag je geen sjaal of juwelen."}, {"h": 5, "q": "Juist of fout?", "s": "In een lawaaierige werkplaats draag je gehoorbescherming.", "o": ["juist", "fout"], "a": 0, "u": "Lang luid lawaai beschadigt je gehoor blijvend.", "jf": 1}, {"h": 5, "q": "Waarom wordt hout gevernist of gelakt?", "o": ["om het te beschermen en mooier te maken", "om het zwaarder te maken", "om het beter te laten branden", "om het makkelijker te kunnen zagen en boren"], "a": 0, "u": "Een afwerking beschermt tegen vocht en vuil en geeft een mooier uitzicht."}, {"h": 6, "q": "Wat is de SI-eenheid van lengte?", "o": ["de meter", "de centimeter", "de kilometer", "de duim"], "a": 0, "u": "De meter is de basiseenheid. Centimeter en kilometer zijn afgeleid met een voorvoegsel."}, {"h": 6, "q": "Hoeveel liter is één kubieke decimeter?", "o": ["1 liter", "10 liter", "100 liter", "1000 liter"], "a": 0, "u": "1 dm³ is precies 1 liter."}, {"h": 6, "q": "Juist of fout?", "s": "Het voorvoegsel hecto betekent duizend.", "o": ["juist", "fout"], "a": 1, "u": "Hecto betekent honderd. Kilo betekent duizend.", "jf": 1}, {"h": 6, "q": "Wat betekent de schaal 2 : 1 op een tekening?", "o": ["de tekening is twee keer zo groot als het echte voorwerp", "de tekening is twee keer kleiner", "de tekening is even groot", "er staan twee aanzichten op het blad: vooraanzicht en bovenaanzicht"], "a": 0, "u": "Het eerste getal hoort bij de tekening. 2 : 1 is dus een vergroting."}, {"h": 6, "q": "Juist of fout?", "s": "Op een werktekening staan de maten meestal in millimeter.", "o": ["juist", "fout"], "a": 0, "u": "In de techniek teken je de maten in millimeter, zonder de eenheid erbij te schrijven.", "jf": 1}, {"h": 7, "q": "Welk deel van een overbrenging geeft de beweging door?", "o": ["de drijver", "de volger", "de as", "de rem"], "a": 0, "u": "De drijver brengt de beweging over op de volger."}, {"h": 7, "q": "Juist of fout?", "s": "Twee tandwielen die in elkaar grijpen, draaien in dezelfde zin.", "o": ["juist", "fout"], "a": 1, "u": "Ze draaien in tegengestelde zin. Wil je dezelfde zin, dan zet je er een tussenwiel tussen.", "jf": 1}, {"h": 7, "q": "Een klein tandwiel drijft een groot tandwiel aan. Wat gebeurt er met het grote wiel?", "o": ["het draait trager", "het draait sneller", "het draait even snel", "het staat stil"], "a": 0, "u": "Het grote wiel heeft meer tanden en draait daardoor trager, maar met meer kracht."}, {"h": 7, "q": "Welke overbrenging zit er tussen de trappers en het achterwiel van een fiets?", "o": ["een kettingoverbrenging", "een riemoverbrenging", "wrijvingswielen", "een tandheugel"], "a": 0, "u": "De ketting loopt over twee kettingwielen. Ze slipt niet zoals een riem kan doen."}, {"h": 7, "q": "Juist of fout?", "s": "Met een hefboom kan je een last optillen die je met je blote handen niet aankunt.", "o": ["juist", "fout"], "a": 0, "u": "Met een lange arm heb je minder kracht nodig. Denk aan een koevoet of een wip.", "jf": 1}, {"h": 8, "q": "Hoe wordt melk yoghurt?", "o": ["bacteriën zetten de melksuiker om in melkzuur", "je kookt de melk heel lang", "je vriest de melk in", "je voegt zout en suiker toe en laat het een nacht staan"], "a": 0, "u": "Melkzuurbacteriën maken de melk zuur en dik. Dat is een biotechnisch proces."}, {"h": 8, "q": "Juist of fout?", "s": "Pasteuriseren en steriliseren zijn allebei bewaartechnieken met warmte.", "o": ["juist", "fout"], "a": 0, "u": "Door te verwarmen worden de meeste micro-organismen gedood, zodat het voedsel langer goed blijft.", "jf": 1}, {"h": 8, "q": "Waarom blijft gedroogd fruit lang goed?", "o": ["micro-organismen hebben weinig water om te groeien", "er zit extra suiker in de verpakking", "het fruit is gekookt", "er zit zout op"], "a": 0, "u": "Zonder water kunnen bacteriën en schimmels moeilijk groeien."}, {"h": 8, "q": "Wat betekent 'te gebruiken tot' op een verpakking?", "o": ["na die datum eet je het beter niet meer", "het smaakt na die datum iets minder", "het mag nog jaren mee", "je mag het pas vanaf die datum eten, want dan is het pas rijp"], "a": 0, "u": "'Te gebruiken tot' staat op bederfelijk voedsel. 'Ten minste houdbaar tot' gaat over smaak en kwaliteit."}, {"h": 8, "q": "Juist of fout?", "s": "De doorstreepte vuilnisbak betekent dat het product gewoon bij het huisvuil mag.", "o": ["juist", "fout"], "a": 1, "u": "Het betekent net dat het niet bij het huisvuil mag, bijvoorbeeld een batterij of een elektrisch toestel.", "jf": 1}, {"h": 9, "q": "Waarmee begint het technisch proces?", "o": ["met een probleem of een behoefte", "met het maken van het product", "met het testen", "met het kopen van materiaal"], "a": 0, "u": "Eerst onderzoek je wat er nodig is. Pas daarna ontwerp en maak je iets."}, {"h": 9, "q": "Wat betekent de E in STEM?", "o": ["engineering", "energie", "elektriciteit", "economie"], "a": 0, "u": "STEM staat voor science, technology, engineering en mathematics."}, {"h": 9, "q": "Juist of fout?", "s": "Criteria stel je op nadat het systeem al gemaakt is.", "o": ["juist", "fout"], "a": 1, "u": "Criteria stel je op het begin op. Op het einde kijk je of je systeem eraan voldoet.", "jf": 1}, {"h": 9, "q": "Juist of fout?", "s": "Voldoet je systeem op het einde niet, dan stuur je het bij.", "o": ["juist", "fout"], "a": 0, "u": "Je evalueert en past aan. Je hoeft niet altijd helemaal opnieuw te beginnen.", "jf": 1}, {"h": 9, "q": "Waarom maak je een stappenplan voor je begint?", "o": ["zodat je weet wat je in welke volgorde doet", "omdat het verplicht is bij elk werkstuk", "zodat je geen materiaal nodig hebt", "zodat het werkstuk mooier wordt en minder materiaal kost"], "a": 0, "u": "Een stappenplan helpt je om niets te vergeten en het werk goed te verdelen."}, {"h": 10, "q": "Wat is een algoritme?", "o": ["een reeks duidelijke stappen om iets op te lossen", "een soort computer", "een programmeertaal", "een fout in een programma"], "a": 0, "u": "Een recept of een routebeschrijving is ook een algoritme. Het hoeft niet op een computer te draaien."}, {"h": 10, "q": "Juist of fout?", "s": "Een flowchart heet ook een stroomdiagram.", "o": ["juist", "fout"], "a": 0, "u": "In een flowchart teken je de stappen en de keuzes van een algoritme met vakjes en pijlen.", "jf": 1}, {"h": 10, "q": "Een fout in een algoritme opsporen en oplossen heet ...", "o": ["debuggen", "decompositie", "abstractie", "kopiëren"], "a": 0, "u": "Een fout in een programma noem je een bug. Debuggen is die fout zoeken en oplossen."}, {"h": 10, "q": "Juist of fout?", "s": "Abstractie betekent zoveel mogelijk details toevoegen.", "o": ["juist", "fout"], "a": 1, "u": "Bij abstractie laat je net de details weg die er niet toe doen.", "jf": 1}, {"h": 10, "q": "Wat is decompositie?", "o": ["een groot probleem opdelen in kleinere stukken", "een algoritme sneller maken door stappen weg te laten", "een fout zoeken", "een patroon herhalen"], "a": 0, "u": "Kleinere stukken zijn makkelijker om een voor een op te lossen."}]};
+const Q=D.Q,KORT=D.delen,KL=D.kleuren,LET="ABCD";
+const app=document.getElementById("app"),sc=document.getElementById("sc"),bar=document.getElementById("bar"),stop=document.getElementById("stop");
+document.getElementById("titel").textContent=D.titel;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const schud=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+let lijst=[],i=0,goed=0,fouten=[],perH={},opts=[];
+function start(){
+  stop.hidden=true;sc.textContent="";bar.style.width="0";
+  const per=h=>Q.filter(q=>q.h===h).length;
+  const groot=Math.min(40,Q.length);
+  app.innerHTML=`<div class="start"><h2>${esc(D.kop)}</h2><p>Kies hoe je wil oefenen. Fout is niet erg: je ziet meteen het juiste antwoord en waarom.</p>
+  <div class="keuzes">
+   <button class="kz hoofd" data-m="groot"><b>Grote quiz</b><span>${groot} vragen over alles</span></button>
+   <button class="kz" data-m="kort"><b>Snelle ronde</b><span>15 vragen, alles door elkaar</span></button>
+   <button class="kz" data-m="alles"><b>Echt alles</b><span>${Q.length} vragen</span></button>
+   ${KORT.map((k,h)=>`<button class="kz" data-m="h${h}" style="border-color:${KL[h]}"><b style="color:${KL[h]}">${esc(k)}</b><span>${per(h)} vragen</span></button>`).join("")}
+  </div><footer>Een quiz van Connectopia vzw. Er wordt niets bewaard.</footer></div>`;
+  app.querySelectorAll(".kz").forEach(b=>b.onclick=()=>kies(b.dataset.m));
+}
+function kies(m){
+  let l;
+  if(m==="groot"){const n=Math.min(40,Q.length),perDeel=Math.max(1,Math.floor(n/KORT.length));l=[];KORT.forEach((_,h)=>{l=l.concat(schud(Q.filter(q=>q.h===h)).slice(0,perDeel))});const rest=schud(Q.filter(q=>!l.includes(q)));l=schud(l.concat(rest.slice(0,n-l.length)))}
+  else if(m==="kort")l=schud(Q).slice(0,15);
+  else if(m==="alles")l=schud(Q);
+  else l=schud(Q.filter(q=>q.h===+m.slice(1)));
+  begin(l);
+}
+function begin(l){lijst=l;i=0;goed=0;fouten=[];perH={};stop.hidden=false;toon();window.scrollTo(0,0)}
+function toon(){
+  const q=lijst[i],kl=KL[q.h];
+  opts=q.jf?[0,1]:schud(q.o.map((_,k)=>k));
+  sc.textContent=`${i+1} / ${lijst.length}`;bar.style.width=(i/lijst.length*100)+"%";
+  app.innerHTML=`<div class="kaart" style="--kl:${kl}"><span class="cat">${esc(KORT[q.h])}</span><span class="nr">vraag ${i+1}</span>
+   <p class="vraag">${esc(q.q)}</p>${q.s?`<p class="st">${esc(q.s)}</p>`:""}
+   <div class="opts">${opts.map((k,p)=>`<button class="opt" data-k="${k}"><span class="l">${LET[p]}</span><span>${esc(q.o[k])}</span></button>`).join("")}</div>
+   <div class="fb" id="fb"></div></div>`;
+  app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>antw(+b.dataset.k));
+}
+const JA=["Juist!","Ja, dat klopt!","Goed zo!","Helemaal juist!"];
+function antw(k){
+  const q=lijst[i],bs=[...app.querySelectorAll(".opt")];
+  bs.forEach(b=>b.disabled=true);
+  bs.find(b=>+b.dataset.k===q.a).classList.add("ok");
+  const p=perH[q.h]||(perH[q.h]={g:0,t:0});p.t++;
+  let txt;
+  if(k===q.a){goed++;p.g++;txt=`<p class="j">${JA[Math.floor(Math.random()*JA.length)]}</p>`}
+  else{bs.find(b=>+b.dataset.k===k).classList.add("fout");fouten.push(q);txt=`<p class="n">Het juiste antwoord is: ${esc(q.o[q.a])}</p>`}
+  const laatste=i===lijst.length-1;
+  document.getElementById("fb").innerHTML=txt+(q.u?`<div class="u">${esc(q.u)}</div>`:"")+`<button class="volg" id="vg">${laatste?"Bekijk je resultaat":"Volgende vraag"}</button>`;
+  const vg=document.getElementById("vg");vg.onclick=()=>{if(laatste)eind();else{i++;toon();window.scrollTo(0,0)}};
+  vg.focus({preventScroll:true});vg.scrollIntoView({block:"nearest"});
+}
+function eind(){
+  stop.hidden=true;bar.style.width="100%";sc.textContent="";
+  const n=i+1>lijst.length?lijst.length:Object.values(perH).reduce((a,p)=>a+p.t,0);
+  const pct=n?Math.round(goed/n*100):0;
+  const msg=pct>=85?"Wauw, dat zit er goed in!":pct>=65?"Heel goed! Kijk nog even naar je fouten.":pct>=45?"Goed bezig. Oefen je fouten nog één keer.":"Geen paniek: oefen je fouten nog eens, dan zit het erin.";
+  const rijen=Object.keys(perH).sort((a,b)=>a-b).map(h=>{const p=perH[h];return `<div class="rij"><span class="n">${esc(KORT[h])}</span><span class="m"><i style="width:${p.g/p.t*100}%;background:${KL[h]}"></i></span><span class="s">${p.g} / ${p.t}</span></div>`}).join("");
+  app.innerHTML=`<div class="eind"><p class="groot">${goed} / ${n}</p><p class="msg">${msg}</p><div style="max-width:720px;margin:18px auto">${rijen}</div>
+   <div class="knoppen">${fouten.length?`<button class="v" id="fo">Oefen mijn ${fouten.length} fouten opnieuw</button>`:""}<button id="ns">Terug naar het begin</button></div></div>`;
+  if(fouten.length)document.getElementById("fo").onclick=()=>begin(schud(fouten));
+  document.getElementById("ns").onclick=start;window.scrollTo(0,0);
+}
+stop.onclick=()=>{if(Object.keys(perH).length)eind();else start()};
+start();
+}
+</script></body></html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Natuurquiz Spark</title>
+<!--
+  Gemaakt met inhoud/quizzen/maak_quizzen.py: pas de vragen daar aan, niet hier.
+  Een quiz van Connectopia vzw. Na elke vraag zie je meteen het juiste
+  antwoord met een korte uitleg. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+:root{--g:#2f4a22;--o:#d96e25;--bg:#fbf6ea;--ink:#1f2a1a;--kaart:#fffdf7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;display:flex;align-items:center;gap:12px;padding:10px max(3vw,14px)}
+.top h1{font-size:19px;margin:0;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .sc{font-weight:800;white-space:nowrap}
+.tb{background:#fff;color:var(--g);border:0;border-radius:12px;padding:8px 14px;font-weight:800;min-height:44px}
+.bar{height:6px;background:#dfe6d7}.bar i{display:block;height:100%;background:var(--o);width:0}
+main{max-width:1000px;margin:0 auto;padding:18px max(3vw,14px) 40px}
+.start h2{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:10px 0 6px;color:var(--g)}
+.start p{color:#555;margin:0 0 18px}
+.keuzes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.kz{border:2px solid #e4dcc8;background:var(--kaart);border-radius:18px;padding:14px 18px;text-align:left}
+.kz b{display:block;font-size:19px;color:var(--g)}.kz span{font-size:15px;color:#666}
+.kz.hoofd{background:var(--g);border-color:var(--g)}.kz.hoofd b,.kz.hoofd span{color:#fff}
+.kz:hover{border-color:var(--g)}
+.kaart{background:var(--kaart);border:2px solid var(--kl,#2f4a22);border-radius:22px;padding:clamp(16px,2.5vw,26px)}
+.cat{display:inline-block;color:#fff;background:var(--kl);border-radius:10px;padding:3px 12px;font-weight:800;font-size:14px}
+.nr{float:right;color:#777;font-size:15px}
+.vraag{font-size:clamp(20px,2.4vw,25px);font-weight:800;line-height:1.3;margin:14px 0 8px}
+.st{font-size:clamp(19px,2.2vw,23px);font-weight:700;background:#f3eedf;border-radius:14px;padding:10px 16px;margin:6px 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+@media(max-width:640px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;min-height:68px;border:2px solid #d8d0bb;background:#fff;border-radius:16px;padding:10px 16px;font-size:clamp(17px,2vw,20px);font-weight:700}
+.opt .l{flex:none;width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.opt:hover:not(:disabled){border-color:var(--g)}
+.opt.ok{background:#e3f0da;border-color:#5f8f45}.opt.ok .l{background:#5f8f45}
+.opt.fout{background:#f8e4d6;border-color:#c98a5e}.opt.fout .l{background:#c98a5e}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px}
+.fb p{margin:0 0 6px;font-size:20px;font-weight:800}
+.fb p.j{color:#3d6b2a}.fb p.n{color:#9a5a2a}
+.fb .u{font-size:17px;font-weight:400;color:#333;background:#f3eedf;border-radius:12px;padding:10px 14px;margin:6px 0 12px}
+.volg{background:var(--o);color:#fff;border:0;border-radius:16px;padding:14px 30px;font-size:20px;font-weight:800;min-height:56px}
+.eind{text-align:center}
+.eind .groot{font-size:clamp(54px,9vw,96px);font-weight:900;color:var(--g);line-height:1;margin:10px 0}
+.eind .msg{font-size:22px;color:#555}
+.rij{display:flex;align-items:center;gap:12px;margin:8px 0;text-align:left}
+.rij .n{width:min(46%,320px);font-weight:700}
+.rij .m{flex:1;height:18px;background:#ece6d6;border-radius:9px;overflow:hidden}.rij .m i{display:block;height:100%}
+.rij .s{width:70px;text-align:right;font-weight:800}
+.knoppen{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.knoppen button{min-height:56px;border-radius:16px;padding:12px 24px;font-size:19px;font-weight:800;border:2px solid var(--g);background:#fff;color:var(--g)}
+.knoppen button.v{background:var(--o);border-color:var(--o);color:#fff}
+footer{margin-top:28px;font-size:14px;color:#777}
+</style></head><body>
+<div class="top"><h1 id="titel"></h1><span class="sc" id="sc"></span><button class="tb" id="stop" hidden>Stoppen</button></div>
+<div class="bar"><i id="bar"></i></div>
+<main id="app"></main>
+<script>
+{
+const D={"titel": "Natuurquiz Spark", "kop": "Klaar voor de natuurquiz?", "delen": ["Cellen", "Fotosynthese", "Het menselijk lichaam", "Voortplanting", "Ecologie", "Stoffen en mengsels", "Massadichtheid", "Energie, kracht en snelheid", "Meten en veilig werken", "Wetenschappelijk onderzoek"], "kleuren": ["#2f4a22", "#5e2d91", "#d96e25", "#1f6f8b", "#a8325e", "#7a5a1e", "#c8462a", "#3d7a5e", "#6a4c93", "#8a6d1f"], "Q": [{"h": 0, "q": "In welk celonderdeel zit de erfelijke informatie?", "o": ["in de celkern", "in het celmembraan", "in de vacuole", "in de celwand"], "a": 0, "u": "De celkern stuurt de cel aan. Daar zit de erfelijke informatie."}, {"h": 0, "q": "Wat is een weefsel?", "o": ["een groep gelijke cellen met dezelfde taak", "één losse cel", "een orgaan van een plant, zoals een blad of een wortel", "een stof in het bloed"], "a": 0, "u": "Spierweefsel bestaat bijvoorbeeld uit spiercellen die samen kunnen samentrekken."}, {"h": 0, "q": "Juist of fout?", "s": "Een dierlijke cel heeft een celwand.", "o": ["juist", "fout"], "a": 1, "u": "Een celwand en bladgroenkorrels vind je enkel bij plantencellen.", "jf": 1}, {"h": 0, "q": "Zet van klein naar groot: cel, orgaan, weefsel, organisme.", "o": ["cel, weefsel, orgaan, organisme", "cel, orgaan, weefsel, organisme", "weefsel, cel, orgaan, organisme", "orgaan, cel, weefsel, organisme"], "a": 0, "u": "Cellen vormen weefsels, weefsels vormen organen, en samen vormen ze een organisme."}, {"h": 0, "q": "Juist of fout?", "s": "Met een microscoop bekijk je cellen die je met het blote oog niet ziet.", "o": ["juist", "fout"], "a": 0, "u": "Cellen zijn meestal veel te klein om zonder vergroting te zien.", "jf": 1}, {"h": 1, "q": "Welk gas geeft een plant af bij de fotosynthese?", "o": ["zuurstof", "koolstofdioxide", "stikstof", "waterdamp alleen"], "a": 0, "u": "Een plant neemt koolstofdioxide en water op en maakt met zonlicht suikers. Daarbij komt zuurstof vrij."}, {"h": 1, "q": "Met welk deel neemt een plant water uit de bodem op?", "o": ["met haar wortels", "met haar bladeren", "met haar bloemen", "met haar zaden"], "a": 0, "u": "Het water gaat van de wortels via de stengel naar de bladeren."}, {"h": 1, "q": "Juist of fout?", "s": "Een plant gebruikt zelf ook zuurstof.", "o": ["juist", "fout"], "a": 0, "u": "Een plant doet ook aan celademhaling, dag en nacht. Overdag maakt ze wel meer zuurstof dan ze gebruikt.", "jf": 1}, {"h": 1, "q": "Hoe heten de kleine openingen in een blad waarlangs gassen in en uit gaan?", "o": ["huidmondjes", "bladnerven", "wortelharen", "bladgroenkorrels"], "a": 0, "u": "Huidmondjes zitten vooral aan de onderkant van het blad."}, {"h": 1, "q": "Juist of fout?", "s": "De energie in het vlees dat je eet, komt oorspronkelijk van de zon.", "o": ["juist", "fout"], "a": 0, "u": "Het dier at planten, en planten haalden hun energie uit zonlicht.", "jf": 1}, {"h": 2, "q": "Waar komt de zuurstof uit de lucht in je bloed terecht?", "o": ["in de longblaasjes", "in de maag", "in de nieren", "in de rechterkamer van het hart"], "a": 0, "u": "Rond de longblaasjes liggen kleine bloedvaatjes. Daar gaat zuurstof het bloed in."}, {"h": 2, "q": "Wat doen de rode bloedcellen?", "o": ["ze vervoeren zuurstof", "ze vechten tegen ziektekiemen", "ze helpen een wonde te sluiten", "ze verteren vetten"], "a": 0, "u": "Witte bloedcellen verdedigen je, bloedplaatjes helpen bij een wonde."}, {"h": 2, "q": "Welk orgaan maakt urine?", "o": ["de nier", "de blaas", "de lever", "de maag"], "a": 0, "u": "De nieren filteren het bloed. De urine gaat dan via de urineleider naar de blaas."}, {"h": 2, "q": "Juist of fout?", "s": "De maag maakt gal om vetten te verteren.", "o": ["juist", "fout"], "a": 1, "u": "Gal wordt gemaakt door de lever en opgeslagen in de galblaas.", "jf": 1}, {"h": 2, "q": "Juist of fout?", "s": "Een slagader voert bloed van het hart weg.", "o": ["juist", "fout"], "a": 0, "u": "Slagaders voeren bloed weg van het hart, aders voeren bloed naar het hart toe.", "jf": 1}, {"h": 3, "q": "Wat is het verschil tussen seksuele en aseksuele voortplanting?", "o": ["bij seksuele voortplanting zijn er twee ouders en geslachtscellen nodig", "aseksuele voortplanting komt enkel bij dieren voor", "bij aseksuele voortplanting zijn er altijd twee ouders", "er is geen verschil"], "a": 0, "u": "Bij aseksuele voortplanting ontstaat een nieuw individu uit één ouder, bijvoorbeeld een stek."}, {"h": 3, "q": "Hoe noem je het als stuifmeel op de stempel van een bloem terechtkomt?", "o": ["bestuiving", "bevruchting", "kieming", "stekken"], "a": 0, "u": "Na de bestuiving kan de bevruchting volgen."}, {"h": 3, "q": "Waar groeit een baby tijdens de zwangerschap?", "o": ["in de baarmoeder", "in de eierstok", "in de eileider", "in de maag"], "a": 0, "u": "De bevruchte eicel nestelt zich in het slijmvlies van de baarmoeder."}, {"h": 3, "q": "Juist of fout?", "s": "Een eicel en een zaadcel zijn allebei geslachtscellen.", "o": ["juist", "fout"], "a": 0, "u": "Bij de bevruchting smelten ze samen.", "jf": 1}, {"h": 3, "q": "Juist of fout?", "s": "Een stukje van een plant afsnijden en het laten wortelen is seksuele voortplanting.", "o": ["juist", "fout"], "a": 1, "u": "Dat is stekken, een vorm van aseksuele voortplanting. Er is maar één ouderplant.", "jf": 1}, {"h": 4, "q": "Wat is een biotoop?", "o": ["de plaats waar een organisme leeft", "een soort voedsel", "een meetinstrument", "een dier dat planten eet"], "a": 0, "u": "Een vijver, een bos of een weide zijn biotopen."}, {"h": 4, "q": "Welke factor is abiotisch?", "o": ["de temperatuur", "een konijn", "een paddenstoel", "een eik"], "a": 0, "u": "Abiotische factoren zijn niet-levend: licht, temperatuur, water, bodem."}, {"h": 4, "q": "Wat doen reducenten?", "o": ["ze breken dode resten af", "ze maken voedsel met zonlicht", "ze eten andere dieren", "ze bestuiven bloemen"], "a": 0, "u": "Schimmels, bacteriën en regenwormen maken van dode resten weer voedingsstoffen voor de bodem."}, {"h": 4, "q": "In de keten gras, konijn, vos verdwijnen alle vossen. Wat gebeurt er eerst?", "o": ["er komen meer konijnen", "er komt meer gras", "de konijnen sterven uit", "er verandert niets"], "a": 0, "u": "De konijnen worden niet meer opgegeten. Daarna kan er minder gras overblijven."}, {"h": 4, "q": "Juist of fout?", "s": "Een exoot is een plant of dier dat hier van nature niet voorkomt.", "o": ["juist", "fout"], "a": 0, "u": "Exoten werden door de mens meegebracht. Sommige verdringen de inheemse soorten.", "jf": 1}, {"h": 5, "q": "Wat zijn de drie aggregatietoestanden?", "o": ["vast, vloeibaar en gasvormig", "warm, lauw en koud", "zuiver, gemengd, opgelost en verdund", "licht, zwaar en leeg"], "a": 0, "u": "IJs, water en waterdamp zijn dezelfde stof in drie toestanden."}, {"h": 5, "q": "Hoe heet de overgang van vast naar vloeibaar?", "o": ["smelten", "stollen", "verdampen", "condenseren"], "a": 0, "u": "Het omgekeerde, van vloeibaar naar vast, heet stollen."}, {"h": 5, "q": "Juist of fout?", "s": "Het chemisch symbool Fe staat voor ijzer.", "o": ["juist", "fout"], "a": 0, "u": "Fe komt van het Latijnse woord ferrum.", "jf": 1}, {"h": 5, "q": "Waarom beslaat een raam in de winter aan de binnenkant?", "o": ["waterdamp uit de lucht condenseert op het koude glas", "het regent door het raam", "het glas wordt vloeibaar", "er lekt water uit de muur"], "a": 0, "u": "Warme, vochtige lucht koelt af tegen het glas. De waterdamp wordt dan weer water."}, {"h": 5, "q": "Juist of fout?", "s": "Smelten van ijs is een chemisch verschijnsel.", "o": ["juist", "fout"], "a": 1, "u": "Bij smelten blijft het dezelfde stof, water. Het is een fysisch verschijnsel.", "jf": 1}, {"h": 6, "q": "Een voorwerp heeft een massa van 300 g en een volume van 100 cm³. Wat is de massadichtheid?", "o": ["3 g/cm³", "30 g/cm³", "0,3 g/cm³", "400 g/cm³"], "a": 0, "u": "Massadichtheid = massa gedeeld door volume: 300 : 100 = 3 g/cm³."}, {"h": 6, "q": "Een stuk kurk drijft op water. Wat weet je dan?", "o": ["kurk heeft een kleinere massadichtheid dan water", "kurk heeft een grotere massadichtheid dan water", "kurk is zwaarder dan water", "kurk heeft geen massa"], "a": 0, "u": "Wat minder dicht is dan water, drijft."}, {"h": 6, "q": "Juist of fout?", "s": "Massadichtheid hangt af van hoe groot je stuk is.", "o": ["juist", "fout"], "a": 1, "u": "Massadichtheid is een stofeigenschap. Een klein en een groot stuk ijzer hebben dezelfde massadichtheid.", "jf": 1}, {"h": 6, "q": "Het water in een maatcilinder stijgt van 50 mL naar 65 mL als je er een moer in laat zakken. Wat is het volume van de moer?", "o": ["15 cm³", "65 cm³", "50 cm³", "115 cm³"], "a": 0, "u": "Het verschil is 15 mL, en 1 mL is 1 cm³. Dat is de onderdompelingsmethode."}, {"h": 6, "q": "Juist of fout?", "s": "Een ijsblokje drijft op water omdat ijs minder dicht is dan vloeibaar water.", "o": ["juist", "fout"], "a": 0, "u": "Water zet uit als het bevriest. Daardoor is ijs minder dicht en drijft het.", "jf": 1}, {"h": 7, "q": "Wat is de eenheid van kracht?", "o": ["newton", "kilogram", "joule", "meter per seconde"], "a": 0, "u": "Kracht druk je uit in newton (N)."}, {"h": 7, "q": "Iemand legt 100 m af in 20 s. Wat is de snelheid?", "o": ["5 m/s", "20 m/s", "120 m/s", "2000 m/s"], "a": 0, "u": "Snelheid = afstand gedeeld door tijd: 100 : 20 = 5 m/s."}, {"h": 7, "q": "Welke kracht trekt alles naar de aarde toe?", "o": ["de zwaartekracht", "de wrijvingskracht", "de spierkracht", "de magnetische kracht"], "a": 0, "u": "Door de zwaartekracht valt een bal terug naar beneden."}, {"h": 7, "q": "Hoeveel km/h is 10 m/s?", "o": ["36 km/h", "10 km/h", "100 km/h", "3,6 km/h"], "a": 0, "u": "Van m/s naar km/h vermenigvuldig je met 3,6."}, {"h": 7, "q": "Juist of fout?", "s": "Twee kinderen trekken even hard aan een touw, maar in tegengestelde zin. Het touw blijft stilliggen.", "o": ["juist", "fout"], "a": 0, "u": "De krachten heffen elkaar op. Het touw is in evenwicht.", "jf": 1}, {"h": 8, "q": "Je morst een product op de werktafel. Wat doe je?", "o": ["je meldt het meteen aan de leerkracht", "je veegt het met je hand weg", "je laat het liggen", "je ruikt eraan om te weten wat het is"], "a": 0, "u": "Zo kan het veilig opgeruimd worden."}, {"h": 8, "q": "Wat is de SI-eenheid van massa?", "o": ["de kilogram", "de gram", "de liter", "de newton"], "a": 0, "u": "De kilogram is de basiseenheid voor massa."}, {"h": 8, "q": "Hoeveel liter is 250 mL?", "o": ["0,25 L", "2,5 L", "25 L", "0,025 L"], "a": 0, "u": "1 L is 1000 mL, dus 250 mL is 0,25 L."}, {"h": 8, "q": "Je moet 25 mL water afmeten. Welk instrument kies je?", "o": ["een maatcilinder", "een thermometer", "een liniaal", "een weegschaal voor personen"], "a": 0, "u": "Met een maatcilinder lees je een volume nauwkeurig af."}, {"h": 8, "q": "Juist of fout?", "s": "De graad Celsius is de SI-eenheid van temperatuur.", "o": ["juist", "fout"], "a": 1, "u": "De SI-eenheid van temperatuur is de kelvin. In het dagelijks leven gebruiken we wel graden Celsius.", "jf": 1}, {"h": 9, "q": "Waarmee begint een wetenschappelijk onderzoek?", "o": ["met een onderzoeksvraag", "met de conclusie", "met de grafiek", "met het opruimen"], "a": 0, "u": "Daarna volgen een hypothese, een plan, metingen en een conclusie."}, {"h": 9, "q": "Wat is een hypothese?", "o": ["een verwachting die je vooraf opschrijft en daarna test", "het eindresultaat van een proef", "een meetinstrument", "een tabel met alle metingen die je tijdens de proef deed"], "a": 0, "u": "Na het onderzoek weet je of je verwachting klopte."}, {"h": 9, "q": "Waarom herhaal je een meting een paar keer?", "o": ["om toevallige fouten op te sporen", "omdat het verplicht is", "om meer tijd te hebben", "om een andere uitkomst te krijgen die beter past bij je hypothese"], "a": 0, "u": "Komen de metingen ongeveer overeen, dan is je resultaat betrouwbaarder."}, {"h": 9, "q": "Juist of fout?", "s": "Als je hypothese niet uitkomt, is je onderzoek mislukt.", "o": ["juist", "fout"], "a": 1, "u": "Ook dan heb je iets geleerd: je weet nu dat je verwachting niet klopte.", "jf": 1}, {"h": 9, "q": "Juist of fout?", "s": "Je test of planten sneller groeien met meer licht. Je geeft alle planten evenveel water.", "o": ["juist", "fout"], "a": 0, "u": "Je verandert maar één ding, het licht. Al de rest houd je gelijk.", "jf": 1}]};
+const Q=D.Q,KORT=D.delen,KL=D.kleuren,LET="ABCD";
+const app=document.getElementById("app"),sc=document.getElementById("sc"),bar=document.getElementById("bar"),stop=document.getElementById("stop");
+document.getElementById("titel").textContent=D.titel;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const schud=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+let lijst=[],i=0,goed=0,fouten=[],perH={},opts=[];
+function start(){
+  stop.hidden=true;sc.textContent="";bar.style.width="0";
+  const per=h=>Q.filter(q=>q.h===h).length;
+  const groot=Math.min(40,Q.length);
+  app.innerHTML=`<div class="start"><h2>${esc(D.kop)}</h2><p>Kies hoe je wil oefenen. Fout is niet erg: je ziet meteen het juiste antwoord en waarom.</p>
+  <div class="keuzes">
+   <button class="kz hoofd" data-m="groot"><b>Grote quiz</b><span>${groot} vragen over alles</span></button>
+   <button class="kz" data-m="kort"><b>Snelle ronde</b><span>15 vragen, alles door elkaar</span></button>
+   <button class="kz" data-m="alles"><b>Echt alles</b><span>${Q.length} vragen</span></button>
+   ${KORT.map((k,h)=>`<button class="kz" data-m="h${h}" style="border-color:${KL[h]}"><b style="color:${KL[h]}">${esc(k)}</b><span>${per(h)} vragen</span></button>`).join("")}
+  </div><footer>Een quiz van Connectopia vzw. Er wordt niets bewaard.</footer></div>`;
+  app.querySelectorAll(".kz").forEach(b=>b.onclick=()=>kies(b.dataset.m));
+}
+function kies(m){
+  let l;
+  if(m==="groot"){const n=Math.min(40,Q.length),perDeel=Math.max(1,Math.floor(n/KORT.length));l=[];KORT.forEach((_,h)=>{l=l.concat(schud(Q.filter(q=>q.h===h)).slice(0,perDeel))});const rest=schud(Q.filter(q=>!l.includes(q)));l=schud(l.concat(rest.slice(0,n-l.length)))}
+  else if(m==="kort")l=schud(Q).slice(0,15);
+  else if(m==="alles")l=schud(Q);
+  else l=schud(Q.filter(q=>q.h===+m.slice(1)));
+  begin(l);
+}
+function begin(l){lijst=l;i=0;goed=0;fouten=[];perH={};stop.hidden=false;toon();window.scrollTo(0,0)}
+function toon(){
+  const q=lijst[i],kl=KL[q.h];
+  opts=q.jf?[0,1]:schud(q.o.map((_,k)=>k));
+  sc.textContent=`${i+1} / ${lijst.length}`;bar.style.width=(i/lijst.length*100)+"%";
+  app.innerHTML=`<div class="kaart" style="--kl:${kl}"><span class="cat">${esc(KORT[q.h])}</span><span class="nr">vraag ${i+1}</span>
+   <p class="vraag">${esc(q.q)}</p>${q.s?`<p class="st">${esc(q.s)}</p>`:""}
+   <div class="opts">${opts.map((k,p)=>`<button class="opt" data-k="${k}"><span class="l">${LET[p]}</span><span>${esc(q.o[k])}</span></button>`).join("")}</div>
+   <div class="fb" id="fb"></div></div>`;
+  app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>antw(+b.dataset.k));
+}
+const JA=["Juist!","Ja, dat klopt!","Goed zo!","Helemaal juist!"];
+function antw(k){
+  const q=lijst[i],bs=[...app.querySelectorAll(".opt")];
+  bs.forEach(b=>b.disabled=true);
+  bs.find(b=>+b.dataset.k===q.a).classList.add("ok");
+  const p=perH[q.h]||(perH[q.h]={g:0,t:0});p.t++;
+  let txt;
+  if(k===q.a){goed++;p.g++;txt=`<p class="j">${JA[Math.floor(Math.random()*JA.length)]}</p>`}
+  else{bs.find(b=>+b.dataset.k===k).classList.add("fout");fouten.push(q);txt=`<p class="n">Het juiste antwoord is: ${esc(q.o[q.a])}</p>`}
+  const laatste=i===lijst.length-1;
+  document.getElementById("fb").innerHTML=txt+(q.u?`<div class="u">${esc(q.u)}</div>`:"")+`<button class="volg" id="vg">${laatste?"Bekijk je resultaat":"Volgende vraag"}</button>`;
+  const vg=document.getElementById("vg");vg.onclick=()=>{if(laatste)eind();else{i++;toon();window.scrollTo(0,0)}};
+  vg.focus({preventScroll:true});vg.scrollIntoView({block:"nearest"});
+}
+function eind(){
+  stop.hidden=true;bar.style.width="100%";sc.textContent="";
+  const n=i+1>lijst.length?lijst.length:Object.values(perH).reduce((a,p)=>a+p.t,0);
+  const pct=n?Math.round(goed/n*100):0;
+  const msg=pct>=85?"Wauw, dat zit er goed in!":pct>=65?"Heel goed! Kijk nog even naar je fouten.":pct>=45?"Goed bezig. Oefen je fouten nog één keer.":"Geen paniek: oefen je fouten nog eens, dan zit het erin.";
+  const rijen=Object.keys(perH).sort((a,b)=>a-b).map(h=>{const p=perH[h];return `<div class="rij"><span class="n">${esc(KORT[h])}</span><span class="m"><i style="width:${p.g/p.t*100}%;background:${KL[h]}"></i></span><span class="s">${p.g} / ${p.t}</span></div>`}).join("");
+  app.innerHTML=`<div class="eind"><p class="groot">${goed} / ${n}</p><p class="msg">${msg}</p><div style="max-width:720px;margin:18px auto">${rijen}</div>
+   <div class="knoppen">${fouten.length?`<button class="v" id="fo">Oefen mijn ${fouten.length} fouten opnieuw</button>`:""}<button id="ns">Terug naar het begin</button></div></div>`;
+  if(fouten.length)document.getElementById("fo").onclick=()=>begin(schud(fouten));
+  document.getElementById("ns").onclick=start;window.scrollTo(0,0);
+}
+stop.onclick=()=>{if(Object.keys(perH).length)eind();else start()};
+start();
+}
+</script></body></html>

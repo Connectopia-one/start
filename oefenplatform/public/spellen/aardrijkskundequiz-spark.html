@@ -1,0 +1,129 @@
+<!DOCTYPE html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aardrijkskundequiz Spark</title>
+<!--
+  Gemaakt met inhoud/quizzen/maak_quizzen.py: pas de vragen daar aan, niet hier.
+  Een quiz van Connectopia vzw. Na elke vraag zie je meteen het juiste
+  antwoord met een korte uitleg. Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+:root{--g:#2f4a22;--o:#d96e25;--bg:#fbf6ea;--ink:#1f2a1a;--kaart:#fffdf7}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.top{position:sticky;top:0;z-index:5;background:var(--g);color:#fff;display:flex;align-items:center;gap:12px;padding:10px max(3vw,14px)}
+.top h1{font-size:19px;margin:0;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.top .sc{font-weight:800;white-space:nowrap}
+.tb{background:#fff;color:var(--g);border:0;border-radius:12px;padding:8px 14px;font-weight:800;min-height:44px}
+.bar{height:6px;background:#dfe6d7}.bar i{display:block;height:100%;background:var(--o);width:0}
+main{max-width:1000px;margin:0 auto;padding:18px max(3vw,14px) 40px}
+.start h2{font-size:clamp(26px,4vw,38px);line-height:1.1;margin:10px 0 6px;color:var(--g)}
+.start p{color:#555;margin:0 0 18px}
+.keuzes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.kz{border:2px solid #e4dcc8;background:var(--kaart);border-radius:18px;padding:14px 18px;text-align:left}
+.kz b{display:block;font-size:19px;color:var(--g)}.kz span{font-size:15px;color:#666}
+.kz.hoofd{background:var(--g);border-color:var(--g)}.kz.hoofd b,.kz.hoofd span{color:#fff}
+.kz:hover{border-color:var(--g)}
+.kaart{background:var(--kaart);border:2px solid var(--kl,#2f4a22);border-radius:22px;padding:clamp(16px,2.5vw,26px)}
+.cat{display:inline-block;color:#fff;background:var(--kl);border-radius:10px;padding:3px 12px;font-weight:800;font-size:14px}
+.nr{float:right;color:#777;font-size:15px}
+.vraag{font-size:clamp(20px,2.4vw,25px);font-weight:800;line-height:1.3;margin:14px 0 8px}
+.st{font-size:clamp(19px,2.2vw,23px);font-weight:700;background:#f3eedf;border-radius:14px;padding:10px 16px;margin:6px 0 10px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+@media(max-width:640px){.opts{grid-template-columns:1fr}}
+.opt{display:flex;align-items:center;gap:12px;text-align:left;min-height:68px;border:2px solid #d8d0bb;background:#fff;border-radius:16px;padding:10px 16px;font-size:clamp(17px,2vw,20px);font-weight:700}
+.opt .l{flex:none;width:36px;height:36px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.opt:hover:not(:disabled){border-color:var(--g)}
+.opt.ok{background:#e3f0da;border-color:#5f8f45}.opt.ok .l{background:#5f8f45}
+.opt.fout{background:#f8e4d6;border-color:#c98a5e}.opt.fout .l{background:#c98a5e}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px}
+.fb p{margin:0 0 6px;font-size:20px;font-weight:800}
+.fb p.j{color:#3d6b2a}.fb p.n{color:#9a5a2a}
+.fb .u{font-size:17px;font-weight:400;color:#333;background:#f3eedf;border-radius:12px;padding:10px 14px;margin:6px 0 12px}
+.volg{background:var(--o);color:#fff;border:0;border-radius:16px;padding:14px 30px;font-size:20px;font-weight:800;min-height:56px}
+.eind{text-align:center}
+.eind .groot{font-size:clamp(54px,9vw,96px);font-weight:900;color:var(--g);line-height:1;margin:10px 0}
+.eind .msg{font-size:22px;color:#555}
+.rij{display:flex;align-items:center;gap:12px;margin:8px 0;text-align:left}
+.rij .n{width:min(46%,320px);font-weight:700}
+.rij .m{flex:1;height:18px;background:#ece6d6;border-radius:9px;overflow:hidden}.rij .m i{display:block;height:100%}
+.rij .s{width:70px;text-align:right;font-weight:800}
+.knoppen{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.knoppen button{min-height:56px;border-radius:16px;padding:12px 24px;font-size:19px;font-weight:800;border:2px solid var(--g);background:#fff;color:var(--g)}
+.knoppen button.v{background:var(--o);border-color:var(--o);color:#fff}
+footer{margin-top:28px;font-size:14px;color:#777}
+</style></head><body>
+<div class="top"><h1 id="titel"></h1><span class="sc" id="sc"></span><button class="tb" id="stop" hidden>Stoppen</button></div>
+<div class="bar"><i id="bar"></i></div>
+<main id="app"></main>
+<script>
+{
+const D={"titel": "Aardrijkskundequiz Spark", "kop": "Klaar voor de aardrijkskundequiz?", "delen": ["Kaarten lezen", "Waar op aarde", "Lagen van het landschap", "Landschappen verschillen", "De aarde beweegt en slijt", "Weer", "Klimaatverandering", "De mens en het landschap", "Onderzoeken met kaarten", "Op het terrein"], "kleuren": ["#2f4a22", "#5e2d91", "#d96e25", "#1f6f8b", "#a8325e", "#7a5a1e", "#c8462a", "#3d7a5e", "#6a4c93", "#8a6d1f"], "Q": [{"h": 0, "q": "Waar kijk je eerst als je wil weten waarover een kaart gaat?", "o": ["naar de titel", "naar de schaal", "naar de windroos", "naar de rand van de kaart"], "a": 0, "u": "De titel zegt waarover de kaart gaat. Daarna lees je de legende."}, {"h": 0, "q": "Wat is een hoogtelijn?", "o": ["een lijn die punten van dezelfde hoogte verbindt", "een weg op een berg", "de grens van een land", "een lijn die de evenaar en de keerkringen aanduidt"], "a": 0, "u": "Liggen hoogtelijnen dicht bij elkaar, dan is de helling steil."}, {"h": 0, "q": "Juist of fout?", "s": "Op elke kaart ligt het noorden bovenaan.", "o": ["juist", "fout"], "a": 1, "u": "Meestal wel, maar niet altijd. Kijk naar de noordpijl of de windroos.", "jf": 1}, {"h": 0, "q": "Eén centimeter op een kaart met schaal 1 : 25 000 is in werkelijkheid ...", "o": ["250 meter", "25 meter", "2,5 kilometer", "25 kilometer"], "a": 0, "u": "25 000 cm is 250 m."}, {"h": 0, "q": "Juist of fout?", "s": "De afstand in vogelvlucht is korter dan de afstand langs de weg.", "o": ["juist", "fout"], "a": 0, "u": "In vogelvlucht meet je in een rechte lijn. Een weg maakt bochten.", "jf": 1}, {"h": 1, "q": "Door welke plaats loopt de nulmeridiaan?", "o": ["Greenwich, bij Londen", "Parijs", "Brussel", "door Parijs en verder naar het zuiden door Rome"], "a": 0, "u": "De nulmeridiaan ligt op 0 graden lengte en loopt door Greenwich."}, {"h": 1, "q": "Welke lijnen liggen op ongeveer 23,5 graden noorder- en zuiderbreedte?", "o": ["de keerkringen", "de poolcirkels", "de evenaar en de nulmeridiaan", "de meridianen"], "a": 0, "u": "De Kreeftskeerkring ligt in het noorden, de Steenbokskeerkring in het zuiden."}, {"h": 1, "q": "Juist of fout?", "s": "De geografische breedte kan oplopen tot 180 graden.", "o": ["juist", "fout"], "a": 1, "u": "De breedte gaat van 0 graden aan de evenaar tot 90 graden aan de polen. De lengte gaat tot 180 graden.", "jf": 1}, {"h": 1, "q": "Welk werelddeel wordt door de evenaar doorsneden?", "o": ["Afrika", "Europa", "Antarctica", "Noord-Amerika"], "a": 0, "u": "De evenaar loopt door Afrika, Zuid-Amerika en een deel van Azië en Oceanië."}, {"h": 1, "q": "Juist of fout?", "s": "Een boek vol kaarten heet een atlas.", "o": ["juist", "fout"], "a": 0, "u": "In een atlas vind je kaarten van landen, werelddelen en thema's zoals klimaat.", "jf": 1}, {"h": 2, "q": "Wat bedoelen we met het reliëf van een gebied?", "o": ["de hoogteverschillen en de vormen van het land", "het weer en het klimaat van een gebied over een heel jaar", "de planten die er groeien", "de gebouwen en wegen"], "a": 0, "u": "Vlakte, heuvel, plateau en gebergte zijn vormen van reliëf."}, {"h": 2, "q": "Welke bodemsoort houdt het water het langst vast?", "o": ["klei", "zand", "grind", "kiezel"], "a": 0, "u": "Kleideeltjes zijn heel fijn en zitten dicht op elkaar. Water zakt er moeilijk door."}, {"h": 2, "q": "Wat is akkerbouw?", "o": ["gewassen telen op grote velden, zoals tarwe of maïs", "dieren houden voor melk", "groenten en bloemen kweken in serres en kleine tuinen", "bossen aanplanten"], "a": 0, "u": "Dieren houden voor vlees, melk of eieren heet veeteelt."}, {"h": 2, "q": "Juist of fout?", "s": "In de Kempen ligt vooral een zandbodem.", "o": ["juist", "fout"], "a": 0, "u": "Zand is arm en droog. Daarom vind je er veel bos en heide.", "jf": 1}, {"h": 2, "q": "Wat zijn nutsvoorzieningen?", "o": ["water, elektriciteit, gas en riolering", "winkels en restaurants", "parken en speelpleinen", "scholen, ziekenhuizen en andere openbare gebouwen"], "a": 0, "u": "Nutsvoorzieningen zorgen ervoor dat huizen water, energie en afvoer hebben."}, {"h": 3, "q": "Hoe heet het hoogste punt van België?", "o": ["het Signaal van Botrange", "de Kemmelberg", "de Muur van Geraardsbergen", "de Mont des Arts"], "a": 0, "u": "Het ligt op het Plateau van de Hoge Venen, op 694 meter."}, {"h": 3, "q": "In welke klimaatzone ligt België?", "o": ["de gematigde zone", "de tropische zone", "de koude zone", "de woestijnzone"], "a": 0, "u": "België heeft een gematigd zeeklimaat: zachte winters en koele zomers."}, {"h": 3, "q": "Juist of fout?", "s": "België is een van de dunstbevolkte landen van Europa.", "o": ["juist", "fout"], "a": 1, "u": "België is net een van de dichtstbevolkte landen van Europa.", "jf": 1}, {"h": 3, "q": "Wat is de taiga?", "o": ["een groot naaldbos in het koude noorden", "een woestijn in Afrika", "een tropisch regenwoud", "een droge grasvlakte in het zuiden van Zuid-Amerika"], "a": 0, "u": "De taiga ligt onder meer in Rusland, Scandinavië en Canada."}, {"h": 3, "q": "Juist of fout?", "s": "Hoe hoger je een gebergte in klimt, hoe minder er groeit.", "o": ["juist", "fout"], "a": 0, "u": "Hogerop wordt het kouder en waait het harder. Bovenaan groeien enkel nog mossen en lage planten.", "jf": 1}, {"h": 4, "q": "Wat is het verschil tussen magma en lava?", "o": ["magma zit onder de grond, lava is magma dat aan de oppervlakte komt", "lava is kouder dan steen", "magma komt enkel uit zee", "er is geen verschil"], "a": 0, "u": "Zodra het gesmolten gesteente boven de grond stroomt, noemen we het lava."}, {"h": 4, "q": "Welke stad werd in het jaar 79 bedolven door de Vesuvius?", "o": ["Pompeï", "Rome", "Athene", "Napels"], "a": 0, "u": "De as van de Vesuvius bedolf Pompeï. Daardoor bleef de stad goed bewaard."}, {"h": 4, "q": "Juist of fout?", "s": "In België komen af en toe lichte aardbevingen voor.", "o": ["juist", "fout"], "a": 0, "u": "Ze zijn meestal licht. Soms voel je ze, bijvoorbeeld in Limburg of rond Luik.", "jf": 1}, {"h": 4, "q": "Een heuvel van zand die door de wind is opgewaaid, noem je ...", "o": ["een duin", "een terril", "een delta", "een krater"], "a": 0, "u": "Aan onze kust liggen duinen. Ze beschermen het land tegen de zee."}, {"h": 4, "q": "Juist of fout?", "s": "Een rivier zet het meeste materiaal af waar ze het snelst stroomt.", "o": ["juist", "fout"], "a": 1, "u": "Een rivier zet materiaal af waar ze trager stroomt, bijvoorbeeld in een bocht of aan de monding.", "jf": 1}, {"h": 5, "q": "In welke eenheid wordt de luchtdruk uitgedrukt?", "o": ["hectopascal", "graden Celsius", "millimeter", "kilometer per uur"], "a": 0, "u": "Luchtdruk meet je met een barometer, in hectopascal (hPa)."}, {"h": 5, "q": "Er is 12 millimeter regen gevallen. Hoeveel liter is dat op één vierkante meter?", "o": ["12 liter", "1,2 liter", "120 liter", "0,12 liter"], "a": 0, "u": "1 millimeter neerslag is 1 liter water per vierkante meter."}, {"h": 5, "q": "De barometer daalt sterk. Wat mag je verwachten?", "o": ["slecht weer, met wind en regen", "zonnig en droog weer", "vriesweer met heldere lucht", "niets, de barometer zegt niets over het weer"], "a": 0, "u": "Lage luchtdruk brengt meestal wolken, wind en regen."}, {"h": 5, "q": "Juist of fout?", "s": "Verharde oppervlakken zoals parkings vergroten de kans op wateroverlast.", "o": ["juist", "fout"], "a": 0, "u": "Regenwater kan niet in de grond zakken en stroomt meteen weg naar de riolering.", "jf": 1}, {"h": 5, "q": "Juist of fout?", "s": "Een tornado bestrijkt een veel breder gebied dan een orkaan.", "o": ["juist", "fout"], "a": 1, "u": "Een orkaan is honderden kilometers breed. Een tornado is veel kleiner, maar heel hevig.", "jf": 1}, {"h": 6, "q": "Welk gas draagt het meest bij aan het versterkte broeikaseffect?", "o": ["koolstofdioxide", "zuurstof", "stikstof", "waterstofgas"], "a": 0, "u": "Koolstofdioxide komt vrij bij het verbranden van steenkool, olie en gas."}, {"h": 6, "q": "Juist of fout?", "s": "Zonder broeikaseffect zou het op aarde gemiddeld ver onder nul zijn.", "o": ["juist", "fout"], "a": 0, "u": "Het natuurlijke broeikaseffect houdt de aarde warm. Het probleem is het extra broeikaseffect door de mens.", "jf": 1}, {"h": 6, "q": "Steenkool, aardolie en aardgas noemen we samen ...", "o": ["fossiele brandstoffen", "hernieuwbare energiebronnen", "broeikasgassen", "grondwater"], "a": 0, "u": "Ze ontstonden uit resten van planten en dieren van miljoenen jaren geleden."}, {"h": 6, "q": "Juist of fout?", "s": "Als al het drijvende zee-ijs rond de noordpool smelt, stijgt de zeespiegel daardoor sterk.", "o": ["juist", "fout"], "a": 1, "u": "Drijvend ijs verdringt al evenveel water als het weegt. Smeltend landijs, zoals gletsjers, doet de zeespiegel wel stijgen.", "jf": 1}, {"h": 6, "q": "Zich aanpassen aan een klimaat dat al veranderd is, noemt men ...", "o": ["adaptatie", "mitigatie", "erosie", "irrigatie"], "a": 0, "u": "Een hogere dijk bouwen is adaptatie. Minder uitstoten noemt men mitigatie."}, {"h": 7, "q": "Hoe heet de kunstmatige heuvel van afvalgesteente naast een oude steenkoolmijn?", "o": ["een terril", "een duin", "een dijk", "een plateau"], "a": 0, "u": "In Limburg en Wallonië zie je nog veel terrils."}, {"h": 7, "q": "Het bedekken van grond met beton, asfalt of tegels noemt men ...", "o": ["verharding", "ontharding", "ontginning", "irrigatie"], "a": 0, "u": "Ontharding is het omgekeerde: verharding weghalen zodat water weer in de grond kan."}, {"h": 7, "q": "Wat is irrigatie?", "o": ["akkers kunstmatig water geven", "bossen kappen om er akkers en weiden van te maken", "een wijk bouwen", "afval verwerken"], "a": 0, "u": "In droge gebieden is irrigatie nodig om gewassen te laten groeien."}, {"h": 7, "q": "Juist of fout?", "s": "Landbouw verandert het landschap niet, want landbouw hoort bij de natuur.", "o": ["juist", "fout"], "a": 1, "u": "Akkers, weiden en serres zijn door de mens aangelegd. Landbouw verandert het landschap sterk.", "jf": 1}, {"h": 7, "q": "Waarom staan windmolens vaak aan de kust of op open vlakten?", "o": ["daar waait het hard en zonder hindernissen", "daar wonen de meeste mensen die de stroom nodig hebben", "daar is de grond het goedkoopst", "daar schijnt de zon het meest"], "a": 0, "u": "Gebouwen en bossen remmen de wind af. Aan zee en op open vlakten waait het sterker."}, {"h": 8, "q": "Een luchtfoto van vroeger naast een van nu leggen, noemt men ...", "o": ["beelden vergelijken over de tijd", "een legende maken", "een transect tekenen", "een hypothese toetsen"], "a": 0, "u": "Zo zie je wat er in een gebied veranderd is."}, {"h": 8, "q": "Waarvoor heb je de legende van een kaartlaag nodig?", "o": ["om te weten wat de kleuren en tekens betekenen", "om de schaal te berekenen", "om de kaart te draaien", "om de kaart op de juiste grootte af te drukken"], "a": 0, "u": "Zonder legende weet je niet wat een kleur of een teken voorstelt."}, {"h": 8, "q": "Juist of fout?", "s": "Je moet bij een kaartlaag altijd kijken van wanneer ze dateert.", "o": ["juist", "fout"], "a": 0, "u": "Een oude kaartlaag toont misschien niet meer hoe het er vandaag uitziet.", "jf": 1}, {"h": 8, "q": "In welke volgorde verloopt een geografisch onderzoek?", "o": ["vraag, hypothese, gegevens verzamelen, besluit", "besluit, vraag, gegevens, hypothese", "gegevens, besluit, vraag, hypothese", "hypothese, besluit, vraag, gegevens"], "a": 0, "u": "Je begint met een vraag en een verwachting, verzamelt gegevens en trekt dan een besluit."}, {"h": 8, "q": "Juist of fout?", "s": "Een hypothese die weerlegd wordt, maakt het onderzoek waardeloos.", "o": ["juist", "fout"], "a": 1, "u": "Ook dan leer je iets. Je weet nu dat je verwachting niet klopte.", "jf": 1}, {"h": 9, "q": "Wat doe je als eerste ter plaatse bij een terreinonderzoek?", "o": ["je oriënteert je: waar is het noorden?", "je graaft meteen een put", "je schrijft het besluit", "je gaat naar huis"], "a": 0, "u": "Eerst bepaal je waar je bent en in welke richting je kijkt."}, {"h": 9, "q": "In welke richting staat de zon rond de middag bij ons?", "o": ["in het zuiden", "in het noorden", "in het oosten", "in het westen"], "a": 0, "u": "De zon komt op in het oosten, staat 's middags in het zuiden en gaat onder in het westen."}, {"h": 9, "q": "Je rolt vochtige grond tot een dun draadje en het blijft heel. Waarop wijst dat?", "o": ["op klei", "op zand", "op grind", "op veen"], "a": 0, "u": "Klei is plakkerig en kneedbaar. Zand valt uit elkaar."}, {"h": 9, "q": "Juist of fout?", "s": "Je mag op het terrein zomaar overal een put graven.", "o": ["juist", "fout"], "a": 1, "u": "Je vraagt eerst toestemming aan de eigenaar, en je laat alles achter zoals je het vond.", "jf": 1}, {"h": 9, "q": "Juist of fout?", "s": "Een satellietnavigatiesysteem werkt overal even goed, ook in een gebouw.", "o": ["juist", "fout"], "a": 1, "u": "In een gebouw of onder dicht bladerdek komt het signaal van de satellieten slecht door.", "jf": 1}]};
+const Q=D.Q,KORT=D.delen,KL=D.kleuren,LET="ABCD";
+const app=document.getElementById("app"),sc=document.getElementById("sc"),bar=document.getElementById("bar"),stop=document.getElementById("stop");
+document.getElementById("titel").textContent=D.titel;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const schud=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.floor(Math.random()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a};
+let lijst=[],i=0,goed=0,fouten=[],perH={},opts=[];
+function start(){
+  stop.hidden=true;sc.textContent="";bar.style.width="0";
+  const per=h=>Q.filter(q=>q.h===h).length;
+  const groot=Math.min(40,Q.length);
+  app.innerHTML=`<div class="start"><h2>${esc(D.kop)}</h2><p>Kies hoe je wil oefenen. Fout is niet erg: je ziet meteen het juiste antwoord en waarom.</p>
+  <div class="keuzes">
+   <button class="kz hoofd" data-m="groot"><b>Grote quiz</b><span>${groot} vragen over alles</span></button>
+   <button class="kz" data-m="kort"><b>Snelle ronde</b><span>15 vragen, alles door elkaar</span></button>
+   <button class="kz" data-m="alles"><b>Echt alles</b><span>${Q.length} vragen</span></button>
+   ${KORT.map((k,h)=>`<button class="kz" data-m="h${h}" style="border-color:${KL[h]}"><b style="color:${KL[h]}">${esc(k)}</b><span>${per(h)} vragen</span></button>`).join("")}
+  </div><footer>Een quiz van Connectopia vzw. Er wordt niets bewaard.</footer></div>`;
+  app.querySelectorAll(".kz").forEach(b=>b.onclick=()=>kies(b.dataset.m));
+}
+function kies(m){
+  let l;
+  if(m==="groot"){const n=Math.min(40,Q.length),perDeel=Math.max(1,Math.floor(n/KORT.length));l=[];KORT.forEach((_,h)=>{l=l.concat(schud(Q.filter(q=>q.h===h)).slice(0,perDeel))});const rest=schud(Q.filter(q=>!l.includes(q)));l=schud(l.concat(rest.slice(0,n-l.length)))}
+  else if(m==="kort")l=schud(Q).slice(0,15);
+  else if(m==="alles")l=schud(Q);
+  else l=schud(Q.filter(q=>q.h===+m.slice(1)));
+  begin(l);
+}
+function begin(l){lijst=l;i=0;goed=0;fouten=[];perH={};stop.hidden=false;toon();window.scrollTo(0,0)}
+function toon(){
+  const q=lijst[i],kl=KL[q.h];
+  opts=q.jf?[0,1]:schud(q.o.map((_,k)=>k));
+  sc.textContent=`${i+1} / ${lijst.length}`;bar.style.width=(i/lijst.length*100)+"%";
+  app.innerHTML=`<div class="kaart" style="--kl:${kl}"><span class="cat">${esc(KORT[q.h])}</span><span class="nr">vraag ${i+1}</span>
+   <p class="vraag">${esc(q.q)}</p>${q.s?`<p class="st">${esc(q.s)}</p>`:""}
+   <div class="opts">${opts.map((k,p)=>`<button class="opt" data-k="${k}"><span class="l">${LET[p]}</span><span>${esc(q.o[k])}</span></button>`).join("")}</div>
+   <div class="fb" id="fb"></div></div>`;
+  app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>antw(+b.dataset.k));
+}
+const JA=["Juist!","Ja, dat klopt!","Goed zo!","Helemaal juist!"];
+function antw(k){
+  const q=lijst[i],bs=[...app.querySelectorAll(".opt")];
+  bs.forEach(b=>b.disabled=true);
+  bs.find(b=>+b.dataset.k===q.a).classList.add("ok");
+  const p=perH[q.h]||(perH[q.h]={g:0,t:0});p.t++;
+  let txt;
+  if(k===q.a){goed++;p.g++;txt=`<p class="j">${JA[Math.floor(Math.random()*JA.length)]}</p>`}
+  else{bs.find(b=>+b.dataset.k===k).classList.add("fout");fouten.push(q);txt=`<p class="n">Het juiste antwoord is: ${esc(q.o[q.a])}</p>`}
+  const laatste=i===lijst.length-1;
+  document.getElementById("fb").innerHTML=txt+(q.u?`<div class="u">${esc(q.u)}</div>`:"")+`<button class="volg" id="vg">${laatste?"Bekijk je resultaat":"Volgende vraag"}</button>`;
+  const vg=document.getElementById("vg");vg.onclick=()=>{if(laatste)eind();else{i++;toon();window.scrollTo(0,0)}};
+  vg.focus({preventScroll:true});vg.scrollIntoView({block:"nearest"});
+}
+function eind(){
+  stop.hidden=true;bar.style.width="100%";sc.textContent="";
+  const n=i+1>lijst.length?lijst.length:Object.values(perH).reduce((a,p)=>a+p.t,0);
+  const pct=n?Math.round(goed/n*100):0;
+  const msg=pct>=85?"Wauw, dat zit er goed in!":pct>=65?"Heel goed! Kijk nog even naar je fouten.":pct>=45?"Goed bezig. Oefen je fouten nog één keer.":"Geen paniek: oefen je fouten nog eens, dan zit het erin.";
+  const rijen=Object.keys(perH).sort((a,b)=>a-b).map(h=>{const p=perH[h];return `<div class="rij"><span class="n">${esc(KORT[h])}</span><span class="m"><i style="width:${p.g/p.t*100}%;background:${KL[h]}"></i></span><span class="s">${p.g} / ${p.t}</span></div>`}).join("");
+  app.innerHTML=`<div class="eind"><p class="groot">${goed} / ${n}</p><p class="msg">${msg}</p><div style="max-width:720px;margin:18px auto">${rijen}</div>
+   <div class="knoppen">${fouten.length?`<button class="v" id="fo">Oefen mijn ${fouten.length} fouten opnieuw</button>`:""}<button id="ns">Terug naar het begin</button></div></div>`;
+  if(fouten.length)document.getElementById("fo").onclick=()=>begin(schud(fouten));
+  document.getElementById("ns").onclick=start;window.scrollTo(0,0);
+}
+stop.onclick=()=>{if(Object.keys(perH).length)eind();else start()};
+start();
+}
+</script></body></html>
