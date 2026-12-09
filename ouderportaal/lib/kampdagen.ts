@@ -120,9 +120,16 @@ export type ZonderFiche = {
 export async function inschrijvingenVanDag(
   naam: string,
   opDeLijst: Set<string>,
-): Promise<{ nogNietErop: NogNietErop[]; zonderFiche: ZonderFiche[] }> {
+): Promise<{
+  nogNietErop: NogNietErop[];
+  zonderFiche: ZonderFiche[];
+  /* De leeftijd zoals de ouder ze op de inschrijving zette, per kind met een
+     fiche: handig waar de fiche nog geen geboortedatum heeft. */
+  leeftijdVan: Map<string, string>;
+}> {
+  const leeftijdVan = new Map<string, string>();
   const groep = (await kampdagGroepen()).find((g) => g.naam === naam);
-  if (!groep) return { nogNietErop: [], zonderFiche: [] };
+  if (!groep) return { nogNietErop: [], zonderFiche: [], leeftijdVan };
 
   const [portaal, gezinnen] = await Promise.all([
     portaalKinderen(),
@@ -136,6 +143,7 @@ export async function inschrijvingenVanDag(
     const mail = vindWaarde(rij.aanvraag.gegevens, "mail");
     const kind = zoekKind(rij.kind, { gsm, mail }, portaal);
     if (kind) {
+      if (rij.leeftijd) leeftijdVan.set(kind.id, rij.leeftijd);
       if (!opDeLijst.has(kind.id) && !gezien.has(kind.id)) {
         gezien.add(kind.id);
         nogNietErop.push({ naam: kind.naam, kindId: kind.id });
@@ -150,5 +158,5 @@ export async function inschrijvingenVanDag(
       });
     }
   }
-  return { nogNietErop, zonderFiche };
+  return { nogNietErop, zonderFiche, leeftijdVan };
 }

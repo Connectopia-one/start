@@ -12,6 +12,7 @@ import {
   type Activiteit,
 } from "@/lib/activiteiten";
 import { maakActiviteit, verwijderActiviteit, zetArchief } from "./actions";
+import { groepeerKampen } from "@/lib/kampen";
 
 export const dynamic = "force-dynamic";
 
@@ -27,10 +28,10 @@ export const dynamic = "force-dynamic";
 export default async function ActiviteitenBeheer({
   searchParams,
 }: {
-  searchParams: Promise<{ fout?: string; succes?: string }>;
+  searchParams: Promise<{ fout?: string; succes?: string; kamp?: string }>;
 }) {
   const session = await requireBeheerder();
-  const { fout, succes } = await searchParams;
+  const { fout, succes, kamp: gekozenKamp = "" } = await searchParams;
   const naam = session.profile?.full_name ?? session.email ?? "";
 
   const db = createAdminClient();
@@ -67,8 +68,18 @@ export default async function ActiviteitenBeheer({
       ) ?? `Dit kon niet gelezen worden: ${error.message}`)
     : null;
 
-  const lopend = activiteiten.filter((a) => !a.archief);
-  const gearchiveerd = activiteiten.filter((a) => a.archief);
+  /* Filteren per kamp (Kim, 9 december 2026). Kies je een kamp, dan staan
+     enkel zijn dagen eronder, met de knop naar het voorblad. */
+  const kampen = groepeerKampen(activiteiten);
+  const kamp = kampen.find((k) => k.sleutel === gekozenKamp) ?? null;
+  const zichtbaar = kamp
+    ? activiteiten.filter((a) => kamp.dagen.some((d) => d.id === a.id))
+    : activiteiten;
+  const lopend = zichtbaar.filter((a) => !a.archief);
+  const gearchiveerd = zichtbaar.filter((a) => a.archief);
+  const kinderenInKamp = kamp
+    ? kamp.dagen.reduce((som, d) => som + (aantallen.get(d.id) ?? 0), 0)
+    : 0;
 
   return (
     <>
@@ -110,6 +121,54 @@ export default async function ActiviteitenBeheer({
           <p className="mt-4 rounded-md bg-forest/10 px-3 py-2 text-sm text-forest-dark">
             {succes}
           </p>
+        )}
+
+        {kampen.length > 0 && (
+          <nav aria-label="Kies een kamp" className="mt-8 flex flex-wrap gap-2">
+            <Link
+              href="/beheer/activiteiten"
+              className={`rounded-full px-3 py-1 text-sm transition ${
+                kamp
+                  ? "border border-border text-ink-dim hover:border-forest hover:text-forest-dark"
+                  : "bg-forest text-white"
+              }`}
+            >
+              Alles
+            </Link>
+            {kampen.map((k) => (
+              <Link
+                key={k.sleutel}
+                href={`/beheer/activiteiten?kamp=${encodeURIComponent(k.sleutel)}`}
+                className={`rounded-full px-3 py-1 text-sm transition ${
+                  kamp?.sleutel === k.sleutel
+                    ? "bg-forest text-white"
+                    : "border border-border text-ink-dim hover:border-forest hover:text-forest-dark"
+                } ${k.archief ? "opacity-70" : ""}`}
+              >
+                {k.naam}
+                {k.archief && " (archief)"}
+              </Link>
+            ))}
+          </nav>
+        )}
+
+        {kamp && (
+          <section className="mt-4 rounded-xl border border-forest/30 bg-forest/5 p-5">
+            <h2 className="font-display text-lg font-semibold text-ink">
+              {kamp.naam}
+            </h2>
+            <p className="mt-1 text-sm text-ink-dim">
+              {kamp.dagen.length} {kamp.dagen.length === 1 ? "dag" : "dagen"} ·{" "}
+              {kinderenInKamp} {kinderenInKamp === 1 ? "plaats" : "plaatsen"} in
+              totaal
+            </p>
+            <Link
+              href={`/beheer/activiteiten/kamp/${encodeURIComponent(kamp.sleutel)}`}
+              className="mt-3 inline-block rounded-md bg-forest px-3 py-2 text-sm font-medium text-white hover:bg-forest-dark"
+            >
+              Voorblad van dit kamp &rarr;
+            </Link>
+          </section>
         )}
 
         {!leesfout && (
@@ -199,7 +258,7 @@ export default async function ActiviteitenBeheer({
           </section>
         )}
 
-        {!leesfout && lopend.length === 0 && (
+        {!leesfout && lopend.length === 0 && !kamp && (
           <p className="mt-6 text-sm text-ink-dim">
             Er staat nog niets. Zet hierboven je eerste kampdag of les erbij.
           </p>
