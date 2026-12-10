@@ -287,8 +287,18 @@ export const trajecten: Traject[] = [
           "Maandag 21 tot en met woensdag 23 december 2026 en maandag 28 tot en met woensdag 30 december 2026, in de Vilderstraat 28. Deze kampen gaan door als er genoeg inschrijvingen zijn, dus laat gerust nu al weten welke dagen je zou willen.",
       },
       {
+        label: "Krokusvakantie, Hasselt en Genk",
+        waarde:
+          "Maandag 8 tot en met woensdag 10 februari 2027 en donderdag 11 en vrijdag 12 februari 2027, op beide plaatsen.",
+      },
+      {
+        label: "Paasvakantie",
+        waarde:
+          "Hasselt: dinsdag 30 maart tot en met vrijdag 2 april 2027. Genk: maandag 5 tot en met donderdag 8 april 2027. De krokus- en paaskampen gaan door als er genoeg inschrijvingen zijn.",
+      },
+      {
         label: "Daarna",
-        waarde: "Krokus-, paas- en zomervakantie",
+        waarde: "Zomervakantie",
       },
       { label: "Plaatsen", waarde: "Beperkt, reserveer tijdig je plaatsje" },
       {
