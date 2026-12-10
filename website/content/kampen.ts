@@ -97,21 +97,31 @@ export const kampen: Kamp[] = [
   },
   {
     id: "kerst-hasselt",
-    titel: "Kerstkamp Hasselt",
+    titel: "Kerstkamp Hasselt (week 1)",
     thema: "Kies zelf je dagen",
     plaats: "Hasselt",
     adres: "Vilderstraat 28, Hasselt",
-    wanneer: "21 tot 23 december en 28 tot 30 december 2026",
+    wanneer: "Maandag 21 tot woensdag 23 december 2026",
     foto: "vakantiekampen.jpg",
     fotoBeschrijving:
       "Een kind drukt op een knop bij een proefopstelling met een gele onderzeeër in een waterbak.",
-    bevestigen: true,
-    opmerking:
-      "Dit kamp gaat door als er genoeg inschrijvingen zijn. Je betaalt pas als we het bevestigen.",
     dagen: [
       { naam: "Kerst maandag 21 december", label: "Maandag 21 december", datum: "2026-12-21" },
       { naam: "Kerst dinsdag 22 december", label: "Dinsdag 22 december", datum: "2026-12-22" },
       { naam: "Kerst woensdag 23 december", label: "Woensdag 23 december", datum: "2026-12-23" },
+    ],
+  },
+  {
+    id: "kerst-hasselt-week-2",
+    titel: "Kerstkamp Hasselt (week 2)",
+    thema: "Kies zelf je dagen",
+    plaats: "Hasselt",
+    adres: "Vilderstraat 28, Hasselt",
+    wanneer: "Maandag 28 tot woensdag 30 december 2026",
+    foto: "young-engineers.jpg",
+    fotoBeschrijving: "Kinderen bouwen samen met lego en techniek.",
+    volzet: true,
+    dagen: [
       { naam: "Kerst maandag 28 december", label: "Maandag 28 december", datum: "2026-12-28" },
       { naam: "Kerst dinsdag 29 december", label: "Dinsdag 29 december", datum: "2026-12-29" },
       { naam: "Kerst woensdag 30 december", label: "Woensdag 30 december", datum: "2026-12-30" },

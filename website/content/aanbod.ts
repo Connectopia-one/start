@@ -284,7 +284,7 @@ export const trajecten: Traject[] = [
       {
         label: "Kerstvakantie, Hasselt",
         waarde:
-          "Maandag 21 tot en met woensdag 23 december 2026 en maandag 28 tot en met woensdag 30 december 2026, in de Vilderstraat 28. Deze kampen gaan door als er genoeg inschrijvingen zijn, dus laat gerust nu al weten welke dagen je zou willen.",
+          "Maandag 21 tot en met woensdag 23 december 2026 en maandag 28 tot en met woensdag 30 december 2026, in de Vilderstraat 28. De tweede week is volzet, je kan je wel op de wachtlijst zetten.",
       },
       {
         label: "Krokusvakantie, Hasselt en Genk",
