@@ -26,11 +26,33 @@ for i in range(3):
 KAART.lijn(650, 330, 780, 180, GRIJS, 6)
 for i in range(4):
     KAART.rect(520 + i * 22, 180, 16, 60, "#a7a7b7", DONKER, 1, 1)
-KAART.pad("M 120 120 L 220 110 L 240 200 L 130 210 Z", LICHTGROEN, DONKER, 1)
+# F: akkers die versnipperd raken. Kleine percelen, doorsneden door een nieuwe
+# weg, met losse huizen en een lint van woningen ertussen (melding 11/12/2026:
+# een effen groen vlak toonde geen versnippering).
+for (x, y, b, h) in ((95, 95, 60, 45), (160, 95, 45, 45), (95, 160, 40, 55), (175, 160, 70, 55), (215, 95, 35, 45)):
+    KAART.rect(x, y, b, h, LICHTGROEN, DONKER, 0, 1)
+KAART.lijn(85, 150, 255, 150, "#7c7c7c", 7)
+KAART.lijn(150, 85, 160, 225, "#7c7c7c", 7)
+for (x, y) in ((100, 135), (118, 135), (136, 135), (167, 168), (167, 190), (210, 136), (228, 136), (104, 200), (196, 196)):
+    KAART.rect(x, y, 12, 12, ORANJE, DONKER, 1, 1)
 PUNTEN = {"A": (470, 330), "B": (365, 425), "C": (810, 170), "D": (795, 505), "E": (555, 210), "F": (180, 160)}
 for t, (x, y) in PUNTEN.items():
     KAART.letter(x + 40, y - 35, t)
-KAART.tekst(900, 548, "snelweg", 15, "end")
+# Legende (melding 11/12/2026: er stond geen legende bij de kaart).
+KAART.rect(50, 574, 900, 38, "#ffffff", DONKER, 6, 1)
+LEG = [("vlak", "#d9cfb8", "centrum"), ("ring", GRIJS, "ringweg"), ("weg", "#7c7c7c", "snelweg en wegen"),
+       ("vlak", LICHTGROEN, "akker"), ("vlak", ORANJE, "woning"), ("vlak", "#b98a5a", "oud fabrieksgebouw"),
+       ("vlak", "#c9c3d9", "bedrijfshallen"), ("vlak", "#a7a7b7", "hoogbouw")]
+lx = 62
+for soort, kleur, woord in LEG:
+    if soort == "vlak":
+        KAART.rect(lx, 584, 18, 18, kleur, DONKER, 2, 1)
+    elif soort == "ring":
+        KAART.lijn(lx, 593, lx + 18, 593, kleur, 8)
+    else:
+        KAART.lijn(lx, 593, lx + 18, 593, kleur, 6)
+    KAART.tekst(lx + 24, 598, woord, 14, "start")
+    lx += 30 + len(woord) * 7.4
 U = "stad-omgeving.svg"
 Z = {t: Prent.rond(x + 15, y - 10, 70) for t, (x, y) in PUNTEN.items()}
 # A = centrum, B = oude fabriek in de stad, C = nieuwe verkaveling in een dorp, D = bedrijventerrein aan de snelweg,

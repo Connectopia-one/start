@@ -2157,7 +2157,7 @@ BUNDELS["elektriciteit-en-de-wet-van-ohm-boost-doorstroom"] = dict(
                   r"\(1000\) watt dat twee uur aanstaat gebruikt <strong>\(2\) kilowattuur</strong>. Bij "
                   "<strong>dezelfde spanning</strong> hoort een <strong>groter vermogen bij een grotere "
                   "stroom</strong>; daarom krijgt een elektrisch vuur een eigen, zwaardere kring."),
-            ("p", "Van twee toestellen die <strong>hetzelfde werk doen</strong>, is het toestel met het "
+            ("p", "Van twee toestellen die <strong>even lang hetzelfde doen</strong>, is het toestel met het "
                   r"<strong>kleinste vermogen het zuinigst</strong>. Een ledlamp geeft met \(7\) watt zo veel "
                   r"licht als een gloeilamp met \(60\) watt."),
             ("p", "Het <strong>Joule-effect</strong> is dat een <strong>geleider opwarmt doordat er stroom "

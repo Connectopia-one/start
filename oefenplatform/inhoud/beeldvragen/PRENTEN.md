@@ -369,7 +369,7 @@ Tekeningen (svg) zijn zelf getekend. Foto's (webp) komen van Wikimedia Commons (
   - vraag: Een snelheid van \(72\) km/h omgerekend naar de SI-eenheid is:
 - Grootheden, eenheden en nauwkeurig meten — deel 1, vraag 15: `potlood-meetlat.svg` — Een potlood naast een meetlat: de punt valt tussen twee streepjes
   - vraag: Een meting met een meetinstrument geeft altijd de exacte waarde van een grootheid.
-- Grootheden, eenheden en nauwkeurig meten — deel 2, vraag 9: `drie-maatcilinders.svg` — Drie maatcilinders van 10 mL, 100 mL en 1 L, en een kan met 0,8 L water dat je wil afmeten
+- Grootheden, eenheden en nauwkeurig meten — deel 2, vraag 9: `drie-maatcilinders.svg` — De vier maatcilinders uit de keuzes (1 L per 10 mL, 5 L per 100 mL, 100 mL per 1 mL, 50 mL per 0,5 mL) en een kan met 0,8 L water
   - vraag: Je moet \(0{,}8\) L water afmeten. Welke maatcilinder is het geschiktst?
 - Grootheden, eenheden en nauwkeurig meten — deel 2, vraag 11: `veer-grafiek.svg` — Grafiek van de veerkracht tegen de lengteverandering: een rechte door de oorsprong, met een stijgingsdriehoekje en een vraagteken
   - vraag: In een grafiek van de veerkracht in functie van de lengteverandering van een veer krijg je een rechte door de oorsprong. Wat betekent de steilheid van die rechte?

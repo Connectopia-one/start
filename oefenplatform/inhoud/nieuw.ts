@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "14 december 2026",
+    titel: "Duidelijkere tekeningen en vragen bij aardrijkskunde, fysica en natuurwetenschappen",
+    tekst:
+      "Na jullie meldingen hebben we een paar dingen rechtgezet. De kaart van een stad en haar omgeving (aardrijkskunde Boost) heeft nu een legende, en de akkers bij F tonen echt hoe de open ruimte versnippert. Bij de doorsnede van een landschap stond de tekening er niet bij, die staat er nu wel. Bij fysica toont de tekening met maatcilinders nu precies de vier cilinders uit de vraag, en meetnauwkeurigheid wordt ook goed gerekend. De vraag over 0,000045 als getal maal 10⁻⁵ is duidelijker. En in de leerbundels en vragen over vermogen staat nu juist uitgelegd dat een groter vermogen sneller werkt, maar daarom niet meer energie gebruikt.",
+    opVraag: true,
+  },
+  {
     datum: "8 december 2026",
     titel: "Techniek Spark: een tweede reeks examenvragen",
     tekst:

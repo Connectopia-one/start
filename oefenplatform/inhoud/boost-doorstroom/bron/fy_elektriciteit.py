@@ -115,15 +115,15 @@ DEEL1 = [
     ),
     dict(
         type="meerkeuze",
-        vraag="Twee toestellen doen hetzelfde werk, maar het ene heeft een kleiner vermogen. Wat geldt?",
+        vraag=r"Een ledlamp van \(7\) W en een gloeilamp van \(60\) W geven evenveel licht en branden allebei een uur. Wat geldt?",
         opties=[
-            "het zuinigste toestel is dat met het kleinste vermogen",
-            "het toestel met het grootste vermogen is het zuinigst",
+            "de ledlamp gebruikt minder energie",
+            "de gloeilamp gebruikt minder energie",
+            "ze gebruiken evenveel energie, want ze geven evenveel licht",
             "het vermogen zegt niets over het verbruik",
-            "beide gebruiken evenveel energie per seconde",
         ],
         antwoord=0,
-        uitleg="Het vermogen is de energie per seconde. Doen twee toestellen hetzelfde werk, dan gebruikt dat met het kleinste vermogen minder energie.",
+        uitleg=r"Energie is vermogen maal tijd. Een uur lang \(7\) W kost veel minder dan een uur lang \(60\) W. De gloeilamp zet het grootste deel van haar energie om in warmte in plaats van licht.",
     ),
     dict(
         type="waarofniet",

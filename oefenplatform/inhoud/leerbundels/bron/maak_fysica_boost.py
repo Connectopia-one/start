@@ -1047,10 +1047,11 @@ BUNDELS["arbeid-energie-vermogen-en-rendement-fysica-boost-doorstroom"] = dict(
                 [r"\(48\) kJ in \(20\) s", r"\(48\,000 / 20\)", r"\(2{,}4\) kW"],
                 [r"\(500\) W gedurende \(60\) s", r"\(500 \times 60\)", r"\(30\,000\) J"],
             ])),
-            ("kader", "<strong>Een groter vermogen betekent sneller, niet duurder.</strong> Doen twee "
-                      "toestellen hetzelfde werk, dan gebruikt dat met het kleinste vermogen minder "
-                      "energie, maar een krachtiger pomp verzet hetzelfde water in minder tijd met "
-                      "ongeveer dezelfde energie."),
+            ("kader", "<strong>Een groter vermogen betekent sneller, niet meer energie.</strong> Moeten "
+                      "twee pompen evenveel water even hoog pompen, dan is daar ongeveer evenveel "
+                      "energie voor nodig. De krachtigste pomp is gewoon sneller klaar, de pomp met "
+                      "het kleinste vermogen doet er langer over. Hoeveel energie er onderweg "
+                      "verloren gaat, hangt af van het rendement, niet van het vermogen."),
             ("p", r"Het <strong>rendement</strong> is <strong>\(\eta = E_{\text{nuttig}} / E_{\text{totaal}}\)</strong>, met de "
                   "Griekse letter eta. Het <strong>heeft geen eenheid</strong>, want het is een "
                   "verhouding, en wordt vaak als percentage geschreven."),
@@ -1265,8 +1266,9 @@ BUNDELS["elektrische-stroom-spanning-en-weerstand-fysica-boost-doorstroom"] = di
                   "schakelaar, een ampèremeter en een voltmeter."),
             ("p", r"Het <strong>elektrisch vermogen</strong> is <strong>\(P = U \cdot I\)</strong>, en net als "
                   r"elk vermogen ook <strong>\(P = |\Delta E| / \Delta t\)</strong>. Een toestel op \(230\) V dat \(2{,}0\) A "
-                  r"trekt, heeft een vermogen van <strong>\(460\) W</strong>. Doen twee toestellen hetzelfde "
-                  "werk, dan is <strong>het zuinigste dat met het kleinste vermogen</strong>."),
+                  r"trekt, heeft een vermogen van <strong>\(460\) W</strong>. Staan twee toestellen even "
+                  r"lang aan en doen ze hetzelfde, zoals twee lampen die evenveel licht geven, dan is "
+                  "<strong>het zuinigste dat met het kleinste vermogen</strong>: het verliest minder energie als warmte."),
             ("p", "Het <strong>joule-effect</strong> is het <strong>opwarmen van een weerstand door de "
                   "stroom erdoor</strong>: de elektronen botsen op de deeltjes van de draad en geven "
                   "hun energie als warmte door. In een waterkoker is dat gewenst, in een kabel niet."),

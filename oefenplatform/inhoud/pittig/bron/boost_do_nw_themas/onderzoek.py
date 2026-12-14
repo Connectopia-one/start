@@ -281,7 +281,7 @@ VRAGEN = [
         "Herhaalbaarheid is een kern van wetenschap.",
     ),
     inv(
-        "Schrijf 0,000045 m als een getal maal 10⁻⁵. Welk getal komt er vooraan?",
+        "Vul aan met één getal: 0,000045 m = … · 10⁻⁵ m.",
         ["4,5", "4.5"],
         "0,000045 = 4,5 · 10⁻⁵.",
     ),

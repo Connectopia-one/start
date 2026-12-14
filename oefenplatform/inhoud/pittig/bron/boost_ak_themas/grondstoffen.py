@@ -3,7 +3,7 @@
 Eigen vragen strikt binnen ak_grondstoffen, met een zelfgetekende doorsnede
 van een landschap om op te klikken. ALG geldt voor doorstroom en dubbele
 finaliteit; DO_ALLEEN gaat over outsourcing en reconversie (enkel doorstroom)."""
-from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik
+from .vormen import J, F, mk, inv, tabel, keuze, volgorde, koppel, sorteer, sleep, open_, casus, klik, met_prent
 from .prent import Prent, BLAUW, GRIJS, DONKER, LICHTGROEN, ORANJE, GEEL
 
 L = Prent("landschap-energie", "Doorsnede van een landschap", "doorsnede met bergen en een stuwmeer, een groeve, een mijn met schacht, een fabriek aan een haven, windmolens in zee en zonnepanelen")
@@ -93,9 +93,9 @@ ALG = [
     volgorde("Rangschik hoe een mijnstreek ontstaat.",
              ["Men vindt een steenkoollaag in de ondergrond.", "Er worden schachten gegraven.", "Zware industrie vestigt zich vlak bij de mijn.", "Er komen woonwijken voor de arbeiders."],
              "Ontginning trekt industrie en bewoners aan."),
-    tabel("Lees de doorsnede van het landschap. Klopt dit?",
+    met_prent(U, tabel("Lees de doorsnede van het landschap. Klopt dit?",
           [("De groeve ligt hoger dan de steenkoollaag.", J), ("De windmolens staan op land.", F), ("De fabriek ligt aan het water.", J)],
-          "De windmolens staan in zee, de fabriek aan de haven."),
+          "De windmolens staan in zee, de fabriek aan de haven.")),
     klik("Klik op de energiebron die in België vooral op de Noordzee staat.", U, [Z["E"]],
          "Windmolenparken op zee: daar waait het harder en constanter."),
     mk("Waarom kiest een bedrijf voor dagbouw als de grondstof dicht bij het oppervlak zit?",

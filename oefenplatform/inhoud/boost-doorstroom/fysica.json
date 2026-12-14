@@ -347,7 +347,7 @@
             "een cilinder van \\(50\\) mL met streepjes per \\(0{,}5\\) mL"
           ],
           "antwoord": 0,
-          "uitleg": "Je hebt een cilinder nodig waar \\(0{,}8\\) L in past en die toch fijn genoeg afleest. De cilinders van \\(100\\) mL en \\(50\\) mL zijn te klein, en bij de cilinder van \\(5\\) L zijn de streepjes te grof.",
+          "uitleg": "\\(0{,}8\\) L is \\(800\\) mL. In de cilinders van \\(100\\) mL en \\(50\\) mL past dat niet. In de cilinder van \\(5\\) L past het wel, maar daar lees je maar af per \\(100\\) mL. In de cilinder van \\(1\\) L lees je af per \\(10\\) mL: dat is tien keer nauwkeuriger.",
           "afbeelding_url": "/beeldvragen/fysica-boost/drie-maatcilinders.svg"
         },
         {
@@ -411,6 +411,8 @@
           "antwoord": [
             "nauwkeurigheid",
             "de nauwkeurigheid",
+            "meetnauwkeurigheid",
+            "de meetnauwkeurigheid",
             "precisie"
           ],
           "uitleg": "De nauwkeurigheid. Daarnaast heeft een instrument ook een meetbereik: de grootste waarde die het kan meten."
@@ -4150,15 +4152,15 @@
         },
         {
           "type": "meerkeuze",
-          "vraag": "Twee toestellen doen hetzelfde werk, maar het ene heeft een kleiner vermogen. Wat geldt?",
+          "vraag": "Een ledlamp van \\(7\\) W en een gloeilamp van \\(60\\) W geven evenveel licht en branden allebei een uur. Wat geldt?",
           "opties": [
-            "het zuinigste toestel is dat met het kleinste vermogen",
-            "het toestel met het grootste vermogen is het zuinigst",
-            "het vermogen zegt niets over het verbruik",
-            "beide gebruiken evenveel energie per seconde"
+            "de ledlamp gebruikt minder energie",
+            "de gloeilamp gebruikt minder energie",
+            "ze gebruiken evenveel energie, want ze geven evenveel licht",
+            "het vermogen zegt niets over het verbruik"
           ],
           "antwoord": 0,
-          "uitleg": "Het vermogen is de energie per seconde. Doen twee toestellen hetzelfde werk, dan gebruikt dat met het kleinste vermogen minder energie."
+          "uitleg": "Energie is vermogen maal tijd. Een uur lang \\(7\\) W kost veel minder dan een uur lang \\(60\\) W. De gloeilamp zet het grootste deel van haar energie om in warmte in plaats van licht."
         },
         {
           "type": "waarofniet",

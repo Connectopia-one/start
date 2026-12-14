@@ -262,7 +262,7 @@ DEEL2 = [
             r"een cilinder van \(50\) mL met streepjes per \(0{,}5\) mL",
         ],
         antwoord=0,
-        uitleg=r"Je hebt een cilinder nodig waar \(0{,}8\) L in past en die toch fijn genoeg afleest. De cilinders van \(100\) mL en \(50\) mL zijn te klein, en bij de cilinder van \(5\) L zijn de streepjes te grof.",
+        uitleg=r"\(0{,}8\) L is \(800\) mL. In de cilinders van \(100\) mL en \(50\) mL past dat niet. In de cilinder van \(5\) L past het wel, maar daar lees je maar af per \(100\) mL. In de cilinder van \(1\) L lees je af per \(10\) mL: dat is tien keer nauwkeuriger.",
     ),
     dict(
         type="meerkeuze",
@@ -321,7 +321,7 @@ DEEL2 = [
     dict(
         type="invultekst",
         vraag="Hoe noemt men de eigenschap van een meetinstrument die zegt hoe fijn het kan aflezen?",
-        antwoord=["nauwkeurigheid", "de nauwkeurigheid", "precisie"],
+        antwoord=["nauwkeurigheid", "de nauwkeurigheid", "meetnauwkeurigheid", "de meetnauwkeurigheid", "precisie"],
         uitleg="De nauwkeurigheid. Daarnaast heeft een instrument ook een meetbereik: de grootste waarde die het kan meten.",
     ),
     dict(

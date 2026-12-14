@@ -137,14 +137,32 @@ p.tekst(600, 240, "steilheid = ?", 30, kleur=ROOD, vet=True)
 for x, y in ((180, 383), (260, 336), (340, 288), (420, 241), (500, 193), (580, 146)):
     p.cirkel(x, y, 8, "#ffffff", DONKER, 3)
 
-p = prent("drie-maatcilinders", "Drie maatcilinders van 10 mL, 100 mL en 1 L, en een kan met 0,8 L water dat je wil afmeten")
-maatbeker(p, 110, 420, 40, 120, 0, "10 mL")
-maatbeker(p, 270, 420, 70, 220, 0, "100 mL")
-maatbeker(p, 470, 420, 120, 340, 0, "1 L")
-p.pad("M 650 260 L 650 420 L 760 420 L 760 260 Z", LICHTBLAUW, DONKER, 4)
-p.pad("M 760 290 C 800 290, 800 380, 760 380", "none", DONKER, 6)
-p.tekst(705, 240, "0,8 L", 28, kleur=BLAUW, vet=True)
-p.tekst(330, 60, "Welke maatcilinder kies je?", 28, kleur=ROOD, vet=True)
+# Melding 14/12/2026: de oude tekening toonde andere cilinders dan de keuzes
+# (10 mL, 100 mL, 1 L met streepjes per 100 mL). Nu precies de vier cilinders
+# uit de keuzes, elk met hun inhoud en de afstand tussen twee streepjes.
+p = prent("drie-maatcilinders", "De vier maatcilinders uit de keuzes (1 L per 10 mL, 5 L per 100 mL, 100 mL per 1 mL, 50 mL per 0,5 mL) en een kan met 0,8 L water")
+
+
+def cilinder(p, x, b, h, streepjes, inhoud, per):
+    y = 400
+    p.pad(f"M {x-6} {y-h} L {x} {y-h+6} L {x} {y} L {x+b} {y} L {x+b} {y-h}", "none", DONKER, 4)
+    p.rect(x - 14, y, b + 28, 10, LICHTGRIJS, DONKER, 4, 3)
+    for i in range(1, streepjes):
+        yy = y - i * h / streepjes
+        p.lijn(x, yy, x + (b * 0.45 if i % 10 == 0 else b * 0.22), yy, DONKER, 2 if i % 10 == 0 else 1)
+    p.tekst(x + b / 2, y + 42, inhoud, 24, vet=True)
+    p.tekst(x + b / 2, y + 68, "streepjes per", 16)
+    p.tekst(x + b / 2, y + 88, per, 16, vet=True)
+
+
+cilinder(p, 70, 60, 250, 100, "1 L", "10 mL")
+cilinder(p, 210, 110, 330, 50, "5 L", "100 mL")
+cilinder(p, 400, 34, 140, 100, "100 mL", "1 mL")
+cilinder(p, 520, 30, 110, 100, "50 mL", "0,5 mL")
+p.pad("M 640 290 L 640 400 L 730 400 L 730 290 Z", LICHTBLAUW, DONKER, 4)
+p.pad("M 730 315 C 765 315, 765 375, 730 375", "none", DONKER, 6)
+p.tekst(685, 272, "0,8 L", 28, kleur=BLAUW, vet=True)
+p.tekst(400, 40, "Welke maatcilinder kies je?", 28, kleur=ROOD, vet=True)
 
 # --- beweging -------------------------------------------------------------------
 p = prent("atletiekpiste", "Een atletiekpiste van 400 m met een loper bij de start- en aankomstlijn")

@@ -288,7 +288,7 @@ DEEL2 = [
     ),
     dict(
         type="waarofniet",
-        vraag="Van twee toestellen die hetzelfde werk doen, is het toestel met het kleinste vermogen het zuinigst.",
+        vraag="Van twee lampen die even lang evenveel licht geven, is de lamp met het kleinste vermogen het zuinigst.",
         antwoord=True,
         uitleg=r"Minder vermogen voor dezelfde taak betekent minder energie per seconde. Een ledlamp geeft met \(7\) watt zo veel licht als een gloeilamp met \(60\) watt.",
     ),
