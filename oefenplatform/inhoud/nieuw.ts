@@ -47,6 +47,13 @@ export const updates: Update[] = [
     link: { tekst: "Volledige toegang vrijgeven", href: "/betalen" },
   },
   {
+    datum: "22 december 2026",
+    titel: "Graden Celsius typen mag nu op elke manier",
+    tekst:
+      "Wie bij een vraag in graden Celsius 40°C typte, zonder spatie, kreeg het fout gerekend. Nu tellen 40, 40°, 40 °C, 40°C en 40 graden Celsius allemaal als juist. En bij de rekenvraag over welke bewerking je eerst doet, legt de uitleg nu ook uit waarom 60 niet klopt en hoe je met haakjes wel eerst optelt.",
+    opVraag: true,
+  },
+  {
     datum: "14 december 2026",
     titel: "Duidelijkere tekeningen en vragen bij aardrijkskunde, fysica en natuurwetenschappen",
     tekst:

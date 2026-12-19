@@ -153,7 +153,7 @@ VRAGEN = [
          vraag=r"Bereken: \(12 + 3 \times 4\)",
          opties=[r"\(24\)", r"\(60\)", r"\(27\)", r"\(19\)"],
          antwoord=0, reken=12 + 3 * 4,
-         uitleg=r"Eerst vermenigvuldigen: \(3 \times 4 = 12\), en dan \(12 + 12 = 24\)."),
+         uitleg=r"Afspraak: maal en gedeeld door doe je altijd eerst, ook als de plus vooraan staat. Dus eerst \(3 \times 4 = 12\), en dan \(12 + 12 = 24\). Wil je toch eerst optellen, dan schrijf je haakjes: \((12 + 3) \times 4 = 60\)."),
     dict(type="waarofniet",
          vraag=r"Bij \(8 + 2 \times 5\) reken je eerst \(8 + 2\).",
          antwoord=False,

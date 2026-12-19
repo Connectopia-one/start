@@ -394,7 +394,13 @@ const GETALTEKENS: { teken: RegExp; soort: string }[] = [
     soort: "procent",
   },
   { teken: /^\s*(€|euro)\s*|\s*(€|euro)\s*$/, soort: "euro" },
-  { teken: /^\s*(°|graden|graad)\s*|\s*(°|graden|graad)\s*$/, soort: "graden" },
+  // "40°C", "40 °C" en "40 graden Celsius" zijn hetzelfde als 40 (melding
+  // 15 december 2026: "40°C" stond fout bij een vraag "in °C").
+  {
+    teken:
+      /^\s*(°\s*c|°|graden celsius|graden|graad)\s*|\s*(°\s*c|°|graden celsius|graden|graad)\s*$/,
+    soort: "graden",
+  },
 ];
 
 /**
