@@ -101,7 +101,7 @@ export default async function HomePage() {
       <Header naam={session?.profile?.full_name} rol={session?.profile?.role} />
       <main className="mx-auto w-full max-w-4xl flex-1 px-6 py-10">
         {bericht && <BerichtBalk bericht={bericht} />}
-        {/* Kerst- en nieuwjaarsactie (Kim, 22 december 2026): van 23 december
+        {/* Kerst- en nieuwjaarsactie (Kim, 22 december 2026): van 22 december
             tot en met 2 januari €40. Daarbuiten verdwijnt dit blokje vanzelf,
             zie lib/prijs.ts. */}
         {actieLoopt() && <KerstBanner ingelogd={!!session} />}

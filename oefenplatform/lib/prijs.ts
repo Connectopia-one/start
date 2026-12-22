@@ -4,7 +4,7 @@
 
   Gewone prijs: €50 per schooljaar, voor het hele gezin.
 
-  Kerst- en nieuwjaarsactie (Kim, 22 december 2026): van woensdag 23 december
+  Kerst- en nieuwjaarsactie (Kim, 22 december 2026): van dinsdag 22 december
   2026 tot en met zaterdag 2 januari 2027 kost een schooljaar €40. Daarvoor en
   daarna geldt vanzelf weer €50, zonder dat er iets opnieuw gezet moet worden.
   De datum telt in Belgische tijd (om middernacht).
@@ -25,7 +25,7 @@ import { schooljaarEindeLabel } from "@/lib/schooljaar";
 
 export const PRIJS_ACTIE_EUR = 40;
 export const PRIJS_STRAKS_EUR = 50;
-export const ACTIE_EERSTE_DAG = "2026-12-23";
+export const ACTIE_EERSTE_DAG = "2026-12-22";
 export const ACTIE_LAATSTE_DAG = "2027-01-02";
 
 /* De datum van vandaag in België, als jjjj-mm-dd. */
@@ -33,7 +33,7 @@ function vandaagInBelgie(): string {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Brussels" }).format(new Date());
 }
 
-/* Loopt de actie vandaag? Van 23 december 2026 tot en met 2 januari 2027. */
+/* Loopt de actie vandaag? Van 22 december 2026 tot en met 2 januari 2027. */
 export function actieLoopt(): boolean {
   const vandaag = vandaagInBelgie();
   return vandaag >= ACTIE_EERSTE_DAG && vandaag <= ACTIE_LAATSTE_DAG;
@@ -66,7 +66,7 @@ export function heeftVastePrijs(profile: { vaste_prijs_eur?: number | null } | n
 */
 export function tijdelijkePrijsUitleg(): string {
   return (
-    `Kerst- en nieuwjaarscadeau: van 23 december tot en met 2 januari betaal je €${PRIJS_ACTIE_EUR} in plaats van €${PRIJS_STRAKS_EUR} ` +
+    `Kerst- en nieuwjaarscadeau: nu tot en met 2 januari betaal je €${PRIJS_ACTIE_EUR} in plaats van €${PRIJS_STRAKS_EUR} ` +
     `voor een volledig schooljaar, voor het hele gezin. ` +
     `Wie nu betaalt, heeft toegang van nu tot en met ${schooljaarEindeLabel()}.`
   );

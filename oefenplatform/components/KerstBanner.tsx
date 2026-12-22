@@ -8,7 +8,7 @@ import { schooljaarEindeLabel } from "@/lib/schooljaar";
   Friday-banner en de post op sociale media: donkergroen vlak met zachte
   sneeuwstipjes, een paar sterretjes, een oranje lint en een strik.
   Staat er enkel zolang actieLoopt() in lib/prijs.ts waar is
-  (23 december 2026 tot en met 2 januari 2027).
+  (22 december 2026 tot en met 2 januari 2027).
 */
 
 const patroon = {
@@ -83,7 +83,7 @@ export function KerstBanner({ ingelogd }: { ingelogd: boolean }) {
       <div className="relative px-6 py-6 sm:pr-48">
         <p className="text-xs font-extrabold tracking-[0.2em] text-[#e9b77a]">KERST- EN NIEUWJAARSCADEAU</p>
         <p className="mt-1 font-display text-2xl font-semibold sm:text-3xl">
-          Van 23 december tot en met 2 januari:{" "}
+          Nu tot en met 2 januari:{" "}
           <span className="whitespace-nowrap">
             €{PRIJS_ACTIE_EUR}{" "}
             <span className="text-lg font-normal text-[#fbf6ea]/60 line-through">€{PRIJS_STRAKS_EUR}</span>
