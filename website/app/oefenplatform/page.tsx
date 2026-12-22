@@ -9,14 +9,14 @@ import {
 import { oefenplatform } from "@/content/oefenplatform";
 import { site } from "@/content/site";
 
-/* Elke tien minuten opnieuw opbouwen, zodat de prijs op zaterdag 28 november
-   vanzelf naar €50 springt (zie actieLoopt hieronder). */
+/* Elke tien minuten opnieuw opbouwen, zodat de actieprijs vanzelf begint en
+   stopt (zie actieLoopt hieronder). */
 export const revalidate = 600;
 
-/* Loopt de Black Friday-prijs nog? Tot en met de laatste dag, Belgische tijd. */
+/* Loopt de actieprijs vandaag? Van de eerste tot en met de laatste dag, Belgische tijd. */
 function actieLoopt() {
   const vandaag = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Brussels" }).format(new Date());
-  return vandaag <= oefenplatform.actieLaatsteDag;
+  return vandaag >= oefenplatform.actieEersteDag && vandaag <= oefenplatform.actieLaatsteDag;
 }
 
 export const metadata: Metadata = {

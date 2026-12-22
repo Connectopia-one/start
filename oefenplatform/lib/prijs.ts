@@ -2,31 +2,39 @@
   De prijs van het oefenplatform staat hier, en alleen hier.
   Pas je hem hier aan, dan verandert hij meteen op elke pagina en bij de betaling.
 
-  Black Friday (Kim, 24 november 2026): tot en met vrijdag 27 november 2026
-  kost een schooljaar nog €20. Vanaf zaterdag 28 november 2026 wordt het
-  vanzelf €50, zonder dat er iets opnieuw gezet moet worden. De datum telt in
-  Belgische tijd: om middernacht in de nacht van vrijdag op zaterdag.
+  Gewone prijs: €50 per schooljaar, voor het hele gezin.
 
-  PRIJS_ACTIE_EUR     = de oude, tijdelijke prijs (tot en met ACTIE_LAATSTE_DAG)
-  PRIJS_STRAKS_EUR    = de gewone prijs daarna
-  ACTIE_LAATSTE_DAG   = de laatste dag aan de oude prijs, als jjjj-mm-dd
+  Kerst- en nieuwjaarsactie (Kim, 22 december 2026): van woensdag 23 december
+  2026 tot en met zaterdag 2 januari 2027 kost een schooljaar €40. Daarvoor en
+  daarna geldt vanzelf weer €50, zonder dat er iets opnieuw gezet moet worden.
+  De datum telt in Belgische tijd (om middernacht).
+
+  (Eerder liep hier de Black Friday-actie, tot en met 27 november 2026 €20.)
+
+  PRIJS_ACTIE_EUR     = de actieprijs (van ACTIE_EERSTE_DAG tot en met ACTIE_LAATSTE_DAG)
+  PRIJS_STRAKS_EUR    = de gewone prijs
+  ACTIE_EERSTE_DAG    = de eerste dag aan de actieprijs, als jjjj-mm-dd
+  ACTIE_LAATSTE_DAG   = de laatste dag aan de actieprijs, als jjjj-mm-dd
 
   Wil je de actie langer laten lopen? Schuif dan ACTIE_LAATSTE_DAG op en pas de
-  datum in de teksten hieronder mee aan.
+  datum in de teksten hieronder mee aan. Houd ook website/content/oefenplatform.ts
+  gelijk.
 */
 
-export const PRIJS_ACTIE_EUR = 20;
+export const PRIJS_ACTIE_EUR = 40;
 export const PRIJS_STRAKS_EUR = 50;
-export const ACTIE_LAATSTE_DAG = "2026-11-27";
+export const ACTIE_EERSTE_DAG = "2026-12-23";
+export const ACTIE_LAATSTE_DAG = "2027-01-02";
 
 /* De datum van vandaag in België, als jjjj-mm-dd. */
 function vandaagInBelgie(): string {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Brussels" }).format(new Date());
 }
 
-/* Loopt de oude prijs nog? Tot en met vrijdag 27 november 2026. */
+/* Loopt de actie vandaag? Van 23 december 2026 tot en met 2 januari 2027. */
 export function actieLoopt(): boolean {
-  return vandaagInBelgie() <= ACTIE_LAATSTE_DAG;
+  const vandaag = vandaagInBelgie();
+  return vandaag >= ACTIE_EERSTE_DAG && vandaag <= ACTIE_LAATSTE_DAG;
 }
 
 /* Wat een gezin vandaag betaalt voor een volledig schooljaar. */
@@ -51,18 +59,18 @@ export function heeftVastePrijs(profile: { vaste_prijs_eur?: number | null } | n
 }
 
 /*
-  Het zinnetje dat bij de prijs hoort zolang de actie loopt. Vanaf zaterdag
+  Het zinnetje dat bij de prijs hoort zolang de actie loopt. Na de laatste dag
   verdwijnt het overal vanzelf.
 */
 export function tijdelijkePrijsUitleg(): string {
   return (
-    `Black Friday: nog tot vrijdag 27 november om 24u betaal je €${PRIJS_ACTIE_EUR} voor een volledig schooljaar, ` +
-    `voor het hele gezin. Vanaf zaterdag 28 november wordt dat €${PRIJS_STRAKS_EUR}. ` +
+    `Kerst- en nieuwjaarscadeau: van 23 december tot en met 2 januari betaal je €${PRIJS_ACTIE_EUR} in plaats van €${PRIJS_STRAKS_EUR} ` +
+    `voor een volledig schooljaar, voor het hele gezin. ` +
     `Wie nu betaalt, heeft toegang tot het einde van dit schooljaar.`
   );
 }
 
 /* Korte versie, voor waar weinig plaats is. */
 export function tijdelijkePrijsKort(): string {
-  return `Black Friday-prijs tot vrijdag 27 november 24u, daarna €${PRIJS_STRAKS_EUR}`;
+  return `kerstactie tot en met 2 januari, daarna €${PRIJS_STRAKS_EUR}`;
 }

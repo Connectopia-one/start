@@ -114,11 +114,7 @@ export const meetesten = {
   },
   prijzen: [
     {
-      titel: "Black Friday, tot vrijdag 27 november 24u",
-      tekst: "20 euro voor een volledig schooljaar toegang tot alles.",
-    },
-    {
-      titel: "Vanaf zaterdag 28 november",
+      titel: "Een volledig schooljaar",
       tekst: "50 euro per schooljaar per gezin, voor 1 tot 5 personen.",
     },
     {
