@@ -41,7 +41,7 @@ export const oefenplatform = {
   actieEersteDag: "2026-12-23",
   actieLaatsteDag: "2027-01-02",
   prijsUitlegActie:
-    "Kerst- en nieuwjaarscadeau: van 23 december tot en met 2 januari betaal je €40 in plaats van €50 voor een volledig schooljaar, voor het hele gezin, niet per kind. Wie nu betaalt, heeft toegang tot het einde van dit schooljaar.",
+    "Kerst- en nieuwjaarscadeau: van 23 december tot en met 2 januari betaal je €40 in plaats van €50 voor een volledig schooljaar, voor het hele gezin, niet per kind. Wie nu betaalt, heeft toegang van nu tot en met 31 augustus 2027.",
   prijsUitleg:
     "Dat is voor het hele gezin, niet per kind, voor een volledig schooljaar. Met die bijdrage houden we het platform up-to-date en bouwen we verder.",
 

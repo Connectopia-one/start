@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { PRIJS_ACTIE_EUR, PRIJS_STRAKS_EUR } from "@/lib/prijs";
+import { schooljaarEindeLabel } from "@/lib/schooljaar";
 
 /*
   De kerst- en nieuwjaarsbanner bovenaan de startpagina (Kim, 22 december
@@ -89,8 +90,9 @@ export function KerstBanner({ ingelogd }: { ingelogd: boolean }) {
           </span>
         </p>
         <p className="mt-2 max-w-[60ch] text-sm text-[#fbf6ea]/90">
-          Een volledig schooljaar voor het hele gezin, als cadeautje van ons. Wie nu betaalt, heeft
-          toegang tot het einde van dit schooljaar. Vanaf 3 januari kost het weer €{PRIJS_STRAKS_EUR}.
+          Toegang tot alles voor het hele gezin, van nu tot en met{" "}
+          <strong className="whitespace-nowrap">{schooljaarEindeLabel()}</strong>, als cadeautje van ons.
+          Vanaf 3 januari kost het weer €{PRIJS_STRAKS_EUR}.
         </p>
         <Link
           href={ingelogd ? "/betalen" : "/registreren"}

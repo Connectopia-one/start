@@ -43,7 +43,7 @@ export const updates: Update[] = [
     datum: "22 december 2026",
     titel: "Kerst- en nieuwjaarscadeau: van 23 december tot en met 2 januari €40",
     tekst:
-      "Als cadeautje voor de feestdagen kost een volledig schooljaar op het oefenplatform van woensdag 23 december tot en met zaterdag 2 januari €40 in plaats van €50, voor het hele gezin. Wie in die dagen betaalt, heeft toegang tot het einde van dit schooljaar. Had je als dank voor de enquête en een review een vaste prijs van €20? Die blijft gewoon.",
+      "Als cadeautje voor de feestdagen kost een volledig schooljaar op het oefenplatform van woensdag 23 december tot en met zaterdag 2 januari €40 in plaats van €50, voor het hele gezin. Wie in die dagen betaalt, heeft toegang tot alles van dan tot en met 31 augustus 2027. Had je als dank voor de enquête en een review een vaste prijs van €20? Die blijft gewoon.",
     link: { tekst: "Volledige toegang vrijgeven", href: "/betalen" },
   },
   {

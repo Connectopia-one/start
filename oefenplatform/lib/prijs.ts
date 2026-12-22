@@ -21,6 +21,8 @@
   gelijk.
 */
 
+import { schooljaarEindeLabel } from "@/lib/schooljaar";
+
 export const PRIJS_ACTIE_EUR = 40;
 export const PRIJS_STRAKS_EUR = 50;
 export const ACTIE_EERSTE_DAG = "2026-12-23";
@@ -66,7 +68,7 @@ export function tijdelijkePrijsUitleg(): string {
   return (
     `Kerst- en nieuwjaarscadeau: van 23 december tot en met 2 januari betaal je €${PRIJS_ACTIE_EUR} in plaats van €${PRIJS_STRAKS_EUR} ` +
     `voor een volledig schooljaar, voor het hele gezin. ` +
-    `Wie nu betaalt, heeft toegang tot het einde van dit schooljaar.`
+    `Wie nu betaalt, heeft toegang van nu tot en met ${schooljaarEindeLabel()}.`
   );
 }
 
