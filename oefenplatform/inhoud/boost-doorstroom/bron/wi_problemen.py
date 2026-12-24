@@ -97,7 +97,7 @@ DEEL1 = [
     ),
     dict(
         type="meerkeuze",
-        vraag="Je zoekt hoeveel verschillende broodjes je kan samenstellen en je schrijft eerst alle mogelijkheden onder elkaar. Welke heuristiek gebruik je?",
+        vraag="Je zoekt hoeveel verschillende broodjes je kan samenstellen met 3 soorten brood en 2 soorten beleg. Er zijn maar weinig combinaties. Welke heuristiek gebruik je het best?",
         opties=[
             "alle mogelijkheden opschrijven",
             "variabelen invoeren voor elk onderdeel",

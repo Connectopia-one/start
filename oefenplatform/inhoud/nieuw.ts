@@ -47,6 +47,13 @@ export const updates: Update[] = [
     link: { tekst: "Volledige toegang vrijgeven", href: "/betalen" },
   },
   {
+    datum: "24 december 2026",
+    titel: "Twee vragen duidelijker",
+    tekst:
+      "Bij geschiedenis (de prehistorie) staat nu juist: hoe kwamen de eerste mensachtigen aan voedsel. En bij wiskunde Boost verklapte de vraag over de broodjes het antwoord al. Die vraag is herschreven, zodat je zelf moet nadenken welke aanpak past.",
+    opVraag: true,
+  },
+  {
     datum: "22 december 2026",
     titel: "Graden Celsius typen mag nu op elke manier",
     tekst:
