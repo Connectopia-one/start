@@ -61,6 +61,10 @@ const NIVEAUS = {
   vijf: { titel: "Per vijf minuten", uitleg: "tien voor half vier", stap: 5 },
 };
 const UREN = ["twaalf","een","twee","drie","vier","vijf","zes","zeven","acht","negen","tien","elf","twaalf"];
+/* Vanuit Launchpad (1ste-2de leerjaar) of Ready (3de-4de) tonen we enkel de niveaus die daar passen: ?niveau=launchpad of ?niveau=ready (Kim, 27 december 2026). */
+let TOON = null;
+try { const n = new URLSearchParams(location.search).get("niveau"); TOON = ({ launchpad: ["uur", "half"], ready: ["half", "kwart", "vijf"] })[n] || null; } catch (e) {}
+const toonNiveaus = () => Object.entries(NIVEAUS).filter(([k]) => !TOON || TOON.includes(k));
 const RONDE = 8;
 const $app = document.getElementById("app");
 const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -120,7 +124,7 @@ function start() {
         <button data-m="zet" aria-pressed="false">Zet de wijzers</button>
       </div>
       <div class="label" style="margin-top:16px">Kies een niveau</div>
-      <div class="keuzes">${Object.entries(NIVEAUS).map(([k, v]) =>
+      <div class="keuzes">${toonNiveaus().map(([k, v]) =>
         `<button data-n="${k}"><b>${v.titel}</b><br><small class="zacht">${v.uitleg}</small></button>`).join("")}</div>
     </div>
     <footer>Een spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;

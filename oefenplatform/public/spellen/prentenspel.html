@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prentenspel</title>
+<!--
+  Prentenspel — een rustig spel van Connectopia voor Launchpad, het 1ste en
+  2de leerjaar (Kim, 27 december 2026).
+
+  Kinderen van zes, zeven jaar lezen nog weinig. Daarom: grote prenten, korte
+  zinnen en een stem die alles voorleest (de stem van het toestel zelf, zoals
+  de voorleesknop op het platform). Voorlezen staat standaard aan en kan uit.
+  Elk vak van Launchpad heeft zijn eigen spelletjes. ?niveau=<vak> opent
+  meteen bij dat vak (nederlands, wiskunde, wetenschap, aardrijkskunde,
+  geschiedenis).
+
+  Geen klok die meeloopt, geen punten, geen geluidjes. Fout is niet erg: je
+  probeert opnieuw en krijgt een tip. Er wordt niets bewaard, behalve of
+  voorlezen aan of uit staat.
+
+  De prenten zijn dezelfde als in de hoofdstukken van Launchpad en Ready
+  (public/examenvormen/launchpad en /ready). Verkeerslichten, tienvelden en
+  hartjes worden hier zelf getekend.
+-->
+<style>[hidden]{display:none!important}
+  :root { --bg:#fbf6ea; --kaart:#fffdf7; --ink:#2f3a2a; --zacht:#6b7363; --groen:#2f4a22;
+    --groen-licht:#e3ead9; --rand:#e4dcc8; --tip:#f3ecd8; --nog:#f1e6d0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; font-size:19px; line-height:1.55; }
+  main { max-width:900px; margin:0 auto; padding:20px 16px 40px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; color:var(--groen); }
+  h2 { font-size:1.15rem; margin:0 0 8px; color:var(--groen); }
+  p { margin:0 0 10px; }
+  .zacht { color:var(--zacht); }
+  .rij { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  .tussen { justify-content:space-between; }
+  button { font:inherit; color:var(--ink); background:var(--kaart); border:2px solid var(--rand);
+    border-radius:16px; padding:10px 18px; cursor:pointer; }
+  button:hover { border-color:var(--groen); }
+  button:focus-visible { outline:3px solid var(--groen); outline-offset:2px; }
+  button.hoofd { background:var(--groen); color:#fff; border-color:var(--groen); font-weight:700; }
+  button:disabled { opacity:.35; cursor:default; }
+  button.goed { background:var(--groen-licht); border-color:#a9bf92; opacity:1; }
+  button.nog { background:var(--nog); }
+  .blok { background:var(--kaart); border:1px solid var(--rand); border-radius:20px; padding:18px; margin-top:16px; }
+  .teller { font-size:.9rem; color:var(--zacht); }
+  .vraag { font-size:1.35rem; font-weight:700; text-align:center; margin:2px 0 12px; }
+  .bericht { margin-top:14px; padding:12px 16px; border-radius:14px; background:var(--tip); text-align:center; }
+  .bericht:empty { display:none; }
+  footer { margin-top:28px; font-size:.85rem; color:var(--zacht); }
+
+  .vakken { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr)); gap:12px; }
+  .vakken button { text-align:left; padding:16px 18px; }
+  .vakken .ic { font-size:2rem; display:block; line-height:1.2; }
+  .spelletjes { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr)); gap:12px; }
+  .spelletjes button { text-align:left; }
+  .spelletjes small { display:block; color:var(--zacht); font-size:.85rem; margin-top:2px; }
+
+  .luister { font-size:1rem; padding:8px 14px; border-radius:999px; }
+  .prent { display:block; margin:0 auto; max-width:min(320px,80vw); max-height:300px; width:auto; height:auto; border-radius:16px; }
+  .prentkeuzes { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .prentkeuzes button { padding:8px; display:flex; align-items:center; justify-content:center; min-height:150px; }
+  .prentkeuzes img { max-width:100%; max-height:190px; border-radius:12px; }
+  .groot { display:grid; grid-template-columns:repeat(auto-fit,minmax(110px,1fr)); gap:12px; max-width:560px; margin:0 auto; }
+  .groot button { font-size:1.6rem; font-weight:800; padding:16px 10px; }
+  .bakken { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr)); gap:12px; }
+  .bakken button { padding:12px; font-weight:700; text-align:center; }
+  .bakken .ic { font-size:2rem; display:block; }
+  .woord { text-align:center; font-size:2.6rem; font-weight:800; letter-spacing:.06em; color:var(--groen); margin:6px 0 12px; }
+  .vakjes { display:flex; justify-content:center; gap:8px; margin:14px 0; }
+  .vakje { min-width:62px; height:68px; border:3px dashed var(--rand); border-radius:14px; display:flex; align-items:center; justify-content:center;
+    font-size:2rem; font-weight:800; color:var(--groen); background:#fff; }
+  .vakje.vol { border-style:solid; border-color:#a9bf92; background:var(--groen-licht); }
+  .tegels { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; }
+  .tegels button { min-width:66px; font-size:1.8rem; font-weight:800; padding:8px 14px; }
+  .reeks { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr)); gap:10px; }
+  .reeks button { padding:8px; position:relative; }
+  .reeks img { width:100%; max-height:150px; object-fit:contain; border-radius:10px; }
+  .reeks .nr { position:absolute; top:6px; left:6px; background:var(--groen); color:#fff; border-radius:999px;
+    width:34px; height:34px; display:flex; align-items:center; justify-content:center; font-weight:800; }
+  .reeks small { display:block; font-size:.85rem; }
+  .tekening { display:block; margin:0 auto; max-width:100%; height:auto; }
+  .telveld { display:flex; flex-wrap:wrap; justify-content:center; gap:14px; max-width:620px; margin:0 auto; }
+  .telveld .groepje { display:flex; gap:4px; padding:6px; border:1px solid var(--rand); border-radius:12px; background:#fff; }
+  .telveld img { width:64px; height:64px; object-fit:contain; }
+  @media (max-width:520px) { .prentkeuzes button { min-height:110px; } .telveld img { width:36px; height:36px; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+{
+const RONDE = 8;
+const LP = "/examenvormen/launchpad/", RD = "/examenvormen/ready/";
+const $app = document.getElementById("app");
+const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const kies = a => a[Math.floor(Math.random() * a.length)];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const img = (src, alt = "") => `<img src="${src}" alt="${esc(alt)}" loading="lazy">`;
+
+/* ---------- voorlezen ---------- */
+let voorlezen = true;
+try { voorlezen = localStorage.getItem("prentenspel-voorlezen") !== "uit"; } catch (e) {}
+const kanSpreken = "speechSynthesis" in window;
+function kiesStem() {
+  const nl = speechSynthesis.getVoices().filter(s => s.lang.toLowerCase().startsWith("nl"));
+  return nl.find(s => s.name === "Google Nederlands") || nl.find(s => /natural/i.test(s.name)) || nl.find(s => s.lang.toLowerCase() === "nl-be") || nl[0] || null;
+}
+if (kanSpreken) speechSynthesis.getVoices();
+function spreek(tekst, ookAlsUit) {
+  if (!kanSpreken || (!voorlezen && !ookAlsUit)) return;
+  speechSynthesis.cancel();
+  const z = new SpeechSynthesisUtterance(tekst);
+  const stem = kiesStem();
+  if (stem) z.voice = stem;
+  z.lang = stem ? stem.lang : "nl-BE";
+  z.rate = 0.85;
+  speechSynthesis.speak(z);
+}
+function voorleesKnop() {
+  if (!kanSpreken) return "";
+  return `<button class="luister" id="vl" aria-pressed="${voorlezen}">${voorlezen ? "🔊 Voorlezen staat aan" : "🔇 Voorlezen staat uit"}</button>`;
+}
+function koppelVoorlees() {
+  const b = document.getElementById("vl");
+  if (!b) return;
+  b.onclick = () => {
+    voorlezen = !voorlezen;
+    try { localStorage.setItem("prentenspel-voorlezen", voorlezen ? "aan" : "uit"); } catch (e) {}
+    if (!voorlezen && kanSpreken) speechSynthesis.cancel();
+    b.textContent = voorlezen ? "🔊 Voorlezen staat aan" : "🔇 Voorlezen staat uit";
+    b.setAttribute("aria-pressed", voorlezen);
+  };
+}
+
+/* ---------- woorden met prent (Nederlands) ----------
+   [woord, klanken, prent]. De klanken zijn zoals in de klas: m-ui-s, b-oo-m.
+   Enkel klankzuivere woorden voor het bouwen. */
+const WOORDEN = [
+  ["kat", ["k","a","t"], LP + "klank-kat.webp"],
+  ["vis", ["v","i","s"], LP + "klank-vis.webp"],
+  ["pop", ["p","o","p"], LP + "klank-pop.webp"],
+  ["mes", ["m","e","s"], LP + "klank-mes.webp"],
+  ["tak", ["t","a","k"], LP + "klank-tak.webp"],
+  ["zon", ["z","o","n"], LP + "klank-zon.webp"],
+  ["muis", ["m","ui","s"], LP + "klank-muis.webp"],
+  ["boom", ["b","oo","m"], LP + "klank-boom.webp"],
+  ["bal", ["b","a","l"], LP + "lezen-bal.webp"],
+  ["huis", ["h","ui","s"], LP + "lezen-huis.webp"],
+  ["koe", ["k","oe"], LP + "lezen-koe.webp"],
+  ["trein", ["t","r","ei","n"], LP + "lezen-trein.webp"],
+  ["hond", ["h","o","n","d"], LP + "zin-hond-blaft.webp"],
+  ["ring", ["r","i","ng"], LP + "spel-ring.webp"],
+  ["kip", ["k","i","p"], LP + "dieren-kip-kuikens.webp"],
+  ["hand", ["h","a","n","d"], LP + "lichaam-hand.webp"],
+  ["oog", ["oo","g"], LP + "lichaam-oog.webp"],
+  ["glas", ["g","l","a","s"], LP + "vormen-glas.webp"],
+  ["deur", ["d","eu","r"], LP + "vormen-deur.webp"],
+  ["boek", ["b","oe","k"], LP + "vormen-boek.webp"],
+  ["kaars", ["k","aa","r","s"], LP + "vroeger-kaars.webp"],
+  ["taart", ["t","aa","r","t"], LP + "vroeger-taart.webp"],
+  ["klok", ["k","l","o","k"], LP + "vormen-klok.webp"],
+  ["bed", ["b","e","d"], RD + "fr-bed.webp"],
+  ["lamp", ["l","a","m","p"], RD + "fr-lamp.webp"],
+  ["gom", ["g","o","m"], RD + "fr-gom.webp"],
+  ["vork", ["v","o","r","k"], RD + "fr-vork.webp"],
+  ["stoel", ["s","t","oe","l"], RD + "fr-stoel.webp"],
+  ["raam", ["r","aa","m"], RD + "fr-raam.webp"],
+  ["spin", ["s","p","i","n"], RD + "planten-spin.webp"],
+  ["bank", ["b","a","n","k"], RD + "lezen-bank.webp"],
+];
+const ALLE_KLANKEN = ["a","b","d","e","f","g","h","i","j","k","l","m","n","o","p","r","s","t","u","v","w","z","aa","ee","oo","uu","oe","ui","ei","ij","eu","ou","au","ng"];
+const lw = w => (["kat","pop","tak","zon","muis","koe","trein","hond","ring","kip","hand","deur","kaars","taart","klok","lamp","gom","vork","stoel","spin","bank"].includes(w) ? "de " : "het ") + w;
+
+/* ---------- prenten om te sorteren ---------- */
+const DIER = { id: "dier", naam: "Een dier", ic: "🐾" }, PLANT = { id: "plant", naam: "Een plant", ic: "🌱" };
+const LENTE = { id: "lente", naam: "Lente", ic: "🌸" }, ZOMER = { id: "zomer", naam: "Zomer", ic: "☀️" },
+      HERFST = { id: "herfst", naam: "Herfst", ic: "🍂" }, WINTER = { id: "winter", naam: "Winter", ic: "❄️" };
+const VROEGER = { id: "vroeger", naam: "Vroeger", ic: "🕯️" }, NU = { id: "nu", naam: "Nu", ic: "📱" };
+
+/* ---------- vakken en hun spelletjes ---------- */
+const VAKKEN = {
+  nederlands: { titel: "Nederlands", ic: "📖", spelletjes: [
+    { id: "luister", type: "luister", titel: "Luister en kies", uitleg: "Je hoort een woord. Tik op de juiste prent." },
+    { id: "klank", type: "beginklank", titel: "Waarmee begint het?", uitleg: "Welke klank hoor je eerst?" },
+    { id: "bouw", type: "bouw", titel: "Woordbouwer", uitleg: "Leg de letters in de juiste volgorde." },
+    { id: "lees", type: "lees", titel: "Lees en kies", uitleg: "Lees het woord en tik op de prent." },
+  ]},
+  wiskunde: { titel: "Wiskunde", ic: "🔢", spelletjes: [
+    { id: "tel10", type: "tellen", max: 10, titel: "Tellen tot 10", uitleg: "Hoeveel zie je?" },
+    { id: "tel20", type: "tellen", max: 20, titel: "Tellen tot 20", uitleg: "Tel per groepje van vijf." },
+    { id: "harten", type: "harten", titel: "Verliefde harten", uitleg: "Welk getal maakt samen 10?" },
+    { id: "plus10", type: "rekenen", max: 10, titel: "Plus en min tot 10", uitleg: "Met stippen in een tienveld." },
+    { id: "plus20", type: "rekenen", max: 20, titel: "Plus en min tot 20", uitleg: "Met twee tienvelden." },
+    { id: "klok", type: "link", href: "/extras/klokkijken", titel: "Klokkijken", uitleg: "Hele en halve uren. Opent een ander spel." },
+    { id: "winkel", type: "link", href: "/extras/winkeltje", titel: "Winkeltje", uitleg: "Betalen met hele euro's. Opent een ander spel." },
+  ]},
+  wetenschap: { titel: "Wetenschap en techniek", ic: "🌻", spelletjes: [
+    { id: "dierplant", type: "sorteer", titel: "Dier of plant?", uitleg: "Leg elke prent in de juiste bak.", vraag: "Is dit een dier of een plant?", bakken: [DIER, PLANT], prenten: [
+      [LP + "dieren-egel.webp", "dier", "Een egel is een dier."],
+      [LP + "dieren-kikker.webp", "dier", "Een kikker is een dier."],
+      [LP + "klank-kat.webp", "dier", "Een kat is een dier."],
+      [LP + "klank-muis.webp", "dier", "Een muis is een dier."],
+      [LP + "klank-vis.webp", "dier", "Een vis is een dier."],
+      [LP + "zin-vogel.webp", "dier", "Een vogel is een dier."],
+      [LP + "lezen-koe.webp", "dier", "Een koe is een dier."],
+      [RD + "planten-spin.webp", "dier", "Een spin is een dier."],
+      [RD + "planten-insect.webp", "dier", "Een lieveheersbeestje is een dier, een insect."],
+      [LP + "dieren-zonnebloem.webp", "plant", "Een zonnebloem is een plant."],
+      [LP + "klank-boom.webp", "plant", "Een boom is een plant."],
+      [LP + "klank-tak.webp", "plant", "Een tak met blaadjes komt van een plant."],
+      [RD + "natuur-lente.webp", "plant", "Een bloeiende boom is een plant."],
+    ]},
+    { id: "seizoen", type: "sorteer", titel: "Welk seizoen?", uitleg: "Lente, zomer, herfst of winter?", vraag: "Bij welk seizoen hoort deze prent?", bakken: [LENTE, ZOMER, HERFST, WINTER], prenten: [
+      [LP + "seizoen-lente.webp", "lente", "De boom bloeit: het is lente."],
+      [RD + "natuur-lente.webp", "lente", "Bloesems aan de boom: lente."],
+      [LP + "samen-paaseieren.webp", "lente", "Pasen is in de lente."],
+      [LP + "seizoen-zomer.webp", "zomer", "Zon, zee en zonnecrème: zomer."],
+      [LP + "spel-ijsje.webp", "zomer", "Een ijsje eet je vooral in de zomer."],
+      [LP + "klank-zon.webp", "zomer", "Veel zon en warm: zomer."],
+      [LP + "seizoen-herfst.webp", "herfst", "Gele en oranje bladeren vallen: herfst."],
+      [RD + "natuur-herfst.webp", "herfst", "De bladeren vallen: herfst."],
+      [LP + "seizoen-egel.webp", "herfst", "Een egel tussen de gevallen bladeren: herfst."],
+      [LP + "seizoen-sneeuw.webp", "winter", "Sneeuw en een sneeuwman: winter."],
+      [RD + "natuur-winter.webp", "winter", "Een kale boom in de sneeuw: winter."],
+      [LP + "samen-kerstboom.webp", "winter", "Kerstmis is in de winter."],
+    ]},
+    { id: "gezond", type: "kiesprent", titel: "Gezond leven", uitleg: "Wat doe je om gezond te blijven?", vragen: [
+      ["Waarmee poets je je tanden?", LP + "lichaam-tanden.webp", [LP + "lichaam-handen.webp", LP + "lichaam-slapen.webp"], "Twee keer per dag tanden poetsen."],
+      ["Wat doe je voor je gaat eten?", LP + "lichaam-handen.webp", [LP + "lichaam-tanden.webp", LP + "lichaam-fietshelm.webp"], "Handen wassen met water en zeep."],
+      ["Wat is gezond om te eten?", LP + "lichaam-groenten.webp", [LP + "vroeger-taart.webp", LP + "spel-ijsje.webp"], "Groenten zijn gezond. Taart en ijs zijn lekker, maar niet elke dag."],
+      ["Wat doe je 's avonds om uit te rusten?", LP + "lichaam-slapen.webp", [LP + "lichaam-groenten.webp", LP + "verkeer-fietser.webp"], "Slapen: je lichaam rust en groeit."],
+      ["Waarmee zie je?", LP + "lichaam-oog.webp", [LP + "lichaam-hand.webp", LP + "klank-boom.webp"], "Met je ogen zie je."],
+    ]},
+  ]},
+  aardrijkskunde: { titel: "Aardrijkskunde", ic: "🚦", spelletjes: [
+    { id: "lichten", type: "lichten", titel: "Het verkeerslicht", uitleg: "Wat doe je bij rood, oranje of groen?" },
+    { id: "veilig", type: "kiesprent", titel: "Veilig op weg", uitleg: "Kies wat je doet om veilig te zijn.", vragen: [
+      ["Waar steek je over?", LP + "verkeer-zebrapad.webp", [LP + "seizoen-regen.webp", LP + "verkeer-schoolbus.webp"], "Je steekt over op het zebrapad."],
+      ["Wat trek je aan zodat auto's je goed zien?", LP + "verkeer-fluohesje.webp", [LP + "seizoen-zomer.webp", LP + "seizoen-plas.webp"], "Een fluohesje zie je van ver, ook in het donker."],
+      ["Wat zet je op als je fietst?", LP + "verkeer-fietser.webp", [LP + "verkeer-school.webp", LP + "verkeer-hand.webp"], "Een fietshelm beschermt je hoofd."],
+      ["Hoe steek je samen met een grote mens over?", LP + "verkeer-hand.webp", [LP + "verkeer-school.webp", LP + "verkeer-fietser.webp"], "Je geeft een hand en steekt samen over."],
+      ["Wanneer mag je oversteken?", LP + "verkeer-licht-groen.webp", [LP + "verkeer-schoolbus.webp", LP + "verkeer-fluohesje.webp"], "Bij het groene mannetje. Kijk toch eerst goed."],
+      ["Waarmee gaan sommige kinderen naar school?", LP + "verkeer-schoolbus.webp", [LP + "klank-boom.webp", LP + "vormen-dobbelsteen.webp"], "Met de schoolbus."],
+    ]},
+  ]},
+  geschiedenis: { titel: "Geschiedenis", ic: "🕰️", spelletjes: [
+    { id: "vroegernu", type: "sorteer", titel: "Vroeger of nu?", uitleg: "Was het er vroeger al, of is het van nu?", vraag: "Is dit van vroeger of van nu?", bakken: [VROEGER, NU], prenten: [
+      [LP + "vroeger-grot.webp", "vroeger", "Heel lang geleden tekenden mensen dieren op de muren van een grot."],
+      [LP + "vroeger-kaars.webp", "vroeger", "Voor er lampen waren, gaf een kaars licht."],
+      [RD + "vroeger-vuistbijl.webp", "vroeger", "Een vuistbijl van steen is van heel lang geleden."],
+      [RD + "vroeger-schild.webp", "vroeger", "Ridders met een helm en een schild: dat is lang geleden."],
+      [LP + "vroeger-gsm.webp", "nu", "Een gsm is van nu. Opa en oma hadden er als kind geen."],
+      [LP + "lezen-trein.webp", "nu", "Zo'n snelle trein is van nu."],
+      [RD + "fr-lamp.webp", "nu", "Een lamp op elektriciteit is van nu."],
+      [RD + "techniek-stopcontact.webp", "nu", "Een stopcontact voor elektriciteit is van nu."],
+    ]},
+    { id: "dag", type: "volgorde", titel: "Wat komt eerst?", uitleg: "Leg de prenten in de juiste volgorde.", reeksen: [
+      { vraag: "Mijn dag. Tik op wat eerst komt.", stappen: [
+        [RD + "fr-opstaan.webp", "opstaan"], [RD + "fr-ontbijt.webp", "ontbijten"], [LP + "verkeer-school.webp", "naar school"], [LP + "lichaam-slapen.webp", "slapen"] ] },
+      { vraag: "De seizoenen. Begin bij de lente.", stappen: [
+        [LP + "seizoen-lente.webp", "lente"], [LP + "seizoen-zomer.webp", "zomer"], [LP + "seizoen-herfst.webp", "herfst"], [LP + "seizoen-sneeuw.webp", "winter"] ] },
+      { vraag: "Van kikkervisje tot kikker. Wat komt eerst?", stappen: [
+        [LP + "dieren-kikkervisje.webp", "kikkervisje"], [LP + "dieren-kikker.webp", "kikker"] ] },
+      { vraag: "Eerst licht van vroeger, dan licht van nu.", stappen: [
+        [LP + "vroeger-kaars.webp", "kaars"], [RD + "fr-lamp.webp", "lamp"] ] },
+    ]},
+  ]},
+};
+
+/* ---------- tekeningen ---------- */
+function tienvelden(delen) {
+  /* delen: [[aantal, kleur], ...] samen in tienvelden van 10 */
+  const bollen = [];
+  delen.forEach(([n, k]) => { for (let i = 0; i < n; i++) bollen.push(k); });
+  const velden = Math.max(1, Math.ceil(bollen.length / 10));
+  let s = `<svg class="tekening" viewBox="0 0 ${velden * 262} 110" style="width:${velden * 262}px" role="img" aria-label="Stippen in een tienveld">`;
+  for (let v = 0; v < velden; v++) {
+    const stuk = bollen.slice(v * 10, v * 10 + 10);
+    let g = `<g transform="translate(${v * 262},0)"><rect x="2" y="2" width="246" height="104" rx="10" fill="#fff" stroke="#2f4a22" stroke-width="3"/>`;
+    for (let i = 1; i < 5; i++) g += `<line x1="${2 + i * 49.2}" y1="2" x2="${2 + i * 49.2}" y2="106" stroke="#2f4a22" stroke-width="1.5"/>`;
+    g += `<line x1="2" y1="54" x2="248" y2="54" stroke="#2f4a22" stroke-width="1.5"/>`;
+    stuk.forEach((k, i) => {
+      const r = Math.floor(i / 5), c = i % 5;
+      g += k === "weg"
+        ? `<circle cx="${26.6 + c * 49.2}" cy="${28 + r * 52}" r="16" fill="none" stroke="#c17f2b" stroke-width="3"/><line x1="${12 + c * 49.2}" y1="${14 + r * 52}" x2="${41 + c * 49.2}" y2="${42 + r * 52}" stroke="#6b7363" stroke-width="4" stroke-linecap="round"/>`
+        : `<circle cx="${26.6 + c * 49.2}" cy="${28 + r * 52}" r="17" fill="${k}"/>`;
+    });
+    s += g + "</g>";
+  }
+  return s + "</svg>";
+}
+function hartjes(a) {
+  const hart = (x, t) => `<path transform="translate(${x},0)" d="M75 135 C20 95 0 70 0 42 C0 18 18 0 40 0 C56 0 68 9 75 22 C82 9 94 0 110 0 C132 0 150 18 150 42 C150 70 130 95 75 135Z" fill="#f6d9d2" stroke="#b5533c" stroke-width="4"/>
+    <text x="${x + 75}" y="68" text-anchor="middle" font-size="46" font-weight="800" fill="#2f3a2a" font-family="Nunito, sans-serif">${t}</text>`;
+  return `<svg class="tekening" viewBox="0 0 330 140" style="width:330px" role="img" aria-label="Twee hartjes: ${a} en een vraagteken">${hart(5, a)}${hart(175, "?")}</svg>`;
+}
+function verkeerslicht(soort, kleur) {
+  if (soort === "auto") {
+    const k = { rood: ["#d43c2f", "#4a4a4a", "#4a4a4a"], oranje: ["#4a4a4a", "#f0a020", "#4a4a4a"], groen: ["#4a4a4a", "#4a4a4a", "#3aa84a"] }[kleur];
+    return `<svg class="tekening" viewBox="0 0 120 300" style="width:120px" role="img" aria-label="Een verkeerslicht voor auto's">
+      <rect x="45" y="230" width="30" height="70" fill="#6b7363"/><rect x="10" y="5" width="100" height="230" rx="18" fill="#2f3a2a"/>
+      <circle cx="60" cy="50" r="30" fill="${k[0]}"/><circle cx="60" cy="120" r="30" fill="${k[1]}"/><circle cx="60" cy="190" r="30" fill="${k[2]}"/></svg>`;
+  }
+  const rood = kleur === "rood";
+  const mannetje = (cx, cy, kl, staat) => staat
+    ? `<g fill="${kl}"><circle cx="${cx}" cy="${cy - 22}" r="8"/><rect x="${cx - 9}" y="${cy - 12}" width="18" height="26" rx="5"/><rect x="${cx - 8}" y="${cy + 12}" width="6" height="18"/><rect x="${cx + 2}" y="${cy + 12}" width="6" height="18"/></g>`
+    : `<g fill="${kl}"><circle cx="${cx + 3}" cy="${cy - 22}" r="8"/><path d="M${cx - 6} ${cy - 12} l14 0 l4 24 l-6 0 l-3 -12 l-4 14 l8 16 l-7 2 l-9 -16 l-4 16 l-7 -2 l6 -22z"/></g>`;
+  return `<svg class="tekening" viewBox="0 0 120 240" style="width:120px" role="img" aria-label="Een verkeerslicht voor voetgangers">
+    <rect x="45" y="170" width="30" height="70" fill="#6b7363"/><rect x="10" y="5" width="100" height="170" rx="16" fill="#2f3a2a"/>
+    <rect x="22" y="15" width="76" height="70" rx="10" fill="#3a3a3a"/><rect x="22" y="95" width="76" height="70" rx="10" fill="#3a3a3a"/>
+    ${mannetje(60, 55, rood ? "#e0473a" : "#555", true)}${mannetje(60, 135, rood ? "#555" : "#4bc25a", false)}</svg>`;
+}
+
+/* ---------- start: kies een vak ---------- */
+function startScherm() {
+  $app.innerHTML = `
+    <div class="rij tussen"><h1>Prentenspel</h1>${voorleesKnop()}</div>
+    <p class="zacht">Voor het 1ste en 2de leerjaar. Kies een vak. Neem je tijd: er loopt geen klok.</p>
+    <div class="vakken" style="margin-top:14px">${Object.entries(VAKKEN).map(([k, v]) =>
+      `<button data-v="${k}"><span class="ic" aria-hidden="true">${v.ic}</span><b>${v.titel}</b><br><small class="zacht">${v.spelletjes.length} spelletjes</small></button>`).join("")}</div>
+    <footer>Een rustig spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;
+  koppelVoorlees();
+  $app.querySelectorAll("[data-v]").forEach(b => b.onclick = () => vakScherm(b.dataset.v));
+}
+
+function vakScherm(vak) {
+  const v = VAKKEN[vak];
+  $app.innerHTML = `
+    <div class="rij tussen"><h1>${v.ic} ${v.titel}</h1><div class="rij">${voorleesKnop()}<button data-terug>Ander vak</button></div></div>
+    <p class="zacht">Kies een spelletje.</p>
+    <div class="spelletjes" style="margin-top:14px">${v.spelletjes.map((s, i) =>
+      `<button data-s="${i}"><b>${s.titel}</b><small>${s.uitleg}</small></button>`).join("")}</div>`;
+  koppelVoorlees();
+  $app.querySelector("[data-terug]").onclick = startScherm;
+  $app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => {
+    const s = v.spelletjes[+b.dataset.s];
+    if (s.type === "link") { (window.top || window).location.href = s.href + "?niveau=launchpad"; return; }
+    speel(vak, s);
+  });
+  spreek(`${v.titel}. Kies een spelletje.`);
+}
+
+/* ---------- een ronde ---------- */
+function speel(vak, spel) {
+  const opgaven = maakOpgaven(spel);
+  let nr = 0;
+  function kop(vraag) {
+    return `<div class="rij tussen"><div><h1>${spel.titel}</h1><div class="teller">${VAKKEN[vak].titel} · ${nr} van ${opgaven.length}</div></div>
+      <div class="rij">${voorleesKnop()}<button data-terug>Stoppen</button></div></div>`;
+  }
+  function volgende() {
+    nr++;
+    if (nr > opgaven.length) return klaar();
+    const o = opgaven[nr - 1];
+    $app.innerHTML = kop() + `<div class="blok">
+      <div class="rij" style="justify-content:center;margin-bottom:6px"><p class="vraag" style="margin:0">${o.vraag}</p>
+      ${kanSpreken ? `<button class="luister" id="nogeens" aria-label="Lees de vraag nog eens voor">🔊</button>` : ""}</div>
+      <div id="inhoud">${o.html}</div>
+      <div class="bericht" id="ber" aria-live="polite"></div>
+      <div class="rij" style="justify-content:flex-end;margin-top:12px"><button class="hoofd" id="vg" hidden>Volgende</button></div></div>`;
+    koppelVoorlees();
+    $app.querySelector("[data-terug]").onclick = () => vakScherm(vak);
+    const nog = document.getElementById("nogeens");
+    if (nog) nog.onclick = () => spreek(o.spraak || o.vraag, true);
+    spreek(o.spraak || o.vraag);
+    o.koppel({
+      goed(tekst) {
+        const ber = document.getElementById("ber");
+        ber.textContent = "Goed zo! " + (tekst || "");
+        spreek("Goed zo! " + (tekst || ""));
+        const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+      },
+      nog(tekst) {
+        const ber = document.getElementById("ber");
+        ber.textContent = tekst || "Nog niet. Probeer nog eens.";
+        spreek(tekst || "Nog niet. Probeer nog eens.");
+      },
+    });
+  }
+  function klaar() {
+    $app.innerHTML = `<div class="rij tussen"><h1>Klaar!</h1>${voorleesKnop()}</div>
+      <div class="blok"><p>Je hebt ${opgaven.length} opdrachten gedaan. Goed bezig!</p>
+      <div class="rij"><button class="hoofd" id="nog">Nog een rondje</button><button id="ander">Ander spelletje</button></div></div>`;
+    koppelVoorlees();
+    spreek(`Klaar! Je hebt ${opgaven.length} opdrachten gedaan. Goed bezig!`);
+    document.getElementById("nog").onclick = () => speel(vak, spel);
+    document.getElementById("ander").onclick = () => vakScherm(vak);
+  }
+  volgende();
+}
+
+/* Knoppen met één juist antwoord. Fout: knop wordt zacht en gaat uit. */
+function keuzeKoppel(juistIndex, goedTekst, tip) {
+  return (r) => {
+    document.querySelectorAll("[data-k]").forEach(b => b.onclick = () => {
+      if (+b.dataset.k === juistIndex) {
+        document.querySelectorAll("[data-k]").forEach(x => { x.disabled = x !== b; });
+        b.classList.add("goed");
+        r.goed(goedTekst);
+      } else {
+        b.classList.add("nog"); b.disabled = true;
+        r.nog(tip);
+      }
+    });
+  };
+}
+
+function maakOpgaven(spel) {
+  const uit = [];
+  const t = spel.type;
+  if (t === "luister" || t === "lees") {
+    for (const w of schud(WOORDEN).slice(0, RONDE)) {
+      const anders = schud(WOORDEN.filter(x => x !== w && x[1][0] !== w[1][0])).slice(0, 2);
+      const opties = schud([w, ...anders]);
+      const j = opties.indexOf(w);
+      uit.push({
+        vraag: t === "luister" ? "Luister goed. Tik op de juiste prent." : "Lees het woord. Tik op de juiste prent.",
+        spraak: t === "luister" ? `Tik op ${lw(w[0])}.` : "Lees het woord. Tik op de juiste prent.",
+        html: (t === "lees" ? `<div class="woord">${w[0]}</div>` : "") +
+          `<div class="prentkeuzes">${opties.map((o, i) => `<button data-k="${i}" aria-label="Prent ${i + 1}">${img(o[2])}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(j, `Dat is ${lw(w[0])}.`, t === "luister" ? "Nog niet. Luister nog eens." : "Nog niet. Lees letter per letter, heel traag."),
+      });
+    }
+  } else if (t === "beginklank") {
+    for (const w of schud(WOORDEN).slice(0, RONDE)) {
+      const eerste = w[1][0];
+      const anders = schud(ALLE_KLANKEN.filter(k => k !== eerste && k[0] !== eerste[0])).slice(0, 2);
+      const opties = schud([eerste, ...anders]);
+      uit.push({
+        vraag: "Waarmee begint het woord?",
+        spraak: `${lw(w[0])}. Waarmee begint ${w[0]}?`,
+        html: `<img class="prent" src="${w[2]}" alt="">
+          <div class="groot" style="margin-top:14px">${opties.map((o, i) => `<button data-k="${i}">${o}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(opties.indexOf(eerste), `${w[0]} begint met ${eerste}.`, `Nog niet. Zeg het woord heel traag: ${w[1].join(" - ")}.`),
+      });
+    }
+  } else if (t === "bouw") {
+    for (const w of schud(WOORDEN.filter(x => x[1].length <= 4)).slice(0, RONDE)) {
+      const extra = kies(ALLE_KLANKEN.filter(k => !w[1].includes(k)));
+      const tegels = schud([...w[1], extra]);
+      uit.push({
+        vraag: "Bouw het woord.",
+        spraak: `Bouw het woord ${w[0]}.`,
+        html: `<img class="prent" src="${w[2]}" alt="">
+          <div class="vakjes">${w[1].map((_, i) => `<div class="vakje" id="vk${i}"></div>`).join("")}</div>
+          <div class="tegels">${tegels.map((k, i) => `<button data-t="${i}">${k}</button>`).join("")}</div>`,
+        koppel(r) {
+          let pos = 0;
+          document.querySelectorAll("[data-t]").forEach(b => b.onclick = () => {
+            const k = tegels[+b.dataset.t];
+            if (k === w[1][pos]) {
+              const vk = document.getElementById("vk" + pos);
+              vk.textContent = k; vk.classList.add("vol");
+              b.disabled = true; pos++;
+              document.getElementById("ber").textContent = "";
+              if (pos === w[1].length) {
+                document.querySelectorAll("[data-t]").forEach(x => x.disabled = true);
+                r.goed(`Je bouwde ${w[0]}.`);
+              }
+            } else {
+              r.nog(`Luister nog eens: ${w[1].join(" - ")}. Welke klank komt nu?`);
+            }
+          });
+        },
+      });
+    }
+  } else if (t === "tellen") {
+    const dingen = [LP + "klank-vis.webp", LP + "spel-ijsje.webp", LP + "lezen-bal.webp", LP + "klank-kat.webp", LP + "dieren-zonnebloem.webp", LP + "zin-vogel.webp"];
+    let vorige = 0;
+    for (let i = 0; i < RONDE; i++) {
+      let n; do { n = 2 + Math.floor(Math.random() * (spel.max - 1)); } while (n === vorige); vorige = n;
+      const ding = kies(dingen);
+      const groepjes = [];
+      for (let g = 0; g < n; g += 5) groepjes.push(Math.min(5, n - g));
+      const opties = schud([n, ...schud([n - 1, n + 1, n + 2, n - 2].filter(x => x > 0 && x <= spel.max + 1)).slice(0, 2)]);
+      uit.push({
+        vraag: "Hoeveel zie je?",
+        html: `<div class="telveld">${groepjes.map(g => `<div class="groepje">${img(ding).repeat(g)}</div>`).join("")}</div>
+          <div class="groot" style="margin-top:14px">${opties.map((o, k) => `<button data-k="${k}">${o}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(opties.indexOf(n), `Het zijn er ${n}.`, n > 5 ? "Nog niet. Tel per groepje: een groepje is vijf." : "Nog niet. Tik met je vinger op elke prent en tel mee."),
+      });
+    }
+  } else if (t === "harten") {
+    const getallen = schud([1,2,3,4,5,6,7,8,9]).concat(schud([1,2,3,4,5,6,7,8,9])).slice(0, RONDE);
+    for (const a of getallen) {
+      const b = 10 - a;
+      const opties = schud([b, ...schud([b - 1, b + 1, b + 2, b - 2, a].filter(x => x >= 0 && x <= 10 && x !== b)).slice(0, 2)]);
+      uit.push({
+        vraag: `${a} en hoeveel maken samen 10?`,
+        html: hartjes(a) + `<div style="margin-top:10px">${tienvelden([[a, "#c17f2b"], [b, "#e9e1cc"]])}</div>
+          <div class="groot" style="margin-top:14px">${opties.map((o, k) => `<button data-k="${k}">${o}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(opties.indexOf(b), `${a} en ${b} zijn verliefde harten: samen 10.`, "Nog niet. Tel de lege vakjes in het tienveld."),
+      });
+    }
+  } else if (t === "rekenen") {
+    let vorige = "";
+    for (let i = 0; i < RONDE; i++) {
+      let a, b, plus, sleutel;
+      do {
+        plus = Math.random() < 0.5;
+        if (plus) { a = 1 + Math.floor(Math.random() * (spel.max - 1)); b = 1 + Math.floor(Math.random() * (spel.max - a)); }
+        else { a = 2 + Math.floor(Math.random() * (spel.max - 1)); b = 1 + Math.floor(Math.random() * (a - 1)); }
+        sleutel = `${a}${plus}${b}`;
+      } while (sleutel === vorige);
+      vorige = sleutel;
+      const uitk = plus ? a + b : a - b;
+      const opties = schud([uitk, ...schud([uitk - 1, uitk + 1, uitk + 2, uitk - 2].filter(x => x >= 0 && x <= spel.max)).slice(0, 2)]);
+      const tek = plus ? tienvelden([[a, "#c17f2b"], [b, "#2f4a22"]]) : tienvelden([[a - b, "#c17f2b"], [b, "weg"]]);
+      const zin = plus ? `${a} plus ${b}` : `${a} min ${b}`;
+      uit.push({
+        vraag: `${a} ${plus ? "+" : "−"} ${b} = ?`,
+        spraak: `Hoeveel is ${zin}?`,
+        html: `${tek}<div class="groot" style="margin-top:14px">${opties.map((o, k) => `<button data-k="${k}">${o}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(opties.indexOf(uitk), `${a} ${plus ? "+" : "−"} ${b} = ${uitk}.`, plus ? "Nog niet. Tel alle stippen samen." : "Nog niet. Tel de stippen die overblijven, zonder de doorgestreepte."),
+      });
+    }
+  } else if (t === "sorteer") {
+    for (const [p, bak, zin] of schud(spel.prenten).slice(0, RONDE)) {
+      uit.push({
+        vraag: spel.vraag,
+        html: `<img class="prent" src="${p}" alt="">
+          <div class="bakken" style="margin-top:14px">${spel.bakken.map((b, i) => `<button data-k="${i}"><span class="ic" aria-hidden="true">${b.ic}</span>${b.naam}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(spel.bakken.findIndex(b => b.id === bak), zin, "Nog niet. Kijk nog eens goed naar de prent."),
+      });
+    }
+  } else if (t === "kiesprent") {
+    for (const [vraag, juist, fout, zin] of schud(spel.vragen).slice(0, RONDE)) {
+      const opties = schud([juist, ...fout]);
+      uit.push({
+        vraag,
+        html: `<div class="prentkeuzes">${opties.map((o, i) => `<button data-k="${i}" aria-label="Prent ${i + 1}">${img(o)}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(opties.indexOf(juist), zin, "Nog niet. Kijk nog eens goed."),
+      });
+    }
+  } else if (t === "lichten") {
+    const lichten = [
+      ["voet", "rood", "wachten", "Rood mannetje: je wacht."],
+      ["voet", "groen", "goed kijken en oversteken", "Groen mannetje: je kijkt links en rechts en steekt over."],
+      ["auto", "rood", "stoppen", "Rood licht: de auto stopt."],
+      ["auto", "groen", "rijden", "Groen licht: de auto mag rijden."],
+      ["auto", "oranje", "opletten, het wordt rood", "Oranje: opgelet, het licht wordt zo rood."],
+    ];
+    const keuzes = { voet: ["wachten", "goed kijken en oversteken", "rennen zonder kijken"], auto: ["stoppen", "rijden", "opletten, het wordt rood"] };
+    const reeks = schud(lichten.concat(lichten)).slice(0, RONDE);
+    for (const [soort, kleur, juist, zin] of reeks) {
+      const opties = schud(keuzes[soort]);
+      uit.push({
+        vraag: soort === "voet" ? "Je wil oversteken. Wat doe je?" : "Wat doet de auto?",
+        spraak: soort === "voet" ? `Je wil oversteken. Het mannetje is ${kleur}. Wat doe je?` : `Het licht is ${kleur}. Wat doet de auto?`,
+        html: `${verkeerslicht(soort, kleur)}<div class="bakken" style="margin-top:14px">${opties.map((o, i) => `<button data-k="${i}">${o}</button>`).join("")}</div>`,
+        koppel: keuzeKoppel(opties.indexOf(juist), zin, "Nog niet. Welke kleur brandt er?"),
+      });
+    }
+  } else if (t === "volgorde") {
+    for (const r of schud(spel.reeksen)) {
+      const volg = schud(r.stappen.map((s, i) => [...s, i]));
+      uit.push({
+        vraag: r.vraag,
+        html: `<div class="reeks">${volg.map((s, i) => `<button data-r="${i}">${img(s[0])}<small>${s[1]}</small><span class="nr" hidden></span></button>`).join("")}</div>`,
+        koppel(res) {
+          let pos = 0;
+          document.querySelectorAll("[data-r]").forEach(b => b.onclick = () => {
+            const s = volg[+b.dataset.r];
+            if (s[2] === pos) {
+              pos++;
+              const nr = b.querySelector(".nr"); nr.textContent = pos; nr.hidden = false;
+              b.classList.add("goed"); b.disabled = true;
+              document.getElementById("ber").textContent = "";
+              if (pos === r.stappen.length) res.goed(r.stappen.map(x => x[1]).join(", ") + ".");
+            } else {
+              b.classList.add("nog");
+              setTimeout(() => b.classList.remove("nog"), 700);
+              res.nog(pos === 0 ? "Nog niet. Wat komt helemaal eerst?" : "Nog niet. Wat komt daarna?");
+            }
+          });
+        },
+      });
+    }
+  }
+  return uit;
+}
+
+/* ?niveau=<vak> opent meteen bij dat vak. */
+let gevraagd = null;
+try { gevraagd = new URLSearchParams(location.search).get("niveau"); } catch (e) {}
+if (gevraagd && VAKKEN[gevraagd]) vakScherm(gevraagd); else startScherm();
+}
+</script>
+</body>
+</html>

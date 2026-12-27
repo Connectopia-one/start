@@ -153,6 +153,9 @@ export const spellen: Spel[] = [
   { slug: "periodiek-systeem", icoon: "⚗️", titel: "Periodiek systeem puzzel", rustig: true },
   { slug: "grafiekverhaal", icoon: "📈", titel: "Welke grafiek past bij het verhaal?", rustig: true },
   { slug: "wereldkaart", icoon: "🌍", titel: "Wereldkaartpuzzel", rustig: true },
+  /* Kim, 27 december 2026: spelletjes voor Launchpad en Ready. */
+  { slug: "prentenspel", icoon: "🪁", titel: "Prentenspel", rustig: true },
+  { slug: "tafels", icoon: "✖️", titel: "Tafels en delen", rustig: true },
   /* Nieuwe quizzen (Kim, 8 december 2026). */
   { slug: "techniekquiz-spark", icoon: "⚙️", titel: "Techniekquiz" },
   { slug: "aardrijkskundequiz-spark", icoon: "🌋", titel: "Aardrijkskundequiz" },
@@ -206,6 +209,69 @@ const zevenSpellenHoek =
 
 export const spelKaarten: SpelKaart[] = [
   /* Lagere school */
+  /* 🎒 Ready, 3de en 4de leerjaar (Kim, 27 december 2026) */
+  {
+    spel: "begrippenarena-wiskunde",
+    school: "lager",
+    niveau: "🎒 Ready · 3de en 4de leerjaar",
+    niveauInSpel: "ready",
+    knopje: "Ready",
+    tekst: `Getallen tot 10 000, tafels, breuken, meten en meetkunde: van tiental en rest tot teller, omtrek en kubus. ${zesSpellen}`,
+  },
+  {
+    spel: "begrippenarena-nederlands",
+    school: "lager",
+    niveau: "🎒 Ready · 3de en 4de leerjaar",
+    niveauInSpel: "ready",
+    knopje: "Ready",
+    tekst: `Woordsoorten, leestekens en soorten teksten: van lidwoord en persoonsvorm tot uitroepteken, recept en synoniemen. ${zevenSpellenNl}`,
+  },
+  {
+    spel: "woordenarena-frans",
+    school: "lager",
+    niveau: "🎒 Ready · 3de en 4de leerjaar",
+    niveauInSpel: "ready",
+    knopje: "Ready",
+    tekst: `De Franse woorden van Ready: goeiedag zeggen, tellen tot twintig, de school, het huis en aan tafel. ${zevenSpellenFr}`,
+  },
+  {
+    spel: "begrippenarena",
+    school: "lager",
+    niveau: "🎒 Ready · 3de en 4de leerjaar",
+    niveauInSpel: "ready",
+    knopje: "Ready",
+    tekst: `Samenleven, tijd en vroeger: van kinderrechten en burgemeester tot eeuw, tijdsbalk, Romeinen en ridders. ${zesSpellen}`,
+  },
+  {
+    spel: "begrippenarena-aardrijkskunde",
+    school: "lager",
+    niveau: "🎒 Ready · 3de en 4de leerjaar",
+    niveauInSpel: "ready",
+    knopje: "Ready",
+    tekst: `België, kaarten lezen en de wereld: van provincie en legende tot kompas, evenaar en regenwoud. ${zevenSpellenAk}`,
+  },
+  {
+    spel: "begrippenarena-techniek",
+    school: "lager",
+    niveau: "🎒 Ready · 3de en 4de leerjaar",
+    niveauInSpel: "ready",
+    knopje: "Ready",
+    tekst: `Wetenschap en techniek: je lichaam, planten en dieren, stoffen, afval sorteren, hefboom en stroomkring. ${zevenSpellenTech}`,
+  },
+  {
+    spel: "prentenspel",
+    school: "lager",
+    niveau: "🪁 Launchpad · 1ste en 2de leerjaar · rustig spel",
+    tekst:
+      "Voor wie nog maar pas leest: grote prenten en een stem die alles voorleest. Klanken en korte woorden, tellen en verliefde harten, seizoenen, het verkeerslicht en vroeger of nu.",
+  },  {
+    spel: "tafels",
+    school: "lager",
+    niveau: "🎒 Ready · 3de en 4de leerjaar · rustig spel",
+    tekst:
+      "Kies zelf welke tafels je oefent: maal, delen of allebei. Zit je vast, dan zie je de som als rijen stippen. Geen klok en geen punten.",
+  },
+
   {
     spel: "woordenarena-engels",
     school: "lager",
@@ -266,7 +332,7 @@ export const spelKaarten: SpelKaart[] = [
   {
     spel: "breukenpizza",
     school: "lager",
-    niveau: "🧱 Basis en 🌱 Start · rustig spel",
+    niveau: "🎒 Ready, 🧱 Basis en 🌱 Start · rustig spel",
     tekst:
       "Welke breuk zie je op de pizza? Of kleur zelf de stukken in tot je dezelfde breuk hebt. Geen klok en geen punten, wel een tip als je even vastzit.",
   },
@@ -287,21 +353,21 @@ export const spelKaarten: SpelKaart[] = [
   {
     spel: "kaartpuzzel",
     school: "lager",
-    niveau: "🧱 Basis en 🌱 Start · rustig spel",
+    niveau: "🎒 Ready, 🧱 Basis en 🌱 Start · rustig spel",
     tekst:
       "Zoek de provincies van België of de landen van Europa op een lege kaart. Tik je mis, dan hoor je in welke richting je moet zoeken.",
   },
   {
     spel: "klokkijken",
     school: "lager",
-    niveau: "🧱 Basis · rustig spel",
+    niveau: "🪁 Launchpad, 🎒 Ready en 🧱 Basis · rustig spel",
     tekst:
       "Lees de klok of zet zelf de wijzers goed. Begin met hele uren en ga verder met half, kwart en per vijf minuten. Je ziet ook hoe het op een digitale klok staat.",
   },
   {
     spel: "winkeltje",
     school: "lager",
-    niveau: "🧱 Basis en 🌱 Start · rustig spel",
+    niveau: "🪁 Launchpad tot 🌱 Start · rustig spel",
     tekst:
       "Betaal juist met munten en briefjes, of geef de klant het juiste wisselgeld terug. Met hele euro's of ook met centen.",
   },
@@ -848,7 +914,7 @@ export function knopjeVan(kaart: SpelKaart): string {
   const delen = kaart.niveau.split("·").map((d) => d.replace(/\s*\(.*?\)/g, "").trim());
   const hoofd = delen[0]
     .replace("🧱 Basis en 🌱 Start", "Basis en Start")
-    .replace(/[🌱✨🚀🌍🔭]\uFE0F?\s*/gu, "")
+    .replace(/[🪁🎒🌱✨🚀🌍🔭]\uFE0F?\s*/gu, "")
     .replace("dubbele finaliteit", "DF")
     .replace(/^Uitdagingshoek$/, "")
     .trim();

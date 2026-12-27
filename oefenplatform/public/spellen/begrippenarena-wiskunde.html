@@ -193,6 +193,75 @@ td.x { color: var(--muted); }
 <script>
 // Begrippen per hoofdstuk: [begrip, uitleg, extra tip]. Wiskunde per niveau, volgens de hoofdstukken wiskunde van het oefenplatform (Kim, 6/11/2026); statistiek Beyond erbij op 11/11/2026.
 const DATA = {
+  // Ready, 3de en 4de leerjaar: begrippen uit de Ready-hoofdstukken (Kim, 27 december 2026).
+  ready: { label: "READY · 3de en 4de leerjaar", chapters: [
+    { id: "r-getal", title: "Getallen tot 10 000", terms: [
+      ["eenheden", "De cijfers helemaal rechts in een getal: 1, 2, 3 ...", "In 4528 zijn dat er 8."],
+      ["tiental", "Een groepje van tien.", "In 4528 staan er 2."],
+      ["honderdtal", "Een groepje van honderd.", "In 4528 staan er 5."],
+      ["duizendtal", "Een groepje van duizend.", "In 4528 staan er 4."],
+      ["afronden", "Een getal vervangen door een rond getal dat er dicht bij ligt.", "347 wordt ongeveer 350."],
+      ["even getal", "Een getal dat eindigt op 0, 2, 4, 6 of 8.", "Je kan het eerlijk in twee verdelen."],
+      ["oneven getal", "Een getal dat eindigt op 1, 3, 5, 7 of 9.", "Er blijft er een over als je in twee verdeelt."],
+      ["getallenas", "Een lijn waarop de getallen op gelijke afstand staan.", "Links klein, rechts groot."],
+      ["onder nul", "Kouder dan nul graden, of kleiner dan nul.", "Je schrijft −5."],
+      ["thermometer", "Daarmee meet je hoe warm of hoe koud het is.", "Je leest graden af."]
+    ]},
+    { id: "r-reken", title: "Rekenen en tafels", terms: [
+      ["som", "De uitkomst als je optelt.", "25 + 12 = 37"],
+      ["verschil", "De uitkomst als je aftrekt.", "37 − 12 = 25"],
+      ["tafel", "Rij met de uitkomsten van keer 1, keer 2, keer 3 ... van een getal.", "Die van 3: 3, 6, 9, 12 ..."],
+      ["maal", "Zoveel keer hetzelfde getal nemen.", "4 groepjes van 3 = 4 × 3"],
+      ["delen", "Eerlijk verdelen in gelijke groepjes.", "12 : 3 = 4"],
+      ["rest", "Wat overblijft als je niet eerlijk kan verdelen.", "13 : 4 = 3, en 1 blijft over."],
+      ["deler", "Het getal waardoor je deelt.", "In 12 : 3 is dat 3."],
+      ["onder elkaar", "Zo zet je getallen om te cijferen: de eenheden recht boven elkaar.", "T onder T, H onder H."],
+      ["haakjes", "Wat daartussen staat, reken je eerst uit.", "(3 + 4) × 2"],
+      ["vraagstuk", "Een opdracht in een verhaaltje, waarbij je zelf moet rekenen.", "Lees goed: wat moet je zoeken?"]
+    ]},
+    { id: "r-breuk", title: "Breuken en kommagetallen", terms: [
+      ["breuk", "Een deel van een geheel.", "Een halve pizza schrijf je als 1/2."],
+      ["teller", "Het getal boven de breukstreep.", "Hoeveel delen je neemt."],
+      ["noemer", "Het getal onder de breukstreep.", "In hoeveel gelijke delen je het geheel verdeelt."],
+      ["breukstreep", "De streep tussen het getal boven en het getal onder.", "In 3/4 staat ze tussen 3 en 4."],
+      ["helft", "Een van de twee gelijke delen.", "1/2"],
+      ["kwart", "Een van de vier gelijke delen.", "1/4"],
+      ["kommagetal", "Een getal met een komma, zoals 2,5.", "Bij prijzen: 3,50 euro."],
+      ["tiende", "Een van de tien gelijke delen.", "0,1"],
+      ["honderdste", "Een van de honderd gelijke delen.", "0,01"],
+      ["geheel", "Het volledige ding, voor je het in delen verdeelt.", "Een hele taart."]
+    ]},
+    { id: "r-meten", title: "Meten, geld en tijd", terms: [
+      ["meter", "Daarmee meet je hoe lang iets is.", "100 centimeter."],
+      ["centimeter", "Een klein stukje van een meter.", "Op je lat staan er 30."],
+      ["kilometer", "Duizend meter.", "Voor lange afstanden, zoals naar zee."],
+      ["kilogram", "Duizend gram.", "Een zak bloem weegt er vaak 1."],
+      ["gram", "Een heel klein gewicht.", "Een snoepje weegt maar een paar."],
+      ["liter", "Daarmee meet je hoeveel water of melk erin kan.", "Een fles melk."],
+      ["omtrek", "De lengte rondom een figuur.", "Alle zijden opgeteld."],
+      ["oppervlakte", "Hoeveel plaats een figuur inneemt.", "Je telt de vierkantjes binnenin."],
+      ["kwartier", "Vijftien minuten.", "Een vierde van een uur."],
+      ["kalender", "Daarop zie je alle dagen, weken en maanden van een jaar.", "Hangt vaak in de keuken."],
+      ["schrikkeljaar", "Een jaar met 366 dagen.", "Februari heeft dan 29 dagen."],
+      ["tabel", "Gegevens netjes in rijen en kolommen.", "Zo lees je snel wat je zoekt."],
+      ["staafdiagram", "Een tekening met balken die laat zien hoeveel van iets er is.", "Hoe hoger de balk, hoe meer."]
+    ]},
+    { id: "r-meetk", title: "Meetkunde", terms: [
+      ["rechte hoek", "Een hoek zoals de hoek van een blad papier.", "Precies 90 graden."],
+      ["scherpe hoek", "Een hoek die kleiner is dan de hoek van een blad papier.", "Spits, zoals een punt."],
+      ["stompe hoek", "Een hoek die groter is dan de hoek van een blad papier.", "Wijd open."],
+      ["driehoek", "Een platte figuur met drie zijden.", "Zoals een stuk pizza."],
+      ["vierkant", "Een figuur met vier even lange zijden en vier rechte hoeken.", "Zoals een vak op een dambord."],
+      ["rechthoek", "Een figuur met vier rechte hoeken, twee lange en twee korte zijden.", "Zoals een deur."],
+      ["ruit", "Een figuur met vier even lange zijden, maar schuin.", "Zoals een vlieger."],
+      ["cirkel", "Een ronde platte figuur.", "Zoals een bord van bovenaf."],
+      ["kubus", "Een blok met zes even grote vierkanten.", "Zoals een dobbelsteen."],
+      ["bol", "Een ronde ruimtefiguur zonder hoeken.", "Zoals een bal."],
+      ["cilinder", "Een ruimtefiguur met twee ronde vlakken boven en onder.", "Zoals een blik."],
+      ["balk", "Een blok met rechthoeken als zijvlakken.", "Zoals een schoenendoos."],
+      ["symmetrie", "Als beide helften elkaars spiegelbeeld zijn.", "Een vlinder heeft het."]
+    ]}
+  ]},
   lager: { label: "LAGER · Basis en Start", chapters: [
     { id: "w-bew", title: "Bewerkingen", terms: [
       ["som","De uitkomst van een optelling.","12 + 5 = 17: 17 is dit."],

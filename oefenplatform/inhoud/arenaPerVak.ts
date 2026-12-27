@@ -13,6 +13,8 @@
 
 export const arenaKnopTekst = "Oefen de begrippen in de begrippenarena";
 export const woordenKnopTekst = "Oefen de woorden in de woordenarena";
+/* Launchpad heeft geen arena maar het Prentenspel (Kim, 27 december 2026). */
+export const prentenKnopTekst = "Speel het prentenspel";
 
 type Arena = { spel: string; niveau?: string };
 
@@ -30,8 +32,24 @@ const EN = "woordenarena-engels";
 const FR = "woordenarena-frans";
 const DE = "woordenarena-duits";
 const HOEK = "begrippenarena-uitdagingshoek";
+const PRENT = "prentenspel";
 
 export const arenaPerVak: Record<string, Arena> = {
+  /* 🪁 Launchpad: het Prentenspel, meteen bij het juiste vak */
+  "launchpad/nederlands": a(PRENT, "nederlands"),
+  "launchpad/wiskunde": a(PRENT, "wiskunde"),
+  "launchpad/wetenschap-en-techniek": a(PRENT, "wetenschap"),
+  "launchpad/aardrijkskunde": a(PRENT, "aardrijkskunde"),
+  "launchpad/geschiedenis": a(PRENT, "geschiedenis"),
+
+  /* 🎒 Ready */
+  "ready/nederlands": a(NL, "ready"),
+  "ready/wiskunde": a(WIS, "ready"),
+  "ready/wetenschap-en-techniek": a(TECH, "ready"),
+  "ready/aardrijkskunde": a(AK, "ready"),
+  "ready/geschiedenis": a(GES, "ready"),
+  "ready/frans": a(FR, "ready"),
+
   /* 🧱 Basis */
   "basis/frans": a(FR, "lager"),
   "basis/nederlands": a(NL, "lager"),
@@ -139,7 +157,7 @@ export function arenaKnop(niveau: string, vak: string) {
   if (!arena) return null;
   return {
     href: `/extras/${arena.spel}${arena.niveau ? `?niveau=${arena.niveau}` : ""}`,
-    tekst: arena.spel.startsWith("woordenarena") ? woordenKnopTekst : arenaKnopTekst,
-    icoon: arena.spel.startsWith("woordenarena") ? "🗣️" : "🎲",
+    tekst: arena.spel === PRENT ? prentenKnopTekst : arena.spel.startsWith("woordenarena") ? woordenKnopTekst : arenaKnopTekst,
+    icoon: arena.spel === PRENT ? "🪁" : arena.spel.startsWith("woordenarena") ? "🗣️" : "🎲",
   };
 }

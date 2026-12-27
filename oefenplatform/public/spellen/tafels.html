@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tafels en delen</title>
+<!--
+  Tafels en delen — een rustig spel van Connectopia voor Ready, het 3de en
+  4de leerjaar (Kim, 27 december 2026).
+
+  Kies zelf welke tafels je oefent en of je wil vermenigvuldigen, delen of
+  allebei. Zit je vast, dan toont de knop "Toon de groepjes" de som als
+  stippen in rijen. Geen klok die meeloopt, geen punten, geen geluid.
+  Er wordt niets bewaard.
+-->
+<style>[hidden]{display:none!important}
+  :root { --bg:#fbf6ea; --kaart:#fffdf7; --ink:#2f3a2a; --zacht:#6b7363; --groen:#2f4a22;
+    --groen-licht:#e3ead9; --rand:#e4dcc8; --tip:#f3ecd8; --nog:#f1e6d0; }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink);
+    font-family:"Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; font-size:18px; line-height:1.6; }
+  main { max-width:860px; margin:0 auto; padding:22px 18px 40px; }
+  h1 { font-size:1.6rem; margin:0 0 4px; color:var(--groen); }
+  p { margin:0 0 10px; }
+  .zacht { color:var(--zacht); }
+  .rij { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+  button { font:inherit; color:var(--ink); background:var(--kaart); border:2px solid var(--rand);
+    border-radius:14px; padding:10px 18px; cursor:pointer; }
+  button:hover { border-color:var(--groen); }
+  button:focus-visible { outline:3px solid var(--groen); outline-offset:2px; }
+  button.hoofd { background:var(--groen); color:#fff; border-color:var(--groen); font-weight:700; }
+  button:disabled { opacity:.35; cursor:default; }
+  button.goed { background:var(--groen-licht); border-color:#a9bf92; font-weight:700; opacity:1; }
+  button.nog { background:var(--nog); }
+  button.aan { background:var(--groen-licht); border-color:#a9bf92; font-weight:700; }
+  .blok { background:var(--kaart); border:1px solid var(--rand); border-radius:20px; padding:18px; margin-top:16px; }
+  .label { font-size:.8rem; text-transform:uppercase; letter-spacing:.06em; color:var(--zacht); font-weight:700; margin-bottom:6px; }
+  .som { font-size:2.4rem; font-weight:800; text-align:center; color:var(--groen); margin:4px 0 14px; }
+  .bericht { margin-top:14px; padding:12px 16px; border-radius:14px; background:var(--tip); }
+  .bericht:empty { display:none; }
+  .teller { font-size:.9rem; color:var(--zacht); }
+  .tafelknoppen button { min-width:56px; font-weight:700; }
+  .keuzes { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; max-width:520px; margin:0 auto; }
+  .keuzes button { font-size:1.5rem; font-weight:800; }
+  .stippen { display:block; margin:10px auto 0; max-width:100%; height:auto; }
+  footer { margin-top:28px; font-size:.85rem; color:var(--zacht); }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+"use strict";
+{
+const RONDE = 10;
+const $app = document.getElementById("app");
+const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let gekozen = new Set([2, 5, 10]);
+let soort = "maal";
+
+function stippen(rijen, perRij) {
+  const r = 9, g = 26;
+  const w = perRij * g + 20, h = rijen * g + 20;
+  let s = `<svg class="stippen" viewBox="0 0 ${w} ${h}" style="width:${Math.min(w, 420)}px" role="img" aria-label="${rijen} rijen van ${perRij} stippen">`;
+  for (let i = 0; i < rijen; i++) {
+    s += `<rect x="4" y="${6 + i * g}" width="${w - 8}" height="${g - 4}" rx="10" fill="${i % 2 ? "#f3ecd8" : "#e3ead9"}"/>`;
+    for (let j = 0; j < perRij; j++) s += `<circle cx="${10 + g / 2 + j * g}" cy="${4 + g / 2 + i * g}" r="${r}" fill="#c17f2b"/>`;
+  }
+  return s + "</svg>";
+}
+
+function start() {
+  $app.innerHTML = `
+    <h1>Tafels en delen</h1>
+    <p class="zacht">Oefen de tafels in je eigen tempo. Zit je vast? Dan kan je de groepjes bekijken.</p>
+    <div class="blok">
+      <div class="label">Welke tafels?</div>
+      <div class="rij tafelknoppen">${[1,2,3,4,5,6,7,8,9,10].map(t => `<button data-t="${t}" class="${gekozen.has(t) ? "aan" : ""}" aria-pressed="${gekozen.has(t)}">${t}</button>`).join("")}</div>
+      <div class="label" style="margin-top:16px">Wat wil je doen?</div>
+      <div class="rij">
+        <button data-s="maal">Maal ×</button><button data-s="deel">Delen :</button><button data-s="beide">Allebei</button>
+      </div>
+      <div class="rij" style="margin-top:18px"><button class="hoofd" id="go">Begin</button></div>
+      <div class="bericht" id="ber" aria-live="polite"></div>
+    </div>
+    <footer>Een rustig spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;
+  const zetSoort = () => $app.querySelectorAll("[data-s]").forEach(x => { const aan = x.dataset.s === soort; x.classList.toggle("aan", aan); x.setAttribute("aria-pressed", aan); });
+  zetSoort();
+  $app.querySelectorAll("[data-t]").forEach(b => b.onclick = () => {
+    const t = +b.dataset.t;
+    gekozen.has(t) ? gekozen.delete(t) : gekozen.add(t);
+    b.classList.toggle("aan", gekozen.has(t)); b.setAttribute("aria-pressed", gekozen.has(t));
+  });
+  $app.querySelectorAll("[data-s]").forEach(b => b.onclick = () => { soort = b.dataset.s; zetSoort(); });
+  document.getElementById("go").onclick = () => {
+    if (!gekozen.size) { document.getElementById("ber").textContent = "Kies eerst minstens één tafel."; return; }
+    ronde();
+  };
+}
+
+function maakOpgaven() {
+  const lijst = [];
+  const tafels = [...gekozen];
+  let vorige = "";
+  while (lijst.length < RONDE) {
+    const t = tafels[Math.floor(Math.random() * tafels.length)];
+    const x = 1 + Math.floor(Math.random() * 10);
+    const deel = soort === "deel" || (soort === "beide" && Math.random() < 0.5);
+    const o = deel
+      ? { tekst: `${t * x} : ${t}`, antwoord: x, rijen: x, perRij: t, deel: true, t, x }
+      : { tekst: `${x} × ${t}`, antwoord: t * x, rijen: x, perRij: t, deel: false, t, x };
+    if (o.tekst === vorige) continue;
+    vorige = o.tekst;
+    lijst.push(o);
+  }
+  return lijst;
+}
+
+function opties(o) {
+  const a = o.antwoord;
+  const kand = o.deel ? [a - 1, a + 1, a + 2, a - 2, o.t] : [a + o.t, a - o.t, a + 1, a - 1, a + 10, a - 10];
+  const rest = schud([...new Set(kand.filter(k => k > 0 && k !== a))]).slice(0, 3);
+  return schud([a, ...rest]);
+}
+
+function ronde() {
+  const opgaven = maakOpgaven();
+  let nr = 0;
+  function volgende() {
+    nr++;
+    if (nr > opgaven.length) return klaar();
+    const o = opgaven[nr - 1];
+    const keuzes = opties(o);
+    $app.innerHTML = `
+      <div class="rij" style="justify-content:space-between"><div><h1>Tafels en delen</h1><div class="teller">opgave ${nr} van ${opgaven.length}</div></div>
+      <button data-terug>Stoppen</button></div>
+      <div class="blok">
+        <div class="som">${o.tekst} = ?</div>
+        <div class="keuzes">${keuzes.map((k, i) => `<button data-k="${i}">${k}</button>`).join("")}</div>
+        <div id="hulp"></div>
+        <div class="bericht" id="ber" aria-live="polite"></div>
+        <div class="rij" style="justify-content:space-between;margin-top:12px"><button id="toon">Toon de groepjes</button><button class="hoofd" id="vg" hidden>Volgende</button></div>
+      </div>`;
+    $app.querySelector("[data-terug]").onclick = start;
+    const toon = () => {
+      document.getElementById("hulp").innerHTML = stippen(o.rijen, o.perRij) +
+        `<p class="zacht" style="text-align:center;margin-top:6px">${o.deel ? `${o.t * o.x} stippen in rijen van ${o.t}. Hoeveel rijen?` : `${o.x} rijen van ${o.t} stippen.`}</p>`;
+      document.getElementById("toon").hidden = true;
+    };
+    document.getElementById("toon").onclick = toon;
+    $app.querySelectorAll("[data-k]").forEach(b => b.onclick = () => {
+      const k = keuzes[+b.dataset.k];
+      const ber = document.getElementById("ber");
+      if (k === o.antwoord) {
+        $app.querySelectorAll("[data-k]").forEach(x => x.disabled = x !== b);
+        b.classList.add("goed");
+        ber.textContent = o.deel
+          ? `Juist: ${o.tekst} = ${o.antwoord}, want ${o.antwoord} × ${o.t} = ${o.t * o.x}.`
+          : `Juist: ${o.tekst} = ${o.antwoord}.`;
+        const vg = document.getElementById("vg"); vg.hidden = false; vg.onclick = volgende; vg.focus();
+      } else {
+        b.classList.add("nog"); b.disabled = true;
+        ber.textContent = o.deel
+          ? `Nog niet. Denk aan de tafel van ${o.t}: hoeveel keer ${o.t} is ${o.t * o.x}?`
+          : `Nog niet. Tel verder in de tafel van ${o.t}: ${o.t}, ${2 * o.t}, ${3 * o.t} ...`;
+        toon();
+      }
+    });
+  }
+  function klaar() {
+    $app.innerHTML = `<h1>Klaar!</h1>
+      <div class="blok"><p>Je hebt ${opgaven.length} sommen gedaan. Goed bezig.</p>
+      <div class="rij"><button class="hoofd" id="nog">Nog een rondje</button><button id="ander">Andere tafels kiezen</button></div></div>`;
+    document.getElementById("nog").onclick = ronde;
+    document.getElementById("ander").onclick = start;
+  }
+  volgende();
+}
+start();
+}
+</script>
+</body>
+</html>

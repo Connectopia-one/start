@@ -69,6 +69,10 @@ const NIVEAUS = {
   euro: { titel: "Hele euro's", uitleg: "Basis · bedragen tot 20 euro", geld: [100, 200, 500, 1000, 2000] },
   cent: { titel: "Met centen", uitleg: "Start · bijvoorbeeld 3,45 euro", geld: [5, 10, 20, 50, 100, 200, 500, 1000, 2000] },
 };
+/* Vanuit Launchpad (1ste-2de leerjaar) enkel hele euro's: ?niveau=launchpad (Kim, 27 december 2026). */
+let TOON = null;
+try { const n = new URLSearchParams(location.search).get("niveau"); TOON = ({ launchpad: ["euro"], ready: ["euro", "cent"] })[n] || null; } catch (e) {}
+const toonNiveaus = () => Object.entries(NIVEAUS).filter(([k]) => !TOON || TOON.includes(k));
 const RONDE = 6;
 const $app = document.getElementById("app");
 const schud = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -99,7 +103,7 @@ function start() {
         <button data-m="wissel" aria-pressed="false">Wisselgeld teruggeven</button>
       </div>
       <div class="label" style="margin-top:16px">Kies een niveau</div>
-      <div class="keuzes">${Object.entries(NIVEAUS).map(([k, v]) =>
+      <div class="keuzes">${toonNiveaus().map(([k, v]) =>
         `<button data-n="${k}"><b>${v.titel}</b><br><small class="zacht">${v.uitleg}</small></button>`).join("")}</div>
     </div>
     <footer>Een spel van Connectopia vzw. Er wordt niets bewaard.</footer>`;

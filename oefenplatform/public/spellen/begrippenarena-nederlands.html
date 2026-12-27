@@ -204,6 +204,43 @@ td.x { color: var(--muted); }
 // (Kim, 11/11/2026): Basis en Start samen, ✨ Spark, 🚀 Boost (doorstroom en dubbele finaliteit) en 🌍 Beyond
 // (doorstroom en dubbele finaliteit hebben grotendeels dezelfde hoofdstukken).
 const DATA = {
+  // Ready, 3de en 4de leerjaar: begrippen uit de Ready-hoofdstukken (Kim, 27 december 2026).
+  ready: { label: "READY · 3de en 4de leerjaar", chapters: [
+    { id: "r-woord", title: "Woordsoorten", terms: [
+      ["zelfstandig naamwoord", "Een woord voor een mens, dier, ding of plaats.", "fiets, kat, Brussel"],
+      ["lidwoord", "De, het of een.", "Staat voor een naamwoord."],
+      ["bijvoeglijk naamwoord", "Een woord dat zegt hoe iets is.", "groot, zacht, rode"],
+      ["werkwoord", "Een woord dat zegt wat iemand doet.", "lopen, eten, lachen"],
+      ["persoonsvorm", "Het woord dat verandert als je de zin in een andere tijd zet.", "Lies fietst - Lies fietste"],
+      ["onderwerp", "Wie of wat iets doet in de zin.", "Vraag: wie doet het?"],
+      ["meervoud", "Meer dan een.", "huis - huizen"],
+      ["verkleinwoord", "Een woord voor iets kleins, vaak op -je.", "het hondje"],
+      ["verleden tijd", "Iets wat al gebeurd is.", "ik speelde, ik heb gespeeld"]
+    ]},
+    { id: "r-spel", title: "Spelling en leestekens", terms: [
+      ["hoofdletter", "Een grote letter vooraan een zin of een naam.", "Emma, Brussel"],
+      ["punt", "Leesteken achter een gewone zin.", "."],
+      ["vraagteken", "Leesteken achter een vraag.", "?"],
+      ["uitroepteken", "Leesteken achter een uitroep.", "!"],
+      ["komma", "Leesteken tussen woorden in een opsomming.", "appels, peren en bananen"],
+      ["aanhalingstekens", "Daartussen staat wat iemand zegt.", "Mama zei: \"Kom eten!\""],
+      ["opsomming", "Een rij woorden na elkaar, met komma's ertussen.", "appels, peren en bananen"],
+      ["vraagzin", "Een zin waarmee je iets wil weten.", "Heb jij honger?"],
+      ["alfabet", "Alle letters van a tot z op een rij.", "Zo staan woorden in een woordenboek."]
+    ]},
+    { id: "r-taal", title: "Lezen en verhalen", terms: [
+      ["titel", "De naam van een tekst of een boek.", "Staat bovenaan."],
+      ["begin", "Het stuk van een verhaal waar je hoort wie meedoet en waar het gebeurt.", "Er was eens ..."],
+      ["slot", "Het einde van een verhaal.", "Zo loopt het af."],
+      ["hoofdpersoon", "Over wie het verhaal vooral gaat.", "Het belangrijkste personage."],
+      ["recept", "Een tekst die zegt hoe je iets klaarmaakt.", "Met ingrediënten en stappen."],
+      ["uitnodiging", "Een tekst waarin je iemand vraagt om te komen.", "Voor een feest: wanneer en waar?"],
+      ["brief", "Een tekst die je naar iemand stuurt.", "Beste ..., groetjes ..."],
+      ["strip", "Een verhaal in prentjes met tekstballonnen.", "Lees van links naar rechts."],
+      ["synoniemen", "Twee woorden die bijna hetzelfde betekenen.", "blij en vrolijk"],
+      ["tegenstellingen", "Twee woorden die net het omgekeerde betekenen.", "groot en klein"]
+    ]}
+  ]},
   lager: { label: "LAGER · Basis en Start", chapters: [
     { id: "l-lezen", title: "Lezen", terms: [
       ["onderwerp van een tekst","Waarover een tekst gaat, in een paar woorden.","Bijvoorbeeld: huisdieren."],
@@ -791,7 +828,7 @@ const ZINNEN = [
   [["Door de regen", "bwb"], ["werd", "pv"], ["het veld", "ow"], ["modderig", "nd"]]
 ];
 // Welke zinsdelen gevraagd worden per niveau.
-const ZD_NIVEAU = { lager: ["pv", "ow", "lv"], spark: ["pv", "ow", "lv", "nd"], boost: ["pv", "ow", "lv", "nd", "mv", "vzv", "bwb"], beyond: ["pv", "ow", "lv", "nd", "mv", "vzv", "bwb", "hv"] };
+const ZD_NIVEAU = { ready: ["pv", "ow"], lager: ["pv", "ow", "lv"], spark: ["pv", "ow", "lv", "nd"], boost: ["pv", "ow", "lv", "nd", "mv", "vzv", "bwb"], beyond: ["pv", "ow", "lv", "nd", "mv", "vzv", "bwb", "hv"] };
 
 const GAMES = [
   { id: "quiz", name: "Quiz", desc: "Lees de uitleg en kies het juiste begrip uit vier. Teams spelen om beurten.", icon: '<rect class="ic-bg" x="2" y="2" width="52" height="52" rx="12"/><rect class="ic-b" x="10" y="12" width="36" height="8" rx="3"/><rect class="ic-s" x="10" y="26" width="16" height="9" rx="3"/><rect class="ic-a" x="30" y="26" width="16" height="9" rx="3"/><rect class="ic-s" x="10" y="39" width="16" height="9" rx="3"/><rect class="ic-s" x="30" y="39" width="16" height="9" rx="3"/>' },

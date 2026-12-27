@@ -40,6 +40,13 @@ export const nieuwTekst = {
 
 export const updates: Update[] = [
   {
+    datum: "27 december 2026",
+    titel: "Spelletjes voor Launchpad en Ready",
+    tekst:
+      "Ook het 1ste tot en met het 4de leerjaar kan nu spelen. Voor Launchpad is er het Prentenspel: grote prenten en een stem die alles voorleest, met klanken en korte woorden, tellen en verliefde harten, seizoenen, het verkeerslicht en vroeger of nu. Ready kreeg een eigen niveau in de begrippen- en woordenarena's van wiskunde, Nederlands, Frans, wetenschap en techniek, aardrijkskunde en geschiedenis, en een rustig spel voor de tafels en het delen. Op elke vakpagina van Launchpad en Ready staat een knop naar het spel dat erbij hoort.",
+    link: { tekst: "Naar de spelletjes", href: "/extras/spellen" },
+  },
+  {
     datum: "22 december 2026",
     titel: "Kerst- en nieuwjaarscadeau: nu tot en met 2 januari €40",
     tekst:
